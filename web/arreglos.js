@@ -88,3 +88,14 @@ for(const F of [A,G])for(const r of F.recuerdos){
 }
 A.tr='Así se vivía en Benaguasil';G.tr='Así se vivía en Requena';
 }
+{
+const {SRC,FAM}=globalThis.X,A=FAM.arus;
+SRC.repobla={t:'La repoblación de Benaguasil, 1611 y 1613',c:'el estudio de la repoblación',d:'Grau Escrihuela, revista Hispania, 1998',
+ q:'ha restat despoblada y deserta la present Vila de Benaguazir',u:'https://aurelioalonsodura.wordpress.com/investigaciones-ineditas/los-senores-de-benaguacil-y-alcaides-del-castillo/'};
+A.fuentes.push('repobla');
+A.caps.push({h:'El pueblo se quedó vacío, y lo volvieron a llenar',p:[
+ 'En 1609 el rey expulsó de España a los moriscos, los musulmanes convertidos a la fuerza. Benaguasil tenía entonces doscientas cincuenta casas moriscas y ninguna cristiana. De un día para otro se quedó vacío. La carta de repoblación lo dice sin rodeos: «ha restat despoblada y deserta la present Vila de Benaguazir».',
+ 'El 9 de octubre de 1611 llegaron ciento treinta y dos pobladores nuevos. Año y medio después, en abril de 1613, solo quedaban setenta y seis: a muchos no les salió bien. Tres de cada cuatro eran labradores y casi todos valencianos.',
+ 'Eso significa que casi todos los apellidos de Benaguasil, los Cervera incluidos, arrancan ahí. La pregunta bonita es si algún Cervera venía en aquella lista de 1611. Los nombres existen, en el archivo de los duques de Medinaceli, pero no están en internet.'],s:['repobla']});
+A.preg.push('¿Venían los Cervera en la repoblación de Benaguasil de 1611? La lista de pobladores está en el Archivo Ducal de Medinaceli y nadie la ha publicado.');
+}
