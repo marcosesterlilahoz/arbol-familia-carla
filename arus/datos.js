@@ -1339,6 +1339,13 @@ const SRC={
   "d": "Tomás López, 1788. Dominio público",
   "q": "Mojón divisorio de Castilla y Valencia",
   "u": "https://commons.wikimedia.org/wiki/Category:Maps_of_the_Kingdom_of_Valencia"
+ },
+ "libros": {
+  "t": "Qué libros de bautismo se conservan",
+  "c": "el índice de parroquias",
+  "d": "raicesreinovalencia.com, índice de parroquias digitalizadas",
+  "q": "Requena, San Nicolás: índice de bautismos desde 1532",
+  "u": "https://www.raicesreinovalencia.com/sala/parroquias/indexadas/parroquias_digit.php"
  }
 };
 const F={
@@ -1473,6 +1480,17 @@ const F={
    ],
    "s": [
     "lopez1788"
+   ]
+  },
+  {
+   "h": "Hasta dónde se podría llegar",
+   "p": [
+    "Benaguasil tiene una historia que corta en seco: era un pueblo morisco, y en 1609 echaron a sus vecinos. Se repobló con cartas de 1611 y 1613, y casi todos los apellidos de hoy arrancan ahí.",
+    "Así que el techo de esta rama está en el siglo XVII, y la pregunta bonita es si los Cervera llegaron con aquellos repobladores.",
+    "Del apellido Arús, en cambio, la mina está en Barcelona: FamilySearch tiene indexados más de ochocientos mil bautismos de esa provincia."
+   ],
+   "s": [
+    "libros"
    ]
   }
  ],

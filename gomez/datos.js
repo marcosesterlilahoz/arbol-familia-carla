@@ -1544,6 +1544,13 @@ const SRC={
   "d": "Tomás López, 1788. Dominio público",
   "q": "Mojón divisorio de Castilla y Valencia",
   "u": "https://commons.wikimedia.org/wiki/Category:Maps_of_the_Kingdom_of_Valencia"
+ },
+ "libros": {
+  "t": "Qué libros de bautismo se conservan",
+  "c": "el índice de parroquias",
+  "d": "raicesreinovalencia.com, índice de parroquias digitalizadas",
+  "q": "Requena, San Nicolás: índice de bautismos desde 1532",
+  "u": "https://www.raicesreinovalencia.com/sala/parroquias/indexadas/parroquias_digit.php"
  }
 };
 const F={
@@ -1639,6 +1646,17 @@ const F={
    ],
    "s": [
     "lopez1788"
+   ]
+  },
+  {
+   "h": "Hasta dónde se podría llegar",
+   "p": [
+    "El libro de bautismos más antiguo que se conserva de Requena es de 1532. Los matrimonios arrancan en 1564 y los difuntos en 1554.",
+    "O sea que, si la familia es de Requena y los papeles acompañan, se podría llegar casi al siglo XVI. Cinco siglos. Está todo en la parroquia y en el archivo del pueblo, no en internet, pero existe.",
+    "En Benaguasil es distinto: el pueblo era morisco y lo vaciaron en 1609, así que allí casi nada es anterior a la repoblación de 1611 y 1613."
+   ],
+   "s": [
+    "libros"
    ]
   }
  ],
@@ -2733,7 +2751,8 @@ const F={
   "gaz1896",
   "padron1857",
   "requena1859",
-  "lopez1788"
+  "lopez1788",
+  "libros"
  ],
  "preg": [
   "¿Los abuelos Felipe y Ángeles eran de Requena? ¿Hay o hubo tierras o una viña de la familia por allí?",
