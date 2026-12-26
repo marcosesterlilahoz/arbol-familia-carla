@@ -184,31 +184,6 @@ const P={
   ],
   "r": []
  },
- "l_matias": {
-  "n": "Matías Cervera Castillo",
-  "fem": 0,
-  "rel": "Vecino",
-  "cer": "prob",
-  "y": "Nacido hacia 1857",
-  "mote": "Llíria",
-  "d": [
-   [
-    "Nació",
-    "hacia 1857"
-   ],
-   [
-    "Vivía en",
-    "Llíria"
-   ]
-  ],
-  "p": [
-   "Número 268."
-  ],
-  "s": [
-   "liria1882"
-  ],
-  "r": []
- },
  "l_vicente": {
   "n": "Vicente Cervera Castillo",
   "fem": 0,
@@ -228,31 +203,6 @@ const P={
   ],
   "p": [
    "Número 199."
-  ],
-  "s": [
-   "liria1882"
-  ],
-  "r": []
- },
- "l_mauricio": {
-  "n": "Mauricio Cervera Castillo",
-  "fem": 0,
-  "rel": "Vecino",
-  "cer": "prob",
-  "y": "Nacido hacia 1857",
-  "mote": "Llíria",
-  "d": [
-   [
-    "Nació",
-    "hacia 1857"
-   ],
-   [
-    "Vivía en",
-    "Llíria"
-   ]
-  ],
-  "p": [
-   "Número 142 de la misma lista. Lleva los dos apellidos al revés que Concepción: señal de que las dos familias se casaban entre sí."
   ],
   "s": [
    "liria1882"
@@ -284,6 +234,209 @@ const P={
    "liria1882"
   ],
   "r": []
+ },
+ "v_valentin": {
+  "n": "Valentín Castillo Cervera",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1880",
+  "mote": "Vilamarxant",
+  "d": [
+   [
+    "Nació",
+    "hacia 1880"
+   ],
+   [
+    "Vivía en",
+    "Vilamarxant"
+   ]
+  ],
+  "p": [
+   "Los dos apellidos de la abuela, en el mismo orden, en Vilamarxant en 1923. Vilamarxant está pegado a Benaguasil."
+  ],
+  "s": [
+   "vilam"
+  ],
+  "r": []
+ },
+ "l_manuelcc": {
+  "n": "Manuel Castillo Cervera",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1850",
+  "mote": "Llíria",
+  "d": [
+   [
+    "Nació",
+    "hacia 1850"
+   ],
+   [
+    "Vivía en",
+    "Llíria"
+   ]
+  ],
+  "p": [
+   "Es el Castillo Cervera más antiguo que hemos encontrado en ningún sitio: contribuyente de Llíria en 1882, número 254 de la lista.",
+   "En las listas de 1877, 1878, 1879 y 1887 el mismo hombre figura como «Castillo Civera». El propio Boletín demuestra en 1886 que Civera y Cervera eran el mismo apellido escrito de dos maneras."
+  ],
+  "s": [
+   "liria1882"
+  ],
+  "r": []
+ },
+ "l_matias": {
+  "n": "Matías Cervera Castillo",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1857",
+  "mote": "Llíria",
+  "d": [
+   [
+    "Nació",
+    "hacia 1857"
+   ],
+   [
+    "Vivía en",
+    "Llíria"
+   ]
+  ],
+  "p": [
+   "Número 268."
+  ],
+  "s": [
+   "liria1882"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "l_mauricio"
+   ],
+   [
+    "¿Hermanos?",
+    "l_juan2"
+   ],
+   [
+    "¿Hermanos?",
+    "l_ramon2"
+   ]
+  ]
+ },
+ "l_ramon2": {
+  "n": "Ramón Cervera Castillo",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1852",
+  "mote": "Llíria",
+  "d": [
+   [
+    "Nació",
+    "hacia 1852"
+   ],
+   [
+    "Vivía en",
+    "Llíria"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "liria1882"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "l_mauricio"
+   ],
+   [
+    "¿Hermanos?",
+    "l_juan2"
+   ],
+   [
+    "¿Hermanos?",
+    "l_matias"
+   ]
+  ]
+ },
+ "l_juan2": {
+  "n": "Juan Cervera Castillo",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1850",
+  "mote": "Llíria",
+  "d": [
+   [
+    "Nació",
+    "hacia 1850"
+   ],
+   [
+    "Vivía en",
+    "Llíria"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "liria1882"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "l_mauricio"
+   ],
+   [
+    "¿Hermanos?",
+    "l_ramon2"
+   ],
+   [
+    "¿Hermanos?",
+    "l_matias"
+   ]
+  ]
+ },
+ "l_mauricio": {
+  "n": "Mauricio Cervera Castillo",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1857",
+  "mote": "Llíria",
+  "d": [
+   [
+    "Nació",
+    "hacia 1857"
+   ],
+   [
+    "Vivía en",
+    "Llíria"
+   ]
+  ],
+  "p": [
+   "Número 142 de la misma lista. Lleva los dos apellidos al revés que Concepción: señal de que las dos familias se casaban entre sí."
+  ],
+  "s": [
+   "liria1882"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "l_juan2"
+   ],
+   [
+    "¿Hermanos?",
+    "l_ramon2"
+   ],
+   [
+    "¿Hermanos?",
+    "l_matias"
+   ]
+  ]
  },
  "an_jbca": {
   "n": "Juan Bautista Cervera Arrué",
@@ -2800,6 +2953,13 @@ const SRC={
   "q": "254 Castillo Cervera, Manuel. · 142 Cervera Castillo, Mauricio. · 199 Cervera Castillo, Vicente. · 268 Cervera Castillo, Matías.",
   "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=7004&view=general&lang=es&page=18"
  },
+ "vilam": {
+  "t": "Un Castillo Cervera en Vilamarxant, 1923",
+  "c": "la lista de Vilamarxant",
+  "d": "Boletín Oficial de la Provincia de Valencia, 1 de agosto de 1923, página 3. Lista de jurados del partido de Llíria",
+  "q": "137, Valentín Castillo Cervera",
+  "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=23164&view=general&lang=es"
+ },
  "liria1911": {
   "t": "El censo electoral de Llíria, 1911",
   "c": "el censo de 1911",
@@ -3016,6 +3176,20 @@ const F={
    ],
    "s": [
     "anuarioBen"
+   ]
+  },
+  {
+   "h": "¿De cuál de los tres pueblos?",
+   "p": [
+    "Aquí hay que ser honrados. Al principio todo apuntaba a Benaguasil, pero cuando se miran bien los números aparecen tres pueblos posibles, los tres pegados unos a otros.",
+    "Por un lado está quién vive hoy en cada sitio. Hay pueblos de esa sierra con muchísimos más Cervera que Benaguasil: en Loriguilla son ciento treinta y siete de cada mil, en Chulilla ciento treinta y tres. Pero en ninguno de ellos hay Castillo suficientes para que salga la pareja. Para que coincidan los dos apellidos solo quedan Benaguasil y Vilamarxant.",
+    "Por otro lado está lo que dicen los papeles antiguos, y ahí gana Llíria: es donde aparece el Castillo Cervera más antiguo, Manuel, en 1882, y cuatro hermanos Cervera Castillo en la misma lista. Aunque eso también engaña, porque Llíria era cabeza de partido y salía más en el Boletín.",
+    "Juntando las dos cuentas: Benaguasil algo menos de la mitad, Llíria casi un tercio, Vilamarxant un cuarto. Ninguno probado.",
+    "Lo que lo resolvería es una boda: un Castillo casándose con una Cervera entre 1890 y 1930, en el registro civil o en los libros de una de esas tres parroquias. Eso ya no está en internet; hay que ir."
+   ],
+   "s": [
+    "liria1882",
+    "vilam"
    ]
   },
   {
@@ -4206,12 +4380,15 @@ const F={
   "ben1926",
   "anuarioBen",
   "liria1882",
+  "vilam",
+  "liria1882",
   "liria1911",
   "benag1646",
   "lopez1788",
   "repobla"
  ],
  "preg": [
+  "¿Era la abuela Concepción de Benaguasil, de Llíria o de Vilamarxant? Los tres están pegados y en los tres hay Castillo Cervera.",
   "En Benaguasil hay hoy gente que se apellida Castillo Cervera. ¿Se sabe en casa si son familia?",
   "La abuela Concepción, ¿era de Benaguasil? Todo apunta a que sí: es el pueblo de España donde más pesan sus dos apellidos juntos.",
   "¿En qué momento llegó la familia Arús a Valencia, y de dónde vino? Todo apunta a que fue en el siglo XX y desde Barcelona.",
@@ -4794,58 +4971,74 @@ const F={
    2316,
    4490
   ],
-  "l_manuel": [
-   2658,
+  "l_mauricio": [
+   4572,
    4490
   ],
-  "l_mauricio": [
+  "l_juan2": [
    2904,
    4490
   ],
-  "l_vicente": [
+  "l_ramon2": [
    3150,
    4490
   ],
   "l_matias": [
-   3396,
-   4490
-  ],
-  "l_gaspar": [
-   3642,
-   4490
-  ],
-  "l_matias2": [
-   3888,
-   4490
-  ],
-  "l_modesto": [
-   4230,
-   4490
-  ],
-  "l_ramon": [
-   4476,
-   4490
-  ],
-  "b_miguel": [
-   4818,
-   4490
-  ],
-  "b_viuda": [
    5064,
    4490
   ],
-  "b_vicent": [
+  "l_manuelcc": [
+   3738,
+   4490
+  ],
+  "v_valentin": [
+   3984,
+   4490
+  ],
+  "l_manuel": [
+   4326,
+   4490
+  ],
+  "l_vicente": [
+   4818,
+   4490
+  ],
+  "l_gaspar": [
    5310,
    4490
   ],
-  "b_gomes": [
+  "l_matias2": [
    5556,
    4490
+  ],
+  "l_modesto": [
+   306,
+   5400
+  ],
+  "l_ramon": [
+   552,
+   5400
+  ],
+  "b_miguel": [
+   894,
+   5400
+  ],
+  "b_viuda": [
+   1140,
+   5400
+  ],
+  "b_vicent": [
+   1386,
+   5400
+  ],
+  "b_gomes": [
+   1632,
+   5400
   ]
  },
  "mundo": [
   6320,
-  5420
+  5950
  ],
  "eras": [
   [
@@ -5111,6 +5304,24 @@ const F={
   ],
   [
    [
+    "l_mauricio",
+    "l_juan2",
+    "l_ramon2",
+    "l_matias"
+   ],
+   "#7d7169",
+   "Los Cervera Castillo de Llíria, 1882"
+  ],
+  [
+   [
+    "l_manuelcc",
+    "v_valentin"
+   ],
+   "#7d7169",
+   "Los dos apellidos juntos, en su orden"
+  ],
+  [
+   [
     "l_manuel",
     "l_mauricio",
     "l_vicente",
@@ -5211,10 +5422,14 @@ const F={
   "bc_seve": "#7d7169",
   "bc_conce": "#7d7169",
   "an_jbca": "#7d7169",
-  "l_manuel": "#7d7169",
   "l_mauricio": "#7d7169",
-  "l_vicente": "#7d7169",
+  "l_juan2": "#7d7169",
+  "l_ramon2": "#7d7169",
   "l_matias": "#7d7169",
+  "l_manuelcc": "#7d7169",
+  "v_valentin": "#7d7169",
+  "l_manuel": "#7d7169",
+  "l_vicente": "#7d7169",
   "l_gaspar": "#7d7169",
   "l_matias2": "#7d7169",
   "l_modesto": "#7d7169",
