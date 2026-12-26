@@ -693,6 +693,973 @@ const P={
    ]
   ]
  },
+ "rc_juanc": {
+  "n": "Juan Cervera",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1844",
+  "mote": "de Chelva, casado en Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1844"
+   ],
+   [
+    "Vivía en",
+    "de Chelva, casado en Requena"
+   ]
+  ],
+  "p": [
+   "Se casó en Requena en 1867, con veintitrés años. Era natural de Chelva, un pueblo de la sierra. Es otra prueba de que había Cervera subiendo y bajando entre la comarca de Requena y el Camp de Túria."
+  ],
+  "s": [
+   "rc1840"
+  ],
+  "r": []
+ },
+ "rc_sinforosa": {
+  "n": "Sinforosa Cerbera",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1810",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1810"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Hija de los dos. Se casó el 17 de octubre de 1840, en la parroquia de San Salvador, con treinta años."
+  ],
+  "s": [
+   "rc1840"
+  ],
+  "r": [
+   [
+    "Padres",
+    "rc_fernando"
+   ],
+   [
+    "Padres",
+    "rc_marian"
+   ]
+  ]
+ },
+ "rc_marian": {
+  "n": "María Navarro",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1785",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1785"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Su mujer."
+  ],
+  "s": [
+   "rc1840"
+  ],
+  "r": [
+   [
+    "¿Se casó con?",
+    "rc_fernando"
+   ],
+   [
+    "Hijos",
+    "rc_sinforosa"
+   ]
+  ]
+ },
+ "rc_fernando": {
+  "n": "Fernando Cerbera",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1780",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1780"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Escrito «Cerbera», con be. Casado con una Navarro: los dos apellidos juntos, en Requena, hacia 1805."
+  ],
+  "s": [
+   "rc1840"
+  ],
+  "r": [
+   [
+    "¿Se casó con?",
+    "rc_marian"
+   ],
+   [
+    "Hijos",
+    "rc_sinforosa"
+   ]
+  ]
+ },
+ "rc_mariana": {
+  "n": "Mariana Morales",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1768",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1768"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "rc1841"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "rc_genaro"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_romualda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_pablo"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_angela"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_tomas"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_joaquina"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_ignacio"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_juanam"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_manuelm"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_casilda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_fernandov"
+   ]
+  ]
+ },
+ "rc_fernandov": {
+  "n": "Fernando Valero",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1762",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1762"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "rc1841"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "rc_genaro"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_romualda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_pablo"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_angela"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_tomas"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_joaquina"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_ignacio"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_juanam"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_manuelm"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_casilda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_mariana"
+   ]
+  ]
+ },
+ "rc_casilda": {
+  "n": "Casilda Carrascosa",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1765",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1765"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "rc1841"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "rc_genaro"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_romualda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_pablo"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_angela"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_tomas"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_joaquina"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_ignacio"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_juanam"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_manuelm"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_fernandov"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_mariana"
+   ]
+  ]
+ },
+ "rc_manuelm": {
+  "n": "Manuel Martínez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1760",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1760"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "rc1841"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "rc_genaro"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_romualda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_pablo"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_angela"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_tomas"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_joaquina"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_ignacio"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_juanam"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_casilda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_fernandov"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_mariana"
+   ]
+  ]
+ },
+ "rc_juanam": {
+  "n": "Juana María García",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1760",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1760"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "rc1841"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "rc_genaro"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_romualda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_pablo"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_angela"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_tomas"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_joaquina"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_ignacio"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_manuelm"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_casilda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_fernandov"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_mariana"
+   ]
+  ]
+ },
+ "rc_ignacio": {
+  "n": "Ignacio Díez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1755",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1755"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "rc1841"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "rc_genaro"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_romualda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_pablo"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_angela"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_tomas"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_joaquina"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_juanam"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_manuelm"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_casilda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_fernandov"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_mariana"
+   ]
+  ]
+ },
+ "rc_joaquina": {
+  "n": "Joaquina Calomarde",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1755",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1755"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Su mujer."
+  ],
+  "s": [
+   "rc1841"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "rc_genaro"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_romualda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_pablo"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_angela"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_tomas"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_ignacio"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_juanam"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_manuelm"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_casilda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_fernandov"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_mariana"
+   ]
+  ]
+ },
+ "rc_tomas": {
+  "n": "Tomás Gómez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1750",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1750"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Es la persona más antigua de todo este árbol. Lo nombra, como bisabuelo del novio, una partida de matrimonio de Requena de abril de 1841."
+  ],
+  "s": [
+   "rc1841"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "rc_genaro"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_romualda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_pablo"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_angela"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_joaquina"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_ignacio"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_juanam"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_manuelm"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_casilda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_fernandov"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_mariana"
+   ]
+  ]
+ },
+ "rc_angela": {
+  "n": "Ángela Valero",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1793",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1793"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Madre de Eusebia."
+  ],
+  "s": [
+   "rc1841"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "rc_genaro"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_romualda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_pablo"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_tomas"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_joaquina"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_ignacio"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_juanam"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_manuelm"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_casilda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_fernandov"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_mariana"
+   ]
+  ]
+ },
+ "rc_pablo": {
+  "n": "Pablo Martínez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1790",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1790"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Padre de Eusebia."
+  ],
+  "s": [
+   "rc1841"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "rc_genaro"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_romualda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_angela"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_tomas"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_joaquina"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_ignacio"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_juanam"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_manuelm"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_casilda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_fernandov"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_mariana"
+   ]
+  ]
+ },
+ "rc_romualda": {
+  "n": "Romualda Díez",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1785",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1785"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Hija de Ignacio y Juana María."
+  ],
+  "s": [
+   "rc1841"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "rc_genaro"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_pablo"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_angela"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_tomas"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_joaquina"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_ignacio"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_juanam"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_manuelm"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_casilda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_fernandov"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_mariana"
+   ]
+  ]
+ },
+ "rc_genaro": {
+  "n": "Genaro Gómez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1780",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1780"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Hijo de Tomás y Joaquina, y padre de Bonifacio."
+  ],
+  "s": [
+   "rc1841"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "rc_romualda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_pablo"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_angela"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_tomas"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_joaquina"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_ignacio"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_juanam"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_manuelm"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_casilda"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_fernandov"
+   ],
+   [
+    "¿Hermanos?",
+    "rc_mariana"
+   ]
+  ]
+ },
  "u_victorio": {
   "n": "Victorio Cervera Estevan",
   "fem": 0,
@@ -1794,6 +2761,20 @@ const SRC={
   "q": "904 Lorenzo Gómez Martínez, calle Doncellas",
   "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es"
  },
+ "rc1841": {
+  "t": "Una boda de 1841 con los cuatro abuelos nombrados",
+  "c": "el libro de matrimonios de 1841",
+  "d": "Registro Civil de Requena, libro de matrimonios, abril de 1841. Escaneado por el Ayuntamiento y leído a mano: no tiene capa de texto",
+  "q": "Bonifacio Gómez, de 34 años, viudo, hijo de Genaro Gómez y Romualda Díez",
+  "u": "https://requena.es/sites/www.requena.es/files/Departamentos/archivo/registrocivil/registros.html"
+ },
+ "rc1840": {
+  "t": "Cervera y Navarro juntos en Requena, 1840",
+  "c": "el libro de 1840",
+  "d": "Registro Civil de Requena, 17 de octubre de 1840, parroquia de San Salvador",
+  "q": "Sinforosa Cerbera, 30 años, hija de Fernando Cerbera y María Navarro",
+  "u": "https://requena.es/sites/www.requena.es/files/Departamentos/archivo/registrocivil/registros.html"
+ },
  "padron1857": {
   "t": "El padrón de Requena de 1857",
   "c": "el padrón de 1857",
@@ -1902,6 +2883,19 @@ const F={
    ],
    "s": [
     "utiel1883"
+   ]
+  },
+  {
+   "h": "Mil ochocientos cuarenta y uno: cinco generaciones de golpe",
+   "p": [
+    "El Ayuntamiento de Requena ha escaneado sus libros del Registro Civil de 1837 a 1870 y los ha puesto gratis en internet. Son manuscritos, sin transcribir, y hay que leerlos a ojo página a página. Se han leído doscientas.",
+    "Ahí está la mejor página de toda la búsqueda. En abril de 1841 se casaron Bonifacio Gómez, de treinta y cuatro años y viudo, y Eusebia Juana Martínez, de veinticuatro. Gómez y Martínez: los dos apellidos del abuelo Felipe, noventa años antes.",
+    "Y la partida, como se hacía entonces, nombra también a sus padres y a sus cuatro abuelos: Genaro Gómez y Romualda Díez, Pablo Martínez y Ángela Valero, Tomás Gómez y Joaquina Calomarde, Ignacio Díez y Juana María García, Manuel Martínez y Casilda Carrascosa, Fernando Valero y Mariana Morales.",
+    "Tomás Gómez tuvo que nacer hacia 1750. Es la persona más antigua de todo este árbol, y salió de una sola página.",
+    "Que ninguno esté probado como pariente no quita lo que enseña: así están los papeles, y así se puede llegar hasta el siglo XVIII si alguien va a buscarlos."
+   ],
+   "s": [
+    "rc1841"
    ]
   },
   {
@@ -3191,6 +4185,8 @@ const F={
   "gaz1893",
   "gaz1896",
   "utiel1883",
+  "rc1841",
+  "rc1840",
   "padron1857",
   "requena1859",
   "bop1992",
@@ -3211,7 +4207,8 @@ const F={
   "¿La familia se movió de pueblo en algún momento? ¿Cuándo y por qué?",
   "¿Hay motes de casa, de esos que en los pueblos valen más que el apellido?",
   "¿Quién guarda las fotos antiguas? Aunque estén sueltas y sin nombres detrás.",
-  "¿Hay alguien mayor a quien se pueda preguntar esta misma semana? Es la fuente más valiosa y la que más corre prisa."
+  "¿Hay alguien mayor a quien se pueda preguntar esta misma semana? Es la fuente más valiosa y la que más corre prisa.",
+  "En el Registro Civil de Requena, ¿aparece la boda de los padres de Felipe y Dionisio? Los libros de 1837 a 1870 están escaneados y gratis; los siguientes hay que pedirlos."
  ],
  "lin": [
   [
@@ -3400,6 +4397,71 @@ const F={
    1
   ],
   [
+   "rc_fernando+rc_marian",
+   "rc_sinforosa",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_elisa",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_jose",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_fco",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_carmen",
+   1
+  ],
+  [
+   "q_tomas+q_salva",
+   "q_ocho",
+   1
+  ],
+  [
+   "rc_fernando+rc_marian",
+   "rc_sinforosa",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_elisa",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_jose",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_fco",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_carmen",
+   1
+  ],
+  [
+   "q_tomas+q_salva",
+   "q_ocho",
+   1
+  ],
+  [
+   "rc_fernando+rc_marian",
+   "rc_sinforosa",
+   1
+  ],
+  [
    "r_isidro+r_agustina",
    "r_h1",
    1
@@ -3480,6 +4542,31 @@ const F={
    "q_tomas",
    "q_salva",
    1
+  ],
+  [
+   "rc_fernando",
+   "rc_marian",
+   0
+  ],
+  [
+   "q_tomas",
+   "q_salva",
+   1
+  ],
+  [
+   "rc_fernando",
+   "rc_marian",
+   0
+  ],
+  [
+   "q_tomas",
+   "q_salva",
+   1
+  ],
+  [
+   "rc_fernando",
+   "rc_marian",
+   0
   ],
   [
    "r_isidro",
@@ -3668,160 +4755,224 @@ const F={
   ],
   "q_nicolasa": [
    675,
-   13970
+   20960
   ],
   "q_elisa": [
    306,
-   14350
+   21340
   ],
   "q_jose": [
    552,
-   14350
+   21340
   ],
   "q_fco": [
    798,
-   14350
+   21340
   ],
   "q_carmen": [
    1044,
-   14350
+   21340
   ],
   "q_tomas": [
    1386,
-   13970
+   20960
   ],
   "q_salva": [
    1748,
-   13970
+   20960
   ],
   "q_ocho": [
    1567,
-   14350
+   21340
   ],
   "q_atanasio": [
-   306,
-   14880
+   2090,
+   20960
   ],
   "q_emilio": [
-   552,
-   14880
+   2336,
+   20960
   ],
   "q_atanasio2": [
-   798,
-   14880
+   2582,
+   20960
   ],
   "q_juan": [
-   1044,
-   14880
+   2828,
+   20960
   ],
   "u_simeon": [
-   1386,
-   14880
+   306,
+   21870
   ],
   "u_vicente": [
-   1632,
-   14880
+   552,
+   21870
   ],
   "u_francisco": [
-   1878,
-   14880
+   798,
+   21870
   ],
   "u_joaquin": [
-   306,
-   15410
+   1140,
+   21870
   ],
   "u_manuelC": [
-   552,
-   15410
+   1386,
+   21870
   ],
   "u_ramonC": [
-   798,
-   15410
+   1632,
+   21870
   ],
   "u_lorenzo": [
-   1140,
-   15410
+   1974,
+   21870
   ],
   "u_victorio": [
-   1386,
-   15410
+   2220,
+   21870
+  ],
+  "rc_genaro": [
+   306,
+   22400
+  ],
+  "rc_romualda": [
+   552,
+   22400
+  ],
+  "rc_pablo": [
+   798,
+   22400
+  ],
+  "rc_angela": [
+   1044,
+   22400
+  ],
+  "rc_tomas": [
+   1290,
+   22400
+  ],
+  "rc_joaquina": [
+   1536,
+   22400
+  ],
+  "rc_ignacio": [
+   1782,
+   22400
+  ],
+  "rc_juanam": [
+   2028,
+   22400
+  ],
+  "rc_manuelm": [
+   2274,
+   22400
+  ],
+  "rc_casilda": [
+   2520,
+   22400
+  ],
+  "rc_fernandov": [
+   2766,
+   22400
+  ],
+  "rc_mariana": [
+   3012,
+   22400
+  ],
+  "rc_fernando": [
+   306,
+   22930
+  ],
+  "rc_marian": [
+   668,
+   22930
+  ],
+  "rc_sinforosa": [
+   487,
+   23310
+  ],
+  "rc_juanc": [
+   1010,
+   22930
   ],
   "r_isidro": [
-   740,
-   15940
+   1786,
+   22930
   ],
   "r_agustina": [
-   1102,
-   15940
+   2148,
+   22930
   ],
   "r_h1": [
-   306,
-   16320
+   1352,
+   23310
   ],
   "r_h2": [
-   552,
-   16320
+   1598,
+   23310
   ],
   "r_h3": [
-   798,
-   16320
+   1844,
+   23310
   ],
   "r_h4": [
-   1044,
-   16320
+   2090,
+   23310
   ],
   "r_h5": [
-   1290,
-   16320
+   2336,
+   23310
   ],
   "r_h6": [
-   1536,
-   16320
+   2582,
+   23310
   ],
   "r_antonio": [
-   1878,
-   15940
+   2924,
+   22930
   ],
   "r_maria": [
-   2240,
-   15940
+   3286,
+   22930
   ],
   "r_gines": [
    306,
-   16850
+   23840
   ],
   "r_mariag": [
    668,
-   16850
+   23840
   ],
   "r_aniceto": [
    1010,
-   16850
+   23840
   ],
   "r_herme": [
    1256,
-   16850
+   23840
   ],
   "r_tomas": [
    1502,
-   16850
+   23840
   ],
   "r_nicolas": [
    1844,
-   16850
+   23840
   ],
   "r_juan": [
    2090,
-   16850
+   23840
   ],
   "r_genaro": [
    2336,
-   16850
+   23840
   ]
  },
  "mundo": [
-  2988,
-  17400
+  3848,
+  24390
  ],
  "eras": [
   [
@@ -3862,6 +5013,14 @@ const F={
   ],
   [
    13730,
+   "Vecinos con nuestros apellidos"
+  ],
+  [
+   17490,
+   "Vecinos con nuestros apellidos"
+  ],
+  [
+   20720,
    "En 1857"
   ]
  ],
@@ -3911,6 +5070,18 @@ const F={
   [
    1394,
    13750,
+   "Las otras casas del pueblo",
+   "#7d7169"
+  ],
+  [
+   1724,
+   17510,
+   "Las otras casas del pueblo",
+   "#7d7169"
+  ],
+  [
+   1824,
+   20740,
    "Las casas de Requena en 1857",
    "#7d7169"
   ]
@@ -4197,6 +5368,220 @@ const F={
   ],
   [
    [
+    "rc_genaro",
+    "rc_romualda",
+    "rc_pablo",
+    "rc_angela",
+    "rc_tomas",
+    "rc_joaquina",
+    "rc_ignacio",
+    "rc_juanam",
+    "rc_manuelm",
+    "rc_casilda",
+    "rc_fernandov",
+    "rc_mariana"
+   ],
+   "#7d7169",
+   "Una boda de Requena de 1841, con los cuatro abuelos"
+  ],
+  [
+   [
+    "rc_fernando",
+    "rc_marian",
+    "rc_sinforosa"
+   ],
+   "#7d7169",
+   "Cervera y Navarro, en Requena, 1840"
+  ],
+  [
+   [
+    "rc_juanc"
+   ],
+   "#7d7169",
+   "Y uno que vino de Chelva"
+  ],
+  [
+   [
+    "q_nicolasa",
+    "q_elisa",
+    "q_jose",
+    "q_fco",
+    "q_carmen"
+   ],
+   "#7d7169",
+   "La casa de la viuda Nicolasa, 1896"
+  ],
+  [
+   [
+    "q_tomas",
+    "q_salva",
+    "q_ocho"
+   ],
+   "#7d7169",
+   "Ocho hermanos en Utiel, 1893"
+  ],
+  [
+   [
+    "q_atanasio",
+    "q_emilio",
+    "q_atanasio2",
+    "q_juan"
+   ],
+   "#7d7169",
+   "Otros vecinos de la comarca"
+  ],
+  [
+   [
+    "u_simeon",
+    "u_vicente",
+    "u_francisco"
+   ],
+   "#7d7169",
+   "Los hermanos Navarro Rodríguez de Marines"
+  ],
+  [
+   [
+    "u_joaquin",
+    "u_manuelC",
+    "u_ramonC"
+   ],
+   "#7d7169",
+   "Los Cervera de Villar del Arzobispo"
+  ],
+  [
+   [
+    "u_lorenzo",
+    "u_victorio"
+   ],
+   "#7d7169",
+   "Y en Utiel, un solo Gómez Martínez"
+  ],
+  [
+   [
+    "rc_genaro",
+    "rc_romualda",
+    "rc_pablo",
+    "rc_angela",
+    "rc_tomas",
+    "rc_joaquina",
+    "rc_ignacio",
+    "rc_juanam",
+    "rc_manuelm",
+    "rc_casilda",
+    "rc_fernandov",
+    "rc_mariana"
+   ],
+   "#7d7169",
+   "Una boda de Requena de 1841, con los cuatro abuelos"
+  ],
+  [
+   [
+    "rc_fernando",
+    "rc_marian",
+    "rc_sinforosa"
+   ],
+   "#7d7169",
+   "Cervera y Navarro, en Requena, 1840"
+  ],
+  [
+   [
+    "rc_juanc"
+   ],
+   "#7d7169",
+   "Y uno que vino de Chelva"
+  ],
+  [
+   [
+    "q_nicolasa",
+    "q_elisa",
+    "q_jose",
+    "q_fco",
+    "q_carmen"
+   ],
+   "#7d7169",
+   "La casa de la viuda Nicolasa, 1896"
+  ],
+  [
+   [
+    "q_tomas",
+    "q_salva",
+    "q_ocho"
+   ],
+   "#7d7169",
+   "Ocho hermanos en Utiel, 1893"
+  ],
+  [
+   [
+    "q_atanasio",
+    "q_emilio",
+    "q_atanasio2",
+    "q_juan"
+   ],
+   "#7d7169",
+   "Otros vecinos de la comarca"
+  ],
+  [
+   [
+    "u_simeon",
+    "u_vicente",
+    "u_francisco"
+   ],
+   "#7d7169",
+   "Los hermanos Navarro Rodríguez de Marines"
+  ],
+  [
+   [
+    "u_joaquin",
+    "u_manuelC",
+    "u_ramonC"
+   ],
+   "#7d7169",
+   "Los Cervera de Villar del Arzobispo"
+  ],
+  [
+   [
+    "u_lorenzo",
+    "u_victorio"
+   ],
+   "#7d7169",
+   "Y en Utiel, un solo Gómez Martínez"
+  ],
+  [
+   [
+    "rc_genaro",
+    "rc_romualda",
+    "rc_pablo",
+    "rc_angela",
+    "rc_tomas",
+    "rc_joaquina",
+    "rc_ignacio",
+    "rc_juanam",
+    "rc_manuelm",
+    "rc_casilda",
+    "rc_fernandov",
+    "rc_mariana"
+   ],
+   "#7d7169",
+   "Una boda de Requena de 1841, con los cuatro abuelos"
+  ],
+  [
+   [
+    "rc_fernando",
+    "rc_marian",
+    "rc_sinforosa"
+   ],
+   "#7d7169",
+   "Cervera y Navarro, en Requena, 1840"
+  ],
+  [
+   [
+    "rc_juanc"
+   ],
+   "#7d7169",
+   "Y uno que vino de Chelva"
+  ],
+  [
+   [
     "r_isidro",
     "r_agustina",
     "r_h1",
@@ -4277,6 +5662,22 @@ const F={
   "u_ramonC": "#7d7169",
   "u_lorenzo": "#7d7169",
   "u_victorio": "#7d7169",
+  "rc_genaro": "#7d7169",
+  "rc_romualda": "#7d7169",
+  "rc_pablo": "#7d7169",
+  "rc_angela": "#7d7169",
+  "rc_tomas": "#7d7169",
+  "rc_joaquina": "#7d7169",
+  "rc_ignacio": "#7d7169",
+  "rc_juanam": "#7d7169",
+  "rc_manuelm": "#7d7169",
+  "rc_casilda": "#7d7169",
+  "rc_fernandov": "#7d7169",
+  "rc_mariana": "#7d7169",
+  "rc_fernando": "#7d7169",
+  "rc_marian": "#7d7169",
+  "rc_sinforosa": "#7d7169",
+  "rc_juanc": "#7d7169",
   "r_isidro": "#7d7169",
   "r_agustina": "#7d7169",
   "r_h1": "#7d7169",
@@ -4352,12 +5753,22 @@ const F={
    11880
   ],
   [
-   "Las casas de Requena",
+   "Las otras casas",
    1394,
    14200
+  ],
+  [
+   "Las otras casas",
+   1724,
+   17960
+  ],
+  [
+   "Las casas de Requena",
+   1824,
+   21190
   ]
  ],
- "frente": 13640,
+ "frente": 20630,
  "tcasas": "Las casas de Requena en 1857",
  "ecasas": "En 1857",
  "icasas": "Las casas de Requena",

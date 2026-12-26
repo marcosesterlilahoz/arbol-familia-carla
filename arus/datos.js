@@ -285,6 +285,348 @@ const P={
   ],
   "r": []
  },
+ "bc_conce": {
+  "n": "Concepción Castillo",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1880",
+  "mote": "Benaguasil",
+  "d": [
+   [
+    "Nació",
+    "hacia 1880"
+   ],
+   [
+    "Vivía en",
+    "Benaguasil"
+   ]
+  ],
+  "p": [
+   "En 1926, una lista de mozos de Benaguasil nombra a los padres de cada uno. De uno dice: «hijo de Jerónimo Aparici y de Concepción Castillo».",
+   "Se llamaba igual que la abuela de Carla, que nació medio siglo después y en el mismo pueblo. Los nombres volvían, de abuela a nieta."
+  ],
+  "s": [
+   "ben1926"
+  ],
+  "r": []
+ },
+ "bc_seve": {
+  "n": "Severino Castillo Calaforra",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1853",
+  "mote": "Benaguasil",
+  "d": [
+   [
+    "Nació",
+    "hacia 1853"
+   ],
+   [
+    "Vivía en",
+    "Benaguasil"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "ben1882"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "bc_estan"
+   ]
+  ]
+ },
+ "bc_estan": {
+  "n": "Estanislao Castillo Calaforra",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1850",
+  "mote": "Benaguasil",
+  "d": [
+   [
+    "Nació",
+    "hacia 1850"
+   ],
+   [
+    "Vivía en",
+    "Benaguasil"
+   ]
+  ],
+  "p": [
+   "Castillo Calaforra y Cervera Calaforra, en el mismo pueblo y en la misma lista. Las tres familias se cruzaban."
+  ],
+  "s": [
+   "ben1882"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "bc_seve"
+   ]
+  ]
+ },
+ "bc_victo": {
+  "n": "Victoriano Cervera Calaforra",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1856",
+  "mote": "Benaguasil",
+  "d": [
+   [
+    "Nació",
+    "hacia 1856"
+   ],
+   [
+    "Vivía en",
+    "Benaguasil"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "ben1882"
+  ],
+  "r": [
+   [
+    "¿Padres?",
+    "bc_pcerv"
+   ],
+   [
+    "¿Padres?",
+    "bc_cala"
+   ],
+   [
+    "¿Hermanos?",
+    "bc_anselmo"
+   ],
+   [
+    "¿Hermanos?",
+    "bc_juan"
+   ],
+   [
+    "¿Hermanos?",
+    "bc_manuel"
+   ]
+  ]
+ },
+ "bc_manuel": {
+  "n": "Manuel Cervera Calaforra",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1854",
+  "mote": "Benaguasil",
+  "d": [
+   [
+    "Nació",
+    "hacia 1854"
+   ],
+   [
+    "Vivía en",
+    "Benaguasil"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "ben1882"
+  ],
+  "r": [
+   [
+    "¿Padres?",
+    "bc_pcerv"
+   ],
+   [
+    "¿Padres?",
+    "bc_cala"
+   ],
+   [
+    "¿Hermanos?",
+    "bc_anselmo"
+   ],
+   [
+    "¿Hermanos?",
+    "bc_juan"
+   ],
+   [
+    "¿Hermanos?",
+    "bc_victo"
+   ]
+  ]
+ },
+ "bc_juan": {
+  "n": "Juan Cervera Calaforra",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1852",
+  "mote": "Benaguasil",
+  "d": [
+   [
+    "Nació",
+    "hacia 1852"
+   ],
+   [
+    "Vivía en",
+    "Benaguasil"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "ben1882"
+  ],
+  "r": [
+   [
+    "¿Padres?",
+    "bc_pcerv"
+   ],
+   [
+    "¿Padres?",
+    "bc_cala"
+   ],
+   [
+    "¿Hermanos?",
+    "bc_anselmo"
+   ],
+   [
+    "¿Hermanos?",
+    "bc_manuel"
+   ],
+   [
+    "¿Hermanos?",
+    "bc_victo"
+   ]
+  ]
+ },
+ "bc_anselmo": {
+  "n": "Anselmo Cervera Calaforra",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1850",
+  "mote": "Benaguasil",
+  "d": [
+   [
+    "Nació",
+    "hacia 1850"
+   ],
+   [
+    "Vivía en",
+    "Benaguasil"
+   ]
+  ],
+  "p": [
+   "Los cuatro hermanos Cervera Calaforra salen en la lista de 1882."
+  ],
+  "s": [
+   "ben1882"
+  ],
+  "r": [
+   [
+    "¿Padres?",
+    "bc_pcerv"
+   ],
+   [
+    "¿Padres?",
+    "bc_cala"
+   ],
+   [
+    "¿Hermanos?",
+    "bc_juan"
+   ],
+   [
+    "¿Hermanos?",
+    "bc_manuel"
+   ],
+   [
+    "¿Hermanos?",
+    "bc_victo"
+   ]
+  ]
+ },
+ "bc_cala": {
+  "n": "¿…? Calaforra",
+  "fem": 1,
+  "rel": "La madre de los Cervera Calaforra",
+  "cer": "prob",
+  "mis": 1,
+  "cl": "Existió seguro, falta su nombre",
+  "y": "",
+  "d": [],
+  "p": [
+   "Lo sabemos por el segundo apellido de sus hijos."
+  ],
+  "s": [],
+  "r": [
+   [
+    "¿Se casó con?",
+    "bc_pcerv"
+   ],
+   [
+    "¿Hijos?",
+    "bc_anselmo"
+   ],
+   [
+    "¿Hijos?",
+    "bc_juan"
+   ],
+   [
+    "¿Hijos?",
+    "bc_manuel"
+   ],
+   [
+    "¿Hijos?",
+    "bc_victo"
+   ]
+  ]
+ },
+ "bc_pcerv": {
+  "n": "¿…? Cervera",
+  "fem": 0,
+  "rel": "Su padre",
+  "cer": "prob",
+  "mis": 1,
+  "cl": "Existió seguro, falta su nombre",
+  "y": "",
+  "d": [],
+  "p": [
+   "Lo sabemos por el primer apellido de sus hijos."
+  ],
+  "s": [],
+  "r": [
+   [
+    "¿Se casó con?",
+    "bc_cala"
+   ],
+   [
+    "¿Hijos?",
+    "bc_anselmo"
+   ],
+   [
+    "¿Hijos?",
+    "bc_juan"
+   ],
+   [
+    "¿Hijos?",
+    "bc_manuel"
+   ],
+   [
+    "¿Hijos?",
+    "bc_victo"
+   ]
+  ]
+ },
  "t_arturo": {
   "n": "Arturo Arús Trías",
   "fem": 0,
@@ -2400,6 +2742,20 @@ const SRC={
   "q": "Ramón Arús Net, camarero, natural de Barcelona, vecino de Alcira",
   "u": "https://fondosdigitales.dival.es/pandora/"
  },
+ "ben1882": {
+  "t": "Los 763 electores de Benaguasil de 1882",
+  "c": "la lista de 1882",
+  "d": "Boletín Oficial de la Provincia de Valencia, 1882. Leída sobre la imagen original, a 400 puntos por pulgada",
+  "q": "18 Antonio Rodríguez Cervera · 502 Pascual Arrué Castillo",
+  "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=0000007004&page=7&view=general&lang=es"
+ },
+ "ben1926": {
+  "t": "Una Concepción Castillo en Benaguasil, 1926",
+  "c": "la quinta de 1926",
+  "d": "Boletín Oficial de la Provincia de Valencia, 1926. Las listas de mozos daban el nombre de los padres de cada uno",
+  "q": "hijo de Jerónimo Aparici y de Concepción Castillo",
+  "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=23012&view=general&lang=es"
+ },
  "liria1882": {
   "t": "La lista de electores de Llíria, 1882",
   "c": "la lista de 1882",
@@ -2601,6 +2957,17 @@ const F={
    ],
    "s": [
     "trencadis"
+   ]
+  },
+  {
+   "h": "Ciento dos de setecientos sesenta y tres",
+   "p": [
+    "La lista de electores de Benaguasil de 1882 trae setecientos sesenta y tres hombres, uno debajo de otro, con su número. Se ha leído entera, sobre la imagen original.",
+    "De esos setecientos sesenta y tres, ciento dos se apellidan Castillo o Cervera: sesenta y ocho Cervera y treinta y cuatro Castillo. Uno de cada siete hombres del pueblo.",
+    "Eso es lo que quieren decir los números fríos de antes. En Benaguasil, estos dos apellidos no eran uno más: eran el pueblo."
+   ],
+   "s": [
+    "ben1882"
    ]
   },
   {
@@ -3787,6 +4154,8 @@ const F={
   "bopLiria",
   "trencadis",
   "alcira38",
+  "ben1882",
+  "ben1926",
   "liria1882",
   "liria1911",
   "benag1646",
@@ -4056,6 +4425,126 @@ const F={
    "t_ramonf+t_trias",
    "t_arturo",
    0
+  ],
+  [
+   "a_vicenc+a_maria",
+   "a_joan",
+   1
+  ],
+  [
+   "bn_pcast+bn_alonso",
+   "bn_ant",
+   0
+  ],
+  [
+   "bn_pcast+bn_alonso",
+   "bn_mar",
+   0
+  ],
+  [
+   "bn_pcerv+bn_percha",
+   "bn_fper",
+   0
+  ],
+  [
+   "bn_pcerv+bn_percha",
+   "bn_mper",
+   0
+  ],
+  [
+   "bn_pcerv+bn_percha",
+   "bn_mrper",
+   0
+  ],
+  [
+   "t_ramonf+t_trias",
+   "t_pedro",
+   0
+  ],
+  [
+   "t_ramonf+t_trias",
+   "t_arturo",
+   0
+  ],
+  [
+   "bc_pcerv+bc_cala",
+   "bc_anselmo",
+   0
+  ],
+  [
+   "bc_pcerv+bc_cala",
+   "bc_juan",
+   0
+  ],
+  [
+   "bc_pcerv+bc_cala",
+   "bc_manuel",
+   0
+  ],
+  [
+   "bc_pcerv+bc_cala",
+   "bc_victo",
+   0
+  ],
+  [
+   "a_vicenc+a_maria",
+   "a_joan",
+   1
+  ],
+  [
+   "bn_pcast+bn_alonso",
+   "bn_ant",
+   0
+  ],
+  [
+   "bn_pcast+bn_alonso",
+   "bn_mar",
+   0
+  ],
+  [
+   "bn_pcerv+bn_percha",
+   "bn_fper",
+   0
+  ],
+  [
+   "bn_pcerv+bn_percha",
+   "bn_mper",
+   0
+  ],
+  [
+   "bn_pcerv+bn_percha",
+   "bn_mrper",
+   0
+  ],
+  [
+   "t_ramonf+t_trias",
+   "t_pedro",
+   0
+  ],
+  [
+   "t_ramonf+t_trias",
+   "t_arturo",
+   0
+  ],
+  [
+   "bc_pcerv+bc_cala",
+   "bc_anselmo",
+   0
+  ],
+  [
+   "bc_pcerv+bc_cala",
+   "bc_juan",
+   0
+  ],
+  [
+   "bc_pcerv+bc_cala",
+   "bc_manuel",
+   0
+  ],
+  [
+   "bc_pcerv+bc_cala",
+   "bc_victo",
+   0
   ]
  ],
  "bodas": [
@@ -4197,6 +4686,66 @@ const F={
   [
    "t_ramonf",
    "t_trias",
+   0
+  ],
+  [
+   "a_vicenc",
+   "a_maria",
+   1
+  ],
+  [
+   "bn_pcast",
+   "bn_alonso",
+   0
+  ],
+  [
+   "bn_pcerv",
+   "bn_percha",
+   0
+  ],
+  [
+   "t_pele",
+   "t_fran",
+   1
+  ],
+  [
+   "t_ramonf",
+   "t_trias",
+   0
+  ],
+  [
+   "bc_pcerv",
+   "bc_cala",
+   0
+  ],
+  [
+   "a_vicenc",
+   "a_maria",
+   1
+  ],
+  [
+   "bn_pcast",
+   "bn_alonso",
+   0
+  ],
+  [
+   "bn_pcerv",
+   "bn_percha",
+   0
+  ],
+  [
+   "t_pele",
+   "t_fran",
+   1
+  ],
+  [
+   "t_ramonf",
+   "t_trias",
+   0
+  ],
+  [
+   "bc_pcerv",
+   "bc_cala",
    0
   ]
  ],
@@ -4383,236 +4932,272 @@ const F={
   ],
   "a_vicenc": [
    306,
-   25510
+   33640
   ],
   "a_maria": [
    668,
-   25510
+   33640
   ],
   "a_joan": [
    487,
-   25890
+   34020
   ],
   "a_jaime": [
    1010,
-   25510
+   33640
   ],
   "a_francisco": [
    1256,
-   25510
+   33640
   ],
   "a_ramon": [
    1598,
-   25510
+   33640
   ],
   "a_juan": [
    1844,
-   25510
+   33640
   ],
   "a_miguel": [
    2090,
-   25510
+   33640
   ],
   "a_isidoro": [
    2336,
-   25510
+   33640
   ],
   "c_vicenteC": [
-   306,
-   26420
+   2678,
+   33640
   ],
   "c_miguelC": [
-   552,
-   26420
+   2924,
+   33640
   ],
   "c_bautistaC": [
-   798,
-   26420
+   3170,
+   33640
   ],
   "c_miguel": [
-   1140,
-   26420
+   306,
+   34550
   ],
   "c_juanb": [
-   1386,
-   26420
+   552,
+   34550
   ],
   "bn_pcast": [
-   1728,
-   26420
+   894,
+   34550
   ],
   "bn_alonso": [
-   2090,
-   26420
+   1256,
+   34550
   ],
   "bn_ant": [
-   1786,
-   26800
+   952,
+   34930
   ],
   "bn_mar": [
-   2032,
-   26800
+   1198,
+   34930
   ],
   "bn_pcerv": [
-   2497,
-   26420
+   1663,
+   34550
   ],
   "bn_percha": [
-   2859,
-   26420
+   2025,
+   34550
   ],
   "bn_fper": [
-   2432,
-   26800
+   1598,
+   34930
   ],
   "bn_mper": [
-   2678,
-   26800
+   1844,
+   34930
   ],
   "bn_mrper": [
-   2924,
-   26800
+   2090,
+   34930
   ],
   "bn_vcc": [
-   306,
-   27330
+   2432,
+   34550
   ],
   "bn_icc": [
-   552,
-   27330
+   2678,
+   34550
   ],
   "bn_bdu": [
-   894,
-   27330
+   306,
+   35460
   ],
   "bn_jdu": [
-   1140,
-   27330
+   552,
+   35460
   ],
   "bn_mdu": [
-   1386,
-   27330
+   798,
+   35460
   ],
   "bn_vher": [
-   1728,
-   27330
+   1140,
+   35460
   ],
   "bn_eher": [
-   1974,
-   27330
+   1386,
+   35460
   ],
   "bn_sher": [
-   2220,
-   27330
+   1632,
+   35460
   ],
   "bn_fbal": [
-   2562,
-   27330
+   1974,
+   35460
   ],
   "bn_sbal": [
-   2808,
-   27330
+   2220,
+   35460
   ],
   "bn_jbal": [
-   3054,
-   27330
+   2466,
+   35460
   ],
   "li_modesto": [
-   306,
-   27860
+   2808,
+   35460
   ],
   "li_panta": [
-   552,
-   27860
+   3054,
+   35460
   ],
   "li_pascu": [
-   798,
-   27860
+   3300,
+   35460
   ],
   "t_antonia": [
-   1140,
-   27860
+   306,
+   35990
   ],
   "t_juan": [
-   1386,
-   27860
+   552,
+   35990
   ],
   "t_pele": [
-   1728,
-   27860
+   894,
+   35990
   ],
   "t_fran": [
-   2090,
-   27860
+   1256,
+   35990
   ],
   "t_ramonf": [
-   2432,
-   27860
+   1598,
+   35990
   ],
   "t_trias": [
-   2794,
-   27860
+   1960,
+   35990
   ],
   "t_pedro": [
-   2490,
-   28240
+   1656,
+   36370
   ],
   "t_arturo": [
-   2736,
-   28240
+   1902,
+   36370
+  ],
+  "bc_pcerv": [
+   2490,
+   35990
+  ],
+  "bc_cala": [
+   2852,
+   35990
+  ],
+  "bc_anselmo": [
+   2302,
+   36370
+  ],
+  "bc_juan": [
+   2548,
+   36370
+  ],
+  "bc_manuel": [
+   2794,
+   36370
+  ],
+  "bc_victo": [
+   3040,
+   36370
+  ],
+  "bc_estan": [
+   306,
+   36900
+  ],
+  "bc_seve": [
+   552,
+   36900
+  ],
+  "bc_conce": [
+   894,
+   36900
   ],
   "l_manuel": [
-   306,
-   28770
+   1236,
+   36900
   ],
   "l_mauricio": [
-   552,
-   28770
+   1482,
+   36900
   ],
   "l_vicente": [
-   798,
-   28770
+   1728,
+   36900
   ],
   "l_matias": [
-   1044,
-   28770
+   1974,
+   36900
   ],
   "l_gaspar": [
-   1290,
-   28770
+   2220,
+   36900
   ],
   "l_matias2": [
-   1536,
-   28770
+   2466,
+   36900
   ],
   "l_modesto": [
-   1878,
-   28770
+   2808,
+   36900
   ],
   "l_ramon": [
-   2124,
-   28770
+   3054,
+   36900
   ],
   "b_miguel": [
    306,
-   29300
+   37430
   ],
   "b_viuda": [
    552,
-   29300
+   37430
   ],
   "b_vicent": [
    798,
-   29300
+   37430
   ],
   "b_gomes": [
    1044,
-   29300
+   37430
   ]
  },
  "mundo": [
-  3599,
-  29850
+  3999,
+  37980
  ],
  "eras": [
   [
@@ -4661,6 +5246,14 @@ const F={
   ],
   [
    25270,
+   "Entre 1851 y 1958"
+  ],
+  [
+   28880,
+   "Entre 1851 y 1958"
+  ],
+  [
+   33400,
    "Entre 1646 y 1911"
   ]
  ],
@@ -4722,6 +5315,18 @@ const F={
   [
    1699.5,
    25290,
+   "Los Arús que hemos encontrado",
+   "#7d7169"
+  ],
+  [
+   1799.5,
+   28900,
+   "Los Arús que hemos encontrado",
+   "#7d7169"
+  ],
+  [
+   1899.5,
+   33420,
    "Castillo y Cervera por el Camp de Túria",
    "#7d7169"
   ]
@@ -5508,6 +6113,330 @@ const F={
   ],
   [
    [
+    "a_vicenc",
+    "a_maria",
+    "a_joan"
+   ],
+   "#7d7169",
+   "La casa de Castellar del Vallès"
+  ],
+  [
+   [
+    "a_jaime",
+    "a_francisco"
+   ],
+   "#7d7169",
+   "Los hermanos Arús Font"
+  ],
+  [
+   [
+    "a_ramon",
+    "a_juan",
+    "a_miguel",
+    "a_isidoro"
+   ],
+   "#7d7169",
+   "Y uno en Valencia"
+  ],
+  [
+   [
+    "c_vicenteC",
+    "c_miguelC",
+    "c_bautistaC"
+   ],
+   "#7d7169",
+   "Los Cervera del campo, en el plano de 1905"
+  ],
+  [
+   [
+    "c_miguel",
+    "c_juanb"
+   ],
+   "#7d7169",
+   "Y dos que mandaron en el pueblo"
+  ],
+  [
+   [
+    "bn_pcast",
+    "bn_alonso",
+    "bn_ant",
+    "bn_mar"
+   ],
+   "#7d7169",
+   "Los Castillo Alonso, 1877"
+  ],
+  [
+   [
+    "bn_pcerv",
+    "bn_percha",
+    "bn_fper",
+    "bn_mper",
+    "bn_mrper"
+   ],
+   "#7d7169",
+   "Los Cervera Percha, 1868"
+  ],
+  [
+   [
+    "bn_vcc",
+    "bn_icc"
+   ],
+   "#7d7169",
+   "Cervera Castillo, en Benaguasil"
+  ],
+  [
+   [
+    "bn_bdu",
+    "bn_jdu",
+    "bn_mdu"
+   ],
+   "#7d7169",
+   "Los Castillo Durá"
+  ],
+  [
+   [
+    "bn_vher",
+    "bn_eher",
+    "bn_sher"
+   ],
+   "#7d7169",
+   "Los Castillo Herráez"
+  ],
+  [
+   [
+    "bn_fbal",
+    "bn_sbal",
+    "bn_jbal"
+   ],
+   "#7d7169",
+   "Los Castillo Balaguer"
+  ],
+  [
+   [
+    "li_modesto",
+    "li_panta",
+    "li_pascu"
+   ],
+   "#7d7169",
+   "Castillo Cervera en Llíria, antes de la guerra"
+  ],
+  [
+   [
+    "t_antonia",
+    "t_juan"
+   ],
+   "#7d7169",
+   "La casa más antigua: Terrassa, calle Quemada"
+  ],
+  [
+   [
+    "t_pele",
+    "t_fran"
+   ],
+   "#7d7169",
+   "Una boda en Terrassa, 1904"
+  ],
+  [
+   [
+    "t_ramonf",
+    "t_trias",
+    "t_pedro",
+    "t_arturo"
+   ],
+   "#7d7169",
+   "Los de la fábrica de Sabadell"
+  ],
+  [
+   [
+    "bc_pcerv",
+    "bc_cala",
+    "bc_anselmo",
+    "bc_juan",
+    "bc_manuel",
+    "bc_victo"
+   ],
+   "#7d7169",
+   "Los Cervera Calaforra, 1882"
+  ],
+  [
+   [
+    "bc_estan",
+    "bc_seve"
+   ],
+   "#7d7169",
+   "Y los Castillo Calaforra"
+  ],
+  [
+   [
+    "bc_conce"
+   ],
+   "#7d7169",
+   "Otra Concepción Castillo, en 1926"
+  ],
+  [
+   [
+    "a_vicenc",
+    "a_maria",
+    "a_joan"
+   ],
+   "#7d7169",
+   "La casa de Castellar del Vallès"
+  ],
+  [
+   [
+    "a_jaime",
+    "a_francisco"
+   ],
+   "#7d7169",
+   "Los hermanos Arús Font"
+  ],
+  [
+   [
+    "a_ramon",
+    "a_juan",
+    "a_miguel",
+    "a_isidoro"
+   ],
+   "#7d7169",
+   "Y uno en Valencia"
+  ],
+  [
+   [
+    "c_vicenteC",
+    "c_miguelC",
+    "c_bautistaC"
+   ],
+   "#7d7169",
+   "Los Cervera del campo, en el plano de 1905"
+  ],
+  [
+   [
+    "c_miguel",
+    "c_juanb"
+   ],
+   "#7d7169",
+   "Y dos que mandaron en el pueblo"
+  ],
+  [
+   [
+    "bn_pcast",
+    "bn_alonso",
+    "bn_ant",
+    "bn_mar"
+   ],
+   "#7d7169",
+   "Los Castillo Alonso, 1877"
+  ],
+  [
+   [
+    "bn_pcerv",
+    "bn_percha",
+    "bn_fper",
+    "bn_mper",
+    "bn_mrper"
+   ],
+   "#7d7169",
+   "Los Cervera Percha, 1868"
+  ],
+  [
+   [
+    "bn_vcc",
+    "bn_icc"
+   ],
+   "#7d7169",
+   "Cervera Castillo, en Benaguasil"
+  ],
+  [
+   [
+    "bn_bdu",
+    "bn_jdu",
+    "bn_mdu"
+   ],
+   "#7d7169",
+   "Los Castillo Durá"
+  ],
+  [
+   [
+    "bn_vher",
+    "bn_eher",
+    "bn_sher"
+   ],
+   "#7d7169",
+   "Los Castillo Herráez"
+  ],
+  [
+   [
+    "bn_fbal",
+    "bn_sbal",
+    "bn_jbal"
+   ],
+   "#7d7169",
+   "Los Castillo Balaguer"
+  ],
+  [
+   [
+    "li_modesto",
+    "li_panta",
+    "li_pascu"
+   ],
+   "#7d7169",
+   "Castillo Cervera en Llíria, antes de la guerra"
+  ],
+  [
+   [
+    "t_antonia",
+    "t_juan"
+   ],
+   "#7d7169",
+   "La casa más antigua: Terrassa, calle Quemada"
+  ],
+  [
+   [
+    "t_pele",
+    "t_fran"
+   ],
+   "#7d7169",
+   "Una boda en Terrassa, 1904"
+  ],
+  [
+   [
+    "t_ramonf",
+    "t_trias",
+    "t_pedro",
+    "t_arturo"
+   ],
+   "#7d7169",
+   "Los de la fábrica de Sabadell"
+  ],
+  [
+   [
+    "bc_pcerv",
+    "bc_cala",
+    "bc_anselmo",
+    "bc_juan",
+    "bc_manuel",
+    "bc_victo"
+   ],
+   "#7d7169",
+   "Los Cervera Calaforra, 1882"
+  ],
+  [
+   [
+    "bc_estan",
+    "bc_seve"
+   ],
+   "#7d7169",
+   "Y los Castillo Calaforra"
+  ],
+  [
+   [
+    "bc_conce"
+   ],
+   "#7d7169",
+   "Otra Concepción Castillo, en 1926"
+  ],
+  [
+   [
     "l_manuel",
     "l_mauricio",
     "l_vicente",
@@ -5598,6 +6527,15 @@ const F={
   "t_trias": "#7d7169",
   "t_pedro": "#7d7169",
   "t_arturo": "#7d7169",
+  "bc_pcerv": "#7d7169",
+  "bc_cala": "#7d7169",
+  "bc_anselmo": "#7d7169",
+  "bc_juan": "#7d7169",
+  "bc_manuel": "#7d7169",
+  "bc_victo": "#7d7169",
+  "bc_estan": "#7d7169",
+  "bc_seve": "#7d7169",
+  "bc_conce": "#7d7169",
   "l_manuel": "#7d7169",
   "l_mauricio": "#7d7169",
   "l_vicente": "#7d7169",
@@ -5677,14 +6615,24 @@ const F={
    21220
   ],
   [
-   "Las casas del pueblo",
+   "Todos los Arús",
    1699.5,
    25740
+  ],
+  [
+   "Todos los Arús",
+   1799.5,
+   29350
+  ],
+  [
+   "Las casas del pueblo",
+   1899.5,
+   33870
   ]
  ],
  "tcasas": "Castillo y Cervera por el Camp de Túria",
  "ecasas": "Entre 1646 y 1911",
  "icasas": "Las casas del pueblo",
- "frente": 25180,
+ "frente": 33310,
  "tr": "Así se vivía en Benaguasil"
 };
