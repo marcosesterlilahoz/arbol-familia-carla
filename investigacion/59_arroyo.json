@@ -1,0 +1,365 @@
+{
+ "question": "ARROYO DE SAN SERVÁN (Badajoz), el pueblo con muchísima más gente apellidada CANGAS de toda España. ¿Quiénes son, con nombre y apellidos y con documento, los Cangas de allí? ¿Por qué está ese apellido del norte al lado de Mérida? Y ¿llegó algún Cangas de ese pueblo a Valencia, que es lo que haría falta para la abuela Ángeles NAVARRO CANGAS?",
+ "answer": "RESPUESTA HONRADA Y CORTA: he encontrado MUCHOS nombres de Arroyo de San Serván, pero NI UN SOLO CANGAS con nombre y apellidos en un documento. Cero. He revisado los 213 documentos de la Gaceta de Madrid y del BOE (1836-1959) que nombran al pueblo, dos listas completas de propietarios del término (1962 y 1971, unas 80 personas con nombre y dos apellidos), el estudio local de apodos de 1987, el foro del pueblo y el BOE moderno: en ninguno aparece el apellido Cangas unido a Arroyo de San Serván. Las tres veces que la palabra 'Cangas' salió en la Gaceta eran Cangas de Onís y Cangas de Tineo, los pueblos de Asturias. Lo que SÍ he podido probar con números es lo demás, y es importante: (1) Arroyo de San Serván es, sin discusión, el pueblo de los Cangas: 58 personas nacidas allí llevan Cangas de primer apellido, 15,227 por mil, o sea uno de cada 66 nacidos en el pueblo, una proporción que no tiene ningún otro municipio de España; y en el pueblo viven hoy 46 con Cangas de primero y 54 de segundo, sobre unos 4.000 habitantes. (2) LA PISTA DE VALENCIA SE SOSTIENE: en la provincia de Valencia NO consta ningún nacido con el apellido Cangas (menos de 5, que es lo que el INE esconde por secreto estadístico), pero SÍ hay Cangas VIVIENDO allí: 6 con Cangas de primer apellido y 13 de segundo. Es decir, los Cangas de Valencia llegaron de fuera, y son más los que lo llevan de segundo apellido que de primero, exactamente el caso de la abuela Ángeles NAVARRO CANGAS, hija de madre Cangas. En Requena, Benaguasil, Utiel y la capital hay menos de 5 en cada sitio: encaja con una sola familia. Y que de Arroyo se emigraba a Valencia está contado por la propia gente del pueblo en su foro ('salimos del Arroyo de San Servan en 1965... vinimos a Valencia'). (3) POR QUÉ ESTÁN ALLÍ: no lo puedo demostrar. Las dos explicaciones siguen abiertas. A favor de la trashumancia: por el término pasan cañadas con nombre (Cañada Real de la Solana, Vereda del Camino de Mérida, Cordel del Encinar, Colada del Tripero), y en la lista de fincas de 1962 hay parcelas que son literalmente 'Cordel Vía Pecuaria'; la Tierra de Mérida era invernadero de los rebaños del norte. A favor de la familia única asentada: el pueblo se formó en 1385 juntando tres aldeas por orden de la Orden de Santiago, fue villa en 1599 y tuvo muy poca gente hasta el siglo XIX (1.002 vecinos en 1842), justo las condiciones para que un apellido raro traído por una sola casa se multiplique. PERO NO HE ENCONTRADO NI UN PASTOR CANGAS, NI UNA LISTA DE POBLADORES, NI UN DOCUMENTO DE REPOBLACIÓN. Decirlo de otra manera sería inventar. (4) Lo que falta y dónde está: el Boletín Oficial de la Provincia de Badajoz digitalizado (1835-1997) de la Diputación, que hoy no responde, y el Archivo Municipal del propio pueblo. Ahí es donde aparecerán los Cangas con nombre. AÑADIDO AL FINAL: he conseguido TRES IMÁGENES ANTIGUAS Y LIBRES del pueblo que no estaban en Wikimedia: la fotografía aérea del vuelo americano de 1956-57 con el pueblo entero (y otra más abierta con la sierra y el Guadiana), y la hoja 777 'Mérida' del mapa topográfico de 1941, donde se leen la Ermita de San Serván, Cubillana, la Dehesa de Montero y una Cañada cruzando el término. Todas son del IGN, con licencia CC BY 4.0.",
+ "people": [
+  {
+   "name": "Juan Lavado",
+   "birth": "activo en 1868",
+   "place": "Arroyo de San Serván (Badajoz)",
+   "address": "",
+   "trade": "Alcalde constitucional de Arroyo de San Serván",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO (persona real; NO consta parentesco con la familia)",
+   "evidence": "Firma como Alcalde el anuncio de vacante de Médico-cirujano titular del pueblo, publicado en la Gaceta de Madrid.",
+   "against": "No se apellida Cangas y nada lo relaciona con la familia de Carla. Sólo sirve para fechar y dar nombre a la vida del pueblo en 1868.",
+   "quote": "ALCALDÍA CONSTITUCIONAL DE ARROYO DE SAN SERVAN. Habiéndose acordado por el Ayuntamiento de mi presidencia y doble número de mayores contribuyentes [...] la creación de una plaza de Médico-cirujano titular para la asistencia gratuita de las familias pobres de este pueblo [...] Arroyo de San Servan 14 de Mayo de 1868.=Juan Lavado",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1868/221/A00021-00022.pdf",
+   "page": "Gaceta de Madrid núm. 221, 08/08/1868, pp. 21-22 (ref. BOE-A-1868-6747)",
+   "crop": "OCR propio del PDF (la Gaceta de esos años sólo está en imagen)"
+  },
+  {
+   "name": "Antonio Ramírez Romero",
+   "birth": "vivo en 1868",
+   "place": "Arroyo de San Serván (Badajoz)",
+   "address": "",
+   "trade": "vecino; parte en un pleito ante el Juzgado de Almendralejo",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO (persona real; NO consta parentesco)",
+   "evidence": "Citado como 'vecino del Arroyo de San Servan' en un edicto judicial de Almendralejo de 15 de febrero de 1868.",
+   "against": "Apellidos Ramírez Romero, no Cangas.",
+   "quote": "á instancia de D. Antonio Ramirez Romero, vecino del Arroyo de San Servan, representado por el Procurador D. Diego Cardoso. Dado en Almendralejo á 15 de Febrero de 1868.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1868/076/A00012-00015.pdf",
+   "page": "Gaceta de Madrid núm. 76, 16/03/1868, pp. 12-15 (ref. BOE-A-1868-2372 aprox.)",
+   "crop": "OCR propio"
+  },
+  {
+   "name": "Francisco San Félix Rosa",
+   "birth": "nombrado en 1905",
+   "place": "Mérida – Arroyo de San Serván (Badajoz)",
+   "address": "",
+   "trade": "Peatón de Correos (cartero rural) de Mérida a Arroyo de San Serván",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO (persona real; NO consta parentesco)",
+   "evidence": "Relación de licenciados del Ejército nombrados para destinos de Correos, Gaceta de 9 de agosto de 1905.",
+   "against": "No es Cangas.",
+   "quote": "Francisco San Félix Rosa | Idem de Mérida á Arroyo de San Serván | Badajoz",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1905/221/A00526-00526.pdf",
+   "page": "Gaceta de Madrid núm. 221, 09/08/1905, p. 526 (ref. BOE-A-1905-4877)",
+   "crop": "OCR propio"
+  }
+ ],
+ "places": [
+  {
+   "place": "Arroyo de San Serván",
+   "province": "Badajoz",
+   "branch": "CANGAS (madre de la abuela materna Ángeles NAVARRO CANGAS)",
+   "label": "PROBABLE que el apellido Cangas de la familia venga de aquí; NO PROBADO",
+   "evidence": "Es, con muchísima diferencia, el pueblo de España con más Cangas: 58 nacidos allí con Cangas de primer apellido, 15,227 por mil (INE 2025). Ningún otro municipio español se le acerca en proporción.",
+   "against": "No he encontrado ni un solo documento que nombre a un Cangas de Arroyo de San Serván, ni ninguno que lleve un Cangas de allí a Valencia. El otro foco del apellido es Asturias occidental, y la familia podría venir igualmente de allí."
+  }
+ ],
+ "facts": [
+  {
+   "year": "1385",
+   "text_es": "Arroyo nace de juntar tres aldeas. Tras la conquista de Mérida y Badajoz por Alfonso IX de León, la Orden de Santiago repobló la comarca con aldeas pequeñas: Perales, Cubillana y Arroyo (junto al arroyo Tripero, que le da nombre). Como tenían muy pocos vecinos, el maestre don Lorenzo Suárez de Figueroa mandó en 1385 reagruparlas todas en la de Arroyo, y sus términos pasaron a los de Mérida.",
+   "quote": "El escaso número de vecinos de estas tres aldeas, llevaron al maestre D. Lorenzo Suárez de Figueroa a ordenar el reagrupamiento de todas en la de Arroyo, en el año 1385, pasando sus términos a integrarse en los de Mérida.",
+   "url": "https://es.wikipedia.org/wiki/Arroyo_de_San_Serv%C3%A1n",
+   "page": "Wikipedia, 'Arroyo de San Serván', sección Orden de Santiago",
+   "confidence": "PROBABLE (resumen enciclopédico; falta ver el documento de la Orden)"
+  },
+  {
+   "year": "1599",
+   "text_es": "El 19 de julio de 1599 Arroyo deja de depender de Mérida y se hace villa con nombre propio: Arroyo de San Serván de la Sierra. Había empezado los trámites en 1592. Hasta entonces, y hasta el final del Antiguo Régimen, el pueblo fue de la Encomienda de Mérida ('Casas Buenas de Mérida'), de la provincia de León de la Orden de Santiago.",
+   "quote": "Esta villa formaba parte de la Encomienda de Mérida, también llamada Casas Buenas de Mérida, perteneciente a la provincia de León de la Orden de Santiago.",
+   "url": "https://es.wikipedia.org/wiki/Arroyo_de_San_Serv%C3%A1n",
+   "page": "Wikipedia, 'Arroyo de San Serván', secciones Historia y Orden de Santiago",
+   "confidence": "PROBABLE"
+  },
+  {
+   "year": "siglo II-IV",
+   "text_es": "Los dos santos del escudo. Servando y Germán habrían sido dos soldados de la Legión VII que dejaron las armas para hacer vida de ermitaños en la sierra que desde entonces lleva su nombre; fueron apresados y degollados. En la sierra hubo después una ermita en su honor, de la que sólo quedan restos.",
+   "quote": "Durante el s.II Servando y Germán, soldados de la Legión VII, la abandonan para dedicarse a la vida eremítica en la sierra a la que dan nombre. Más tarde los capturan y los decapitan.",
+   "url": "https://es.wikipedia.org/wiki/Arroyo_de_San_Serv%C3%A1n",
+   "page": "Wikipedia, 'Arroyo de San Serván', Historia",
+   "confidence": "HIPÓTESIS para los hechos (la Passio se escribió unos cuatro siglos después y se considera en buena parte legendaria); PROBADO que el pueblo y la sierra llevan su nombre"
+  },
+  {
+   "year": "1998",
+   "text_es": "El escudo del pueblo son esos dos santos. Lo aprobó el Ayuntamiento el 29 de enero de 1998 y lo prescribió una Orden de 23 de octubre de 1998 (DOE núm. 126, 3/11/1998, p. 8.013). En plata, los dos santos vestidos con túnica de gules (rojo, color de mártir) de pie sobre una terraza de sinople (verde), y encima la corona real cerrada. Un sello municipal de 1878 ya mostraba a los dos santos igual. La bandera (verde, blanca y roja, a franjas) es de una Orden de 26 de noviembre de 1999 (DOE núm. 147, pp. 9.384-9.385).",
+   "quote": "Argent two saints clad with a tunica gules standing on a base vert. The shield surmounted by a Royal crown closed.",
+   "url": "https://www.fotw.info/flags/es-ba-as.html",
+   "page": "Flags of the World, 'Arroyo de San Serván (Municipality, Badajoz Province, Extremadura, Spain)', últ. mod. 10/10/2020",
+   "confidence": "PROBADO (cita la Orden y el DOE); el blasón está en inglés en la fuente, la traducción es mía"
+  },
+  {
+   "year": "1842-2021",
+   "text_es": "La gente del pueblo, censo a censo (INE): 1842, 1.002 (260 hogares); 1857, 1.219; 1860, 1.095; 1877, 1.230; 1887, 1.654; 1897, 1.733; 1900, 1.750; 1910, 2.127; 1920, 2.293; 1930, 2.662; 1940, 3.029; 1950, 3.450; 1960, 4.269 (el máximo); 1970, 3.709; 1981, 3.530; 1991, 3.933; 2001, 3.896; 2011, 4.258; 2021, 4.078. Hoy unos 4.001 (INE 2025). Es decir: el pueblo se cuadruplica entre 1842 y 1960 y luego pierde gente de golpe en los años sesenta, cuando se marchan a Cataluña, al País Vasco, a Madrid y también a Valencia. El pueblo lo recuerda cada 15 de agosto en la Fiesta del Emigrante.",
+   "quote": "En el censo de 1842 contaba con 260 hogares y 1002 vecinos.",
+   "url": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=06&codigoMunicipio=012&btnBuscarCod=Consultar+selecci%C3%B3n",
+   "page": "INE, Alteraciones de los municipios en los Censos de Población desde 1842 (serie recogida en Wikipedia, 'Arroyo de San Serván')",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": "2025",
+   "text_es": "CUÁNTOS CANGAS HAY, EN NÚMEROS DEL INE. Por municipio de nacimiento, Arroyo de San Serván tiene 58 personas con CANGAS de primer apellido, 15,227 por mil de los nacidos allí: es decir, uno de cada 66 nacidos en el pueblo se apellida Cangas de primero (contando también los de segundo apellido sale aproximadamente uno de cada treinta y pico). Por municipio de residencia, en el propio pueblo viven 46 con Cangas de primero (11,5 por mil) y 54 de segundo (13,5 por mil). En toda España sólo hay 430 personas con Cangas de primer apellido y 398 de segundo.",
+   "quote": "Arroyo de San Serván | 58 | 15,227 ... Arroyo de San Serván | 46 | 11,500 | 54 | 13,500",
+   "url": "https://www.ine.es/apellidos/",
+   "page": "INE, Frecuencias de apellidos, consultas 'Apellidos por municipio de nacimiento' y 'por municipio de residencia', apellido CANGAS, datos a 01/01/2025",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": "2025",
+   "text_es": "LA PISTA DE VALENCIA, MEDIDA. Por provincia de NACIMIENTO, el apellido Cangas aparece en Badajoz (90 de primer apellido) y NO aparece en Valencia: eso significa que en Valencia nacieron menos de 5 personas apellidadas Cangas, el mínimo que el INE deja ver por secreto estadístico. Pero por provincia de RESIDENCIA sí hay Cangas en Valencia: 6 de primer apellido y 13 de segundo. O sea: en Valencia viven unos cuantos Cangas, y casi ninguno nació allí: llegaron de fuera. Y que haya más con Cangas de SEGUNDO apellido (13) que de primero (6) encaja justo con el caso de la abuela Ángeles NAVARRO CANGAS, hija de madre Cangas. Es la pista más fuerte que he encontrado, pero no es una prueba: el INE no da nombres.",
+   "quote": "Badajoz | 67 | 0,101 | 74 | 0,111 ... Valencia/València | 6 | 0,002 | 13 | 0,005",
+   "url": "https://www.ine.es/apellidos/",
+   "page": "INE, Frecuencias de apellidos, 'Apellidos por provincia de residencia' y 'por provincia de nacimiento', apellido CANGAS, 01/01/2025",
+   "confidence": "PROBADO (los números); HIPÓTESIS (que esos Cangas de Valencia vengan de Arroyo)"
+  },
+  {
+   "year": "2025",
+   "text_es": "En Requena, en Benaguasil, en Utiel y en la ciudad de Valencia hay menos de 5 Cangas en cada sitio: el INE no los muestra. Encaja con una sola familia, no con una colonia.",
+   "quote": "(consulta por municipio de residencia con Requena, Benaguasil, Utiel y Valencia: el único municipio que devuelve dato es Arroyo de San Serván)",
+   "url": "https://www.ine.es/apellidos/",
+   "page": "INE, Frecuencias de apellidos, municipios 46213 Requena, 46051 Benaguasil, 46249 Utiel, 46250 Valencia",
+   "confidence": "PROBADO (ausencia por secreto estadístico; no prueba que no haya ninguno)"
+  },
+  {
+   "year": "1965",
+   "text_es": "QUE DE ARROYO SE VENÍA A VALENCIA ESTÁ CONTADO POR LA GENTE DEL PUEBLO. En el foro del pueblo una vecina cuenta que su familia salió de Arroyo de San Serván en 1965 hacia las parcelas del Plan Badajoz y, al no irles bien, se vinieron a Valencia (a Paterna). No es un Cangas, pero demuestra que el camino Arroyo-Valencia existía y era normal en los años sesenta.",
+   "quote": "Mi familia salimos del Arroyo de San Servan en 1965 a las parcelas del plan Badajoz y sin tener suerte, sino que todo lo contrario y obligad@s por las necesidades económicas, vinimos a Valencia",
+   "url": "https://www.verpueblos.com/extremadura/badajoz/arroyo+de+san+servan/foro/",
+   "page": "verpueblos.com, foro de Arroyo de San Serván, mensaje de 06/09/2011",
+   "confidence": "PROBADO que el mensaje existe; es un testimonio personal, no un documento. No doy el nombre de quien lo escribió por ser persona viva."
+  },
+  {
+   "year": "1951-2009",
+   "text_es": "POR ARROYO PASAN CAÑADAS. En el término hay vías pecuarias reconocidas y con nombre: la Cañada Real de la Solana, la Vereda del Camino de Mérida, la Colada del Tripero a la Redonda y el Cordel del Encinar. En la lista de fincas del Canal de Lobón de 1962 aparecen varias parcelas que son sencillamente 'Cordel Vía Pecuaria'. Esto prueba que por el pueblo pasaba ganado trashumante; NO prueba que ningún Cangas fuera pastor.",
+   "quote": "CAÑADA REAL DE LA SOLANA, VEREDA DEL CAMINO DE MÉRIDA, COLADA DEL TRIPERO A LA REDONDA, COLADA CORDEL DEL ENCINAR Y CAÑADA REAL DE LA SOLANA",
+   "url": "https://www.juntaex.es/w/fase-de-informacion-publica-de-expedientes-de-ocupacion-temporal-de-vias-pecuarias-en-el-terminos-municipales-de-arroyo-de-san-servan-y-merida-badajoz",
+   "page": "Junta de Extremadura, información pública de ocupaciones temporales de vías pecuarias en Arroyo de San Serván y Mérida",
+   "confidence": "PROBADO (que las cañadas existen y cruzan el término)"
+  },
+  {
+   "year": "1872",
+   "text_es": "El pueblo se entregó a la Virgen de Perales por librarse del cólera de 1872, y de ahí viene la romería que se celebra el domingo siguiente al de Resurrección. La patrona es la Santa Cruz, el 3 de mayo.",
+   "quote": "Las primeras celebraciones se debieron al ofrecimiento del pueblo a la Virgen por una epidemia de cólera que asolaba la villa por el año 1872.",
+   "url": "https://es.wikipedia.org/wiki/Arroyo_de_San_Serv%C3%A1n",
+   "page": "Wikipedia, 'Arroyo de San Serván', Fiestas",
+   "confidence": "PROBABLE"
+  },
+  {
+   "year": "1508-1550",
+   "text_es": "La iglesia parroquial de la Santa Cruz se empezó en 1508 y se acabó en 1550, de mampostería y granito, con torre de seis cuerpos. Dentro tiene un retablo mayor de hacia 1540-1550 con la pasión de Cristo. En la sierra están, además, las pinturas rupestres esquemáticas (entre 1500 y 500 a. C.), que dio a conocer el conde de Floridablanca en 1783.",
+   "quote": "comienza a construirse en el año 1508 y finaliza en el 1550",
+   "url": "https://es.wikipedia.org/wiki/Arroyo_de_San_Serv%C3%A1n",
+   "page": "Wikipedia, 'Arroyo de San Serván', Patrimonio",
+   "confidence": "PROBABLE"
+  },
+  {
+   "year": "1592",
+   "text_es": "El Archivo Municipal de Arroyo de San Serván está en la Avda. de Extremadura, 26. El Censo-Guía de Archivos anota que el documento de la fundación del pueblo, de 1592, está en manos de un particular. Para buscar Cangas con nombre y apellidos hay que ir allí o al Archivo Histórico Provincial de Badajoz.",
+   "quote": "Se conoce la existencia de un documento referente a la Fundación del pueblo 1592 en manos de un particular.",
+   "url": "https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=1629450",
+   "page": "Censo-Guía de Archivos, Archivo Municipal de Arroyo de San Serván (ES.6012.AM), ficha cumplimentada 02/12/2014",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": "siglos XVI-XX",
+   "text_es": "LA CAÑADA QUE BAJA DEL NORTE ACABA EN MÉRIDA. La Cañada Real Leonesa Occidental, una de las grandes vías de la Mesta, 'une las estribaciones de Cantabria con Mérida y el Sur de Badajoz'. A los pastores que bajaban de las sierras del norte en Extremadura se les llamaba (y se les llama) 'pastores serranos'. Por el término de Arroyo pasan la Cañada Real de la Solana, la Vereda del Camino de Mérida, el Cordel del Encinar y la Colada del Tripero, y el mapa de 1941 dibuja una 'Cañada' cruzando sus tierras. Esto hace la hipótesis de la trashumancia perfectamente razonable: que el apellido Cangas bajara del noroeste con un pastor. PERO SIGUE SIN HABER NI UN PAPEL QUE LO DIGA.",
+   "quote": "La Cañada Real Leonesa Occidental: une las estribaciones de Cantabria con Mérida y el Sur de Badajoz",
+   "url": "https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/politica-forestal/15_extremadura_07_tcm30-90206.pdf",
+   "page": "Cuadernos de la Trashumancia (ICONA/MITECO), volumen de Extremadura",
+   "confidence": "PROBADO (la cañada y el nombre 'pastores serranos'); HIPÓTESIS (que por ahí llegaran los Cangas)"
+  },
+  {
+   "year": "1836-1959",
+   "text_es": "AVISO SOBRE LA BÚSQUEDA EN LA GACETA. El buscador de texto completo de la Gaceta de Madrid avisa de que, 'al tratarse de una publicación histórica, este criterio de búsqueda ofrece resultados aproximados'. Probé a buscar frases como 'Navarro Cangas', 'Fernández Cangas', 'Gómez Cangas' o 'Macías Cangas' y daba resultados, pero al bajar esos documentos y pasarles OCR yo mismo la palabra 'Cangas' no aparecía en ellos. Es decir: eran coincidencias aproximadas, no personas. Lo digo para que nadie dé por bueno un hallazgo que no lo es.",
+   "quote": "Información: La búsqueda por texto está operativa para el periodo comprendido entre 1836 y 1959. Téngase en cuenta que al tratarse de una publicación histórica, este criterio de búsqueda ofrece resultados aproximados.",
+   "url": "https://www.boe.es/buscar/gazeta.php",
+   "page": "BOE, formulario de búsqueda de la Gazeta, aviso del campo 'Texto'",
+   "confidence": "PROBADO"
+  }
+ ],
+ "casas": [
+  {
+   "titulo": "Los propietarios de Arroyo de San Serván en 1962 (Canal de Lobón, Plan Badajoz)",
+   "miembros": [
+    "Aurea López Pablo",
+    "Ángel García Pantoja",
+    "Alfonso Gajardo Hernández",
+    "Purificación Macías",
+    "Tomás Moreno Cano",
+    "Miguel Correas Molina",
+    "Vicente Lorenzo Antúnez",
+    "Antonio Ramírez Carranza",
+    "Maximina Iglesias Rodríguez",
+    "Francisco Bejarano Pastor",
+    "Manuel Silvero Barro",
+    "Andrea González Román",
+    "Alejandro Moruno Fadón",
+    "Miguel Silvero Doblado",
+    "María Mendoza Martínez",
+    "Juan Falero Jiménez",
+    "Juan Rocha Ramos",
+    "Juan Moruno Ramos",
+    "Pablo Capote Torres",
+    "Toribio Moreno Hernández",
+    "Juan Manuel Moreno Vélez",
+    "Gumersindo Serrano Parra",
+    "Cayetano Cortés Balladares",
+    "Alonso Salguero López",
+    "José Solano Rodríguez",
+    "José Gajardo Fernández",
+    "Antonio Movilla",
+    "Encarnación Macías",
+    "Miguel Macías Solano",
+    "Pedro Galeano González",
+    "Joaquín Cabezas Cabezas",
+    "Ángel Sánchez Solano",
+    "Antonio Félix Capote",
+    "Pilar Leal Delgado",
+    "Cándido Leal Delgado",
+    "Isabel Leal Delgado",
+    "Máximo Gallardo López",
+    "Carlos Riola López",
+    "Juan Moreno Cano",
+    "Saturnino Pérez",
+    "Domingo Moreno Cano",
+    "Isabel Marsall Domínguez",
+    "Viuda de don Juan Moreno de Tejada"
+   ],
+   "parentesco_propuesto": "Ninguno probado. Es la lista de los dueños de las fincas que atravesaba el Canal de Lobón en el término de Arroyo. Vale para ver qué apellidos eran los del pueblo a mediados del siglo XX. NINGUNO SE APELLIDA CANGAS.",
+   "evidence": "«Relación de propietarios, con expresión del número de la finca» del anuncio de la Confederación Hidrográfica del Guadiana, B.O. del E. núm. 124, 24 de mayo de 1962, p. 7045.",
+   "against": "No está probado que ninguno sea familia de Carla. Son personas que en 1962 podían tener entre 25 y 80 años; de algunas puede vivir todavía gente muy mayor, así que estos nombres valen como retrato del pueblo, no como datos personales."
+  },
+  {
+   "titulo": "Los propietarios de Arroyo de San Serván en 1971 (ensanche de la N-V, tramo Mérida–Lobón)",
+   "miembros": [
+    "Alfonso Blanco García",
+    "Ana Blanco Moreno",
+    "Luis Gutiérrez Almendro",
+    "Herederos de don Manuel Barros Silvero",
+    "Antonio Movilla Gajardo",
+    "Ángel Pantoja Trasmonte",
+    "Juan Moreno Vélez",
+    "José Gálvez Ponce",
+    "Rafael Gómez Barquero",
+    "José Gajardo Fernández",
+    "Miguel Barquero Pérez",
+    "Catalina Parra Serrano",
+    "Antonio Félix Capote",
+    "Pilar Leal Delgado",
+    "Cándido Leal Delgado",
+    "Isabel Leal Delgado",
+    "Francisco Gallardo López",
+    "Reyes Roche López"
+   ],
+   "parentesco_propuesto": "Ninguno probado. Segunda lista independiente de dueños de tierra del pueblo. TAMPOCO HAY NINGÚN CANGAS.",
+   "evidence": "«RELACIÓN QUE SE CITA. Término municipal de Arroyo de San Serván, provincia de Badajoz», B.O.E. núm. 299, 15 de diciembre de 1971, p. 20251.",
+   "against": "Igual que la anterior: nombres reales y públicos, sin parentesco probado."
+  }
+ ],
+ "photos": [
+  {
+   "file": "photos/n59/arroyo_de_san_servan_1956_vuelo_americano.png",
+   "title": "Arroyo de San Serván visto desde el aire en 1956",
+   "caption_es": "El pueblo entero en 1956-57, fotografiado desde un avión. Se ven las calles largas y rectas, la iglesia en medio, el arroyo Tripero bordeando el pueblo por abajo con su hilera de árboles, y alrededor los olivares a cuadros y las tierras de labor. Así era Arroyo justo antes de que empezara a marcharse la gente: en el censo de 1960 llegó a sus 4.269 habitantes, los más que tuvo nunca.",
+   "year": "1956-1957",
+   "place": "Arroyo de San Serván (Badajoz)",
+   "author": "Vuelo americano Serie B (1956-1957), Army Map Service; ortofoto servida por el Instituto Geográfico Nacional",
+   "license": "CC BY 4.0 (IGN, Sistema Cartográfico Nacional)",
+   "page_url": "https://fototeca.cnig.es/",
+   "quote": "capa AMS_1956-1957 del servicio WMS https://www.ign.es/wms/pnoa-historico",
+   "note": "Descargada por mí con una petición WMS GetMap sobre el casco urbano (bbox 38.845,-6.468 a 38.864,-6.441). Comprobado con el geocodificador CartoCiudad del IGN que ese punto es Arroyo de San Serván (muniCode 06012)."
+  },
+  {
+   "file": "photos/n59/arroyo_san_servan_y_su_sierra_1956.png",
+   "title": "El pueblo, la sierra y el Guadiana en 1956",
+   "caption_es": "La misma foto aérea, pero de lejos: arriba el río Guadiana y la vega de Mérida, en medio el pueblo, y a los lados la dehesa de encinas de la sierra de San Serván. Todo lo oscuro son encinas; todo lo punteado, olivos.",
+   "year": "1956-1957",
+   "place": "Arroyo de San Serván y su término (Badajoz)",
+   "author": "Vuelo americano Serie B (1956-1957); ortofoto del Instituto Geográfico Nacional",
+   "license": "CC BY 4.0 (IGN)",
+   "page_url": "https://fototeca.cnig.es/",
+   "quote": "capa AMS_1956-1957, WMS https://www.ign.es/wms/pnoa-historico",
+   "note": ""
+  },
+  {
+   "file": "photos/n59/arroyo_mtn50_primera_edicion.png",
+   "title": "Arroyo de San Serván en el mapa de 1941",
+   "caption_es": "La primera edición del mapa topográfico nacional, hoja 777 'Mérida', de 1941. Se lee el pueblo en rojo, la 'Ermita de San Serván' arriba en la sierra, la 'Ermita de la Encarnación', la aldea vieja de 'Cubillana' al norte, la 'Dehesa de Montero', 'El Encinar' y, cruzando el término, una 'Cañada' de las de llevar ganado. El arroyo que da nombre al pueblo baja desde la sierra por el centro del mapa.",
+   "year": "1941",
+   "place": "Arroyo de San Serván (Badajoz)",
+   "author": "Instituto Geográfico Nacional, Mapa Topográfico Nacional 1:50.000, hoja 0777 Mérida",
+   "license": "CC BY 4.0 (IGN)",
+   "page_url": "https://www.ign.es/wms/primera-edicion-mtn",
+   "quote": "Primera Edición MTN50 | Nombre: Mérida | Número: 0777 | Año: 1941",
+   "note": "El año y el número de hoja los da el propio servicio del IGN (GetFeatureInfo sobre la capa 'Enlace')."
+  },
+  {
+   "file": "(no descargado)",
+   "title": "Escudo de Arroyo de San Serván",
+   "caption_es": "Los dos santos, Servando y Germán, de túnica roja sobre campo de plata, con la corona real encima. Está en Wikimedia Commons con licencia CC BY-SA 4.0.",
+   "year": "1998",
+   "place": "Arroyo de San Serván (Badajoz)",
+   "author": "Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Escudo_de_Arroyo_de_San_Serv%C3%A1n_(Badajoz).svg",
+   "quote": "Argent two saints clad with a tunica gules standing on a base vert.",
+   "note": "NO SE PUDO DESCARGAR: upload.wikimedia.org devolvió 429 ('Too many requests') durante toda la sesión. Hay que bajarlo luego; el enlace es directo y la licencia es libre."
+  },
+  {
+   "file": "(no descargado)",
+   "title": "Gráfica de población de Arroyo de San Serván 1842-2021",
+   "caption_es": "La curva del pueblo: sube hasta 1960 y cae de golpe.",
+   "year": "2026",
+   "place": "Arroyo de San Serván",
+   "author": "Wikimedia Commons (Sintesk7), datos del INE",
+   "license": "CC BY-SA 4.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Evoluci%C3%B3n_demogr%C3%A1fica_de_Arroyo_de_San_Serv%C3%A1n_(Espa%C3%B1a).svg",
+   "quote": "",
+   "note": "NO SE PUDO DESCARGAR: 429 de Wikimedia. Los números están en 'facts', así que la gráfica se puede rehacer."
+  }
+ ],
+ "sensitive": [],
+ "dead_ends": [
+  "prensahistorica.mcu.es (Biblioteca Virtual de Prensa Histórica, donde está catalogado el Boletín Oficial de la Provincia de Badajoz desde 1836): 403 en todas las peticiones. No se ha rodeado.",
+  "hemerotecadigital.bne.es (Hemeroteca Digital de la BNE, prensa de Badajoz): 403.",
+  "pares.cultura.gob.es (PARES: Órdenes Militares, Santiago, Catastro de Ensenada): 403.",
+  "www.dip-badajoz.es y bop.dip-badajoz.es (Diputación de Badajoz: colección histórica digitalizada del BOP 1835-1997 y Revista de Estudios Extremeños): sin respuesta por curl y 503 por el lector de páginas. Es la fuente que más falta hace y hay que volver a intentarla.",
+  "www.arroyodesanservan.es y old.arroyodesanservan.org (web del Ayuntamiento): sin respuesta.",
+  "API de Google Books: 429, cuota diaria agotada.",
+  "FamilySearch (catálogo por API): 401, requiere cuenta.",
+  "Búsqueda combinada de dos palabras en el texto completo de la Gaceta (Cangas + Serván): el servidor corta la conexión una y otra vez; sólo funcionan las búsquedas de una frase.",
+  "Los PDF de la Gaceta de Madrid anteriores a 1960 son IMAGEN (JBIG2) sin capa de texto: hay que pasarles OCR uno a uno. Lo he hecho con los documentos de Arroyo de San Serván, pero es lento.",
+  "No aparece ningún CANGAS en las dos listas de propietarios del pueblo (1962 y 1971, unas 80 personas), ni en los 213 documentos de la Gaceta/BOE que nombran a Arroyo de San Serván revisados hasta ahora, ni en el estudio local de apodos de Emilia Arroyo Silvero (1987), ni en el foro del pueblo (6 páginas).",
+  "upload.wikimedia.org: 429 ('Too many requests') durante toda la sesión; no pude descargar ni el escudo ni la gráfica de población, aunque las fichas y las licencias sí las leí.",
+  "Las tres únicas veces que la palabra 'Cangas' apareció de verdad en el OCR de la Gaceta fueron 'Cangas de Tineo' (1851), 'Cangas de Onís' y 'Cangas del Narcea' (1870 y 1933): topónimos asturianos, no personas.",
+  "todoslosnombres.org (base de datos de víctimas del franquismo en Extremadura) responde, pero su buscador necesita otro camino y, además, ese material va aparte y no a la página."
+ ],
+ "manual_visits": [
+  {
+   "url": "https://www.dip-badajoz.es/cultura/archivo/",
+   "why": "Colección histórica digitalizada del Boletín Oficial de la Provincia de Badajoz, 1835-1997. Es donde estarían los repartos de contribución, las listas de mayores contribuyentes y los edictos del Ayuntamiento de Arroyo con nombres y apellidos. Hoy no responde."
+  },
+  {
+   "url": "https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=1629450",
+   "why": "Archivo Municipal de Arroyo de San Serván (Avda. Extremadura, 26). Padrones, quintas y cédulas personales: la vía directa para encontrar Cangas con nombre y apellidos."
+  },
+  {
+   "url": "https://www.familysearch.org/search/catalog",
+   "why": "Catálogo de registros parroquiales de Arroyo de San Serván (bautismos, matrimonios, difuntos). Requiere cuenta gratuita."
+  },
+  {
+   "url": "https://www.verpueblos.com/extremadura/badajoz/arroyo+de+san+servan/foro/",
+   "why": "El foro tiene hilos de fotos antiguas del pueblo ('Recordando nuestras fotos', 'fotos de arroyo de san servan'). Son fotos de particulares, sin licencia libre: habría que pedir permiso."
+  },
+  {
+   "url": "https://prensahistorica.mcu.es/es/consulta/registro.do?id=1000136",
+   "why": "Boletín Oficial de la Provincia de Badajoz en la Prensa Histórica del Ministerio. Devuelve 403 desde aquí."
+  }
+ ]
+}

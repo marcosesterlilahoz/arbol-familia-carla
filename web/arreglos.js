@@ -275,3 +275,34 @@ const {FAM}=globalThis.X,G=FAM.gomez;
 const c=G.caps.find(x=>/apellido Cangas, y por dónde/.test(x.h));
 if(c)c.p.splice(4,0,'Los números lo confirman. En Valencia no consta ni una sola persona nacida con el apellido Cangas, y sin embargo viven aquí seis que lo llevan de primero y trece de segundo. Es decir: llegaron de fuera, y el apellido se transmite sobre todo por vía de madre. Que es exactamente el caso de la abuela, Ángeles Navarro Cangas.');
 }
+{
+// «Año a año» con los momentos de la propia familia, marcados con n:1.
+const {FAM}=globalThis.X,A=FAM.arus,G=FAM.gomez;
+G.tiempo.push(
+ {y:'hacia 1750',t:'Tomás Gómez, el más antiguo con nombre',d:'La partida de una boda de Requena de 1841 nombra, como bisabuelo del novio, a un Tomás Gómez. Es la persona más antigua que hemos podido poner en este árbol.',u:'',n:1,k:'rc_tomas'},
+ {y:'hacia 1825',t:'Un Gómez se casa con una Navarro',d:'Pedro Gómez y Victoriana Navarro, en Requena. Los dos apellidos de la madre de Carla, juntos por primera vez que sepamos.',u:'',n:1,k:'g_pedro'},
+ {y:'24 de abril de 1841',t:'La boda que nombra a cinco generaciones',d:'Se casan Bonifacio Gómez, de treinta y cuatro años y viudo, y Eusebia Juana Martínez, de veinticuatro. La partida nombra a sus padres y a sus cuatro abuelos.',u:'',n:1,k:'rc_bonifacio'},
+ {y:'1877',t:'Un Agustín Gómez Martínez vota en Requena',d:'Los dos apellidos del abuelo Felipe, en el mismo orden, en la lista de electores del pueblo.',u:'',n:1,k:'al_agustin'},
+ {y:'1903 a 1911',t:'Bonifacio Gómez Navarro, cosechero de vinos',d:'Los anuarios del comercio lo listan tres años entre los que tenían viña y hacían vino en Requena.',u:'',n:1,k:'an_bonifacio'},
+ {y:'septiembre de 1934',t:'Ángeles Cangas, maestra en dos aldeas de Requena',d:'La Gaceta de Madrid la destina al Rebollar y al Villar. Se llama como la abuela, y el apellido Cangas casi no existe.',u:'',n:1,k:'ca_angeles'},
+ {y:'1959',t:'Un Dionisio Gómez Martínez en Batadejos',d:'Un anuncio del Boletín lo sitúa en esa aldea del término de Requena.',u:'',n:1},
+ {y:'1992',t:'Felipe y Dionisio, nombrados juntos',d:'El Ayuntamiento de Requena publica los lindes del camino de los Molinos y nombra a «Dionisio i Felipe Gómez Martínez». Los dos hermanos, en el pueblo.',u:'',n:1});
+A.tiempo.push(
+ {y:'1611 y 1613',t:'Benaguasil se vuelve a llenar',d:'Tras la expulsión de los moriscos el pueblo queda vacío. Llegan 132 pobladores nuevos; año y medio después quedan 76. De ahí arrancan casi todos los apellidos del pueblo.',u:'',n:1},
+ {y:'1819',t:'Nace Antonia Arús Lluís',d:'En Terrassa. Murió en 1912 con noventa y tres años, en la calle Quemada, número 4. Es la Arús más antigua de la que tenemos fecha.',u:'',n:1,k:'t_antonia'},
+ {y:'1868',t:'El primer Castillo de Benaguasil',d:'Antonio Castillo Inglés vota ya en el censo del pueblo, así que había nacido antes de 1843.',u:'',n:1,k:'bn_inges'},
+ {y:'1882',t:'Ciento dos de setecientos sesenta y tres',d:'En la lista de electores de Benaguasil, uno de cada siete hombres del pueblo se apellida Castillo o Cervera.',u:'',n:1},
+ {y:'1882',t:'El primer Castillo Cervera',d:'Manuel, contribuyente de Llíria. Es la primera vez que vemos juntos los dos apellidos de la abuela.',u:'',n:1,k:'l_manuelcc'},
+ {y:'1905',t:'Un Cervera, alcalde de Benaguasil',d:'Juan Bautista Cervera Arrué firma como alcalde constitucional del pueblo, y seguía siéndolo en 1908.',u:'',n:1,k:'c_juanb'},
+ {y:'1923',t:'Valentín Castillo Cervera, en Vilamarxant',d:'Los dos apellidos de la abuela, en su orden, en el pueblo de al lado.',u:'',n:1,k:'v_valentin'},
+ {y:'1933',t:'Un Arús baja a Valencia',d:'Ramón Arús Net, camarero, natural de Barcelona y vecino de Alcira. La prueba de que el camino que esta familia necesita existía.',u:'',n:1,k:'a_ramon'});
+const ROM={I:1,II:2,III:3,IV:4,V:5,VI:6,VII:7,VIII:8,IX:9,X:10,XI:11,XII:12,XIII:13,XIV:14,XV:15,XVI:16,XVII:17,XVIII:18,XIX:19,XX:20,XXI:21};
+ const año=t=>{const y=String(t.y);
+  if(/^hoy|^ahora/i.test(y))return 3000;
+  const m=y.match(/(\d{3,5})/);
+  if(m){let v=+m[1];if(/a\.\s?C\./.test(y))v=-v;return v}
+  const r=y.match(/s\.?\s*([IVX]+)/i);
+  if(r){const v=(ROM[r[1].toUpperCase()]||1)*100-50;return /a\.\s?C\./.test(y)?-v:v}
+  return 0};
+for(const F of [A,G])F.tiempo.sort((a,b)=>año(a)-año(b));
+}
