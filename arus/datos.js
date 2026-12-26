@@ -285,6 +285,294 @@ const P={
   ],
   "r": []
  },
+ "a_isidoro": {
+  "n": "Isidoro Arús Jube",
+  "fem": 0,
+  "rel": "maestro",
+  "cer": "prob",
+  "y": "Nacido hacia 1884",
+  "mote": "provincia de Barcelona",
+  "d": [
+   [
+    "Nació",
+    "hacia 1884"
+   ],
+   [
+    "Trabajo",
+    "maestro"
+   ],
+   [
+    "Vivía en",
+    "provincia de Barcelona"
+   ]
+  ],
+  "p": [
+   "Maestro de escuela. Se jubiló en 1948."
+  ],
+  "s": [
+   "cornella58"
+  ],
+  "r": []
+ },
+ "a_miguel": {
+  "n": "Miguel Arús Galobardes",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1915",
+  "mote": "Santa Coloma de Gramenet",
+  "d": [
+   [
+    "Nació",
+    "hacia 1915"
+   ],
+   [
+    "Vivía en",
+    "Santa Coloma de Gramenet"
+   ]
+  ],
+  "p": [
+   "Mozo del reemplazo de 1936, así que nació hacia 1915: la misma generación que los padres del abuelo Francisco."
+  ],
+  "s": [
+   "cornella58"
+  ],
+  "r": []
+ },
+ "a_juan": {
+  "n": "Juan Arús Borrás",
+  "fem": 0,
+  "rel": "propietario",
+  "cer": "prob",
+  "y": "Nacido hacia 1915",
+  "mote": "Cornellà de Llobregat",
+  "d": [
+   [
+    "Nació",
+    "hacia 1915"
+   ],
+   [
+    "Trabajo",
+    "propietario"
+   ],
+   [
+    "Vivía en",
+    "Cornellà de Llobregat"
+   ]
+  ],
+  "p": [
+   "Tenía tierra de labor en Cornellà en 1958. El Alcover-Moll ya citaba Cornellà entre los pueblos del apellido hace casi un siglo."
+  ],
+  "s": [
+   "cornella58"
+  ],
+  "r": []
+ },
+ "a_ramon": {
+  "n": "Ramón Arús Net",
+  "fem": 0,
+  "rel": "hostelería",
+  "cer": "prob",
+  "y": "Nacido hacia 1913",
+  "mote": "Valencia",
+  "d": [
+   [
+    "Nació",
+    "hacia 1913"
+   ],
+   [
+    "Trabajo",
+    "hostelería"
+   ],
+   [
+    "Vivía en",
+    "Valencia"
+   ]
+  ],
+  "p": [
+   "Es el único Arús que hemos encontrado viviendo en Valencia. En 1933 era vocal obrero del Jurado Mixto de la Industria Hotelera de Valencia, o sea que representaba a los camareros.",
+   "Si la familia bajó de Cataluña a Valencia, alguien como él tuvo que hacerlo. No sabemos si era pariente, pero es el puente más parecido que hay."
+  ],
+  "s": [
+   "gaceta33"
+  ],
+  "r": []
+ },
+ "a_francisco": {
+  "n": "Francisco Arús Font",
+  "fem": 0,
+  "rel": "médico",
+  "cer": "prob",
+  "y": "Nacido hacia 1860",
+  "mote": "Barcelona",
+  "d": [
+   [
+    "Nació",
+    "hacia 1860"
+   ],
+   [
+    "Trabajo",
+    "médico"
+   ],
+   [
+    "Vivía en",
+    "Barcelona"
+   ]
+  ],
+  "p": [
+   "Se licenció en Medicina por la Universidad de Barcelona en 1886. Por los apellidos y la edad, muy probablemente hermano del notario."
+  ],
+  "s": [
+   "arusfont"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "a_jaime"
+   ]
+  ]
+ },
+ "a_jaime": {
+  "n": "Jaime Arús y Font",
+  "fem": 0,
+  "rel": "notario",
+  "cer": "prob",
+  "y": "Nacido hacia 1850",
+  "mote": "Vilassar de Mar",
+  "d": [
+   [
+    "Nació",
+    "hacia 1850"
+   ],
+   [
+    "Trabajo",
+    "notario"
+   ],
+   [
+    "Vivía en",
+    "Vilassar de Mar"
+   ]
+  ],
+  "p": [
+   "Lo nombraron notario de Vilassar de Mar en 1878."
+  ],
+  "s": [
+   "arusfont"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "a_francisco"
+   ]
+  ]
+ },
+ "a_joan": {
+  "n": "Joan Arús i Colomer",
+  "fem": 0,
+  "rel": "poeta",
+  "cer": "prob",
+  "y": "Nacido hacia 1891",
+  "mote": "Castellar del Vallès",
+  "d": [
+   [
+    "Nació",
+    "hacia 1891"
+   ],
+   [
+    "Trabajo",
+    "poeta"
+   ],
+   [
+    "Vivía en",
+    "Castellar del Vallès"
+   ]
+  ],
+  "p": [
+   "Nació el 1 de enero de 1891 en Castellar del Vallès y murió allí mismo en 1982. Fue poeta y llegó a dirigir el Diari de Sabadell.",
+   "No consta parentesco con la familia, pero es el Arús mejor documentado de todos, y prueba que el apellido llevaba generaciones en el Vallès."
+  ],
+  "s": [
+   "castellar"
+  ],
+  "r": [
+   [
+    "Padres",
+    "a_vicenc"
+   ],
+   [
+    "Padres",
+    "a_maria"
+   ]
+  ]
+ },
+ "a_maria": {
+  "n": "Maria Colomer i Umbert",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1865",
+  "mote": "Castellar del Vallès",
+  "d": [
+   [
+    "Nació",
+    "hacia 1865"
+   ],
+   [
+    "Vivía en",
+    "Castellar del Vallès"
+   ]
+  ],
+  "p": [
+   "La madre del poeta."
+  ],
+  "s": [
+   "castellar"
+  ],
+  "r": [
+   [
+    "Se casó con",
+    "a_vicenc"
+   ],
+   [
+    "Hijos",
+    "a_joan"
+   ]
+  ]
+ },
+ "a_vicenc": {
+  "n": "Vicenç Arús i Rovira",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1862",
+  "mote": "Castellar del Vallès",
+  "d": [
+   [
+    "Nació",
+    "hacia 1862"
+   ],
+   [
+    "Vivía en",
+    "Castellar del Vallès"
+   ]
+  ],
+  "p": [
+   "Era el padre del poeta. Se casó con Maria Colomer i Umbert."
+  ],
+  "s": [
+   "castellar"
+  ],
+  "r": [
+   [
+    "Se casó con",
+    "a_maria"
+   ],
+   [
+    "Hijos",
+    "a_joan"
+   ]
+  ]
+ },
  "pablo": {
   "n": "Pablo",
   "ap": "Arús Gómez",
@@ -857,6 +1145,34 @@ const SRC={
   "q": "Benaguasil: Cervera 207 personas (24,91 por mil) · Castillo 136 (16,37 por mil)",
   "u": "https://www.ine.es/apellidos/"
  },
+ "gaceta33": {
+  "t": "Ramón Arús Net, en Valencia, 1933",
+  "c": "la Gaceta de 1933",
+  "d": "Gaceta de Madrid, nº 106 de 1933, páginas 423-424",
+  "q": "Vocal obrero del Jurado Mixto de la Industria Hotelera de Valencia",
+  "u": "https://www.boe.es/datos/pdfs/BOE//1933/106/A00423-00424.pdf"
+ },
+ "cornella58": {
+  "t": "Propietarios de Cornellà de Llobregat, 1958",
+  "c": "una lista de 1958",
+  "d": "Boletín Oficial del Estado, nº 100 de 1958",
+  "q": "26 D. Juan Arus Borrás",
+  "u": "https://www.boe.es/datos/pdfs/BOE//1958/100/B03630-03633.pdf"
+ },
+ "arusfont": {
+  "t": "Los Arús Font, notario y médico",
+  "c": "la Gaceta del siglo XIX",
+  "d": "Gaceta de Madrid, 1878 y 1886",
+  "q": "Jaime Arús y Font, Notario de Vilassar de Mar",
+  "u": "https://www.boe.es/buscar/gazeta.php"
+ },
+ "castellar": {
+  "t": "El poeta Joan Arús i Colomer",
+  "c": "la enciclopedia catalana",
+  "d": "Gran Enciclopèdia Catalana",
+  "q": "Joan Arús i Colomer. Poeta i assagista. Castellar del Vallès, 1-1-1891",
+  "u": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/joan-arus-i-colomer"
+ },
  "liria1882": {
   "t": "La lista de electores de Llíria, 1882",
   "c": "la lista de 1882",
@@ -962,6 +1278,17 @@ const F={
    ],
    "s": [
     "terrassa57"
+   ]
+  },
+  {
+   "h": "Un Arús en Valencia, en 1933",
+   "p": [
+    "Hemos buscado el apellido Arús en todo lo que publicó el Estado desde 1661 hasta 1959, documento a documento. Aparece unas veinte veces, y casi siempre en la provincia de Barcelona.",
+    "Solo una vez en Valencia: en 1933, Ramón Arús Net era vocal obrero del Jurado Mixto de la Industria Hotelera de Valencia. Representaba a los camareros.",
+    "No sabemos si era pariente. Pero si la familia bajó de Cataluña a Valencia, alguien tuvo que hacer ese viaje, y este es el único que hemos podido ver haciéndolo."
+   ],
+   "s": [
+    "gaceta33"
    ]
   }
  ],
@@ -1668,6 +1995,69 @@ const F={
    "a": "Desconocido. Postal de Huecograbado Mumbrú (Barcelona). Ajuntament de ",
    "u": "https://www.europeana.eu/es/item/2024914/photography_ProvidedCHO_Ajuntament_de_Girona_350816",
    "k": "La España de entonces"
+  },
+  {
+   "f": "bg01",
+   "t": "Benaguasil, el casco viejo desde el aire (vuelo Americano Serie B, 5 d",
+   "c": "Benaguasil en 1956, visto desde arriba. Se distinguen muy bien las manzanas apretadas del pueblo viejo, el paseo ancho con su jardín que lo cruza de lado a lado, la plaza grande junto a la iglesia y, abajo a la izquierda, un redondel que aún hoy la gente mayor sabría nombrar. Alrededor, el secano con sus garroferas antes de que el pueblo creciera.",
+   "y": "1956 (fotogramas del 5 de mayo de 1956)",
+   "a": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geog",
+   "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "k": "Benaguasil"
+  },
+  {
+   "f": "bg02",
+   "t": "El borde norte de Benaguasil y la huerta, 1956",
+   "c": "El filo del pueblo de Benaguasil en 1956, por donde salían los caminos y la vía del tren hacia la Pobla de Vallbona y Llíria. A la izquierda, el secano claro con los árboles plantados a tresbolillo; a la derecha, la huerta hecha un damero de bancales pequeñísimos, cada uno de una familia. En una sola foto se ve de qué vivía el pueblo.",
+   "y": "1956 (fotogramas del 5 de mayo de 1956)",
+   "a": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geog",
+   "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "k": "Benaguasil"
+  },
+  {
+   "f": "bg03",
+   "t": "El secano y los bancales de Montiel, al oeste de Benaguasil, 1956",
+   "c": "El campo de secano al oeste de Benaguasil en 1956, por la parte de Montiel. Son laderas enteras escalonadas a mano, bancal sobre bancal, con algarrobos y almendros plantados en hilera, y una cantera blanca abierta en la loma. Es el paisaje de los que iban a pie o en carro desde el pueblo a trabajar el monte.",
+   "y": "1956 (fotogramas del 5 de mayo de 1956)",
+   "a": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geog",
+   "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "k": "Benaguasil"
+  },
+  {
+   "f": "bg04",
+   "t": "Benaguasil y la Pobla de Vallbona con la huerta en medio, 1956",
+   "c": "Los dos pueblos vecinos en 1956: Benaguasil a la izquierda y la Pobla de Vallbona a la derecha, y entre los dos, cosida de caminos y acequias, la huerta hecha un mosaico de cientos de bancales. Si alguien quiere entender de un vistazo cómo era vivir aquí antes del cemento, es esta foto.",
+   "y": "1956 (fotogramas del 5 de mayo de 1956)",
+   "a": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geog",
+   "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "k": "Benaguasil"
+  },
+  {
+   "f": "bg05",
+   "t": "El río Turia entre Benaguasil y Vilamarxant, 1956",
+   "c": "El Turia en 1956, a su paso entre Benaguasil y Vilamarxant: un cauce ancho de grava clara que serpentea y, pegada a él, la huerta que vive de su agua. Abajo a la izquierda se ve el pueblo de Vilamarxant. De este río salía, por los azudes y las acequias, el agua que regaba los naranjos de toda la comarca.",
+   "y": "1956 (fotogramas del 5 de mayo de 1956)",
+   "a": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geog",
+   "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "k": "Benaguasil"
+  },
+  {
+   "f": "bg06",
+   "t": "Vilamarxant desde el aire, 1956",
+   "c": "Vilamarxant en 1956, el pueblo vecino de Benaguasil al otro lado del Turia. Se ven las calles largas y rectas del ensanche, el núcleo viejo apretado a la derecha y, detrás, la huerta en bancales. Abajo, el río y el secano con sus olivos.",
+   "y": "1956 (fotogramas del 5 de mayo de 1956)",
+   "a": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geog",
+   "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "k": "Benaguasil"
+  },
+  {
+   "f": "bg07",
+   "t": "Llíria desde el aire, 1956",
+   "c": "Llíria en 1956, la capital del Camp de Túria y el pueblo grande al que se iba al mercado y al médico desde Benaguasil. Se ve el casco antiguo subiendo por la ladera, muy denso, el barranco por abajo, la huerta a la derecha y la vía del tren cruzando el campo. Es la ciudad de las dos bandas de música.",
+   "y": "1956 (fotogramas del 5 de mayo de 1956)",
+   "a": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geog",
+   "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "k": "Benaguasil"
   }
  ],
  "fuentes": [
@@ -1680,6 +2070,10 @@ const F={
   "terrassa57",
   "ineMun",
   "ineBen",
+  "gaceta33",
+  "cornella58",
+  "arusfont",
+  "castellar",
   "liria1882",
   "liria1911",
   "benag1646"
@@ -1749,6 +2143,16 @@ const F={
    "javier+anaM",
    "pablo",
    1
+  ],
+  [
+   "a_vicenc+a_maria",
+   "a_joan",
+   1
+  ],
+  [
+   "a_vicenc+a_maria",
+   "a_joan",
+   1
   ]
  ],
  "bodas": [
@@ -1770,6 +2174,16 @@ const F={
   [
    "javier",
    "anaM",
+   1
+  ],
+  [
+   "a_vicenc",
+   "a_maria",
+   1
+  ],
+  [
+   "a_vicenc",
+   "a_maria",
    1
   ]
  ],
@@ -1962,58 +2376,94 @@ const F={
    1575,
    1780
   ],
+  "a_vicenc": [
+   306,
+   4460
+  ],
+  "a_maria": [
+   668,
+   4460
+  ],
+  "a_joan": [
+   487,
+   4840
+  ],
+  "a_jaime": [
+   1010,
+   4460
+  ],
+  "a_francisco": [
+   1256,
+   4460
+  ],
+  "a_ramon": [
+   306,
+   5370
+  ],
+  "a_juan": [
+   552,
+   5370
+  ],
+  "a_miguel": [
+   798,
+   5370
+  ],
+  "a_isidoro": [
+   1044,
+   5370
+  ],
   "l_manuel": [
    306,
-   2670
+   5900
   ],
   "l_mauricio": [
    552,
-   2670
+   5900
   ],
   "l_vicente": [
    798,
-   2670
+   5900
   ],
   "l_matias": [
    1044,
-   2670
+   5900
   ],
   "l_gaspar": [
    1290,
-   2670
+   5900
   ],
   "l_matias2": [
    1536,
-   2670
+   5900
   ],
   "l_modesto": [
    306,
-   3200
+   6430
   ],
   "l_ramon": [
    552,
-   3200
+   6430
   ],
   "b_miguel": [
    894,
-   3200
+   6430
   ],
   "b_viuda": [
    1140,
-   3200
+   6430
   ],
   "b_vicent": [
    1386,
-   3200
+   6430
   ],
   "b_gomes": [
    1632,
-   3200
+   6430
   ]
  },
  "mundo": [
-  2199,
-  3750
+  2399,
+  6980
  ],
  "eras": [
   [
@@ -2034,6 +2484,10 @@ const F={
   ],
   [
    2430,
+   "Entre 1851 y 1958"
+  ],
+  [
+   4220,
    "Entre 1646 y 1911"
   ]
  ],
@@ -2053,6 +2507,12 @@ const F={
   [
    999.5,
    2450,
+   "Los Arús que hemos encontrado",
+   "#7d7169"
+  ],
+  [
+   1099.5,
+   4240,
    "Castillo y Cervera por el Camp de Túria",
    "#7d7169"
   ]
@@ -2111,6 +2571,60 @@ const F={
   ],
   [
    [
+    "a_vicenc",
+    "a_maria",
+    "a_joan"
+   ],
+   "#7d7169",
+   "La casa de Castellar del Vallès"
+  ],
+  [
+   [
+    "a_jaime",
+    "a_francisco"
+   ],
+   "#7d7169",
+   "Los hermanos Arús Font"
+  ],
+  [
+   [
+    "a_ramon",
+    "a_juan",
+    "a_miguel",
+    "a_isidoro"
+   ],
+   "#7d7169",
+   "Y uno en Valencia"
+  ],
+  [
+   [
+    "a_vicenc",
+    "a_maria",
+    "a_joan"
+   ],
+   "#7d7169",
+   "La casa de Castellar del Vallès"
+  ],
+  [
+   [
+    "a_jaime",
+    "a_francisco"
+   ],
+   "#7d7169",
+   "Los hermanos Arús Font"
+  ],
+  [
+   [
+    "a_ramon",
+    "a_juan",
+    "a_miguel",
+    "a_isidoro"
+   ],
+   "#7d7169",
+   "Y uno en Valencia"
+  ],
+  [
+   [
     "l_manuel",
     "l_mauricio",
     "l_vicente",
@@ -2157,6 +2671,15 @@ const F={
   "carla": "#6d2a45",
   "pablo": "#6d2a45",
   "anaM": "#4c7638",
+  "a_vicenc": "#7d7169",
+  "a_maria": "#7d7169",
+  "a_joan": "#7d7169",
+  "a_jaime": "#7d7169",
+  "a_francisco": "#7d7169",
+  "a_ramon": "#7d7169",
+  "a_juan": "#7d7169",
+  "a_miguel": "#7d7169",
+  "a_isidoro": "#7d7169",
   "l_manuel": "#7d7169",
   "l_mauricio": "#7d7169",
   "l_vicente": "#7d7169",
@@ -2201,13 +2724,18 @@ const F={
    1940
   ],
   [
-   "Las casas del pueblo",
+   "Todos los Arús",
    999.5,
    2900
+  ],
+  [
+   "Las casas del pueblo",
+   1099.5,
+   4690
   ]
  ],
  "tcasas": "Castillo y Cervera por el Camp de Túria",
  "ecasas": "Entre 1646 y 1911",
  "icasas": "Las casas del pueblo",
- "frente": 2340
+ "frente": 4130
 };
