@@ -10,3 +10,11 @@ G.caps.unshift({h:'Requena, y esta vez con papeles',p:['La familia habla de Requ
 G.preg.unshift('¿Los abuelos Felipe y Ángeles eran de Requena? ¿Hay o hubo tierras o una viña de la familia por allí?');
 G.origen.ap[1].mapa=[['Requena',389],['Albacete','mucho'],['Valencia','mucho']];
 }
+{
+const {SRC,FAM}=globalThis.X,G=FAM.gomez;
+SRC.maestra={t:'Una maestra apellidada Cangas, en Valencia',c:'el escalafón de maestros',d:'Gaceta de Madrid, 18 de octubre de 1932, y BOE de 1945',q:'Doña María Ángeles Cangas Fernández-Larrínaga, Valencia',u:'https://www.boe.es/datos/pdfs/BOE//1945/224/A01101-01102.pdf'};
+G.fuentes.push('maestra');
+G.caps[0].p.push('Hay otro hilo suelto. En las listas de maestros nacionales aparece, ya en 1932 y otra vez en 1945, una María Ángeles Cangas destinada en la provincia de Valencia. Es la única mujer con ese apellido en aquellos años, y se llama igual que la abuela. No sabemos si tiene algo que ver, pero el apellido es tan raro que conviene no perderla de vista.');
+G.caps[0].s.push('maestra');
+G.preg.splice(1,0,'¿Hubo alguna maestra en la familia de la abuela Ángeles? En las listas de maestros de Valencia de 1932 y 1945 sale una María Ángeles Cangas.');
+}

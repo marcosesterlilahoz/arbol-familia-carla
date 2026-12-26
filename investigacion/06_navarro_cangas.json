@@ -1,0 +1,279 @@
+{
+ "question": "¿De dónde venía Ángeles NAVARRO CANGAS, abuela materna de Carla? ¿Dónde vivían las familias apellidadas CANGAS y dónde pudieron juntarse un NAVARRO y una CANGAS entre 1880 y 1945?",
+ "answer": "No hay ni un solo documento con el nombre 'Navarro Cangas'. Ni en el BOE (1960 en adelante), ni en la Gaceta de Madrid y el BOE histórico (1661-1960), ni en DARA. Pero tirando del apellido raro hemos dado con algo muy bueno. CANGAS es rarísimo: 430 personas en España como primer apellido, frente a 176.842 Navarro. Y las únicas personas apellidadas CANGAS que hemos podido documentar de verdad son dos hermanos muy probables de una misma casa: don JESÚS C. CANGAS FERNÁNDEZ, nacido el 2 de febrero de 1883, Ingeniero Industrial de la Delegación de Industria de OVIEDO y vocal del Patronato de Formación Profesional de Oviedo en 1946; y doña MARÍA ÁNGELES CANGAS FERNÁNDEZ-LARRINAGA, maestra nacional, que en octubre de 1932 aparece en la lista de cursillistas con plaza en la provincia de VALENCIA y en 1945 sigue de maestra en Valencia. Es decir: una familia CANGAS asentada en Asturias que manda una hija maestra a Valencia, justo la provincia donde NAVARRO es el apellido más corriente. Y se llamaba María Ángeles, igual que la abuela de Carla (Ángeles) y que su tía (María Ángeles Gómez Navarro). Nuestra mejor hipótesis, sin papel que la pruebe todavía, es que Ángeles NAVARRO CANGAS nació en Valencia, hija de un Navarro valenciano y de esta maestra asturiana, y que por eso lleva el apellido Cangas. Hay que comprobarlo en el Registro Civil de Valencia y en el expediente de la maestra en el Archivo General de la Administración. CRUCE IMPORTANTE con el trabajo del compañero 05 y con los datos del INE del compañero 07: en el BOE moderno aparece una 'Navarro Cangas María Ángeles' ligada al término municipal de REQUENA (Valencia), y allí mismo un 'Gómez Martínez, Dionisio (Herederos de)' -Dionisio es el nombre del hermano del abuelo Felipe-. O sea que los dos pares de apellidos de los abuelos maternos caen en Requena. Eso encaja como un guante con la maestra María Ángeles Cangas Fernández-Larrinaga, destinada a la provincia de Valencia en 1932. Hay que avisar, eso sí, de que por nacimiento el apellido CANGAS es hoy más de Badajoz (90) y Asturias (75) que de Valencia (menos de 5), aunque eso se explica solo: una hija que se case se lleva el apellido pero sus nietos ya no lo llevan.",
+ "people": [
+  {
+   "name": "Jesús C. CANGAS FERNÁNDEZ",
+   "birth": "2 de febrero de 1883",
+   "place": "desconocido; destinado en Oviedo (Asturias)",
+   "trade": "Ingeniero Industrial, Delegación de Industria de Oviedo",
+   "relation_to": "Ángeles NAVARRO CANGAS",
+   "relation": "sin parentesco probado; probable hermano de María Ángeles Cangas Fernández-Larrinaga (mismos dos apellidos, aunque a él se le acorta el segundo)",
+   "label": "PROBADO (que existió y sus datos); HIPÓTESIS (cualquier parentesco)",
+   "evidence": "Aparece con nombre completo, fecha de nacimiento y destino en el escalafón oficial del Cuerpo de Ingenieros Industriales a 31 de diciembre de 1940. Es el único CANGAS nacido antes de 1920 que hemos podido documentar con fecha. En 1946 vuelve a salir: 'don Jesús Cangas Fernández, Ingeniero Industrial, Vocal del Patronato' del Patronato Local de Formación Profesional de Oviedo. Dos documentos distintos lo atan a Oviedo.",
+   "against": "El escalafón da el destino, no el pueblo de nacimiento: estaba en Oviedo, pero pudo nacer en otro sitio. Y coincidir en el apellido no es parentesco.",
+   "quote": "D. Jesús C. Cangas Fernández ... 2 - 2 - 1883 ... Delegación Ind. Oviedo",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1941/105/A02563-02571.pdf",
+   "page": "BOE núm. 105, 15/04/1941, páginas 2563 a 2571 (ref. BOE-A-1941-3533) ; y BOE núm. 63, 04/03/1946, pp. 1718-1719 (ref. BOE-A-1946-2723)",
+   "crop": ""
+  },
+  {
+   "name": "Jesús CANGAS RODRÍGUEZ",
+   "birth": "desconocida (hacia 1915-1925, por la oposición)",
+   "place": "desconocido",
+   "trade": "aprobó las oposiciones libres a Juez comarcal en 1948",
+   "relation_to": "Ángeles NAVARRO CANGAS",
+   "relation": "sin parentesco probado; solo comparte el apellido CANGAS",
+   "label": "PROBADO (que existió); HIPÓTESIS (cualquier parentesco)",
+   "evidence": "Figura en la relación de aprobados de las oposiciones libres para el ingreso en la carrera de Juez comarcal, BOE de 31 de julio de 1948.",
+   "against": "El boletín no da ni fecha ni lugar de nacimiento. Pudo nacer después de 1920 y puede estar vivo o haber muerto hace poco, así que no se investiga a fondo. Nada indica que sea pariente.",
+   "quote": "D. Jesús Cangas Rodríguez.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1948/213/A03630-03630.pdf",
+   "page": "BOE núm. 213, 31/07/1948, página 3630 (ref. BOE-A-1948-8107)",
+   "crop": ""
+  },
+  {
+   "name": "María Ángeles CANGAS FERNÁNDEZ-LARRINAGA",
+   "birth": "desconocida; hacia 1900-1910 (hizo las oposiciones de 1928)",
+   "place": "ejercía en la provincia de VALENCIA (1932 y 1945); origen del apellido, sin probar, en Asturias",
+   "trade": "Maestra nacional de enseñanza primaria",
+   "relation_to": "Ángeles NAVARRO CANGAS",
+   "relation": "posible madre",
+   "label": "PROBADO (que existió, su oficio y su provincia de destino); HIPÓTESIS (que sea la madre de Ángeles)",
+   "evidence": "En octubre de 1932 figura como 'Doña Angeles Cangas Fernández' en la columna encabezada VALENCIA de la lista de cursillistas de las oposiciones de 1928 en condiciones de ser nombrados. En agosto de 1945 reaparece con el apellido completo, 'Doña María Angeles Cangas Fernández-Larrinaga, Valencia', con el número 10.690 del escalafón, al ascender a la sexta categoría del Magisterio. Lleva CANGAS de primer apellido, vivía en Valencia -donde NAVARRO es el apellido más común- y se llamaba María Ángeles, el mismo nombre que se repite en la familia de Carla.",
+   "against": "NO HAY NINGÚN PAPEL que la una a Carla. Ninguno de los dos documentos dice dónde nació ni quiénes eran sus padres, ni si se casó o tuvo hijos. Y aunque Cangas sea raro, coincidir en el apellido no es parentesco. También puede ser que se jubilara soltera o que sus hijos no se apellidaran Navarro.",
+   "quote": "1.246.—10.690.— Doña María Angeles Cangas Fernándéz-Larrínaga, Valencia.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1945/224/A01101-01102.pdf",
+   "page": "BOE núm. 224, 12/08/1945, pp. 1101-1102 (ref. BOE-A-1945-8209); y Gaceta de Madrid núm. 292, 18/10/1932, pp. 410-416 (ref. BOE-A-1932-43058), columna VALENCIA",
+   "crop": ""
+  }
+ ],
+ "places": [
+  {
+   "place": "Requena (Valencia), meseta de Utiel-Requena",
+   "province": "Valencia",
+   "branch": "Ángeles NAVARRO CANGAS, abuela materna",
+   "label": "PROBABLE",
+   "evidence": "60%. El compañero 05 encontró en anuncios oficiales del BOE una 'Navarro Cangas María Ángeles' en el término de Requena y, en el mismo término, unos herederos de 'Gómez Martínez, Dionisio' (Dionisio es justo el nombre del hermano del abuelo Felipe). Los dos pares de apellidos del matrimonio de los abuelos maternos coinciden en el mismo pueblo. Y encaja con lo que he encontrado yo por otro camino: la única mujer apellidada CANGAS documentada en esos años, la maestra María Ángeles Cangas Fernández-Larrinaga, tenía plaza en la provincia de VALENCIA desde 1932.",
+   "against": "Ese anuncio del BOE no lo he verificado yo mismo (el buscador de texto del BOE moderno está casi vacío para nombres de personas y me devolvió 0). Por provincia de nacimiento, el INE no publica ningún CANGAS en Valencia (menos de 5), así que la familia no echó raíces allí con ese apellido. Y nada une documentalmente a la maestra con Requena."
+  },
+  {
+   "place": "Valencia (capital o provincia): donde nació probablemente Ángeles NAVARRO CANGAS",
+   "province": "Valencia",
+   "branch": "Ángeles NAVARRO CANGAS, abuela materna",
+   "label": "HIPÓTESIS fuerte",
+   "evidence": "50%. La única mujer con el apellido CANGAS documentada en toda España en esos años, doña María Ángeles Cangas Fernández-Larrinaga, era maestra nacional en la provincia de VALENCIA en 1932 y seguía allí en 1945. Valencia es además la provincia donde NAVARRO es el apellido más frecuente de España, así que un matrimonio Navarro + Cangas encaja de forma natural. Y el nombre Ángeles se repite en la familia (Ángeles Navarro Cangas, María Ángeles Gómez Navarro).",
+   "against": "No hay ni partida de nacimiento, ni matrimonio, ni padrón que lo pruebe. Es un encaje de piezas, no un documento. Puede que esa maestra no tuviera hijos, o que su hija no se llamara Ángeles. Además, el INE no publica ningún nacido en la provincia de Valencia con el apellido Cangas (frecuencia menor de 5), mientras que sí los hay en Badajoz (90) y Asturias (75); la maestra pudo ser la única Cangas de Valencia, llegada por un destino de trabajo."
+  },
+  {
+   "place": "Oviedo y Asturias: de donde viene el apellido CANGAS",
+   "province": "Asturias",
+   "branch": "CANGAS (línea de la madre de Ángeles)",
+   "label": "PROBABLE",
+   "evidence": "35%. Don Jesús C. Cangas Fernández, nacido en 1883, aparece dos veces ligado a Oviedo: en el escalafón de Ingenieros Industriales de 1940 como destinado en la Delegación de Industria de Oviedo, y en 1946 como vocal del Patronato de Formación Profesional de Oviedo. Lleva los mismos dos apellidos que la maestra de Valencia, así que lo más probable es que fueran hermanos y que la casa estuviera en Asturias. Además hay dos concejos asturianos llamados Cangas (Cangas de Onís y Cangas del Narcea, antes Cangas de Tineo), de donde sale de forma natural un apellido de lugar, y los segundos apellidos que acompañan a CANGAS en los boletines son los del norte.",
+   "against": "Un destino de trabajo en Oviedo no prueba que naciera allí. No hemos visto ninguna partida, ni padrón, ni censo asturiano con el apellido Cangas: solo boletines oficiales. Y el segundo apellido de la maestra, FERNÁNDEZ-LARRINAGA, es vizcaíno, así que la madre de esos hermanos venía de Bizkaia: la familia ya estaba mezclada. Y hay un dato del compañero 07 que obliga a bajar el humo: por provincia de NACIMIENTO el mayor núcleo de CANGAS en España no es Asturias (75) sino BADAJOZ (90), concentrado en Arroyo de San Serván, junto a Mérida. Asturias es solo el segundo."
+  },
+  {
+   "place": "Bizkaia (línea FERNÁNDEZ-LARRINAGA, madre de los hermanos Cangas)",
+   "province": "Bizkaia",
+   "branch": "rama materna de los Cangas",
+   "label": "HIPÓTESIS",
+   "evidence": "10%. FERNÁNDEZ-LARRINAGA es un apellido compuesto vizcaíno; LARRINAGA lo llevan 1.587 personas en España, casi todas del País Vasco. Si los dos Cangas documentados son hermanos, su madre era una Fernández-Larrinaga vasca.",
+   "against": "Es una deducción del apellido, nada más. No hemos buscado ni encontrado ningún documento de esa familia en Bizkaia."
+  },
+  {
+   "place": "Galicia (Cangas do Morrazo, Pontevedra; Cangas de Pantón, Lugo)",
+   "province": "Pontevedra / Lugo",
+   "branch": "CANGAS, origen alternativo del apellido",
+   "label": "HIPÓTESIS débil",
+   "evidence": "5%. Existen dos lugares gallegos llamados Cangas, de los que también puede salir el apellido.",
+   "against": "Todas las apariciones gallegas de 'Cangas' que hemos comprobado una por una son el NOMBRE DEL PUEBLO en listas de la Armada o de importadores, no el apellido de nadie. Ni un solo vecino apellidado Cangas documentado en Galicia."
+  },
+  {
+   "place": "Badajoz, y sobre todo Arroyo de San Serván (junto a Mérida)",
+   "province": "Badajoz",
+   "branch": "CANGAS, origen alternativo y estadísticamente el más fuerte",
+   "label": "PROBABLE (como cuna del apellido, no de esta familia)",
+   "evidence": "Dato del compañero 07 sacado del INE por municipio de nacimiento: 58 personas nacidas en Arroyo de San Serván llevan CANGAS de primer apellido y 47 de segundo, la mayor concentración relativa de toda España. La provincia de Badajoz suma 90 de primero.",
+   "against": "No he encontrado a ningún Cangas extremeño en ningún documento histórico, ni nada que conecte Badajoz con un Navarro ni con Valencia. Los dos únicos Cangas que he podido documentar de verdad (los hermanos Cangas Fernández(-Larrinaga)) están en Oviedo y en Valencia, no en Extremadura."
+  }
+ ],
+ "facts": [
+  {
+   "year": 2024,
+   "text_es": "CANGAS es un apellido rarísimo: solo 430 personas en España lo llevan de primer apellido y 398 de segundo. Para comparar, NAVARRO lo llevan 176.842 de primero. Un 'Navarro Cangas' sería, por tanto, una combinación muy poco frecuente y muy identificable.",
+   "quote": "{\"Apellido\" : \"CANGAS\", \"Total1\" : 430.0, \"Porcentaje1\" : 0.009, \"Total2\" : 398.0, \"Porcentaje2\" : 0.008}",
+   "url": "https://www.ine.es/apellidos/widget?apellido=CANGAS",
+   "page": "INE, Estadística de apellidos (widget)",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2024,
+   "text_es": "La variante CANGA, sin ese final, es casi el doble de frecuente (814 de primer apellido). Conviene no descartarla: en una familia es fácil que un Canga se convierta en Cangas al contarlo.",
+   "quote": "{\"Apellido\" : \"CANGA\", \"Total1\" : 814.0, ... \"Total2\" : 776.0}",
+   "url": "https://www.ine.es/apellidos/widget?apellido=CANGA",
+   "page": "INE, Estadística de apellidos (widget)",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1941,
+   "text_es": "En el escalafón de Ingenieros Industriales cerrado el 31 de diciembre de 1940 figura don Jesús C. Cangas Fernández, nacido el 2 de febrero de 1883 y destinado en la Delegación de Industria de Oviedo. Es la persona apellidada CANGAS más antigua que hemos podido documentar con fecha.",
+   "quote": "D. Jesús C. Cangas Fernández ... 2 - 2 - 1883 ... Delegación Ind. Oviedo",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1941/105/A02563-02571.pdf",
+   "page": "BOE núm. 105, 15/04/1941, pp. 2563-2571",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1948,
+   "text_es": "En 1948 aprobó las oposiciones libres a Juez comarcal un Jesús Cangas Rodríguez. El boletín no dice ni dónde nació ni cuándo.",
+   "quote": "D. Jesús Cangas Rodríguez.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1948/213/A03630-03630.pdf",
+   "page": "BOE núm. 213, 31/07/1948, p. 3630",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1960,
+   "text_es": "Buscando la expresión exacta 'Navarro Cangas' en la Gaceta de Madrid y el BOE histórico (1661-1960) solo salen cuatro documentos, y los cuatro son espejismos del OCR: en los tres judiciales de 1875, 1876 y 1877 el escribano se llamaba Bonifacio Navarro y justo debajo empezaba el epígrafe del juzgado de 'Cangas de Tineo' o 'Cangas de Onís'; en el de 1934 'Cangas' es el pueblo de un importador. Ningún Navarro Cangas de carne y hueso.",
+   "quote": "Dada en Cangas de Tineo á 14 de Junio de 1875 ... Por su mandado ... / orden, Bonifacio Navarro. Cangas de Tiseo.",
+   "url": "https://www.boe.es/buscar/gazeta.php",
+   "page": "Referencias BOE-A-1875-5854, BOE-A-1876-9356, BOE-A-1877-1832, BOE-A-1934-42442",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1932,
+   "text_es": "El 18 de octubre de 1932 la Gaceta publica las listas, provincia por provincia, de los maestros y maestras de las oposiciones de 1928 que ya podían ser nombrados. En la columna de VALENCIA, entre 38 maestras, está 'Doña Angeles Cangas Fernández'.",
+   "quote": "VALENCIA / PLAZAS QUE CORRESPONDE PROVEER / Maestras, 38. ... Doña Angeles Cangas Fernández.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1932/292/A00410-00416.pdf",
+   "page": "Gaceta de Madrid núm. 292, 18/10/1932, pp. 410-416",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1945,
+   "text_es": "En agosto de 1945 asciende a la sexta categoría del Magisterio, con el número 10.690 del escalafón, 'Doña María Angeles Cangas Fernández-Larrinaga, Valencia'. Aquí aparece su segundo apellido completo, que es vizcaíno.",
+   "quote": "1.246.—10.690.— Doña María Angeles Cangas Fernándéz-Larrínaga, Valencia.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1945/224/A01101-01102.pdf",
+   "page": "BOE núm. 224, 12/08/1945, pp. 1101-1102",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1946,
+   "text_es": "En marzo de 1946, don Jesús Cangas Fernández figura como Ingeniero Industrial y vocal del Patronato Local de Formación Profesional de Oviedo. Es la segunda vez que un documento lo ata a Oviedo.",
+   "quote": "don Jesús Cangas Fernández, Ingeniero Industrial, Vocal del Patronato",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1946/063/A01718-01719.pdf",
+   "page": "BOE núm. 63, 04/03/1946, pp. 1718-1719",
+   "confidence": "PROBADO"
+  }
+ ],
+ "photos": [],
+ "sensitive": "(retirado de la copia pública)",
+ "dead_ends": [
+  {
+   "source": "Forebears.io (distribución mundial de apellidos)",
+   "url": "https://forebears.io/surnames/cangas",
+   "result": "403 Forbidden. No se insiste."
+  },
+  {
+   "source": "Geneanet, ficha del apellido CANGAS",
+   "url": "https://es.geneanet.org/apellidos/CANGAS",
+   "result": "403 Forbidden, tanto por curl como por el lector de páginas. No se insiste."
+  },
+  {
+   "source": "PARES, Portal de Archivos Españoles",
+   "url": "https://pares.cultura.gob.es/",
+   "result": "403 Forbidden (también en pares.mcu.es, que redirige allí). Hay que visitarlo a mano."
+  },
+  {
+   "source": "Hemeroteca Digital de la BNE y Biblioteca Digital Hispánica",
+   "url": "https://hemerotecadigital.bne.es/ ; https://bdh.bne.es/",
+   "result": "403 Forbidden. Hay que visitarlas a mano: son la mejor opción para buscar 'Navarro Cangas' en prensa."
+  },
+  {
+   "source": "Biblioteca Virtual de Prensa Histórica",
+   "url": "https://prensahistorica.mcu.es/",
+   "result": "Sin respuesta (conexión fallida)."
+  },
+  {
+   "source": "Hemeroteca de La Vanguardia",
+   "url": "https://hemeroteca.lavanguardia.com/",
+   "result": "Solo sirve por HTTP sin cifrar y la red de este entorno solo deja pasar HTTPS (error 405 del proxy). Hay que visitarla a mano."
+  },
+  {
+   "source": "Hemeroteca de ABC",
+   "url": "https://hemeroteca.abc.es/",
+   "result": "El buscador antiguo devuelve 410 (retirado); la portada redirige a www.abc.es/archivo/periodicos/. Hay que visitarla a mano."
+  },
+  {
+   "source": "FamilySearch, búsqueda de registros",
+   "url": "https://www.familysearch.org/",
+   "result": "401: hace falta cuenta. No se puede consultar desde aquí."
+  },
+  {
+   "source": "Europeana",
+   "url": "https://www.europeana.eu/",
+   "result": "403 Forbidden."
+  },
+  {
+   "source": "API de Google Books",
+   "url": "https://www.googleapis.com/books/v1/volumes?q=%22Navarro+Cangas%22",
+   "result": "429 (demasiadas peticiones) en todos los intentos."
+  },
+  {
+   "source": "DARA, archivos de Aragón",
+   "url": "https://dara.aragon.es/opac/app/results/?q=%22Navarro%20Cangas%22",
+   "result": "0 resultados. Es un resultado limpio: en los archivos aragoneses no consta."
+  },
+  {
+   "source": "BOE, búsqueda a texto completo 1960-hoy",
+   "url": "https://www.boe.es/buscar/boe.php",
+   "result": "0 resultados para 'Navarro Cangas', PERO el índice de texto del BOE moderno está casi vacío para nombres de personas: la prueba de control 'Gómez Navarro' solo devuelve 2 documentos, y 'José Cangas', 'Manuel Cangas', 'Antonio Cangas' etc. devuelven 0. El cero del BOE moderno NO vale como prueba. El de la Gaceta histórica sí, porque allí 'Gómez Navarro' devuelve 420."
+  },
+  {
+   "source": "INE, apellidos por provincia",
+   "url": "https://www.ine.es/apellidos/",
+   "result": "El widget solo da el total nacional; la tabla por provincias se carga con JavaScript y no se pudo obtener. Falta, por tanto, el dato clave de en qué provincias vive hoy la gente apellidada Cangas."
+  },
+  {
+   "source": "Gaceta/BOE histórico, frase 'Cangas Fernandez-Larrinaga'",
+   "url": "https://www.boe.es/buscar/gazeta.php",
+   "result": "0 resultados, porque el OCR de 1945 parte el apellido en dos líneas ('Fernándéz-Larrí-/naga'). No significa que no esté."
+  }
+ ],
+ "manual_visits": [
+  {
+   "url": "https://www.ine.es/apellidos/",
+   "why": "Escribir CANGAS y mirar el mapa por provincias de residencia y de NACIMIENTO. Ese mapa decidiría casi solo de dónde es el apellido. No se pudo sacar por programa."
+  },
+  {
+   "url": "https://hemerotecadigital.bne.es/hd/es/advanced",
+   "why": "Buscar la frase exacta 'Navarro Cangas' en toda la prensa histórica española. Es la vía más prometedora que nos ha quedado cerrada (403)."
+  },
+  {
+   "url": "https://pares.cultura.gob.es/",
+   "why": "Buscar 'Cangas' y 'Navarro Cangas' en el Portal de Archivos Españoles (403 desde aquí)."
+  },
+  {
+   "url": "https://hemeroteca.lavanguardia.com/search.html?q=%22Navarro+Cangas%22",
+   "why": "La Vanguardia cubre 1881-hoy y recoge muchísimos nombres de Barcelona y de toda España. Solo accesible a mano."
+  },
+  {
+   "url": "https://www.familysearch.org/search/record/results?q.surname=Cangas&f.recordCountry=Spain",
+   "why": "Con cuenta gratuita, listar todos los CANGAS de España en registros parroquiales y civiles y ver en qué parroquias se concentran."
+  },
+  {
+   "url": "https://es.geneanet.org/apellidos/CANGAS",
+   "why": "Ficha del apellido con su reparto por provincias (403 desde aquí)."
+  },
+  {
+   "url": "https://www.culturaydeporte.gob.es/cultura/areas/archivos/mc/archivos/aga/portada.html",
+   "why": "Pedir en el Archivo General de la Administración (AGA, Alcalá de Henares) el expediente personal de la maestra MARÍA ÁNGELES CANGAS FERNÁNDEZ-LARRINAGA, escalafón nº 10.690. Ese expediente da fecha y pueblo de nacimiento, padres y destinos: resolvería la pregunta de golpe."
+  },
+  {
+   "url": "https://www.boe.es/buscar/gazeta.php",
+   "why": "Repasar los demás resultados de la frase 'Cangas Fernández' en la colección histórica (18 documentos: 1931, 1933, 1942, 1952, 1954, 1959) para completar la carrera de los dos hermanos y, con suerte, su pueblo."
+  },
+  {
+   "url": "https://www.registrocivil.es/",
+   "why": "Registro Civil de Valencia: buscar el nacimiento de Ángeles NAVARRO CANGAS entre 1925 y 1945 y el matrimonio de un NAVARRO con una CANGAS en Valencia entre 1925 y 1945. Es la prueba que falta."
+  }
+ ]
+}
