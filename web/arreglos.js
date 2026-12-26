@@ -99,3 +99,18 @@ A.caps.push({h:'El pueblo se quedó vacío, y lo volvieron a llenar',p:[
  'Eso significa que casi todos los apellidos de Benaguasil, los Cervera incluidos, arrancan ahí. La pregunta bonita es si algún Cervera venía en aquella lista de 1611. Los nombres existen, en el archivo de los duques de Medinaceli, pero no están en internet.'],s:['repobla']});
 A.preg.push('¿Venían los Cervera en la repoblación de Benaguasil de 1611? La lista de pobladores está en el Archivo Ducal de Medinaceli y nadie la ha publicado.');
 }
+{
+// Las casas del pueblo son mucho más anchas que la familia, así que la familia
+// se quedaba en una esquina. La centramos sobre todo el ancho del lienzo.
+for(const F of [globalThis.X.FAM.arus,globalThis.X.FAM.gomez]){
+ const base=F.baseCasas;if(!base)continue;
+ const fam=Object.keys(F.pos).filter(k=>F.pos[k][1]<base);
+ if(!fam.length)continue;
+ const xs=fam.map(k=>F.pos[k][0]);
+ const centro=(Math.min(...xs)+Math.max(...xs))/2, d=F.mundo[0]/2-centro;
+ if(Math.abs(d)<40)continue;
+ for(const k of fam)F.pos[k][0]+=d;
+ for(const g of F.grupos)if(!g.esCasa)g[0]+=d;
+ for(const i of F.ir)if(!i.esCasa)i[1]+=d;
+}
+}
