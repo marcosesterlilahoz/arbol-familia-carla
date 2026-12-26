@@ -306,3 +306,23 @@ const ROM={I:1,II:2,III:3,IV:4,V:5,VI:6,VII:7,VIII:8,IX:9,X:10,XI:11,XII:12,XIII
   return 0};
 for(const F of [A,G])F.tiempo.sort((a,b)=>año(a)-año(b));
 }
+{
+// Derechos de autor, en serio: fuera las que no podemos reproducir.
+const {FAM}=globalThis.X;
+// autores muertos después de 1945 siguen protegidos en España (80 años, ley vieja)
+const VIVOS=/Izard|Co i de Triola|Flaquer|Estasen|Gonz[áa]lez Mart[íi]n-Gamero/i;
+const CEC=/Gallardo i Garriga|Bordas i Altarriba|Salvany i Blanch|Ricart i Baguer|Dom[èe]nech i S[àa]bat|Sol[àa] i Andreu|Armengol i Bas|Vidal, Lluís Mari[àa]/;
+for(const F of [FAM.arus,FAM.gomez]){
+ F.album=F.album.filter(p=>{const a=p.a||'';
+  if(/In Copyright|rightsstatements\.org\/vocab\/InC/i.test(a))return false;
+  if(VIVOS.test(a))return false;
+  return true});
+ for(const p of F.album){
+  if(CEC.test(p.a||''))p.a=p.a.replace(/[\s,;]+$/,'')+'. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0';
+  p.a=String(p.a||'').replace(/^«?CC BY 4\.0 (ign|scne)\.es»?.*$/i,'Instituto Geográfico Nacional, CC BY 4.0')
+   .replace(/^«?Public domain».*$/i,'Dominio público')
+   .replace(/^drets.*$/i,'').replace(/^sin autor en la ficha[^,]*,?\s*/i,'').replace(/^\s*dominio\s*$/i,'Dominio público');
+  if(!p.a)p.a='Dominio público';
+ }
+}
+}
