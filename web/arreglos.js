@@ -43,3 +43,14 @@ A.limite='De la familia misma sabemos hasta los abuelos. De los bisabuelos solo 
 G.limite=A.limite;
 G.caps.push({h:'Un aviso para quien vaya a buscar',p:['Requena pasó de la provincia de Cuenca a la de Valencia en 1851. Pero sus parroquias siguieron dependiendo del obispado de Cuenca hasta mediados del siglo XX.','Eso importa mucho a la hora de buscar: los papeles civiles antiguos pueden estar en Cuenca, y los libros de bautismos siguieron rigiéndose desde allí durante otro siglo. El propio archivo de Requena dice que su archivo arciprestal está hoy en la iglesia del Carmen del pueblo.','Es el tipo de detalle que ahorra un viaje en balde.'],s:[]});
 }
+{
+const {SRC,FAM}=globalThis.X,A=FAM.arus,G=FAM.gomez;
+SRC.lopez1788={t:'El mapa del Reino de Valencia de Tomás López, 1788',c:'el mapa de 1788',d:'Tomás López, 1788. Dominio público',
+ q:'Mojón divisorio de Castilla y Valencia',u:'https://commons.wikimedia.org/wiki/Category:Maps_of_the_Kingdom_of_Valencia'};
+A.fuentes.push('lopez1788');G.fuentes.push('lopez1788');
+const C={h:'Dos reinos, sesenta kilómetros',p:[
+ 'Hay un detalle que a primera vista no se ve y que lo cambia todo. Hasta 1851, Requena no era valenciana: pertenecía a Castilla, a la provincia de Cuenca, y sus parroquias al obispado de Cuenca. Benaguasil, en cambio, siempre fue del Reino de Valencia.',
+ 'O sea que las dos mitades de esta familia vivían en reinos distintos, con leyes distintas y lengua distinta, separadas por sesenta kilómetros. En el mapa de Tomás López de 1788 todavía se lee, entre los dos pueblos, «mojón divisorio de Castilla y Valencia».',
+ 'Que acabaran juntas en Carla y en Pablo, dos siglos después, tiene su gracia.'],s:['lopez1788']};
+A.caps.push(C);G.caps.push({...C});
+}

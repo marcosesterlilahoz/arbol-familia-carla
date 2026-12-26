@@ -1,0 +1,508 @@
+{
+ "question": "¿Hay algún CANGAS documentado en Requena o en su comarca (Utiel, Camporrobles, Venta del Moro, Siete Aguas, Chera, Caudete de las Fuentes, Fuenterrobles, Villargordo del Cabriel)? ¿Y qué personas reales apellidadas NAVARRO, nacidas antes de 1920, podemos nombrar allí con un documento delante?",
+ "answer": "Dos respuestas, una mala y otra buena.\n\nLA MALA: no hay ni un CANGAS en la comarca de Requena. Lo he buscado a fondo en el texto completo de la Gaceta de Madrid y del BOE (1661-1959), que es la mayor colección española de documentos oficiales con nombres propios y que sí se puede rastrear palabra por palabra. La frase exacta 'Navarro Cangas' da cuatro resultados, y los cuatro son FALSOS: son columnas de periódico mal leídas por el ordenador, donde un 'Navarro' acaba una columna y un 'Cangas de Onís' o 'Cangas de Tineo' empieza la de al lado; he bajado los cuatro PDF y los he comprobado uno a uno. 'Cangas, vecino' da cinco documentos y todos son de Asturias (Cangas de Narcea, Cangas de Onís). Cruzando 'Cangas' con Requena, Utiel, Camporrobles, Venta del Moro, Siete Aguas, Chera, Caudete de las Fuentes, Fuenterrobles y Villargordo del Cabriel, lo único que sale es ruido: documentos larguísimos (escalafones, listas nacionales) donde las dos palabras aparecen en páginas distintas y sin relación. El único CANGAS que de verdad se ata a la provincia de Valencia sigue siendo el que ya encontró el compañero 06: doña MARÍA ÁNGELES CANGAS FERNÁNDEZ(-LARRINAGA), maestra nacional, número 10.690 del escalafón, 'Valencia' en 1932, en 1942 y en 1945. Lo he vuelto a ver con mis ojos en los tres documentos. Pero en ninguno pone el pueblo: pone la provincia. Así que NO puedo decir que estuviera en Requena. Puede que sí y puede que no.\n\nLA BUENA: sí he encontrado gente de carne y hueso con nombre y dos apellidos en la comarca, y una de ellas es un NAVARRO. El 16 de enero de 1892 la Gaceta de Madrid publica un edicto del Juez de Motilla del Palancar que llama a ocho hombres, y el primero de la lista es ATANASIO NAVARRO SANCHO, VECINO DE UTIEL. Con él van dos de Requena: Vicente Jiménez Pardo y Juan Troy Tomás. Lo he leído en la imagen de la página, no solo en el texto del ordenador. Es el único NAVARRO de la comarca de Requena que he podido documentar con nombre completo antes de 1920.\n\nY hay dos CASAS enteras, con padres, madre e hijos, que son justo lo que se pedía: la casa de TOMÁS DE SAN JOSÉ y SALVADORA FERRANDO RIVELLES en Utiel (1893), con sus ocho hijos nombrados uno a uno; y la casa de la viuda NICOLASA IBÁÑEZ Y PLANDOLID en Requena (1896), con sus cuatro hijos García de Leonardo é Ibáñez. Ninguna de las dos se apellida Navarro ni Cangas, pero son casas reales de Requena y Utiel de finales del XIX, con edades y oficios, y valen para el apartado 'Las otras casas de Requena y Utiel'.\n\nSobre cómo pudo llegar un CANGAS a Requena: la vía del magisterio es la única que he podido tocar con un papel (una maestra Cangas destinada a la provincia de Valencia en 1932). Las otras que se me pedían mirar -ferrocarril, pastores de las cañadas, Guardia Civil- no las he podido comprobar: la Gaceta no publica plantillas de ferroviarios ni de pastores, y en los destinos de la Guardia Civil no aparece ningún Cangas ligado a Valencia.",
+ "people": [
+  {
+   "name": "Atanasio NAVARRO SANCHO",
+   "birth": "antes de 1874 (era adulto en 1892; la Gaceta no da su edad)",
+   "place": "Utiel (Valencia)",
+   "address": "no consta",
+   "trade": "no consta",
+   "relation_to": "Ángeles NAVARRO CANGAS",
+   "relation": "ningún parentesco probado",
+   "label": "PROBADO (que existió y que era vecino de Utiel en enero de 1892). HIPÓTESIS: cualquier parentesco con la familia de Carla.",
+   "evidence": "Edicto del Juzgado de Motilla del Palancar (Cuenca) publicado en la Gaceta de Madrid. Lo he leído en la IMAGEN de la página, recortada y guardada, no solo en el texto automático. Es el único NAVARRO de la comarca de Requena-Utiel con nombre y dos apellidos que he podido documentar antes de 1920.",
+   "against": "Navarro es el apellido más corriente de Valencia y Sancho también es frecuentísimo: coincidir en el apellido no es parentesco. Además es de UTIEL, no de Requena. AVISO PARA LA PÁGINA: la fuente es un edicto judicial (un juicio de faltas ya sobreseído); en la web debe ir solo el nombre, el pueblo y el año, sin el motivo.",
+   "quote": "Por el presente se cita, llama y emplaza á Atanasio Navarro Sancho, vecino de Utiel; Vicente Jiménez Pardo, de Requena; Juan González Pagán, de Albacete; Severino San Félix; Juan Troy Tomás, de Requena; Manuel Soriano Reyes, de Minglanilla; José Bernardo Sánchez, de Yeste, y Bernardo Ramos Parra, de Tomelloso",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1892/016/A00173-00179.pdf",
+   "page": "Gaceta de Madrid núm. 16, 16/01/1892, página 177 (ref. BOE-A-1892-384)",
+   "crop": "photos/n22/1892_motilla_atanasio_navarro_sancho_utiel.png"
+  },
+  {
+   "name": "Vicente JIMÉNEZ PARDO",
+   "birth": "antes de 1874",
+   "place": "Requena (Valencia)",
+   "address": "no consta",
+   "trade": "no consta",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO (que existió y que era de Requena en 1892)",
+   "evidence": "Mismo edicto de Motilla del Palancar, leído en la imagen.",
+   "against": "Misma advertencia: la fuente es un edicto judicial. Solo nombre, pueblo y año para la página.",
+   "quote": "Vicente Jiménez Pardo, de Requena",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1892/016/A00173-00179.pdf",
+   "page": "Gaceta de Madrid núm. 16, 16/01/1892, p. 177",
+   "crop": "photos/n22/1892_motilla_atanasio_navarro_sancho_utiel.png"
+  },
+  {
+   "name": "Juan TROY TOMÁS",
+   "birth": "antes de 1874",
+   "place": "Requena (Valencia)",
+   "address": "no consta",
+   "trade": "no consta",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO (que existió y que era de Requena en 1892)",
+   "evidence": "Mismo edicto de Motilla del Palancar, leído en la imagen. 'Troy' es un apellido rarísimo; puede ser una mala lectura de 'Troy' por 'Troyano' o similar, pero en la imagen se lee claramente Troy.",
+   "against": "Misma advertencia sobre el origen judicial del documento.",
+   "quote": "Juan Troy Tomás, de Requena",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1892/016/A00173-00179.pdf",
+   "page": "Gaceta de Madrid núm. 16, 16/01/1892, p. 177",
+   "crop": "photos/n22/1892_motilla_atanasio_navarro_sancho_utiel.png"
+  },
+  {
+   "name": "Tomás DE SAN JOSÉ (desde 1893 pidió llamarse GARCÍA RAMÓN)",
+   "birth": "hacia 1856 (tenía 37 años en julio de 1893)",
+   "place": "natural de Valencia, vecino de UTIEL",
+   "address": "no consta la calle",
+   "trade": "del comercio (comerciante)",
+   "relation_to": "",
+   "relation": "marido de Salvadora Ferrando Rivelles; hijo adoptivo ('prohijado') de Juan García Ramón",
+   "label": "PROBADO",
+   "evidence": "Edicto del Juzgado de Requena publicado en la Gaceta de Madrid, firmado por el juez municipal de Requena D. Emilio García y Claramunt. Leído en la imagen de la página. Es un expediente civil de cambio de apellido, no un juicio: vale entero para la página.",
+   "against": "No se apellida Navarro ni Cangas. Nada lo relaciona con la familia de Carla.",
+   "quote": "pende expediente promovido por Tomás de San José, de treinta y siete años de edad, casado con Salvadora Ferrando Rivelles, del comercio, natural de Valencia, vecino de Utiel, en solicitud de que se instruya el oportuno expediente para el cambio y adición de su apellido por los de García Ramón, que son los que tenía la persona de Juan García Ramón, que lo prohijó, educó y dejó heredero al fallecer",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1893/225/A00570-00572.pdf",
+   "page": "Gaceta de Madrid núm. 225, 13/08/1893, página 571 (ref. BOE-A-1893-5803)",
+   "crop": "photos/n22/1893_requena_edicto_tomas_de_san_jose_utiel.png"
+  },
+  {
+   "name": "Salvadora FERRANDO RIVELLES",
+   "birth": "antes de 1875 (casada y con ocho hijos en 1893)",
+   "place": "Utiel (Valencia)",
+   "address": "",
+   "trade": "",
+   "relation_to": "Tomás de San José",
+   "relation": "esposa",
+   "label": "PROBADO",
+   "evidence": "Mismo edicto de Requena de 1893, leído en la imagen.",
+   "against": "Nada la relaciona con la familia de Carla.",
+   "quote": "casado con Salvadora Ferrando Rivelles",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1893/225/A00570-00572.pdf",
+   "page": "Gaceta de Madrid núm. 225, 13/08/1893, p. 571",
+   "crop": "photos/n22/1893_requena_edicto_tomas_de_san_jose_utiel.png"
+  },
+  {
+   "name": "Luis, Tadeo, Pilar, Toribia, Bienvenida Tadea, Vicente Judas Tadeo, Hormidas-Eusebio y Milagro SAN JOSÉ Y FERRANDO (ocho hermanos)",
+   "birth": "todos antes de 1893",
+   "place": "Utiel (Valencia)",
+   "address": "",
+   "trade": "",
+   "relation_to": "Tomás de San José y Salvadora Ferrando Rivelles",
+   "relation": "hijos",
+   "label": "PROBADO",
+   "evidence": "El mismo edicto los nombra uno por uno, porque el padre pedía que también ellos pudieran cambiar el apellido San José por el de García. Leído en la imagen.",
+   "against": "No sabemos sus edades ni cuál es el mayor.",
+   "quote": "así como también el de que sus hijos Luis, Tadeo, Pilar, Toribia, Bienvenida Tadea, Vicente Judas Tadeo, Hormidas-Eusebio y Milagro San José y Ferrando puedan también cambiar su apellido paterno, ó sea el de San José por el de García",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1893/225/A00570-00572.pdf",
+   "page": "Gaceta de Madrid núm. 225, 13/08/1893, p. 571",
+   "crop": "photos/n22/1893_requena_edicto_tomas_de_san_jose_utiel.png"
+  },
+  {
+   "name": "Emilio GARCÍA Y CLARAMUNT",
+   "birth": "antes de 1870",
+   "place": "Requena (Valencia)",
+   "address": "",
+   "trade": "Abogado y Juez municipal de Requena; en 1893 también encargado del Juzgado de primera instancia del partido",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO",
+   "evidence": "Firma el edicto de Requena de 20 de julio de 1893. Leído en la imagen.",
+   "against": "Nada lo relaciona con la familia de Carla.",
+   "quote": "D. Emilio García y Claramunt, Abogado y Juez municipal de esta ciudad, encargado del Juzgado de primera instancia del partido, por enfermedad del propietario",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1893/225/A00570-00572.pdf",
+   "page": "Gaceta de Madrid núm. 225, 13/08/1893, p. 571",
+   "crop": "photos/n22/1893_requena_edicto_tomas_de_san_jose_utiel.png"
+  },
+  {
+   "name": "Nicolasa IBÁÑEZ Y PLANDOLID",
+   "birth": "antes de 1870 (viuda con hijos menores en 1896)",
+   "place": "Requena (Valencia)",
+   "address": "no consta la calle",
+   "trade": "no consta",
+   "relation_to": "José García de Leonardo",
+   "relation": "viuda de don José García de Leonardo; madre de Elisa, José, Francisco y Carmen",
+   "label": "PROBADO",
+   "evidence": "Sentencia del Juzgado de primera instancia del distrito de Serranos de Valencia, 3 de diciembre de 1896, publicada en la Gaceta. Leída en la imagen de la página.",
+   "against": "No se apellida Navarro ni Cangas. El documento es un pleito civil de dinero: el motivo va en 'sensitive' y no a la página.",
+   "quote": "D. Francisco y Doña Carmen García de Leonardo é Ibáñez, menores de edad, y representados por su madre Doña Nicolasa Ibáñez y Plandolid, viuda, vecina de Requena",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1896/366/A01281-01286.pdf",
+   "page": "Gaceta de Madrid núm. 366, 31/12/1896, página 1285 (ref. BOE-A-1896-7533)",
+   "crop": "photos/n22/1896_requena_casa_garcia_de_leonardo_ibanez.png"
+  },
+  {
+   "name": "Elisa GARCÍA DE LEONARDO É IBÁÑEZ",
+   "birth": "antes de 1878 (mayor de edad en 1896)",
+   "place": "Requena (Valencia)",
+   "address": "",
+   "trade": "dedicada a sus labores",
+   "relation_to": "Nicolasa Ibáñez y Plandolid",
+   "relation": "hija",
+   "label": "PROBADO",
+   "evidence": "Misma sentencia de 1896, leída en la imagen.",
+   "against": "Igual advertencia sobre el pleito.",
+   "quote": "Doña Elisa García de Leonardo é Ibáñez, dedicada á sus labores, vecina de Requena",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1896/366/A01281-01286.pdf",
+   "page": "Gaceta de Madrid núm. 366, 31/12/1896, p. 1285",
+   "crop": "photos/n22/1896_requena_casa_garcia_de_leonardo_ibanez.png"
+  },
+  {
+   "name": "José GARCÍA DE LEONARDO É IBÁÑEZ",
+   "birth": "antes de 1878 (mayor de edad en 1896)",
+   "place": "Requena (Valencia)",
+   "address": "",
+   "trade": "estudiante",
+   "relation_to": "Nicolasa Ibáñez y Plandolid",
+   "relation": "hijo",
+   "label": "PROBADO",
+   "evidence": "Misma sentencia de 1896, leída en la imagen.",
+   "against": "Igual advertencia sobre el pleito.",
+   "quote": "D. José García de Leonardo é Ibáñez, estudiante, vecino de Requena",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1896/366/A01281-01286.pdf",
+   "page": "Gaceta de Madrid núm. 366, 31/12/1896, p. 1285",
+   "crop": "photos/n22/1896_requena_casa_garcia_de_leonardo_ibanez.png"
+  },
+  {
+   "name": "Francisco y Carmen GARCÍA DE LEONARDO É IBÁÑEZ",
+   "birth": "después de 1875 (menores de edad en 1896)",
+   "place": "Requena (Valencia)",
+   "address": "",
+   "trade": "",
+   "relation_to": "Nicolasa Ibáñez y Plandolid",
+   "relation": "hijos menores",
+   "label": "PROBADO",
+   "evidence": "Misma sentencia de 1896, leída en la imagen.",
+   "against": "Igual advertencia sobre el pleito.",
+   "quote": "D. Francisco y Doña Carmen García de Leonardo é Ibáñez, menores de edad",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1896/366/A01281-01286.pdf",
+   "page": "Gaceta de Madrid núm. 366, 31/12/1896, p. 1285",
+   "crop": "photos/n22/1896_requena_casa_garcia_de_leonardo_ibanez.png"
+  },
+  {
+   "name": "Enrique TORMO Y BALLESTER",
+   "birth": "antes de 1875",
+   "place": "Requena (Valencia)",
+   "address": "",
+   "trade": "Notario de Requena (nombrado por oposición en el primer trimestre de 1897)",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO",
+   "evidence": "Relación trimestral de nombramientos de la Dirección general de los Registros y del Notariado. Fuente administrativa limpia, perfecta para la página.",
+   "against": "Nada lo relaciona con la familia de Carla.",
+   "quote": "A D. Enrique Tormo y Ballester, por oposición, Notario de Requena",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1897/253/A01046-01046.pdf",
+   "page": "Gaceta de Madrid núm. 253, 10/09/1897, página 1046 (ref. BOE-A-1897-5436)",
+   "crop": ""
+  },
+  {
+   "name": "Nicanor ARMERO IRANZO",
+   "birth": "antes de 1900",
+   "place": "Requena (Valencia)",
+   "address": "",
+   "trade": "contratista de obras públicas (se le adjudican las obras de los km 1 a 18 de la carretera de Requena a Sagunto en 1924 y otra subasta en 1925)",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO",
+   "evidence": "Dos adjudicaciones definitivas de subastas de la Dirección general de Obras públicas, 1924 y 1925. Fuente administrativa limpia, muy buena para la página: un requenense que arregla la carretera de su propio pueblo.",
+   "against": "El texto automático lee a veces 'Arnaero Iranzo' por el mal estado del papel; en los dos documentos se lee Armero Iranzo. No lo he comprobado todavía en la imagen.",
+   "quote": "bien adjudicar definitivamente el servicio al mejor postor, D. Nicanor Armero Iranzo, vecino de Requena, provincia de Valencia, que se compromete a ejecutarlo con sujeción al proyecto",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1924/081/A01510-01511.pdf",
+   "page": "Gaceta de Madrid núm. 81, 21/03/1924, páginas 1510-1511 (ref. BOE-A-1924-2566); repetido en Gaceta núm. 97, 07/04/1925, p. 153",
+   "crop": ""
+  },
+  {
+   "name": "Juan Francisco PÉREZ DE ARCAS",
+   "birth": "antes de 1852",
+   "place": "Requena (Valencia)",
+   "address": "",
+   "trade": "depositario de bienes embargados",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO (que existió); el oficio, tal como lo da el documento",
+   "evidence": "Providencia judicial publicada en la Gaceta de 1872. Solo lo he leído en el texto automático, no en la imagen.",
+   "against": "Fuente judicial: para la página, solo nombre, pueblo y año.",
+   "quote": "D. Juan Francisco Perez de Arcas, vecino de Requena",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/300/A00266-00268.pdf",
+   "page": "Gaceta de Madrid núm. 300, 26/10/1872, páginas 266-268 (ref. BOE-A-1872-...)",
+   "crop": ""
+  },
+  {
+   "name": "Doce vecinos de UTIEL de 1899: Juan Francisco HERRERO SÁEZ; Fulgencio TORNAL BALLESTEROS (a) Florencio; Miguel LÓPEZ CLEMENTE; Inocencio GABALDÓN PONCE; Juan de Dios Julián MUÑOZ HERNÁNDEZ; Mamerto Domingo MARTÍNEZ MAYORDOMO (a) el Largo; Vicente GARCÍA PONCE; Tomás Florentín MONFORTE RAMÍREZ; Gabriel TELLO CAÑETE; Celestino MATEO ALLOZA; Gonzalo JAGÜE CASINO; Eduardo Saturnino Higinio MARTÍ CASTELLANO",
+   "birth": "todos antes de 1881 (adultos en 1899)",
+   "place": "Utiel (Valencia). Mamerto Domingo Martínez Mayordomo era natural de CAUDETE (de las Fuentes) y vecino de Utiel; Celestino Mateo Alloza, natural de Aguilar y vecino de Utiel; Inocencio Gabaldón Ponce, de Utiel o de la aldea de TARAYUELAS",
+   "address": "",
+   "trade": "no consta",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO (que existieron y que eran de Utiel en 1899)",
+   "evidence": "Edicto de D. Luis Ponce de León, Presidente de la Audiencia provincial de Valencia, publicado en la Gaceta de Madrid. Leído en la IMAGEN de la página y contado nombre a nombre: son doce. Es la lista más larga de vecinos de la comarca con nombre y dos apellidos que he encontrado en todo el rastreo.",
+   "against": "Ninguno se apellida Navarro ni Cangas. Y es un documento judicial: a la página solo deben ir los nombres, el pueblo y el año, nunca el motivo (va en 'sensitive').",
+   "quote": "Por la presente se cita, llama y emplaza á Juan Francisco Herrero Sáez, natural y vecino de Utiel; Fulgencio Tornal Ballesteros, conocido por Florencio, natural y vecino de Utiel; Miguel López Clemente, natural y vecino de Utiel; Inocencio Gabaldón Ponce, natural de Utiel y vecino de la misma villa ó de Tarayuales; Juan de Dios Julián Muñoz Hernández, natural y vecino de Utiel; Mamerto Domingo Martínez Mayordomo, alias el Largo, natural de Caudete, vecino de Utiel; Vicente García Ponce, natural y vecino de Utiel; Tomás Florentín Monforte Ramírez, natural y vecino de Utiel; Gabriel Tello Cañete, natural y vecino de Utiel; Celestino Mateo Alloza, natural de Aguilar, vecino de Utiel; Gonzalo Jagüe Casino, natural y vecino de Utiel, y Eduardo Saturnino Higinio Martí Castellano, natural y vecino de Utiel",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1899/127/A00431-00433.pdf",
+   "page": "Gaceta de Madrid núm. 127, 07/05/1899, página 431 (ref. BOE-A-1899-2773)",
+   "crop": "photos/n22/1899_utiel_doce_vecinos_audiencia_valencia.png"
+  },
+  {
+   "name": "María Ángeles CANGAS FERNÁNDEZ-LARRINAGA",
+   "birth": "sin confirmar; por el tipo de oposición (cursillista de 1931-32) seguramente entre 1905 y 1912",
+   "place": "provincia de VALENCIA (el pueblo NO consta en ninguno de los tres documentos)",
+   "address": "",
+   "trade": "Maestra nacional, número 10.690 del Escalafón del Magisterio Nacional Primario",
+   "relation_to": "Ángeles NAVARRO CANGAS",
+   "relation": "sin parentesco probado",
+   "label": "PROBADO (que existió y que era maestra en la provincia de Valencia). HIPÓTESIS: que estuviera en Requena o su comarca; NO HAY NADA que lo diga.",
+   "evidence": "La he vuelto a ver con mis ojos en tres documentos distintos y seguidos, lo que confirma el hallazgo del compañero 06: en 1932 en la lista rectificada de cursillistas de la provincia de Valencia; en 1942 en las plantillas del Magisterio ('10.690. D.a M.a Angeles Cangas Fernández.—Valencia'); y en 1945 en los ascensos a sexta categoría ('1.246.—10.690.—Doña María Angeles Cangas Fernández-Larrinaga, Valencia').",
+   "against": "LO MÁS IMPORTANTE: los tres documentos dan la PROVINCIA, no el pueblo. He cruzado su nombre con Requena, con Utiel y con el resto de pueblos de la comarca y no sale nada. Que fuese maestra en la comarca es una suposición sin papel. Además es la única persona viva o posiblemente viva de esta ficha: de ella solo anoto lo que dice el boletín oficial.",
+   "quote": "1.246.—10.690.—Doña María Angeles Cangas Fernández-Larrinaga, Valencia",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1945/224/A01101-01102.pdf",
+   "page": "BOE núm. 224, 12/08/1945, páginas 1101-1102; también BOE núm. 196, 15/07/1942, pp. 5153-5160, y Gaceta de Madrid núm. 292, 18/10/1932, pp. 410-416",
+   "crop": ""
+  },
+  {
+   "name": "Antonio HONRUBIA LANDETE (el texto automático lee 'Laúdete')",
+   "birth": "antes de 1890",
+   "place": "Utiel (Valencia)",
+   "address": "",
+   "trade": "no consta; el documento dice que había salido de Utiel 'con dirección al campo de Cartagena', lo que apunta a trabajo de temporada",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO (que existió y que era vecino de Utiel en 1908)",
+   "evidence": "Edicto publicado en la Gaceta de Madrid de 16 de julio de 1908. Solo leído en el texto automático, no en la imagen.",
+   "against": "Fuente judicial: a la página solo nombre, pueblo y año. El segundo apellido puede ser Landete y no 'Laúdete'.",
+   "quote": "se cite á Antonio Honrubia Laúdete, vecino de Utiel, de donde hace días salió con dirección al campo de Cartagena",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1908/198/A00248-00255.pdf",
+   "page": "Gaceta de Madrid núm. 198, 16/07/1908, páginas 248-255 (ref. BOE-A-1908-5386)",
+   "crop": ""
+  }
+ ],
+ "casas": [
+  {
+   "titulo": "La casa de Tomás de San José y Salvadora Ferrando, comerciantes de Utiel (1893)",
+   "miembros": [
+    "Tomás de San José (García Ramón), 37 años, del comercio, natural de Valencia, vecino de Utiel",
+    "Salvadora Ferrando Rivelles, su mujer",
+    "Luis San José y Ferrando",
+    "Tadeo San José y Ferrando",
+    "Pilar San José y Ferrando",
+    "Toribia San José y Ferrando",
+    "Bienvenida Tadea San José y Ferrando",
+    "Vicente Judas Tadeo San José y Ferrando",
+    "Hormidas-Eusebio San José y Ferrando",
+    "Milagro San José y Ferrando",
+    "Juan García Ramón, el padre adoptivo, ya fallecido en 1893"
+   ],
+   "parentesco_propuesto": "Matrimonio con ocho hijos. El padre había sido prohijado por Juan García Ramón, que lo educó y lo dejó heredero, y por eso pide en 1893 cambiar el apellido San José por el de García Ramón, para él y para sus ocho hijos.",
+   "evidence": "Un solo documento lo dice todo: edicto del Juzgado de Requena de 20 de julio de 1893, firmado por el juez municipal Emilio García y Claramunt, publicado en la Gaceta de Madrid núm. 225 de 13/08/1893, p. 571. Leído en la imagen.",
+   "against": "No se apellidan Navarro ni Cangas y nada los liga a la familia de Carla. 'San José' como apellido suele indicar origen de expósito o de inclusa, igual que el 'prohijamiento' que cuenta el edicto; es un dato delicado y conviene contarlo con cuidado o no contarlo."
+  },
+  {
+   "titulo": "La casa de la viuda Nicolasa Ibáñez, en Requena (1896)",
+   "miembros": [
+    "Nicolasa Ibáñez y Plandolid, viuda, vecina de Requena",
+    "José García de Leonardo, su marido, ya fallecido",
+    "Elisa García de Leonardo é Ibáñez, mayor de edad, dedicada a sus labores",
+    "José García de Leonardo é Ibáñez, mayor de edad, estudiante",
+    "Francisco García de Leonardo é Ibáñez, menor de edad",
+    "Carmen García de Leonardo é Ibáñez, menor de edad"
+   ],
+   "parentesco_propuesto": "Madre viuda con cuatro hijos, dos mayores y dos menores, todos vecinos de Requena. Se deduce directamente del documento, que dice que los menores están 'representados por su madre'.",
+   "evidence": "Sentencia del Juzgado de primera instancia del distrito de Serranos de Valencia, 3 de diciembre de 1896, publicada en la Gaceta de Madrid núm. 366 de 31/12/1896, p. 1285. Leída en la imagen.",
+   "against": "El nombre del marido no aparece completo: el documento habla del 'domicilio de D. José García de Leonardo y Doña Nicolasa', y el hijo mayor se llama igual que él, José. Podría ser que el 'José' del domicilio sea el hijo y no el padre. El pleito es por dinero: eso va aparte."
+  }
+ ],
+ "places": [
+  {
+   "place": "Utiel",
+   "province": "Valencia",
+   "branch": "NAVARRO (posible)",
+   "label": "PROBADO que hubo Navarro en Utiel antes de 1920 (Atanasio Navarro Sancho, 1892)",
+   "evidence": "Gaceta de Madrid 16/01/1892, p. 177.",
+   "against": "Un solo Navarro documentado no hace una rama. Navarro es el apellido más corriente de la provincia."
+  },
+  {
+   "place": "Requena",
+   "province": "Valencia",
+   "branch": "CANGAS",
+   "label": "NO ENCONTRADO",
+   "evidence": "Rastreo completo del texto de la Gaceta de Madrid y del BOE 1661-1959: la frase 'Navarro Cangas' solo da cuatro falsos positivos de columnas mal leídas; 'Cangas, vecino' da cinco documentos, todos asturianos.",
+   "against": "Que no esté en el BOE no quiere decir que no existiera: la mayoría de la gente de un pueblo nunca sale en un boletín oficial. Faltan por mirar el padrón municipal de Requena y los libros parroquiales, que están digitalizándose con FamilySearch pero no se pueden consultar sin cuenta."
+  },
+  {
+   "place": "Caudete de las Fuentes",
+   "province": "Valencia",
+   "branch": "vecinos documentados",
+   "label": "PROBADO (un natural de Caudete avecindado en Utiel en 1899)",
+   "evidence": "Gaceta de Madrid 07/05/1899, p. 431: 'Mamerto Domingo Martínez Mayordomo, alias el Largo, natural de Caudete, vecino de Utiel'.",
+   "against": "El documento dice solo 'Caudete'; podría ser Caudete (Albacete) y no Caudete de las Fuentes, aunque el resto de la lista es de Utiel y el juzgado es el de Requena, lo que hace mucho más probable Caudete de las Fuentes."
+  },
+  {
+   "place": "Tarayuelas (aldea de Utiel)",
+   "province": "Valencia",
+   "branch": "vecinos documentados",
+   "label": "PROBADO",
+   "evidence": "Gaceta de Madrid 07/05/1899: 'Inocencio Gabaldón Ponce, natural de Utiel y vecino de la misma villa ó de Tarayuales'. 'Tarayuales' es casi seguro una mala lectura de TARAYUELAS, aldea del término de Utiel.",
+   "against": "La lectura del nombre de la aldea no es segura."
+  }
+ ],
+ "facts": [
+  {
+   "year": 1892,
+   "text_es": "El 16 de enero de 1892 la Gaceta de Madrid publica un llamamiento del juez de Motilla del Palancar a ocho hombres de la raya entre Cuenca, Valencia y Albacete. El primero de la lista es Atanasio Navarro Sancho, vecino de Utiel, y con él van dos de Requena, Vicente Jiménez Pardo y Juan Troy Tomás, y otros de Minglanilla, Albacete, Yeste y Tomelloso. Es una foto muy buena de cómo la gente de Requena y Utiel se movía por toda la Manchuela, igual que si no hubiera frontera de provincia.",
+   "quote": "Por el presente se cita, llama y emplaza á Atanasio Navarro Sancho, vecino de Utiel; Vicente Jiménez Pardo, de Requena",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1892/016/A00173-00179.pdf",
+   "page": "Gaceta de Madrid núm. 16, 16/01/1892, p. 177",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1893,
+   "text_es": "En julio de 1893 el juzgado de Requena tramita un expediente curioso: Tomás de San José, comerciante de Utiel de 37 años, pide cambiarse el apellido por el de García Ramón, el del hombre que lo había criado y lo dejó heredero, y pide lo mismo para sus ocho hijos. Gracias a ese papel sabemos los nombres de toda la familia.",
+   "quote": "pende expediente promovido por Tomás de San José, de treinta y siete años de edad, casado con Salvadora Ferrando Rivelles, del comercio, natural de Valencia, vecino de Utiel",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1893/225/A00570-00572.pdf",
+   "page": "Gaceta de Madrid núm. 225, 13/08/1893, p. 571",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1924,
+   "text_es": "En 1924 la carretera de Requena a Sagunto se arregla por contrata, y el que gana la subasta de los primeros 18 kilómetros es un vecino del propio Requena, don Nicanor Armero Iranzo.",
+   "quote": "adjudicar definitivamente el servicio al mejor postor, D. Nicanor Armero Iranzo, vecino de Requena, provincia de Valencia",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1924/081/A01510-01511.pdf",
+   "page": "Gaceta de Madrid núm. 81, 21/03/1924, pp. 1510-1511",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1942,
+   "text_es": "La única persona apellidada CANGAS que los boletines oficiales atan a la provincia de Valencia es una maestra: doña María Ángeles Cangas Fernández-Larrinaga, número 10.690 del escalafón del Magisterio. Aparece así en 1932, en 1942 y en 1945. Pero ninguno de los tres documentos dice en qué pueblo daba clase.",
+   "quote": "10.690. D.a M.a Angeles Cangas Fernández.—Valencia",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1942/196/A05153-05160.pdf",
+   "page": "BOE núm. 196, 15/07/1942, pp. 5153-5160",
+   "confidence": "PROBADO el dato; HIPÓTESIS cualquier relación con Requena"
+  },
+  {
+   "year": 1959,
+   "text_es": "Comprobación en contra: en todo el texto de la Gaceta de Madrid y del BOE entre 1661 y 1959 no hay ni una sola persona apellidada CANGAS que conste como vecina o natural de Requena, Utiel, Camporrobles, Venta del Moro, Siete Aguas, Chera, Caudete de las Fuentes, Fuenterrobles o Villargordo del Cabriel. Los cuatro documentos que el buscador da para la frase exacta 'Navarro Cangas' son errores de lectura de columnas; los he abierto y comprobado uno a uno.",
+   "quote": "Dada enCangas de Tineo á 44 de Junio de 4875 (ejemplo del error: un 'Navarro' de otra columna pegado a 'Cangas de Tineo')",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1875/174/A00823-00826.pdf",
+   "page": "Gaceta de Madrid núm. 174, 23/06/1875, pp. 823-826",
+   "confidence": "PROBADO (como resultado negativo)"
+  },
+  {
+   "year": 1908,
+   "text_es": "Un detalle que dice mucho de cómo se vivía: en 1908 un vecino de Utiel, Antonio Honrubia, había salido del pueblo 'con dirección al campo de Cartagena'. La gente de la comarca bajaba a trabajar por temporadas tan lejos como Murcia.",
+   "quote": "vecino de Utiel, de donde hace días salió con dirección al campo de Cartagena",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1908/198/A00248-00255.pdf",
+   "page": "Gaceta de Madrid núm. 198, 16/07/1908, pp. 248-255",
+   "confidence": "PROBADO"
+  }
+ ],
+ "photos": [
+  {
+   "file": "photos/n22/1892_motilla_atanasio_navarro_sancho_utiel.png",
+   "title": "Atanasio Navarro Sancho, vecino de Utiel (1892)",
+   "caption_es": "El recorte de la Gaceta de Madrid del 16 de enero de 1892 donde aparece, con nombre y dos apellidos, el único NAVARRO de la comarca de Requena que hemos podido documentar antes de 1920. Con él se nombra también a dos vecinos de Requena.",
+   "year": "1892",
+   "place": "Utiel y Requena (Valencia)",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público (documento oficial español anterior a 1960; BOE permite su reutilización)",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1892/016/A00173-00179.pdf",
+   "quote": "Atanasio Navarro Sancho, vecino de Utiel",
+   "note": "Recorte propio a 200 ppp de la página 177, columna central."
+  },
+  {
+   "file": "photos/n22/1893_requena_edicto_tomas_de_san_jose_utiel.png",
+   "title": "La casa de Tomás de San José, de Utiel, en un edicto del juzgado de Requena (1893)",
+   "caption_es": "Un solo papel con una familia entera: el padre, la madre y los ocho hijos, con sus nombres de pila uno detrás de otro.",
+   "year": "1893",
+   "place": "Requena y Utiel (Valencia)",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1893/225/A00570-00572.pdf",
+   "quote": "sus hijos Luis, Tadeo, Pilar, Toribia, Bienvenida Tadea, Vicente Judas Tadeo, Hormidas-Eusebio y Milagro San José y Ferrando",
+   "note": "Recorte propio a 200 ppp de la página 571."
+  },
+  {
+   "file": "photos/n22/1896_requena_casa_garcia_de_leonardo_ibanez.png",
+   "title": "La casa de la viuda Nicolasa Ibáñez, en Requena (1896)",
+   "caption_es": "Madre viuda y cuatro hijos, todos vecinos de Requena, nombrados uno a uno en una sentencia de Valencia de diciembre de 1896.",
+   "year": "1896",
+   "place": "Requena (Valencia)",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1896/366/A01281-01286.pdf",
+   "quote": "Doña Elisa García de Leonardo é Ibáñez, dedicada á sus labores, vecina de Requena",
+   "note": "Recorte propio a 200 ppp de la página 1285. El motivo del pleito no debe salir en la página."
+  },
+  {
+   "file": "photos/n22/1899_utiel_doce_vecinos_audiencia_valencia.png",
+   "title": "Doce vecinos de Utiel nombrados en 1899",
+   "caption_es": "La lista más larga de gente de la comarca con nombre y dos apellidos que hemos encontrado: doce hombres de Utiel, uno de ellos natural de Caudete de las Fuentes y otro de la aldea de Tarayuelas.",
+   "year": "1899",
+   "place": "Utiel (Valencia)",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1899/127/A00431-00433.pdf",
+   "quote": "Juan Francisco Herrero Sáez, natural y vecino de Utiel",
+   "note": "Recorte propio a 200 ppp de la página 431. Solo los nombres a la página; el motivo, no."
+  },
+  {
+   "file": "photos/n22/1898_liria_vecino_de_requena.png",
+   "title": "Comprobación: los 'Navarro' de 1898 no son de Requena",
+   "caption_es": "Recorte guardado como prueba de una comprobación en contra: el texto automático juntaba unos apellidos Navarro con un 'vecino de Requena', pero al mirar la imagen se ve que son dos anuncios de columnas distintas y no tienen nada que ver.",
+   "year": "1898",
+   "place": "Llíria y Requena (Valencia)",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1898/139/A00689-00692.pdf",
+   "quote": "Morales Navarro y á los herederos de los Emilio López Nina",
+   "note": "No sirve para la página; sirve para no equivocarnos."
+  }
+ ],
+ "sensitive": "(retirado de la copia pública: podía nombrar a personas vivas o contener datos delicados)",
+ "dead_ends": [
+  {
+   "fuente": "Hemeroteca Digital de la Biblioteca Nacional (hemerotecadigital.bne.es)",
+   "resultado": "403. No se ha insistido."
+  },
+  {
+   "fuente": "Geneanet (es.geneanet.org), búsqueda del apellido CANGAS en Requena",
+   "resultado": "403. No se ha insistido."
+  },
+  {
+   "fuente": "Catálogo de FamilySearch para Requena",
+   "resultado": "Redirige a la pantalla de acceso con usuario. No se puede consultar sin cuenta. IMPORTANTE: según la prensa local, el Ayuntamiento de Requena y FamilySearch firmaron un convenio para digitalizar 115.000 páginas del archivo municipal, con series electorales, fiscales, militares y demográficas. Ahí es donde están los nombres que faltan."
+  },
+  {
+   "fuente": "raicesreinovalencia.com, censos transcritos",
+   "resultado": "Accesible, pero lo que descargué (ficha 415) resultó ser el padrón de la Universidad de San Juan de Elche de 1799, no de Requena. Requena perteneció a Cuenca hasta 1851, así que los censos valencianos de 1510, 1603, 1646 y 1667 no la incluyen."
+  },
+  {
+   "fuente": "Búsqueda cruzada 'Cangas' + cada pueblo de la comarca en la Gaceta/BOE",
+   "resultado": "Solo ruido: Cangas + Requena 1850-1920 da 394 documentos, Cangas + Utiel 274, Cangas + Camporrobles 53, pero son listas nacionales larguísimas donde las dos palabras caen en páginas distintas. Las frases exactas ('Cangas Navarro', 'Navarro y Cangas', 'Cangas y Navarro') dan CERO."
+  },
+  {
+   "fuente": "Biblioteca Valenciana Digital (bivaldi.gva.es) y Biblioteca Virtual de Prensa Histórica, prensa de Requena",
+   "resultado": "No he dado con ningún periódico de Requena digitalizado y accesible por texto en el tiempo disponible. Queda pendiente."
+  },
+  {
+   "fuente": "Vías de llegada de un Cangas a Requena (ferrocarril, cañadas, Guardia Civil)",
+   "resultado": "No comprobables en la Gaceta: no publica plantillas de ferroviarios ni de pastores, y entre los destinos de la Guardia Civil no sale ningún Cangas ligado a Valencia. La única vía con papel es la del magisterio (la maestra de 1932)."
+  }
+ ],
+ "manual_visits": [
+  {
+   "url": "https://www.familysearch.org/search/catalog/results?q.subjectsPlace=Spain%2C%20Valencia%2C%20Requena",
+   "why": "Es, con diferencia, lo más importante que queda. El archivo municipal de Requena se ha digitalizado con FamilySearch (115.000 páginas: padrones, censos electorales, quintas, contribuyentes). Hace falta una cuenta gratuita. Ahí deberían salir los Navarro de Requena por calles y casas, y ahí se vería si hubo algún Cangas."
+  },
+  {
+   "url": "https://www.requena.es/es/pagina/archivo-municipal",
+   "why": "Pedir al Archivo Municipal de Requena el padrón de habitantes más antiguo que conserven y el censo electoral de 1890-1910, buscando Navarro y Cangas."
+  },
+  {
+   "url": "https://hemerotecadigital.bne.es/",
+   "why": "Dio 403 desde aquí. Desde un navegador normal se puede buscar 'Cangas' en la prensa valenciana y en el Anuario Bailly-Baillière, que trae listas de vecinos de Requena por oficios."
+  },
+  {
+   "url": "https://www.boe.es/datos/pdfs/BOE//1932/292/A00410-00416.pdf",
+   "why": "Lista de cursillistas de 1932 por provincias. Conviene mirar la imagen entera de la relación de Valencia por si junto al nombre de Ángeles Cangas Fernández apareciera el pueblo de destino."
+  }
+ ]
+}

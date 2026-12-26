@@ -1,0 +1,399 @@
+{
+  "question": "Mapas antiguos, grabados y dibujos bonitos de REQUENA y BENAGUASIL y de sus comarcas, libres de derechos, para ilustrar las paginas de la web. Y las entradas del diccionario de Madoz (hacia 1846-1849) de los dos pueblos, con cita literal.",
+  "answer": "Hay material de sobra y casi todo es libre. LO MEJOR, por orden: (1) Las PLANIMETRIAS del Instituto Geografico y Estadistico: la de REQUENA esta fechada el 1 de febrero de 1903 y la de BENAGUASIL el 22 de noviembre de 1905. Son las hojas de campo dibujadas a mano, a lapiz, tinta y acuarela sobre papel milimetrado, y llevan el nombre de CADA casa, cada senda y cada acequia: en Requena salen Casa de Medrano, Fuente de Flores, El Regajo, Ollerias, Casa del Trillero, Casa de Pichel, Casa del Cerrito, Hondos del Pino, Capote, Gollizno, Penuela; en Benaguasil salen Montiel con su ermita, Topairet, Picador, Els Yesares, Cremals, la Mina de Kaolin, el Marjal, el Fondo y la Acequia de Benaguacil. Se sacan del servicio WMS del IGN y son las dos imagenes mas valiosas de todo este lote, tanto por bonitas como porque dan nombres de casas a los demas companeros. (2) El MAPA DE TOMAS LOPEZ de 1788 del Reyno de Valencia: en una misma franja salen Utiel, Requena, el 'Mojon divisorio de Castilla y Valencia', la raya roja de la frontera, Benaguacil, la Puebla de Benaguacil, Liria y Valencia. Es la prueba dibujada de que hasta 1851 Requena era CASTILLA y Benaguasil VALENCIA: las dos ramas de Carla vivian en dos reinos distintos a menos de 60 km. (3) El mapa de 1752 'El Reyno de Valencia dividido en sus dos goviernos', sacado del de Cassaus: mira al OESTE en vez de al norte, lleva galeones y un triton con tridente en la cartela, y trae los dos pueblos escritos. (4) La litografia de 1824 'Environs de Requena, Royaume de Valence', del general Bacler d'Albe (el cartografo de Napoleon), lamina 70 del tomo II de sus 'Souvenirs pittoresques... Campagne d'Espagne': unas casas colgadas de la pena a la entrada de Requena, con dos figuras, pitas y una palmera. (5) El grabado 'Ntra. Sra. de Montiel, venerada en la Villa de Benaguacil', firmado Romero, del siglo XVIII. Y ademas las entradas completas de Madoz, con las frases buenas copiadas literalmente. NO ENCONTRADO: ningun grabado de Requena ni de Benaguasil en La Ilustracion Espanola y Americana, El Museo Universal ni el Semanario Pintoresco Espanol (la Hemeroteca Digital de la BNE da 403 desde aqui y no he podido vaciarla); ninguna hoja de Coello para Valencia; ningun plano del Catastro de Ensenada de los dos pueblos (de Ensenada hay respuestas escritas, no planos: en la Corona de Aragon el catastro era otro, el Equivalente, y Requena era de Cuenca).",
+  "people": [],
+  "places": [
+    {
+      "place": "Requena",
+      "province": "Valencia (hasta 1851, provincia y obispado de Cuenca)",
+      "branch": "Gomez Martinez / Navarro Cangas",
+      "label": "PROBADO",
+      "evidence": "En el mapa de Tomas Lopez de 1788 'Requena' y 'Utiel' estan dibujados al OESTE de la raya roja que separa el Reyno de Valencia, dentro de la zona rotulada 'PROVINCIA DE CUENCA', y entre Requena y Siete Aguas el grabador escribio 'Mojon divisorio de Castilla y Valencia'. Lo mismo en el mapa de 1752: Requena aparece bajo la palabra 'CASTILLA'. Madoz, hacia 1849, la sigue poniendo 'en la prov. y dioc. de Cuenca (20 leg.)'.",
+      "against": "Nada en contra: es un hecho administrativo bien conocido. Solo hay que tenerlo presente al buscar papeles: hasta 1851 los archivos de Requena son de CUENCA, no de Valencia."
+    },
+    {
+      "place": "Benaguasil (Benaguacil)",
+      "province": "Valencia, Camp de Turia, partido judicial de Liria",
+      "branch": "Castillo Cervera",
+      "label": "PROBADO",
+      "evidence": "Aparece escrito 'Benaguacil' en el mapa de Tomas Lopez de 1788 junto a 'Puebla de Benaguacil o de Valbona', Liria, Benisano, Villamarchante y Ribarroja; y en el de 1752 junto a 'Benisanos' y 'Puebla de Benaguacil'. En la planimetria del IGN de 1905 el nucleo esta dibujado casa por casa.",
+      "against": "Ninguna. El pueblo esta en todos los mapas del reino desde el siglo XVII."
+    }
+  ],
+  "facts": [
+    {
+      "year": 1903,
+      "text_es": "El 1 de febrero de 1903 un topografo del Instituto Geografico y Estadistico termino de dibujar a mano el plano de todo el termino de Requena. Es una hoja de papel milimetrado en la que esta cada casa de campo con su nombre: la Casa de Medrano, la Fuente de Flores, El Regajo, las Ollerias, la Casa del Trillero, la Casa de Pichel, la Casa del Cerrito, los Hondos del Pino, el Capote, el Gollizno, la Penuela. Si algun antepasado de Carla vivia en una de esas casas, esta en este papel.",
+      "quote": "Municipio: Requena (Valencia/Valencia) | Tipo: Planimetria | Fecha: 1903-02-01 | Documento: 460803",
+      "url": "https://www.ign.es/wms/minutas-cartograficas?service=WMS&version=1.3.0&request=GetFeatureInfo&layers=Minutas&query_layers=Minutas&crs=CRS:84&bbox=-1.1054,39.48549375,-1.0954,39.49110625&width=400&height=225&i=200&j=112&info_format=text/html",
+      "page": "Respuesta GetFeatureInfo del WMS 'Planimetrias de Espana (1870-1950)' del IGN, consultado el 26-12-2026",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 1905,
+      "text_es": "La planimetria de Benaguasil se termino el 22 de noviembre de 1905. En ella, los nombres del campo estan en valenciano: Topairet, Picador, Els Yesares, Cremals, el Marjal, el Fondo, la Senda de Beniaro, el Cami de Valencia; y en medio, el cerro de Montiel con su ermita, la Mina de Kaolin y la Acequia de Benaguacil que riega la huerta.",
+      "quote": "Municipio: Benaguasil (Valencia/Valencia) | Tipo: Planimetria | Fecha: 1905-11-22 | Documento: 460071",
+      "url": "https://www.ign.es/wms/minutas-cartograficas?service=WMS&version=1.3.0&request=GetFeatureInfo&layers=Minutas&query_layers=Minutas&crs=CRS:84&bbox=-0.5956,39.59139375,-0.5856,39.59700625&width=400&height=225&i=200&j=112&info_format=text/html",
+      "page": "Respuesta GetFeatureInfo del WMS 'Planimetrias de Espana (1870-1950)' del IGN, consultado el 26-12-2026",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 1788,
+      "text_es": "En el gran mapa del Reyno de Valencia que Tomas Lopez grabo en 1788, entre Requena y Siete Aguas, el grabador escribio tres palabras que explican toda esta historia: 'Mojon divisorio de Castilla y Valencia'. Alli habia una piedra plantada en el camino real de Madrid. A un lado, Requena, que era Castilla y obispado de Cuenca. Al otro, el Reyno de Valencia, con Benaguasil en la huerta del Turia. Las dos familias de Carla vivian, sin saberlo, en dos reinos distintos.",
+      "quote": "Mojon divisorio de Castilla y Valencia",
+      "url": "https://commons.wikimedia.org/wiki/File:(Composite_map)_Mapa_geografico_del_reyno_de_Valencia_-_dividido_en_sus_trece_Gobernaciones_o_Partidos_..._Por_Don_Thomas_(IA_dr_composite-map-mapa-geografico-del-reyno-de-valencia-dividido-en-sus-tre-11510110).jpg",
+      "page": "Leido directamente sobre la imagen, a 3840 px de ancho, en el borde oeste del mapa, a la derecha de 'Requena'. Recorte guardado en photos/n33/lopez1788_requena_benaguacil.jpg",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 1849,
+      "text_es": "Madoz cuenta que Requena no es un pueblo, sino tres pegados. Primero la Villa, encaramada en la pena, de calles estrechas y casas de tres y cuatro pisos. Luego, cuando ya no cabia la gente, se fueron a otra colina 300 varas mas al norte y nacio el barrio de las Penas, de calles anchas y casas bajas, 'un aspecto puramente agricola'. Y por ultimo se lleno el hueco de en medio, y ese es el Arrabal, el de las casas mas bellas y mejor repartidas. Por eso Requena tiene esa forma tan rara: mas de un cuarto de legua de norte a sur y apenas 800 varas de este a oeste.",
+      "quote": "Aumentado su vecindario, muchos salieron del primer recinto y edificaron habitaciones en otra colina distante 300 varas al N. de la primitiva pobl., denominando a esta segunda barrio de las Penas. Mas adelante se fue poblando el espacio que mediaba entre los 2 barrios citados y asi se formo el conocido hoy con el de barrio del Arrabal: de modo que la Requena actual se formo por la union de los citados barrios",
+      "url": "https://archive.org/download/diccionariogeogr13mado/diccionariogeogr13mado_djvu.txt",
+      "page": "Madoz, Diccionario geografico-estadistico-historico, t. XIII, voz REQUENA (texto OCR de archive.org, lineas 104697-104730)",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 1849,
+      "text_es": "Requena vivia de dos cosas: la tierra y la seda. Madoz cuenta 46 fabricantes de seda con 550 telares de tafetanes, gros y sargas, tres de terciopelo y 36 maquinas de jacquard, y echa la cuenta: 665 hombres y 813 mujeres y ninos, 1.178 personas en total, viviendo del gusano de seda. Y 2.623.000 cepas de vina. Luego la seda se murio y quedo el vino, que es lo que hoy conocemos.",
+      "quote": "en la segunda se cuentan 46 fabricantes de sedas, que sostienen 550 telares de tafetanes, gros y sargas; tres de terciopelos y 36 maquinas de jacuar [...] resulta que en este ramo de ind. se emplean 665 hombres y 813 individuos entre mujeres y ninos; total 1,178 personas",
+      "url": "https://archive.org/download/diccionariogeogr13mado/diccionariogeogr13mado_djvu.txt",
+      "page": "Madoz, t. XIII, voz REQUENA, apartado 'Industria'",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 1849,
+      "text_es": "Fuera del casco, el termino de Requena se repartia en diez barrios o partidas, cada uno con una persona encargada de cumplir las ordenes del ayuntamiento, y Madoz da los nombres y hasta cuantos vecinos tenia cada uno: el Rebollar (40 vecinos), Hortunas (41), los Pedrones (61), la Portera (35), Campo Arcis (81), Albosa (82), Casa de Lazaro (70), el Derramador (111), San Antonio (192, repartidos por Santa Maria de la Vega, San Juan, Turquia y Barrio-arroyo) y Villar de Olmos (46, con las Nogueras y Villar de Salas). Son los sitios donde hay que buscar a los Gomez y a los Navarro.",
+      "quote": "En su jurisd. se hallan 10 cas., en cada uno de los cuales hay una persona encargada de ejecutar las ordenes del ayunt. de la c. Estos barrios se conocen con los siguientes nombres: el del Rebollar [...] el de Hortunas a 2 1/2 leg. al SE con 41; el de los Pedrones a 3 1/2 leg. SE. con 61; el de Portera [...] el de Campo Arcis [...] el de Albosa [...] el de Casa de Lazaro [...] el del Derramador [...] el de San Antonio [...] y por ultimo, el de Villar de Olmos",
+      "url": "https://archive.org/download/diccionariogeogr13mado/diccionariogeogr13mado_djvu.txt",
+      "page": "Madoz, t. XIII, voz REQUENA, apartado 'Termino'",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 1846,
+      "text_es": "De Benaguasil, Madoz dice que tiene 800 casas, casi todas de dos y tres pisos, en 23 calles y callejuelas, dos plazas y tres plazuelas; 872 vecinos y 3.577 almas. La carcel estaba dentro del castillo, 'edificio antiguo y fortaleza en otro tiempo, pero muy mal conservado'. Y toda la villa era del duque de Medinaceli.",
+      "quote": "Tiene 800 casas, la mayor parte de dos y tres pisos, que forman 23 calles y callejuelas, llanas y comodas por lo regular, 2 plazas y 3 plazuelas de figura bastante desigual; casa de ayunt., carcel publica, que se halla dentro del cast., edificio antiguo y fortaleza en otro tiempo, pero muy mal conservado en la actualidad",
+      "url": "https://archive.org/download/diccionariogeogr04mado/diccionariogeogr04mado_djvu.txt",
+      "page": "Madoz, Diccionario, t. IV, voz BENAGUACIL (texto OCR de archive.org, lineas 41972-42000)",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 1846,
+      "text_es": "Hay en Madoz una historia preciosa y un poco terrible de Benaguasil: mientras en la huerta se sembraba arroz, el pueblo se moria de fiebres y en seis anos hubo cien muertos mas que nacidos. En cuanto prohibieron el arroz, el pueblo resucito: en los cinco anos de 1838 a 1842 nacieron 272 personas mas de las que murieron. El terreno era de algarrobos, olivos, higueras y vinas en el secano, y de 'frondosas moreras' en la huerta, que empezaba en las mismas paredes del pueblo: moreras para criar el gusano de seda, igual que en Requena.",
+      "quote": "antiguamente cuando sus huertas se hallaban infestadas de arrozares, disminuia esta considerablemente hasta el estremo de contarse en un sexenio 100 muertos mas que nacidos; pero desde que se llevo a cabo la prohibicion del cultivo de dicha planta, se aumenta el vecindario prodigiosamente, y segun un estado que tenemos a la vista del quinquenio desde 1838 al 42 han sido 272 mas los nacidos que los muertos",
+      "url": "https://archive.org/download/diccionariogeogr04mado/diccionariogeogr04mado_djvu.txt",
+      "page": "Madoz, t. IV, voz BENAGUACIL",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 1846,
+      "text_es": "En la fachada del castillo de Benaguasil habia empotrada una lapida romana, y bajo la pila del pozo de la plaza mayor otra, aparecida al derribar la iglesia vieja. Madoz las copia enteras y las traduce. La primera la puso una mujer, Cecilia Artemis, para su hija de 28 anos y para su marido de 70. Es, con mucho, la cosa mas antigua que se nombra del pueblo.",
+      "quote": "A los dioses de los difuntos, por Cecilia Artemis para Gracia Crispino, de edad de 28 anos, hija de Gracio, piadosisima hija, y a Cayo Gracio Polymio de edad de 70 anos, marido muy bueno y para si.",
+      "url": "https://archive.org/download/diccionariogeogr04mado/diccionariogeogr04mado_djvu.txt",
+      "page": "Madoz, t. IV, voz BENAGUACIL (traduccion castellana que da el propio Madoz de la inscripcion D. M. GRATTLE G. FILLE CRISPINE...)",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 1951,
+      "text_es": "Requena cae en la hoja 720 del Mapa Topografico Nacional 1:50.000 y Benaguasil en la hoja 695, la de Liria. De las dos hay primera edicion de 1938 y edicion de 1951, y ademas una minuta dibujada a mano hacia 1950. En esas hojas ya se ve la Requena moderna con su huerta verde a lo largo del rio, la carretera de Madrid a Valencia y el ferrocarril, y el Benaguasil con su estacion, el cerro de Montiel y la red de acequias en azul.",
+      "quote": "Primera Edicion MTN50 | Nombre: Requena | Numero: 0720 | Ano: 1951 | Ediciones: 1938cgn,1951nnn,2007cns",
+      "url": "https://www.ign.es/wms/primera-edicion-mtn?service=WMS&version=1.3.0&request=GetFeatureInfo&layers=MTN50&query_layers=MTN50&crs=CRS:84&bbox=-1.1104,39.48268125,-1.0904,39.49391875&width=400&height=225&i=200&j=112&info_format=text/html",
+      "page": "Respuesta GetFeatureInfo del WMS 'Primera edicion MTN' del IGN, consultado el 26-12-2026",
+      "confidence": "PROBADO"
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/n33/plani_req.png",
+      "title": "Planimetria del termino de Requena, Instituto Geografico y Estadistico",
+      "caption_es": "El plano a mano de Requena, acabado el 1 de febrero de 1903. Un topografo recorrio el termino con una libreta y fue poniendo el nombre de cada cosa: la Fuente de Flores, El Regajo, las Ollerias, la Casa del Trillero, la Casa de Pichel, los Hondos del Pino, el Capote, el Gollizno. Si una familia vivia en el campo, su casa esta aqui dibujada y escrita.",
+      "year": "1903 (1 de febrero)",
+      "place": "Requena (Valencia)",
+      "author": "Instituto Geografico y Estadistico (hoy Instituto Geografico Nacional). Documento 460803",
+      "license": "«Se permite el acceso a este servicio en cualquier caso siempre que se mencionen la autoria y propiedad del IGN del siguiente modo: \"© Instituto Geografico Nacional de Espana\"» (AccessConstraints del WMS de Planimetrias). El servicio declara ademas Fees: 'No se aplican condiciones'.",
+      "page_url": "https://www.ign.es/wms/minutas-cartograficas?request=GetCapabilities&service=WMS",
+      "quote": "Municipio: Requena (Valencia/Valencia) / Tipo: Planimetria / Fecha: 1903-02-01 / Documento: 460803",
+      "note": "LA MEJOR DEL LOTE, junto con la de Benaguasil. Descargada del WMS 'Planimetrias de Espana (1870-1950)' del IGN con GetMap, bbox CRS:84 -1.1229,39.4756,-1.0779,39.5009, 1920x1080 px. Se puede pedir del mismo servicio a cualquier tamano y encuadre. Vista reducida en photos/n33/p_plani_req.jpg. Formato 16:9: SIRVE DE CABECERA.",
+      "crop": "bbox CRS:84 = -1.1229,39.47559375,-1.0779,39.50090625"
+    },
+    {
+      "file": "photos/n33/plani_ben.png",
+      "title": "Planimetria del termino de Benaguasil, Instituto Geografico y Estadistico",
+      "caption_es": "El mismo trabajo, en Benaguasil, acabado el 22 de noviembre de 1905. Aqui los nombres estan en valenciano: Topairet, Picador, Els Yesares, Cremals, el Marjal, el Fondo, la Senda de Beniaro. En medio del plano, el cerro de Montiel con su ermita, y cruzandolo todo la acequia de Benaguacil, que es la que da de beber a la huerta desde hace siglos.",
+      "year": "1905 (22 de noviembre)",
+      "place": "Benaguasil (Valencia)",
+      "author": "Instituto Geografico y Estadistico (hoy Instituto Geografico Nacional). Documento 460071",
+      "license": "«Se permite el acceso a este servicio en cualquier caso siempre que se mencionen la autoria y propiedad del IGN del siguiente modo: \"© Instituto Geografico Nacional de Espana\"» (AccessConstraints del WMS de Planimetrias).",
+      "page_url": "https://www.ign.es/wms/minutas-cartograficas?request=GetCapabilities&service=WMS",
+      "quote": "Municipio: Benaguasil (Valencia/Valencia) / Tipo: Planimetria / Fecha: 1905-11-22 / Documento: 460071",
+      "note": "LA MEJOR DEL LOTE junto con la de Requena. 1920x1080 px. Vista reducida en photos/n33/p_plani_ben.jpg. Formato 16:9: SIRVE DE CABECERA.",
+      "crop": "bbox CRS:84 = -0.6181,39.58435,-0.5631,39.60405"
+    },
+    {
+      "file": "photos/n33/lopez1788_requena_benaguacil.jpg",
+      "title": "Requena, Benaguacil y la raya de Castilla, en el mapa de Tomas Lopez de 1788 (recorte)",
+      "caption_es": "Una franja del gran mapa del Reyno de Valencia que grabo Tomas Lopez en 1788. A la izquierda, fuera del reino, Utiel y Requena; a la derecha, dentro, Benaguacil y la Puebla de Benaguacil, Liria y Valencia con su Albufera. Y en medio, escrito con letra fina sobre el camino de Madrid, el detalle que lo explica todo: 'Mojon divisorio de Castilla y Valencia'.",
+      "year": "1788",
+      "place": "Reino de Valencia y raya de Castilla (Requena, Utiel, Benaguacil, Liria, Valencia)",
+      "author": "Tomas Lopez de Vargas Machuca (1730-1802). Ejemplar de la David Rumsey Historical Map Collection, digitalizado por Internet Archive",
+      "license": "«Public domain» (plantillas PD-old-100-expired y CC-PD-Mark en la ficha de Wikimedia Commons)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:(Composite_map)_Mapa_geografico_del_reyno_de_Valencia_-_dividido_en_sus_trece_Gobernaciones_o_Partidos_..._Por_Don_Thomas_(IA_dr_composite-map-mapa-geografico-del-reyno-de-valencia-dividido-en-sus-tre-11510110).jpg",
+      "quote": "Mapa geografico del reyno de Valencia, dividido en sus trece Gobernaciones o Partidos ... Por Don Thomas Lopez ... 1788 / 'Composite map of Reyno de Valencia, sheets 78-81. 1 map on 4 sheets. Engraved outline hand colored map with title carthouche.'",
+      "note": "UNA DE LAS DOS O TRES MAS BONITAS. 2000x940 px, proporcion 2,13:1: SIRVE DE CABECERA y es la unica imagen que junta los dos pueblos de la familia. Recortada del original de 18.426 x 16.140 px. Ficha del IGN del mismo mapa: https://www.ign.es/web/catalogo-cartoteca/resources/pdfcards/card028433.pdf",
+      "crop": "Recorte (620,1250)-(1620,1720) sobre la version de 3840 px de ancho; el mapa entero esta en photos/n33/lopez1788_3840.jpg y una vista general en lopez1788_mapa_entero.jpg"
+    },
+    {
+      "file": "photos/n33/cassaus1752_regne.jpg",
+      "title": "El Reyno de Valencia dividido en sus dos goviernos, 1752 (segun el mapa de Cassaus)",
+      "caption_es": "Un mapa de 1752 que mira al oeste en vez de al norte, asi que la costa queda abajo y el mar a los pies. En la cartela hay dos galeones, una serpiente marina y un triton con tridente. Si se busca despacio aparecen los dos pueblos: 'Requena' bajo la palabra CASTILLA, y 'Benaguacil' en la huerta, al lado de Benisanos y de Liria.",
+      "year": "1752",
+      "place": "Reino de Valencia",
+      "author": "Anonimo, basado en el mapa de Francisco Antonio Cassaus. Publicado en 'De bello rustico Valentino' de Josep Manuel Minyana (La Haya, 1752), libro editado por Gregori Mayans",
+      "license": "«Public domain» (PD-old-100-expired y PD-scan en la ficha de Wikimedia Commons)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:El_reyno_de_Valencia_dividido_en_sus_dos_goviernos_(1752).jpg",
+      "quote": "El Reyno de Valencia dividido en sus dos goviernos, que son Valencia, y Orihuela, y dos Tenencias, que son Xativa, y Castellon (325 x 182 mm; escala 1/1.150.000 c.). Mapa del regne de Valencia, basat en el de Cassaus",
+      "note": "UNA DE LAS DOS O TRES MAS BONITAS. 1280x733 px, proporcion 1,75:1: SIRVE DE CABECERA. Los recortes donde se leen los dos nombres estan en photos/n33/cassaus1752_detalle_requena.png y cassaus1752_detalle_benaguacil.png. Se puede pedir mas resolucion a Commons cuando deje de dar 429.",
+      "crop": "Imagen completa"
+    },
+    {
+      "file": "photos/n33/environs_requena_1824.jpg",
+      "title": "Environs de Requena, Royaume de Valence",
+      "caption_es": "La imagen mas antigua que tenemos de Requena, de 1824. Unas casas agarradas a la pena en la entrada del pueblo, dos figuras pequenas en el camino, pitas y una palmera al fondo. La dibujo el general Bacler d'Albe, que fue el cartografo de Napoleon y estuvo en la guerra de Espana: es la lamina 70 del tomo II de sus 'Recuerdos pintorescos'.",
+      "year": "1824",
+      "place": "Requena (Valencia)",
+      "author": "Louis Albert Guillain Bacler d'Albe (1761-1848), dibujo; Godefroy Engelmann (1788-1839), litografia. Lamina 'T.II Pl.70' de 'Souvenirs pittoresques du general Bacler d'Albe. T. II Campagne d'Espagne', Paris, 1824",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark 1.0, segun el campo edmRights de Europeana)",
+      "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=8014",
+      "quote": "Resumen: Descripcion: vista de unas casas, de estilo castellano, en la entrada de Requena / Inscripcion en parte sup. derecha: \"T.II Pl.70\"",
+      "note": "Formato vertical (400x527 px): NO sirve de cabecera, va de ilustracion dentro de la pagina. Solo he podido bajar la miniatura de 400 px a traves del servicio de miniaturas de Europeana, porque bivaldi.gva.es no responde desde aqui. El original grande esta en Bivaldi, imagen 10708530. Ficha en Europeana: https://www.europeana.eu/item/343/https___hispana_mcu_es_lod_oai_bivaldi_gva_es_8014_ent0",
+      "crop": "Imagen completa, con el passepartout de la lamina"
+    },
+    {
+      "file": "photos/n33/req_mtn50_wide.png",
+      "title": "Requena en la primera edicion del Mapa Topografico Nacional 1:50.000 (hoja 720)",
+      "caption_es": "Requena vista desde arriba a mitad del siglo XX. En verde, la huerta larga y estrecha que va siguiendo el rio; en rojo, el caserio y la carretera de Madrid a Valencia que pasa por debajo del pueblo; y alrededor, nombres que llevan siglos ahi: Fuencaliente, El Regajo, la Fuente de Flores, el Capote, San Blas, Casa Blanca.",
+      "year": "1951 (hoja 720 'Requena'; hay tambien edicion de 1938)",
+      "place": "Requena (Valencia)",
+      "author": "Instituto Geografico y Catastral / Instituto Geografico Nacional",
+      "license": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN'); Fees: «No se aplican condiciones»",
+      "page_url": "https://www.ign.es/wms/primera-edicion-mtn?request=GetCapabilities&service=WMS",
+      "quote": "Primera Edicion MTN50 / Nombre: Requena / Numero: 0720 / Ano: 1951",
+      "note": "2200x1100 px, proporcion 2:1: SIRVE DE CABECERA, y sin costura entre hojas. Vista reducida en photos/n33/p_req_mtn50_wide.jpg",
+      "crop": "bbox CRS:84 = -1.1379,39.46125,-1.0629,39.49875"
+    },
+    {
+      "file": "photos/n33/ben_mtn50.png",
+      "title": "Benaguasil en la primera edicion del Mapa Topografico Nacional 1:50.000 (hoja 695, Liria)",
+      "caption_es": "Benaguasil a mitad del siglo XX, con su casco apretado en rojo, la estacion del trenet al lado, el cerro de Montiel a poniente y toda la huerta cruzada de acequias azules. Alrededor, los nombres de siempre: Picador, BenialI, El Campes, El Fondo, Els Cremants, la Nahora.",
+      "year": "1951 (hoja 695 'Liria'; hay tambien edicion de 1938)",
+      "place": "Benaguasil (Valencia)",
+      "author": "Instituto Geografico y Catastral / Instituto Geografico Nacional",
+      "license": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN'); Fees: «No se aplican condiciones»",
+      "page_url": "https://www.ign.es/wms/primera-edicion-mtn?request=GetCapabilities&service=WMS",
+      "quote": "Primera Edicion MTN50 / Nombre: Liria / Numero: 0695 / Ano: 1951",
+      "note": "1920x1080 px, 16:9: SIRVE DE CABECERA. Vista reducida en photos/n33/p_ben_mtn50.jpg",
+      "crop": "bbox CRS:84 = -0.6181,39.57873,-0.5631,39.60967"
+    },
+    {
+      "file": "photos/n33/ben_min.png",
+      "title": "Minuta cartografica de la hoja 695 (Liria): Benaguasil",
+      "caption_es": "La minuta: el borrador dibujado a mano del que luego salio el mapa impreso. Esta en tinta sepia y verde, sin colores chillones, y se lee todavia mejor: 'Acequia de Benaguacil', 'Marjal', 'Montiel', 'Villamarchante', 'Els Cremants'. Tiene el aire de un cuaderno de campo.",
+      "year": "1950 (ano de edicion de la minuta de la hoja 0695)",
+      "place": "Benaguasil (Valencia)",
+      "author": "Instituto Geografico y Catastral / Instituto Geografico Nacional",
+      "license": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN', capa 'catastrones' = Minutas MTN50 1910-1970)",
+      "page_url": "https://www.ign.es/wms/primera-edicion-mtn?request=GetCapabilities&service=WMS",
+      "quote": "Minutas MTN50 (1910-1970) / Nombre: Liria / Numero: 0695 / Ano de edicion: 1950 / Descarga: MinMTN50H0695.zip",
+      "note": "1920x1080 px, 16:9: SIRVE DE CABECERA. Es la mas 'de cuaderno' de todas, muy bonita de fondo con texto encima. Vista reducida en p_ben_min.jpg",
+      "crop": "bbox CRS:84 = -0.6181,39.57873,-0.5631,39.60967"
+    },
+    {
+      "file": "photos/n33/req_min.png",
+      "title": "Minuta cartografica de la hoja 720: Requena",
+      "caption_es": "La version a mano de la hoja de Requena, en sepia y verde. Los mismos caminos y las mismas casas que el mapa impreso, pero con letra de pluma.",
+      "year": "1950 (ano de edicion de la minuta de la hoja 0720)",
+      "place": "Requena (Valencia)",
+      "author": "Instituto Geografico y Catastral / Instituto Geografico Nacional",
+      "license": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN', capa 'catastrones')",
+      "page_url": "https://www.ign.es/wms/primera-edicion-mtn?request=GetCapabilities&service=WMS",
+      "quote": "Minutas MTN50 (1910-1970) / Nombre: Requena / Numero: 0720 / Ano de edicion: 1950 / Descarga: MinMTN50H0720.zip",
+      "note": "1920x1080 px, 16:9: SIRVE DE CABECERA. Vista reducida en p_req_min.jpg",
+      "crop": "bbox CRS:84 = -1.1379,39.46721,-1.0629,39.50939"
+    },
+    {
+      "file": "photos/n33/montiel_xilo_biv.jpg",
+      "title": "Ntra. Sra. de Montiel, venerada en la Villa de Benaguacil",
+      "caption_es": "La Virgen de Montiel, la patrona del cerro que se ve desde toda la huerta de Benaguasil. Un grabado del siglo XVIII, firmado 'Romero', con la Virgen en su altar, corona de doce estrellas y el Nino en el brazo derecho, y a sus pies dos religiosas de rodillas. Es la estampa que la gente del pueblo tenia en casa.",
+      "year": "siglo XVIII (la Biblioteca Valenciana lo fecha entre 1701 y 1800; otro ejemplar, en la Universidad de Navarra, lleva fecha de 1782)",
+      "place": "Benaguasil (Valencia)",
+      "author": "Firmado 'Romero'. Biblioteca Valenciana Nicolau Primitiu",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark 1.0, campo edmRights de Europeana). El ejemplar paralelo de la Universidad de Navarra esta como http://creativecommons.org/publicdomain/zero/1.0/ (CC0)",
+      "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=6962",
+      "quote": "Resumen: Descripcion: la Virgen de Montiel representada de cuerpo entero y de frente en un altar. Viste manto y corona con 12 estrellas. Sustenta al Nino en su brazo derecho. A sus pies dos religiosas vestidas con el habito de rodillas / 1 estampa : xilografia ; imagen 9 x 6'5 cm. Inscripcion del otro ejemplar: \"N.TRA. S.RA. DE MONTIEL venerada en la villa de Benaguacil. Propiedad de las Religiosas Capuchinas de la Ensenanza y Caridad de Ntra. S.ra de Montiel en Benaguacil.\"",
+      "note": "Formato vertical (400x610 px): NO sirve de cabecera. La miniatura de Bivaldi lleva una marca de agua ('Biblioteca Valenciana Nicolau Primitiu') que habria que quitar usando el ejemplar CC0 de la Universidad de Navarra: https://hdl.handle.net/10171/24960 (fichero https://dadun.unav.edu/bitstreams/f0b1b546-05b9-46bf-9744-f0a0097e9e47/download, que desde aqui da 403).",
+      "crop": "Imagen completa"
+    },
+    {
+      "file": "photos/n33/lopez1788_3840.jpg",
+      "title": "Mapa geografico del Reyno de Valencia, dividido en sus trece gobernaciones (entero)",
+      "caption_es": "El mapa entero de Tomas Lopez, de 1788, coloreado a mano: el reino en vertical con el Mediterraneo a un lado, una cartela con lazos y guirnaldas, un mapa pequeno de la huerta de Valencia en una esquina y, a la derecha, la lista impresa de todos los curas y conventos del reino.",
+      "year": "1788",
+      "place": "Reino de Valencia",
+      "author": "Tomas Lopez de Vargas Machuca, 'Geografo de los Dominios de S.M.'. Dedicado al conde de Floridablanca",
+      "license": "«Public domain» (PD-old-100-expired, CC-PD-Mark)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:(Composite_map)_Mapa_geografico_del_reyno_de_Valencia_-_dividido_en_sus_trece_Gobernaciones_o_Partidos_..._Por_Don_Thomas_(IA_dr_composite-map-mapa-geografico-del-reyno-de-valencia-dividido-en-sus-tre-11510110).jpg",
+      "quote": "Mapa Geografico del Reyno de Valencia, dividido en sus trece gobernaciones o partidos: dedicado al Excelentisimo Senor Don Joseph Monino, Conde de Florida-Blanca [...] Escala [ca. 1:390.000] / 1 mapa en 4 hojas: 78,5 x 73 cm (las cuatro hojas unidas)",
+      "note": "3840x3364 px (el original en Commons es de 18.426 x 16.140). Formato casi cuadrado: NO sirve de cabecera entero, pero si recortado (ver lopez1788_requena_benaguacil.jpg). Ficha del IGN: https://www.ign.es/web/catalogo-cartoteca/resources/pdfcards/card028433.pdf",
+      "crop": "Imagen completa"
+    }
+  ],
+  "otros_mapas_localizados_sin_descargar": [
+    {
+      "titulo": "Mapa del Reyno de Valencia con las nuevas divisiones",
+      "autor": "A. H. Dufour, grabado en Paris, plancha 7 del 'Atlas Nacional de Espana'",
+      "anio": "1843 (1.a ed. 1838) y 1849",
+      "licencia_citada": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) segun la ficha de Wikimedia Commons, con credito al IGN",
+      "url": "https://commons.wikimedia.org/wiki/File:Mapa_del_Reyno_de_Valencia_con_las_nuevas_divisiones.jpg",
+      "nota": "6500 x 8902 px. Es el primer mapa que ya lleva la division en provincias de 1833, y todo el lateral derecho esta ocupado por notas historicas y estadisticas, muy decorativo. NO lo he podido bajar: upload.wikimedia.org daba 429 ('Too many requests') todo el rato. Ficha del IGN: https://www.ign.es/web/catalogo-cartoteca/resources/pdfcards/card001766.pdf"
+    },
+    {
+      "titulo": "Mapa del Reyno de Valencia",
+      "autor": "Antonio Josef Cavanilles; lo grabo Tomas Lopez Enguidanos",
+      "anio": "1795",
+      "licencia_citada": "no comprobada (ficha de catalogo del IGN, sin imagen libre localizada)",
+      "url": "https://www.ign.es/web/catalogo-cartoteca/resources/pdfcards/card023626.pdf",
+      "nota": "Es el mapa que acompana a las famosas 'Observaciones sobre la Historia Natural... del Reyno de Valencia' de Cavanilles, basado en el de Tomas Lopez pero comprobado por el autor sobre el terreno. El libro entero esta digitalizado por la BNE y subido a Commons: File:Observaciones sobre la historia natural... - bdh0000129705 - Volumen 1.pdf"
+    },
+    {
+      "titulo": "Mapa de la Provincia y Obispado de Cuenca",
+      "autor": "Tomas Lopez, Madrid",
+      "anio": "1766",
+      "licencia_citada": "no comprobada",
+      "url": "https://www.ign.es/web/catalogo-cartoteca/resources/pdfcards/card028411.pdf",
+      "nota": "IMPORTANTE para Requena: hasta 1851 Requena era de la provincia y del obispado de CUENCA, asi que este es 'su' mapa provincial del siglo XVIII. Curiosidad: esta orientado con el oeste arriba. No he localizado una copia digital libre; vale la pena buscarla en la Biblioteca Digital Hispanica."
+    },
+    {
+      "titulo": "Regni Valentiae Typus / Valentia Regnum",
+      "autor": "Jodocus Hondius, Gerard Mercator, Willem Blaeu, Petrus Bertius (varias ediciones)",
+      "anio": "1606, 1616, 1632, 1634, 1709",
+      "licencia_citada": "no comprobada",
+      "url": "https://www.ign.es/web/catalogo-cartoteca/resources/pdfcards/card030848.pdf",
+      "nota": "Los mapas holandeses clasicos del reino, con cartelas decoradas. Fichas del IGN: card030848 (Hondius 1606), card027498 (Bertius 1616), card025343 (Mercator-Hondius 1632), card029428 (Blaeu 1634), card023380 (Hondius/Valk y Schenk 1709). Son pequenos y en ellos Requena cae fuera o en el mismisimo borde."
+    },
+    {
+      "titulo": "Provincia de Valencia (Atlas de Espana de Bachiller)",
+      "autor": "Millana (dib.), Benito Cuaranta (grab.), Lit. Bachiller, Madrid",
+      "anio": "1852",
+      "licencia_citada": "no comprobada",
+      "url": "https://www.ign.es/web/catalogo-cartoteca/resources/pdfcards/card024377.pdf",
+      "nota": "Es el primer mapa provincial escolar en el que Requena YA es de Valencia (el cambio fue en 1851). Bonito detalle para la pagina si se consigue la imagen."
+    },
+    {
+      "titulo": "Mapa de la provincia de Valencia, medalla de oro de la Exposicion Regional Valenciana",
+      "autor": "Luis B. de Miquel y Roperto; dibujo y grabo Manuel Fernandez",
+      "anio": "1883",
+      "licencia_citada": "no comprobada",
+      "url": "https://www.ign.es/web/catalogo-cartoteca/resources/pdfcards/card003245.pdf",
+      "nota": "1:200.000, 88 x 67 cm, con curvas de nivel cada 100 m y 'abundante y muy cuidada' rotulacion. Seria el mapa de la epoca de los bisabuelos. No localizada imagen libre."
+    }
+  ],
+  "sensitive": [],
+  "dead_ends": [
+    {
+      "source": "bivaldi.gva.es (Biblioteca Valenciana Digital)",
+      "what": "No responde desde aqui: todas las peticiones acaban en 'connection reset' (codigo 000) o 503, con curl y con WebFetch, con reintentos. He tenido que leer las fichas por la API de Europeana y bajar solo las miniaturas de 400 px. Los originales grandes siguen alli."
+    },
+    {
+      "source": "upload.wikimedia.org / commons.wikimedia.org",
+      "what": "429 'Too many requests' casi continuo. Ademas, upload.wikimedia.org solo sirve miniaturas en tamanos de su lista (320, 640, 800, 1024, 1280, 1920, 2560, 3840 px): cualquier otro ancho da 400. Pude bajar el mapa de 1752 a 1280 px y el de Tomas Lopez a 3840 px; el de Dufour de 1849 no hubo manera."
+    },
+    {
+      "source": "davidrumsey.com",
+      "what": "Tiene una pantalla de 'Verify Access' antes de la ficha; no devuelve metadatos a un cliente automatico. Respetado, no rodeado. Las mismas imagenes estan en Internet Archive y en Wikimedia Commons."
+    },
+    {
+      "source": "bdh-rd.bne.es (Biblioteca Digital Hispanica) y prensahistorica.mcu.es (Biblioteca Virtual de Prensa Historica)",
+      "what": "403 desde esta sesion, con y sin navegador declarado. Por eso NO he podido vaciar la Hemeroteca Digital en busca de grabados de Requena o Benaguasil en La Ilustracion Espanola y Americana, El Museo Universal o el Semanario Pintoresco Espanol. Que no los haya encontrado no significa que no existan: es un hueco pendiente."
+    },
+    {
+      "source": "hispana.mcu.es",
+      "what": "429 'Too many requests'."
+    },
+    {
+      "source": "dadun.unav.edu (Universidad de Navarra)",
+      "what": "403 al bajar el fichero del grabado CC0 de la Virgen de Montiel de 1782. La ficha si se lee por Europeana."
+    },
+    {
+      "source": "Grabados de Requena y Benaguasil en revistas ilustradas del XIX",
+      "what": "NO ENCONTRADO. Busquedas en Europeana ('Requena grabado': 12 resultados, todos villancicos de Cadiz menos la litografia de 1824; 'Benaguacil': 29 resultados, todos pleitos del XVIII, tesis modernas y estampas de la Virgen de Montiel) y en buscadores generales. Ninguna estampa de los dos pueblos en esas revistas. Puede que simplemente no se publicara ninguna: ni Requena ni Benaguasil eran destino de viajeros romanticos."
+    },
+    {
+      "source": "Planos del Catastro de Ensenada",
+      "what": "NO ENCONTRADO, y hay una razon: el Catastro de Ensenada (1749-1756) solo se hizo en la Corona de Castilla, asi que cubre Requena (que entonces era de Cuenca) pero NO Benaguasil, que era del Reino de Valencia y se regia por el Equivalente. Y del de Ensenada lo que se conserva son las Respuestas Generales escritas, no planos dibujados: los 'planos' de poblacion son excepcionales."
+    },
+    {
+      "source": "Institut Cartografic de Catalunya (cartotecadigital.icgc.cat)",
+      "what": "Responde (200), pero no lo he explorado: no tocaba, porque los dos pueblos del encargo son valencianos. Queda para quien siga la rama catalana de los Arus."
+    },
+    {
+      "source": "Hojas Coello de Valencia",
+      "what": "NO ENCONTRADO en el catalogo de la Cartoteca del IGN ni en Commons. De la epoca (1852-1883) lo que si hay es el Atlas de Bachiller de 1852 y el mapa de Miquel y Roperto de 1883."
+    }
+  ],
+  "manual_visits": [
+    {
+      "url": "https://bivaldi.gva.es/es/consulta/registro.do?id=8014",
+      "why": "Bajar en alta resolucion la litografia de 1824 'Environs de Requena, Royaume de Valence' (imagen 10708530). Desde aqui Bivaldi no responde y solo tengo la miniatura de 400 px de Europeana. Es la imagen mas antigua de Requena de todo el trabajo."
+    },
+    {
+      "url": "https://bivaldi.gva.es/es/consulta/registro.do?id=6962",
+      "why": "Lo mismo con el grabado de la Virgen de Montiel de Benaguasil (imagen 10613227), para tenerlo sin la marca de agua."
+    },
+    {
+      "url": "https://hdl.handle.net/10171/24960",
+      "why": "Ejemplar CC0 del mismo grabado de la Virgen de Montiel, fechado en 1782 y firmado Romero, en la Universidad de Navarra. Desde aqui el fichero da 403; con un navegador normal deberia bajarse sin problema y es la mejor version legalmente (CC0, sin marca de agua)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Mapa_del_Reyno_de_Valencia_con_las_nuevas_divisiones.jpg",
+      "why": "Bajar el mapa de Dufour de 1849 (6500 x 8902 px, CC BY 4.0). Wikimedia nos daba 429 sin parar. Es el primero con la division provincial moderna y tiene todo el margen derecho lleno de notas, muy decorativo."
+    },
+    {
+      "url": "https://centrodedescargas.cnig.es/CentroDescargas/",
+      "why": "Descargar enteras y en alta resolucion la hoja 720 (Requena) y la hoja 695 (Liria, donde cae Benaguasil): primera edicion del MTN50 de 1938 y de 1951, y las minutas MinMTN50H0720.zip y MinMTN50H0695.zip. Lo que yo traigo son recortes del WMS, buenos para la web pero no son el fichero completo."
+    },
+    {
+      "url": "https://www.ign.es/wms/minutas-cartograficas?request=GetCapabilities&service=WMS",
+      "why": "Servicio WMS 'Planimetrias de Espana (1870-1950)'. De aqui salen las dos joyas (Requena 1903 y Benaguasil 1905) y se pueden pedir mas encuadres y mas tamano: por ejemplo las aldeas de Requena una a una (Campo Arcis, Los Pedrones, El Derramador, San Antonio, La Portera, Hortunas), que es donde conviene buscar a los Gomez y a los Navarro."
+    },
+    {
+      "url": "https://prensahistorica.mcu.es/",
+      "why": "Buscar 'Requena' y 'Benaguacil' en La Ilustracion Espanola y Americana, El Museo Universal y el Semanario Pintoresco Espanol. Desde aqui da 403. Es el unico hueco grande que dejo."
+    },
+    {
+      "url": "https://bdh.bne.es/",
+      "why": "Buscar el 'Mapa de la Provincia y Obispado de Cuenca' de Tomas Lopez (1766), que es el mapa provincial 'propio' de Requena antes de 1851, y el mapa de Cavanilles de 1795. La BNE da 403 desde aqui."
+    }
+  ],
+  "para_los_demas_agentes": {
+    "nombres_de_casas_de_campo_de_requena_en_la_planimetria_de_1903": [
+      "Casa de Medrano", "Fuente de Flores", "El Regajo", "Fuencaliente", "Ollerias (barrio)", "Casa del Trillero", "Casa de Pichel", "Casa del Cerrito", "Hondos del Pino", "Capote", "Gollizno", "Penuela", "Ponton", "Casa Blanca", "Manantial de Casa Blanca", "La Loma", "Molino del Carrecher", "Fuente Bernal", "Pedrera", "Canada del Canto", "San Blas", "Cerrito", "Lomas de D. Juan", "Los Visos", "Torre Blanca"
+    ],
+    "nombres_de_campo_de_benaguasil_en_la_planimetria_de_1905": [
+      "Montiel y Ermita de Montiel", "Topairet", "Picador", "Els Yesares", "Cremals / Els Cremants", "Mina de Kaolin", "La Nahora", "El Marjal", "El Fondo", "El Campes", "Beniali", "Senda de Beniaro", "Cami de Valencia", "Acequia de Benaguacil", "L'Alborgi", "Mas de la Barca", "Pla de la Barca", "La Torre"
+    ],
+    "aldeas_de_requena_segun_madoz_con_vecinos": {
+      "Rebollar (de Arriba y de Abajo)": 40,
+      "Hortunas": 41,
+      "Los Pedrones": 61,
+      "La Portera": 35,
+      "Campo Arcis": 81,
+      "Albosa": 82,
+      "Casa de Lazaro": 70,
+      "El Derramador": 111,
+      "San Antonio (Sta. Maria de la Vega, San Juan, Turquia, Barrio-arroyo)": 192,
+      "Villar de Olmos (Las Nogueras, Villar de Salas, Villar de Olmos)": 46
+    },
+    "parroquias_de_requena_en_1849": ["San Salvador (la principal, arciprestal; aneja Venta del Moro)", "San Nicolas (patron de Requena; anejo Fuenterrobres)", "Santa Maria (anejo Villargordo del Cabriel)"],
+    "nota_util": "Para buscar partidas de bautismo de REQUENA hay que ir al Archivo Diocesano de CUENCA para todo lo anterior a 1851, no al de Valencia. Benaguasil siempre fue de la diocesis de Valencia, y su parroquia es la Asuncion; el cura lo nombraba el prior de la Cartuja de Portaceli hasta 1772. Benaguasil era senorio del duque de Medinaceli."
+  }
+}
