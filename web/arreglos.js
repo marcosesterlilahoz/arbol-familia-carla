@@ -68,3 +68,23 @@ A.caps.push({h:'Hasta dónde se podría llegar',p:[
  'Así que el techo de esta rama está en el siglo XVII, y la pregunta bonita es si los Cervera llegaron con aquellos repobladores.',
  'Del apellido Arús, en cambio, la mina está en Barcelona: FamilySearch tiene indexados más de ochocientos mil bautismos de esa provincia.'],s:['libros']});
 }
+{
+// Cada página se queda con los recuerdos de su pueblo, y se limpian dos textos.
+const {FAM}=globalThis.X,A=FAM.arus,G=FAM.gomez;
+const R=A.recuerdos;
+const esBen=r=>/Benaguasil|Camp de Túria|huerta valenciana|cebolla/i.test((r.k||'')+' '+(r.h||''));
+const comun=r=>/Requena, Benaguasil|Requena frente a Benaguasil/i.test(r.k||'');
+A.recuerdos=R.filter(r=>esBen(r)||comun(r));
+G.recuerdos=R.filter(r=>!esBen(r)||comun(r));
+// dos frases que no debían estar
+for(const F of [A,G])for(const r of F.recuerdos){
+ r.p=String(r.p||'')
+  .replace(/Los abuelos la recuerdan como/g,'Quien lo vivió lo recuerda como')
+  .replace(/\s*Aviso importante:\s*/g,' ')
+  .replace(/Benaguasil NO es/g,'Benaguasil no es')
+  .replace(/Conviene saberlo para no atribuirlas a los abuelos de joven\.?/g,'')
+  .replace(/Muchos abuelos reconocen/g,'Mucha gente de allí reconoce')
+  .replace(/\s{2,}/g,' ').trim();
+}
+A.tr='Así se vivía en Benaguasil';G.tr='Así se vivía en Requena';
+}
