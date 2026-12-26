@@ -114,3 +114,51 @@ for(const F of [globalThis.X.FAM.arus,globalThis.X.FAM.gomez]){
  for(const i of F.ir)if(!i.esCasa)i[1]+=d;
 }
 }
+{
+// Que los capítulos se lean como una historia, de lo cercano a lo antiguo.
+const {FAM}=globalThis.X;
+const ordena=(F,orden)=>{
+ const resto=F.caps.filter(c=>!orden.includes(c.h));
+ F.caps=orden.map(h=>F.caps.find(c=>c.h===h)).filter(Boolean).concat(resto);
+};
+ordena(FAM.arus,[
+ 'Lo que sabemos hoy',
+ 'Por qué llevamos dos apellidos',
+ 'El apellido Arús lleva a Barcelona',
+ 'Los Arús bajaron tarde, y eso se puede medir',
+ 'La Arús más antigua con fecha: 1819',
+ 'Un Arús en Valencia, en 1933',
+ 'Un Luis Arús Rodríguez, en 1957',
+ 'Dos Arús que no son de la familia',
+ 'Un apellido que es una pista',
+ 'Benaguasil: la pista que sí encaja',
+ 'Ciento dos de setecientos sesenta y tres',
+ 'Los Castillo de Benaguasil, desde 1868',
+ 'Cuatro de los dieciséis mayores propietarios eran Cervera',
+ 'Tres casillas seguidas en el mapa',
+ 'El apellido doble sigue allí',
+ '¿De cuál de los tres pueblos?',
+ 'El pueblo se quedó vacío, y lo volvieron a llenar',
+ 'Dos reinos, sesenta kilómetros',
+ 'Hasta dónde se podría llegar']);
+ordena(FAM.gomez,[
+ 'Lo que sabemos hoy',
+ 'Por qué llevamos dos apellidos',
+ 'Felipe y Dionisio, juntos, en Requena',
+ 'Requena, y esta vez con papeles',
+ 'Requena no es un pueblo, son diez',
+ 'Un apellido raro y tres de los más corrientes',
+ 'El pueblo de los Cangas está donde nadie lo esperaba',
+ 'Los anuarios, o quién era quién en cada pueblo',
+ 'Dos mil trescientos vecinos, leídos uno a uno',
+ 'Cómo se llamaba la gente entonces',
+ 'Cómo era un libro de nacimientos de entonces',
+ 'Los dos apellidos, ya juntos, hace dos siglos',
+ 'Mil ochocientos cuarenta y uno: cinco generaciones de golpe',
+ 'Dos reinos, sesenta kilómetros',
+ 'Hasta dónde se podría llegar',
+ 'Un aviso para quien vaya a buscar']);
+// y el primer capítulo de los Arús, sin prometer de más
+const c=FAM.arus.caps.find(x=>x.h==='Benaguasil: la pista que sí encaja');
+if(c)c.h='Benaguasil, la primera pista';
+}
