@@ -24,3 +24,11 @@ CASA('arus',{t:'Y uno en Valencia',sueltos:1,n:[{a:'a_ramon'},{a:'a_juan'},{a:'a
 arma();
 A.caps.push({h:'Un Arús en Valencia, en 1933',p:['Hemos buscado el apellido Arús en todo lo que publicó el Estado desde 1661 hasta 1959, documento a documento. Aparece unas veinte veces, y casi siempre en la provincia de Barcelona.','Solo una vez en Valencia: en 1933, Ramón Arús Net era vocal obrero del Jurado Mixto de la Industria Hotelera de Valencia. Representaba a los camareros.','No sabemos si era pariente. Pero si la familia bajó de Cataluña a Valencia, alguien tuvo que hacer ese viaje, y este es el único que hemos podido ver haciéndolo.'],s:['gaceta33']});
 }
+{
+const {SRC,FAM}=globalThis.X,A=FAM.arus;
+SRC.ine266={t:'Ni un Arús en los 266 pueblos de Valencia',c:'el INE, pueblo a pueblo',d:'Instituto Nacional de Estadística, censo de 2025. Consultados los 266 municipios de Valencia, y los de Castellón, Alicante y Murcia',
+ q:'Ningún municipio de la provincia de Valencia alcanza los cinco habitantes con el apellido Arús',u:'https://www.ine.es/apellidos/'};
+A.fuentes.push('ine266');
+A.caps.push({h:'Los Arús bajaron tarde, y eso se puede medir',p:['Hemos preguntado al censo pueblo por pueblo: los 266 de Valencia, y también los de Castellón, Alicante y Murcia. En ninguno hay cinco personas apellidadas Arús. En la provincia de Barcelona, en cambio, salen tablas enteras.','Eso dice algo importante. Si los Arús llevaran en Requena o en Benaguasil desde el siglo XIX, hoy habría decenas, como pasa con los Cervera en Benaguasil. No hay ninguno.','Así que lo más probable, con bastante diferencia, es que los Arús llegaran a Valencia hace poco, en el siglo XX, y que lo valenciano de la familia venga por el otro lado: por los Castillo y los Cervera de Benaguasil, y por los Gómez y los Navarro de Requena.','Es un buen ejemplo de que a veces no encontrar nada también es una respuesta.'],s:['ine266','idescat']});
+A.preg.splice(1,0,'¿En qué momento llegó la familia Arús a Valencia, y de dónde vino? Todo apunta a que fue en el siglo XX y desde Barcelona.');
+}
