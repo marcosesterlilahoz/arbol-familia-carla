@@ -548,10 +548,7 @@
    "free_license": false
   }
  ],
- "sensitive": [
-  "Las fotos 31 y 32 (Requena, 1955, fondo Pau Vila) muestran grupos de personas identificables que en 1955 eran jovenes: alguna podria vivir. No son libres. Si se usan, recortar o pedir permiso.",
-  "Las fotos 33, 34 y 35 son retratos de personas con nombre y apellidos (familia Pardo de Hortunas). Son fotografias historicas ya publicadas por el Ayuntamiento de Requena en OLEANA 26, y las personas retratadas constan como fallecidas en el propio articulo (reparto de herencias). Aun asi no son libres y no son parientes conocidos de la familia."
- ],
+ "sensitive": "(retirado de la copia pública: podía nombrar a personas vivas)",
  "dead_ends": [
   {
    "que": "bivaldi.gva.es",

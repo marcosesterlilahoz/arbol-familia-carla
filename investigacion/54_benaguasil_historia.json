@@ -357,12 +357,7 @@
    "note": "NO DESCARGADA (reintentado dos veces, con pausa de 2,5 minutos y user-agent descriptivo; HTTP 429 las dos veces) (HTTP 429). URL directa: https://upload.wikimedia.org/wikipedia/commons/c/c7/RTuria1_Benaguasil.jpg"
   }
  ],
- "sensitive": [
-  {
-   "asunto": "Guerra Civil, octubre de 1936",
-   "nota": "En el choque entre el comité local y un grupo de la Columna de Hierro hubo muertos de los dos bandos, y después aviación republicana contra ese grupo. No se recogen nombres de víctimas ni detalles: no van a la página."
-  }
- ],
+ "sensitive": "(retirado de la copia pública: podía nombrar a personas vivas)",
  "dead_ends": [
   "upload.wikimedia.org, commons.wikimedia.org y es.wikipedia.org: HTTP 429 «Too many requests» toda la sesión (el texto del artículo sí se pudo leer antes del bloqueo; las imágenes no). No se insistió más de tres veces.",
   "eduwp.edu.gva.es (registro de Patrimonio Cultural Valenciano, ficha de inmueble id=4809): «Aplicación fuera de servicio… temporalmente fuera de servicio por motivos técnicos». No se pudo obtener la ficha BIC de la torre ni del castillo.",
