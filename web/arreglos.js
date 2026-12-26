@@ -162,3 +162,28 @@ ordena(FAM.gomez,[
 const c=FAM.arus.caps.find(x=>x.h==='Benaguasil: la pista que sí encaja');
 if(c)c.h='Benaguasil, la primera pista';
 }
+{
+// Corrección: no existe ningún «Miguel Cervera Durá» en los papeles. El concejal
+// de 1896 era Miguel Cervera, y en la lista de 1882 el único Miguel Cervera del
+// pueblo es Miguel Cervera Arrué. Y Juan Bautista sale dos veces, en dos fichas.
+const {P,FAM}=globalThis.X,A=FAM.arus;
+if(P.c_miguel){P.c_miguel.n='Miguel Cervera Arrué';
+ P.c_miguel.p=['En noviembre de 1896 era concejal de Benaguasil: lo nombra, junto a los otros ocho del ayuntamiento, un papel de la Gaceta de Madrid.','El papel solo dice «Miguel Cervera». Que fuera Arrué lo deducimos de que en el censo del pueblo de 1882 no hay ningún otro Miguel Cervera.'];
+ P.c_miguel.cer='prob';}
+// quitar el Juan Bautista repetido de los anuarios y dejar solo el de la Gaceta
+if(P.an_jbca&&P.c_juanb){
+ P.c_juanb.p=['Fue alcalde constitucional de Benaguasil. El 24 de octubre de 1905 firmó un documento oficial del pueblo, y en 1908 seguía siéndolo según los anuarios del comercio.',
+  'Era uno de cuatro hermanos Cervera Arrué que votaban en Benaguasil en 1882: Juan Bautista, Luis, Miguel y Victoriano.'];
+ P.c_juanb.rel='alcalde de Benaguasil';
+ delete P.an_jbca;
+ for(const F of [A]){
+  delete F.pos.an_jbca;delete F.col.an_jbca;
+  F.panel=F.panel.filter(p=>{p[0]=p[0].filter(k=>k!=='an_jbca');return p[0].length});
+  F.lin=F.lin.filter(l=>l[0]!=='an_jbca'&&l[1]!=='an_jbca');
+  F.bodas=F.bodas.filter(b=>b[0]!=='an_jbca'&&b[1]!=='an_jbca');
+ }
+ for(const k in P)if(P[k].r)P[k].r=P[k].r.filter(r=>r[1]!=='an_jbca');
+}
+const c=A.caps.find(x=>x.h==='Cuatro de los dieciséis mayores propietarios eran Cervera');
+if(c)c.p[1]='Y el alcalde del pueblo en 1905 y 1908 era Juan Bautista Cervera Arrué, uno de cuatro hermanos con esos dos apellidos que ya votaban allí en 1882.';
+}
