@@ -371,6 +371,20 @@ const SRC={
   "d": "Real Academia Española y Real Academia Galega",
   "q": "canga. Del celta *cambĭca «madera curva», derivado de *cambos «curvo»",
   "u": "https://dle.rae.es/canga"
+ },
+ "boeReq": {
+  "t": "Tierras en Requena a nombre de un Gómez Martínez y de una Navarro Cangas",
+  "c": "dos anuncios del BOE",
+  "d": "Boletín Oficial del Estado, 2023 y 2024. Anuncios de fincas en el término de Requena",
+  "q": "Gómez Martínez, Dionisio (Herederos de) — polígono 35, Requena · Navarro Cangas — viña de secano, polígono 57, Requena",
+  "u": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-39399"
+ },
+ "ineReq": {
+  "t": "Los apellidos de Requena",
+  "c": "el INE, en Requena",
+  "d": "Instituto Nacional de Estadística, censo de 2024",
+  "q": "Requena: Martínez 986 (46,8 por mil) · Gómez 438 (20,8) · Navarro 389 (18,5)",
+  "u": "https://www.ine.es/apellidos/"
  }
 };
 const F={
@@ -378,6 +392,20 @@ const F={
  "titulo": "El árbol",
  "lead": "Toca a cualquiera para abrir su ficha. Desde ella se salta a sus parientes.",
  "caps": [
+  {
+   "h": "Requena, y esta vez con papeles",
+   "p": [
+    "La familia habla de Requena. Para la rama de la madre, los papeles le dan la razón.",
+    "En el Boletín Oficial del Estado hay anuncios de fincas en el término de Requena. En uno aparecen los herederos de un Dionisio Gómez Martínez, con tierras en el polígono 35. En otro, una Navarro Cangas, con una viña de secano en el polígono 57.",
+    "Dionisio es justo el nombre del hermano del abuelo Felipe. Y Navarro Cangas es un apellido rarísimo: de hecho, es el único «Navarro Cangas» que aparece en todo el BOE.",
+    "Que los dos pares de apellidos de los abuelos maternos caigan en el mismo pueblo es demasiada casualidad. No es una prueba todavía, porque ningún papel los une con la familia, pero es el hilo más gordo que tenemos.",
+    "Requena es además tierra de estos apellidos: Martínez, Gómez y Navarro son allí el doble de frecuentes que en el resto de la provincia."
+   ],
+   "s": [
+    "boeReq",
+    "ineReq"
+   ]
+  },
   {
    "h": "Lo que sabemos hoy",
    "p": [
@@ -678,9 +706,12 @@ const F={
   "idescat",
   "dcvb",
   "ineNac",
-  "rae"
+  "rae",
+  "boeReq",
+  "ineReq"
  ],
  "preg": [
+  "¿Los abuelos Felipe y Ángeles eran de Requena? ¿Hay o hubo tierras o una viña de la familia por allí?",
   "¿De qué pueblo era cada uno de los cuatro abuelos? Es lo primero y lo más importante: con el pueblo se puede buscar en los archivos; sin él, casi nada.",
   "El apellido Cangas también es raro, unas 430 personas. Es asturiano y gallego de origen. ¿Se sabe cómo llegó a la familia?",
   "¿Cómo se llamaban los padres de cada abuelo? Es decir, los ocho bisabuelos, con sus dos apellidos si se saben.",
@@ -796,8 +827,21 @@ const F={
     "n": "Navarro",
     "m": "«El que vino de Navarra»",
     "cifra": 176842,
-    "t": "Hay unos cuatrocientos Navarro por cada Cangas. Nació cuando alguien llegaba de Navarra a un sitio donde eso llamaba la atención, y el mote se le quedó a la familia. Es especialmente valenciano, murciano y aragonés. Coincidir en él no significa nada: hace falta además el pueblo, la casa o la edad.",
-    "mapa": null,
+    "t": "Hay unos cuatrocientos Navarro por cada Cangas. En Requena es el doble de frecuente que en el resto de la provincia. Nació cuando alguien llegaba de Navarra a un sitio donde eso llamaba la atención, y el mote se le quedó a la familia. Es especialmente valenciano, murciano y aragonés. Coincidir en él no significa nada: hace falta además el pueblo, la casa o la edad.",
+    "mapa": [
+     [
+      "Requena",
+      389
+     ],
+     [
+      "Albacete",
+      "mucho"
+     ],
+     [
+      "Valencia",
+      "mucho"
+     ]
+    ],
     "s": "El INE",
     "u": "https://www.ine.es/apellidos/"
    },
