@@ -1,0 +1,523 @@
+{
+ "question": "¿Hay personas REALES con apellido CASTILLO o CERVERA en BENAGUASIL (Benaguacil, Valencia), nacidas antes de 1920, en documentos abiertos? ¿Se pueden agrupar en casas (padres, hijos, hermanos)?",
+ "answer": "SÍ, pero pocos y solo CERVERA. En la Gaceta de Madrid (buscador histórico del BOE, texto completo) han aparecido DOS Cervera de Benaguasil con nombre y apellidos, los dos del gobierno del pueblo y los dos nacidos mucho antes de 1920: D. MIGUEL CERVERA DURÁ, concejal del Ayuntamiento de Benaguasil, suspendido en noviembre de 1896; y D. JUAN BAUTISTA CERVERA ARRUÉ, alcalde constitucional de Benaguasil en octubre de 1905, que firma tres edictos. Son dos casas Cervera distintas (segundo apellido Durá y Arrué). De CASTILLO en Benaguasil NO SE HA ENCONTRADO NADA en fuentes limpias: los dos únicos Castillo ligados a Benaguasil en todo el BOE/Gaceta salen en listas de Responsabilidades Políticas de 1941 y 1944, que por las reglas de este trabajo van aparte y no a la página. De propina, los mismos documentos dan una lista entera de vecinos de Benaguasil con nombre y apellidos entre 1878 y 1907 (Benlloch, Rodríguez, Gómez, Ferrándiz, Andreu, Calaporra, Domingo), que sirve para ver cómo eran las casas del pueblo. No hay ningún matrimonio Castillo-Cervera documentado en Benaguasil: NO ENCONTRADO.",
+ "people": [
+  {
+   "name": "Miguel Cervera Durá",
+   "birth": "antes de 1870 (era concejal en 1896; la ley pedía 25 años cumplidos, así que nació como muy tarde en 1871)",
+   "place": "Benaguasil (Benaguacil), Valencia",
+   "address": "",
+   "trade": "concejal del Ayuntamiento de Benaguasil",
+   "label": "PROBADO (que existió y era de Benaguasil). NO PROBADO ningún parentesco con Concepción Castillo Cervera.",
+   "evidence": "Real orden publicada en la Gaceta de Madrid del 6 de enero de 1897 que confirma la suspensión, decretada el 10 de noviembre de 1896 por el Gobernador civil de Valencia, de varios concejales de Benaguasil. La página 2 del documento da los nombres con los dos apellidos. Leído sobre la imagen de la página, contando las filas de la lista: son siete nombres y Miguel Cervera Durá es el sexto.",
+   "against": "Solo sabemos que era Cervera y de Benaguasil. No hay ni rastro de su mujer, ni de sus hijos, ni de un Castillo a su lado. 'Cervera' en Benaguasil es apellido abundantísimo (24,91 por mil de los nacidos allí), así que coincidir en el apellido no prueba nada. El contexto es un expediente administrativo por faltar a las sesiones del pleno, no un asunto penal.",
+   "quote": "1.º Suspender de los cargos de Concejales, que en la actualidad desempeñan, á Don José Miguel Domingo, D. José Benlloch Sanz, D. Vicente Ferrándiz Juan, D. Manuel Benlloch Domínguez, Don Manuel Benlloch Sanz, D. Miguel Cervera Durá y Don Bautista Calaporra Capilla, nombrando en sustitución de los mismos, en concepto de interinos, igual número de ex Concejales.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1897/006/A00090-00091.pdf",
+   "page": "Gaceta de Madrid núm. 6, de 06/01/1897, páginas 90 a 91 (referencia BOE-A-1897-123); la lista completa está en la página 91, columna 1",
+   "crop": "photos/n20/1897_concejales_benaguasil_miguel_cervera_dura.png"
+  },
+  {
+   "name": "Juan Bautista Cervera Arrué",
+   "birth": "antes de 1880 (alcalde en 1905)",
+   "place": "Benaguasil (Benaguacil), Valencia",
+   "address": "Casa Consistorial de Benaguasil",
+   "trade": "alcalde constitucional de Benaguasil",
+   "label": "PROBADO (que existió y era alcalde de Benaguasil). NO PROBADO ningún parentesco.",
+   "evidence": "Tres edictos municipales seguidos, publicados en la sección 'Administración Municipal' de la Gaceta de Madrid del 28 de octubre de 1905, anunciando la subasta del arriendo de arbitrios municipales de Benaguasil. Los tres los encabeza y los firma él. Leído sobre la imagen de la página.",
+   "against": "Ni una palabra de su familia. No consta ninguna Castillo casada con él ni ningún hijo. El apellido Arrué es raro en Valencia y no vuelve a aparecer en Benaguasil en nada de lo consultado, así que no se puede enlazar con nadie más.",
+   "quote": "D. Juan Bautista Cervera Arrúe, Alcalde constitucional de Benaguacil. Hago saber que á los treinta días hábiles en que aparezca inserto este edicto en la GACETA DE MADRID, tendrá lugar en esta Casa Consistorial... la subasta para el arriendo del arbitrio municipal de degüello de reses... Benaguacil (Valencia) 24 de Octubre de 1905.=Juan Bautista Cervera.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1905/301/A00350-00350.pdf",
+   "page": "Gaceta de Madrid núm. 301, de 28/10/1905, página 350 (referencia BOE-A-1905-6479), columna 4",
+   "crop": "photos/n20/1905_alcalde_juan_bautista_cervera_arrue.png"
+  },
+  {
+   "name": "José Miguel Domingo",
+   "birth": "antes de 1871",
+   "place": "Benaguasil",
+   "address": "",
+   "trade": "concejal",
+   "label": "PROBADO (que existió)",
+   "evidence": "Misma Real orden de 1897: primero de la lista de concejales suspendidos.",
+   "against": "No tiene que ver con Castillo ni Cervera.",
+   "quote": "á Don José Miguel Domingo, D. José Benlloch Sanz...",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1897/006/A00090-00091.pdf",
+   "page": "Gaceta núm. 6, 06/01/1897, p. 91",
+   "crop": "photos/n20/1897_concejales_benaguasil_miguel_cervera_dura.png"
+  },
+  {
+   "name": "José Benlloch Sanz",
+   "birth": "antes de 1871",
+   "place": "Benaguasil",
+   "address": "",
+   "trade": "concejal",
+   "label": "PROBADO (que existió)",
+   "evidence": "Misma Real orden de 1897.",
+   "against": "No es Castillo ni Cervera.",
+   "quote": "D. José Benlloch Sanz",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1897/006/A00090-00091.pdf",
+   "page": "Gaceta núm. 6, 06/01/1897, p. 91",
+   "crop": "photos/n20/1897_concejales_benaguasil_miguel_cervera_dura.png"
+  },
+  {
+   "name": "Manuel Benlloch Sanz",
+   "birth": "antes de 1871",
+   "place": "Benaguasil",
+   "address": "",
+   "trade": "concejal",
+   "label": "PROBADO (que existió)",
+   "evidence": "Misma Real orden de 1897. Lleva los mismos dos apellidos que José Benlloch Sanz.",
+   "against": "No es Castillo ni Cervera.",
+   "quote": "Don Manuel Benlloch Sanz",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1897/006/A00090-00091.pdf",
+   "page": "Gaceta núm. 6, 06/01/1897, p. 91",
+   "crop": "photos/n20/1897_concejales_benaguasil_miguel_cervera_dura.png"
+  },
+  {
+   "name": "Manuel Benlloch Domínguez",
+   "birth": "antes de 1871",
+   "place": "Benaguasil",
+   "address": "",
+   "trade": "concejal",
+   "label": "PROBADO (que existió)",
+   "evidence": "Misma Real orden de 1897.",
+   "against": "No es Castillo ni Cervera.",
+   "quote": "D. Manuel Benlloch Domínguez",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1897/006/A00090-00091.pdf",
+   "page": "Gaceta núm. 6, 06/01/1897, p. 91",
+   "crop": "photos/n20/1897_concejales_benaguasil_miguel_cervera_dura.png"
+  },
+  {
+   "name": "Vicente Ferrándiz Juan",
+   "birth": "antes de 1871",
+   "place": "Benaguasil",
+   "address": "",
+   "trade": "concejal",
+   "label": "PROBADO (que existió)",
+   "evidence": "Misma Real orden de 1897.",
+   "against": "No es Castillo ni Cervera.",
+   "quote": "D. Vicente Ferrándiz Juan",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1897/006/A00090-00091.pdf",
+   "page": "Gaceta núm. 6, 06/01/1897, p. 91",
+   "crop": "photos/n20/1897_concejales_benaguasil_miguel_cervera_dura.png"
+  },
+  {
+   "name": "Bautista Calaporra Capilla",
+   "birth": "antes de 1871",
+   "place": "Benaguasil",
+   "address": "",
+   "trade": "concejal",
+   "label": "PROBADO (que existió)",
+   "evidence": "Misma Real orden de 1897.",
+   "against": "No es Castillo ni Cervera. El apellido puede ser 'Calaforra' mal impreso.",
+   "quote": "Don Bautista Calaporra Capilla",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1897/006/A00090-00091.pdf",
+   "page": "Gaceta núm. 6, 06/01/1897, p. 91",
+   "crop": "photos/n20/1897_concejales_benaguasil_miguel_cervera_dura.png"
+  },
+  {
+   "name": "Vicente Andreu Garrido",
+   "birth": "antes de 1871",
+   "place": "Benaguasil",
+   "address": "",
+   "trade": "concejal",
+   "label": "PROBADO (que existió)",
+   "evidence": "Página 90 de la misma Real orden, en la lista de concejales que dejaban de asistir a las sesiones.",
+   "against": "No es Castillo ni Cervera.",
+   "quote": "D. Vicente Andreu Garrido",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1897/006/A00090-00091.pdf",
+   "page": "Gaceta núm. 6, 06/01/1897, p. 90",
+   "crop": "photos/n20/1897_concejales_benaguasil_lista.png"
+  },
+  {
+   "name": "José Rodríguez",
+   "birth": "antes de 1871",
+   "place": "Benaguasil",
+   "address": "",
+   "trade": "concejal",
+   "label": "PROBADO (que existió)",
+   "evidence": "Página 90 de la Real orden de 1897. Interesa porque RODRÍGUEZ es el apellido de la bisabuela de la rama Arús.",
+   "against": "Solo un apellido, sin el segundo: con 'Rodríguez' a secas no se puede enlazar con nadie. Y los Arús no son de Valencia.",
+   "quote": "D. José Rodríguez",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1897/006/A00090-00091.pdf",
+   "page": "Gaceta núm. 6, 06/01/1897, p. 90",
+   "crop": "photos/n20/1897_concejales_benaguasil_lista.png"
+  },
+  {
+   "name": "Manuel Benlloch Rodríguez",
+   "birth": "antes de 1871",
+   "place": "Benaguasil",
+   "address": "",
+   "trade": "concejal",
+   "label": "PROBADO (que existió)",
+   "evidence": "Página 90 de la Real orden de 1897.",
+   "against": "No es Castillo ni Cervera.",
+   "quote": "D. Manuel Benlloch Rodríguez",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1897/006/A00090-00091.pdf",
+   "page": "Gaceta núm. 6, 06/01/1897, p. 90",
+   "crop": "photos/n20/1897_concejales_benaguasil_lista.png"
+  },
+  {
+   "name": "José Benlloch Martínez",
+   "birth": "antes de 1858",
+   "place": "Benaguasil",
+   "address": "",
+   "trade": "tenedor de resguardos de la Hacienda (compra de bienes nacionales)",
+   "label": "PROBADO (que existió)",
+   "evidence": "Lista de la Delegación de Hacienda de Valencia publicada en la Gaceta del 2 de enero de 1878, por pueblos; el número 138 es 'D. José Benlloch Martínez ... Benaguacil'.",
+   "against": "No es Castillo ni Cervera. El OCR del listado es flojo y hay que leerlo con cuidado.",
+   "quote": "138 D. José Benlloch Martínez.......... Benaguacil",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1878/002/A00014-00015.pdf",
+   "page": "Gaceta de Madrid núm. 2, de 02/01/1878, páginas 14 a 15 (BOE-A-1878-...)",
+   "crop": ""
+  },
+  {
+   "name": "Juan Bautista Gómez Durá",
+   "birth": "antes de 1858",
+   "place": "Benaguasil",
+   "address": "",
+   "trade": "tenedor de resguardos de la Hacienda",
+   "label": "PROBADO (que existió)",
+   "evidence": "Misma lista de 1878, número 109, 'Idem' = Benaguacil (la fila anterior, número 108, dice Benaguacil).",
+   "against": "No es Castillo ni Cervera. Interesa solo porque lleva DURÁ de segundo apellido, igual que la madre de Miguel Cervera Durá: muestra que Durá era apellido de casa en Benaguasil. Eso no prueba parentesco.",
+   "quote": "108 D. Juan Bautista Fain Rodríguez.. Benaguacil / 109 D. Juan Bautista Gómez Durá----- Idem",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1878/002/A00014-00015.pdf",
+   "page": "Gaceta de Madrid núm. 2, de 02/01/1878, páginas 14 a 15",
+   "crop": ""
+  },
+  {
+   "name": "Juan Bautista Fain Rodríguez",
+   "birth": "antes de 1858",
+   "place": "Benaguasil",
+   "address": "",
+   "trade": "tenedor de resguardos de la Hacienda",
+   "label": "PROBADO (que existió)",
+   "evidence": "Misma lista de 1878, número 108.",
+   "against": "No es Castillo ni Cervera. 'Fain' puede ser un error de OCR.",
+   "quote": "108 D. Juan Bautista Fain Rodríguez.. Benaguacil",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1878/002/A00014-00015.pdf",
+   "page": "Gaceta de Madrid núm. 2, de 02/01/1878, páginas 14 a 15",
+   "crop": ""
+  },
+  {
+   "name": "Peregrín Gómez Percho",
+   "birth": "antes de 1858",
+   "place": "Benaguasil",
+   "address": "",
+   "trade": "tenedor de resguardos de la Hacienda",
+   "label": "PROBADO (que existió)",
+   "evidence": "Misma lista de 1878; su fila dice 'Idem' detrás de las de Benaguacil.",
+   "against": "No es Castillo ni Cervera, y el 'Idem' hay que comprobarlo sobre la imagen con más calma.",
+   "quote": "D. Peregrin Gómez Percho............. Idem",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1878/002/A00014-00015.pdf",
+   "page": "Gaceta de Madrid núm. 2, de 02/01/1878, páginas 14 a 15",
+   "crop": ""
+  },
+  {
+   "name": "Carmelo Ramos Balaguer",
+   "birth": "antes de 1885",
+   "place": "Benaguasil",
+   "address": "",
+   "trade": "médico con patente de ejercicio, clase 8.ª",
+   "label": "PROBADO (que existió)",
+   "evidence": "Relación de Médicos y Médicos Cirujanos con patente para 1907, publicada en la Gaceta del 28 de mayo de 1907. Leída sobre la imagen, fila a fila: el número 386/236 es 'Carmelo Ramos Balaguer ... Benaguacil'.",
+   "against": "No es Castillo ni Cervera. Un médico de pueblo muchas veces venía de fuera.",
+   "quote": "386 | 236 | Carmelo Ramos Balaguer.......... | Benaguacil | 8.ª | 4.ª | 40",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1907/148/A00769-00771.pdf",
+   "page": "Gaceta de Madrid núm. 148, de 28/05/1907, páginas 769 a 771, tabla de la página 771",
+   "crop": "photos/n20/1907_medicos_benaguasil_pedralba.png"
+  },
+  {
+   "name": "José Vicente Escrich Calvo",
+   "birth": "antes de 1885",
+   "place": "Benaguasil",
+   "address": "",
+   "trade": "médico con patente de ejercicio, clase 8.ª",
+   "label": "PROBADO (que existió)",
+   "evidence": "Misma tabla de 1907, fila 387/237, 'Idem' = Benaguacil (la fila de arriba).",
+   "against": "No es Castillo ni Cervera.",
+   "quote": "387 | 237 | José Vicente Escrich Calvo .... | Idem",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1907/148/A00769-00771.pdf",
+   "page": "Gaceta de Madrid núm. 148, de 28/05/1907, página 771",
+   "crop": "photos/n20/1907_medicos_benaguasil_pedralba.png"
+  },
+  {
+   "name": "Enrique Malboysón Martínez",
+   "birth": "antes de 1885",
+   "place": "Benaguasil",
+   "address": "",
+   "trade": "médico con patente de ejercicio, clase 8.ª",
+   "label": "PROBADO (que existió)",
+   "evidence": "Misma tabla de 1907, fila 388/238, 'Idem' = Benaguacil.",
+   "against": "No es Castillo ni Cervera.",
+   "quote": "388 | 238 | Enrique Malboysón Martínez... | Idem",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1907/148/A00769-00771.pdf",
+   "page": "Gaceta de Madrid núm. 148, de 28/05/1907, página 771",
+   "crop": "photos/n20/1907_medicos_benaguasil_pedralba.png"
+  },
+  {
+   "name": "Antonio Cervera Martínez",
+   "birth": "antes de 1885",
+   "place": "Pedralba (Valencia), NO Benaguasil",
+   "address": "",
+   "trade": "médico con patente de ejercicio, clase 9.ª",
+   "label": "PROBADO (que existió). AVISO: NO es de Benaguasil.",
+   "evidence": "Misma tabla de 1907, fila 385/235. Leyendo la imagen fila a fila, su pueblo es 'Idem', y el 'Idem' se refiere a PEDRALVA, que es el pueblo de la fila 383/233 (Luis Serigó Castañer). Las filas 384 y 385 repiten 'Idem'.",
+   "against": "Está a 12 km de Benaguasil, en el corazón del valle del Turia donde Cervera es apellido nativo, pero NO es vecino de Benaguasil. Se anota para que nadie lo confunda.",
+   "quote": "383 | 233 | Luis Serigó Castañer.......... | Pedralva | 384 | 234 | Isidro Chust Mateo........... | Idem | 385 | 235 | Antonio Cervera Martínez....... | Idem",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1907/148/A00769-00771.pdf",
+   "page": "Gaceta de Madrid núm. 148, de 28/05/1907, página 771",
+   "crop": "photos/n20/1907_medicos_benaguasil_pedralba.png"
+  },
+  {
+   "name": "Francisco Domingo Aliaga",
+   "birth": "hacia 1875-1880",
+   "place": "Benaguasil (pueblo de naturaleza)",
+   "address": "",
+   "trade": "soldado del primer batallón del regimiento de Infantería de la Reina núm. 2",
+   "label": "PROBADO (que existió)",
+   "evidence": "Relación nominal de alcances (pagas atrasadas) de la Comisión liquidadora del regimiento, publicada en la Gaceta del 29 de agosto de 1903: columna 'Pueblo de naturaleza' = Benaguacil, provincia Valencia, alcance 79,75 pesetas.",
+   "against": "No es Castillo ni Cervera. Es un dato militar administrativo, no un hecho de guerra.",
+   "quote": "Soldado ... Francisco Domingo Aliaga ... 79,75 ... Benaguacil ... Valencia",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1903/241/A02119-02120.pdf",
+   "page": "Gaceta de Madrid núm. 241, de 29/08/1903, páginas 2119 a 2120",
+   "crop": ""
+  },
+  {
+   "name": "Vicente Rodríguez",
+   "birth": "antes de 1900",
+   "place": "Benaguasil",
+   "address": "",
+   "trade": "concejal del Ayuntamiento de Benaguasil en 1924-1925",
+   "label": "PROBADO (que existió)",
+   "evidence": "Real decreto de 1925 sobre la competencia entre el Alcalde de Benaguasil y el Juez de instrucción de Liria: cita la denuncia 'formulada por Vicente Rodríguez y otros siete Concejales del Ayuntamiento de Benaguacil' y una hoja impresa titulada 'Por la verdad'.",
+   "against": "Solo un apellido. Con 'Rodríguez' a secas no se enlaza con nadie.",
+   "quote": "escrito denuncia, formulada por Vicente Rodríguez y otros siete Concejales del Ayuntamiento de Benaguacil, y una hoja impresa, titulada \"Por la verdad\", autorizada por el mismo Rodríguez",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1925/138/A00929-00933.pdf",
+   "page": "Gaceta de Madrid núm. 138, de 18/05/1925, páginas 929 a 933",
+   "crop": ""
+  }
+ ],
+ "places": [
+  {
+   "place": "Benaguasil (Benaguacil)",
+   "province": "Valencia, Camp de Túria",
+   "branch": "CASTILLO-CERVERA",
+   "label": "PROBABLE para CERVERA, NO PROBADO para CASTILLO",
+   "evidence": "Se han documentado dos Cervera de Benaguasil con nombre y apellidos, los dos en el Ayuntamiento: Miguel Cervera Durá (concejal, 1896) y Juan Bautista Cervera Arrué (alcalde, 1905). Eso confirma que Cervera era apellido de casas asentadas y con peso en el pueblo ya en el siglo XIX.",
+   "against": "No se ha encontrado ni un solo CASTILLO de Benaguasil en ninguna fuente limpia, ni un matrimonio Castillo-Cervera. Y en la Gaceta de 1928 aparece un 'Antonio Castillo Cervera' que es de PALMA DEL RÍO (Córdoba): la pareja de apellidos no es exclusiva de Benaguasil."
+  },
+  {
+   "place": "Pedralba",
+   "province": "Valencia",
+   "branch": "CERVERA (contexto, no la familia)",
+   "label": "PROBADO que había un Cervera allí en 1907",
+   "evidence": "Antonio Cervera Martínez, médico con patente en Pedralba, 1907.",
+   "against": "No es Benaguasil. Solo sirve para enseñar que Cervera es apellido de todo el valle del Turia."
+  }
+ ],
+ "facts": [
+  {
+   "year": 1896,
+   "text_es": "En noviembre de 1896 el Gobernador civil de Valencia suspendió a siete concejales del Ayuntamiento de Benaguasil por faltar a casi todas las sesiones. Uno de ellos era MIGUEL CERVERA DURÁ. La Real orden que lo confirma salió en la Gaceta de Madrid el 6 de enero de 1897 y da los siete nombres con los dos apellidos.",
+   "quote": "1.º Suspender de los cargos de Concejales, que en la actualidad desempeñan, á Don José Miguel Domingo, D. José Benlloch Sanz, D. Vicente Ferrándiz Juan, D. Manuel Benlloch Domínguez, Don Manuel Benlloch Sanz, D. Miguel Cervera Durá y Don Bautista Calaporra Capilla",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1897/006/A00090-00091.pdf",
+   "page": "Gaceta de Madrid núm. 6, de 06/01/1897, p. 91",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1905,
+   "text_es": "El 24 de octubre de 1905 el alcalde de Benaguasil, JUAN BAUTISTA CERVERA ARRUÉ, firmó en la Casa Consistorial tres edictos para subastar los arbitrios del pueblo (entre ellos el de degüello de reses). Los tres se publicaron juntos en la Gaceta de Madrid del 28 de octubre.",
+   "quote": "D. Juan Bautista Cervera Arrúe, Alcalde constitucional de Benaguacil.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1905/301/A00350-00350.pdf",
+   "page": "Gaceta de Madrid núm. 301, de 28/10/1905, p. 350",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1907,
+   "text_es": "En 1907 Benaguasil tenía tres médicos con patente: Carmelo Ramos Balaguer, José Vicente Escrich Calvo y Enrique Malboysón Martínez. En el pueblo vecino de Pedralba ejercía ANTONIO CERVERA MARTÍNEZ. La tabla se leyó sobre la imagen, fila a fila, porque las columnas se mueven y el pueblo de muchas filas solo dice 'Idem'.",
+   "quote": "385 235 Antonio Cervera Martínez ... Idem | 386 236 Carmelo Ramos Balaguer ... Benaguacil | 387 237 José Vicente Escrich Calvo ... Idem | 388 238 Enrique Malboysón Martínez ... Idem",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1907/148/A00769-00771.pdf",
+   "page": "Gaceta de Madrid núm. 148, de 28/05/1907, p. 771",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1878,
+   "text_es": "Una lista de la Delegación de Hacienda de Valencia publicada el 2 de enero de 1878 da, pueblo por pueblo, los nombres de quienes tenían resguardos de compra de bienes nacionales. De Benaguasil salen José Benlloch Martínez, Ignacio Rodríguez, Juan Bautista Fain Rodríguez y Juan Bautista Gómez Durá. Ni un Castillo, ni un Cervera.",
+   "quote": "138 D. José Benlloch Martínez.......... Benaguacil ... 108 D. Juan Bautista Fain Rodríguez.. Benaguacil ... 109 D. Juan Bautista Gómez Durá----- Idem",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1878/002/A00014-00015.pdf",
+   "page": "Gaceta de Madrid núm. 2, de 02/01/1878, pp. 14-15",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1928,
+   "text_es": "AVISO IMPORTANTE EN CONTRA: el único 'Castillo Cervera' que hay en toda la Gaceta de Madrid con los dos apellidos seguidos es D. ANTONIO CASTILLO CERVERA, y no es valenciano: vivía en Palma del Río (Córdoba) y en 1928 le dieron el subsidio a las familias numerosas. O sea que juntar Castillo y Cervera no señala solo a Benaguasil.",
+   "quote": "D. Antonio Castillo Cervera.— Palma del Río (Córdoba), Julio Muñoz, número 32.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1928/277/A00083-00085.pdf",
+   "page": "Gaceta de Madrid núm. 277, de 03/10/1928, pp. 83-85",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1859,
+   "text_es": "Para dar color a la página: la Gaceta de Madrid del 8 de septiembre de 1859 trae una crónica de Benaguasil del día 2 de septiembre. Habla de las fiestas de la patrona, la Virgen de Montiel, de la fiesta de San Roque que celebraba su cofradía y de que el pueblo tenía dos sociedades de recreo, una lírico-dramática llamada 'Círculo' y otra llamada 'El Círculo filarmónico'.",
+   "quote": "Benaguacil 2 de Setiembre.— Las fiestas que anualmente celebra esta villa á su patrona la Virgen de Montiel, parece han de ser este año más lucidas que los anteriores. El dia 7 de los corrientes tendrá lugar la fiesta que á San Roque, según costumbre, celebra su cofradía",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1859/249/A00004-00004.pdf",
+   "page": "Gaceta de Madrid núm. 249, de 06/09/1859, p. 4",
+   "confidence": "PROBADO"
+  }
+ ],
+ "casas": [
+  {
+   "titulo": "Casa CERVERA DURÁ (Benaguasil, finales del siglo XIX)",
+   "miembros": [
+    "Miguel Cervera Durá (concejal en 1896, nacido antes de 1871)",
+    "un padre Cervera y una madre Durá, por fuerza, sin nombre conocido",
+    "posible pariente: Juan Bautista Gómez Durá, de Benaguasil, en la lista de Hacienda de 1878 (mismo apellido Durá)"
+   ],
+   "parentesco_propuesto": "Miguel es hijo de un Cervera y de una Durá de Benaguasil. El apellido Durá está documentado en el mismo pueblo veinte años antes (Juan Bautista Gómez Durá, 1878), lo que encaja con que Durá fuera apellido de casa allí.",
+   "evidence": "Los dos apellidos de Miguel vienen impresos en la Real orden de 1897. El Durá de 1878 viene de la lista de Hacienda del mismo pueblo.",
+   "against": "Que dos personas del mismo pueblo lleven Durá no prueba que sean parientes: en un pueblo de huerta medio vecindario comparte apellidos. No hay ni una partida, ni un padrón, ni una edad."
+  },
+  {
+   "titulo": "Casa CERVERA ARRUÉ (Benaguasil, principios del siglo XX)",
+   "miembros": [
+    "Juan Bautista Cervera Arrué (alcalde en 1905, nacido antes de 1880)",
+    "un padre Cervera y una madre Arrué, por fuerza, sin nombre conocido"
+   ],
+   "parentesco_propuesto": "Casa Cervera distinta de la anterior: el segundo apellido no coincide. Podrían ser primos por la rama Cervera, pero no hay nada que lo diga.",
+   "evidence": "El nombre completo viene impreso tres veces en la Gaceta del 28/10/1905.",
+   "against": "Arrué no vuelve a salir en Benaguasil en nada de lo consultado. Puede que la madre viniera de fuera. No hay mujer, ni hijos, ni edad."
+  },
+  {
+   "titulo": "Casa BENLLOCH (Benaguasil, 1878-1897) — no es Castillo ni Cervera, pero enseña cómo se leen las casas",
+   "miembros": [
+    "José Benlloch Martínez (1878)",
+    "José Benlloch Sanz (concejal 1896)",
+    "Manuel Benlloch Sanz (concejal 1896)",
+    "Manuel Benlloch Domínguez (concejal 1896)",
+    "Manuel Benlloch Rodríguez (concejal 1896)"
+   ],
+   "parentesco_propuesto": "José Benlloch Sanz y Manuel Benlloch Sanz llevan los dos apellidos iguales: casi seguro HERMANOS. Los otros dos Benlloch (Domínguez y Rodríguez) serían primos o de otra rama de la misma casa. José Benlloch Martínez, veinte años antes, podría ser de la generación de los padres.",
+   "evidence": "Todos salen con los dos apellidos en la Real orden de 1897 (y el de 1878 en la lista de Hacienda).",
+   "against": "Es una deducción por apellidos, no un papel. No hay edades ni domicilios. 'Hermanos' es lo más probable, pero podrían ser primos con abuelos comunes."
+  }
+ ],
+ "photos": [
+  {
+   "file": "photos/n20/1897_concejales_benaguasil_miguel_cervera_dura.png",
+   "title": "Los concejales de Benaguasil suspendidos en 1896",
+   "caption_es": "Aquí está, impreso y con sus dos apellidos: D. Miguel Cervera Durá, concejal de Benaguasil, en la Gaceta de Madrid del 6 de enero de 1897.",
+   "year": 1897,
+   "place": "Benaguasil (Valencia)",
+   "author": "Gaceta de Madrid (Imprenta Nacional)",
+   "license": "Dominio público (publicación oficial española anterior a 1900)",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1897/006/A00090-00091.pdf",
+   "quote": "D. Miguel Cervera Durá",
+   "note": "Recorte de la página 91, columna 1, hecho con pdftoppm a 230 ppp."
+  },
+  {
+   "file": "photos/n20/1897_concejales_benaguasil_lista.png",
+   "title": "La lista larga de concejales de Benaguasil, 1897",
+   "caption_es": "La primera versión de la lista, en la página 90: nueve concejales de Benaguasil, entre ellos un Cervera y dos Rodríguez.",
+   "year": 1897,
+   "place": "Benaguasil (Valencia)",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1897/006/A00090-00091.pdf",
+   "quote": "D. José Benlloch Sanz, D. Vicente Andreu Garrido, D. Vicente Ferrándiz, D. José Rodríguez, D. Manuel Benlloch Rodríguez, D. Manuel Benlloch Sanz, D. Miguel Cervera, D. José Miguel Domínguez y D. Bautista Calaporra",
+   "note": ""
+  },
+  {
+   "file": "photos/n20/1905_alcalde_juan_bautista_cervera_arrue.png",
+   "title": "El alcalde Cervera, 1905",
+   "caption_es": "Un Cervera mandando en Benaguasil: D. Juan Bautista Cervera Arrúe, alcalde constitucional, firmando los edictos del pueblo el 24 de octubre de 1905.",
+   "year": 1905,
+   "place": "Benaguasil (Valencia)",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1905/301/A00350-00350.pdf",
+   "quote": "D. Juan Bautista Cervera Arrúe, Alcalde constitucional de Benaguacil.",
+   "note": "Recorte de la página 350, columna 4."
+  },
+  {
+   "file": "photos/n20/1905_alcalde_cervera_arrue_edicto.png",
+   "title": "El edicto entero del alcalde Cervera",
+   "caption_es": "El texto completo del edicto: la subasta se hacía en la Casa Consistorial, de diez y media a once de la mañana.",
+   "year": 1905,
+   "place": "Benaguasil (Valencia)",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1905/301/A00350-00350.pdf",
+   "quote": "tendrá lugar en esta Casa Consistorial, de diez y media á once horas de su mañana",
+   "note": ""
+  },
+  {
+   "file": "photos/n20/1907_medicos_benaguasil_pedralba.png",
+   "title": "Los médicos de Benaguasil y de Pedralba en 1907",
+   "caption_es": "La tabla de médicos con patente de 1907, leída fila a fila: Benaguasil tenía tres médicos y en Pedralba, al lado, ejercía un Cervera.",
+   "year": 1907,
+   "place": "Benaguasil y Pedralba (Valencia)",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1907/148/A00769-00771.pdf",
+   "quote": "386 236 Carmelo Ramos Balaguer.......... Benaguacil",
+   "note": "Importante: el pueblo de Antonio Cervera Martínez es 'Idem', y el 'Idem' viene de Pedralva, no de Benaguacil."
+  }
+ ],
+ "sensitive": "(retirado de la copia pública: podía nombrar a personas vivas o contener datos delicados)",
+ "dead_ends": [
+  {
+   "source": "bivaldi.gva.es (Biblioteca Valenciana Digital)",
+   "detail": "No responde (código 000) ni con reintentos ni con HTTP/1.1, ni en la portada ni en /es/inicio/inicio.do. No es un 403: la conexión simplemente no se establece. Sigue siendo la fuente pendiente más prometedora para prensa valenciana."
+  },
+  {
+   "source": "prensahistorica.mcu.es, hemerotecadigital.bne.es, bdh.bne.es, babel.hathitrust.org",
+   "detail": "403 a cualquier acceso automático. No se han rodeado. Ahí estarían los anuarios Bailly-Baillière y Riera, que darían los comerciantes de Benaguasil por nombre."
+  },
+  {
+   "source": "www.familysearch.org (catálogo)",
+   "detail": "401/403 sin cuenta. No he podido decir qué libros parroquiales de Benaguasil están microfilmados ni de qué años: queda sin responder."
+  },
+  {
+   "source": "www.boe.es",
+   "detail": "Funciona, pero corta la conexión a la primera (ws_closed_mid_exchange). HAY QUE REINTENTAR con curl --http1.1 y de 3 a 6 intentos: así responde siempre. El buscador de la Gazeta SÍ acepta consultas por URL si se mandan todos los campos del formulario (campo[0..9] y dato[0..9]); el campo de texto completo es campo[4]=DOC. Esto desbloquea lo que otros agentes dieron por imposible."
+  },
+  {
+   "source": "CASTILLO en Benaguasil, fuentes limpias",
+   "detail": "NO ENCONTRADO. Buscado en la Gaceta/BOE completo: 'Castillo de Benaguacil', 'Castillo vecino de Benaguacil', 'Benaguacil'+'Castillo' (248 documentos revisados por título y los cortos descargados y leídos). Los únicos Castillo de Benaguasil están en las listas de 1941-1944 de responsabilidades políticas."
+  },
+  {
+   "source": "Matrimonio CASTILLO + CERVERA en Benaguasil",
+   "detail": "NO ENCONTRADO en ninguna fuente abierta. Ni uno."
+  },
+  {
+   "source": "Censos electorales de la provincia de Valencia 1890-1955",
+   "detail": "NO LOCALIZADOS en abierto. Lo que sí está digitalizado por este sistema es Aragón (opacaraimagenes.aragon.es, vía DARA). Para Valencia no he encontrado equivalente público: ni el Arxiu del Regne de València ni la Diputació publican imágenes de censos electorales."
+  },
+  {
+   "source": "Lista de alcaldes de Benaguasil",
+   "detail": "No existe publicada en abierto. La he reconstruido a trozos desde la Gaceta: Juan Bautista Cervera Arrué (1905) es el único alcalde con nombre que he podido documentar."
+  }
+ ],
+ "manual_visits": [
+  {
+   "url": "https://www.benaguasil.es/",
+   "why": "Arxiu Municipal de Benaguasil. Padrones y censos electorales. Con el nombre de Miguel Cervera Durá (concejal 1896) y Juan Bautista Cervera Arrué (alcalde 1905) ya se puede pedir algo concreto: las actas del pleno de 1896 y de 1905, donde constan edad, oficio y domicilio de los concejales."
+  },
+  {
+   "url": "https://www.archivalencia.org/",
+   "why": "Archivo Diocesano de Valencia: quinque libri de la parroquia de Nuestra Señora de la Asunción de Benaguasil. Ahí estarían el bautismo de Miguel Cervera Durá (hacia 1860-1870) y la boda de sus padres, un Cervera con una Durá."
+  },
+  {
+   "url": "https://bivaldi.gva.es/",
+   "why": "No responde desde aquí. Buscar a texto completo 'Cervera' y 'Benaguacil' en la prensa valenciana (Las Provincias, El Mercantil Valenciano, Almanaque de Las Provincias): ahí saldrían más nombres del pueblo."
+  },
+  {
+   "url": "https://hemerotecadigital.bne.es/",
+   "why": "403 desde aquí. Anuario del comercio Bailly-Baillière: trae, pueblo por pueblo, los comerciantes y propietarios con nombre y apellidos. Sería la mejor fuente limpia que queda para encontrar Castillo y Cervera en Benaguasil hacia 1890-1930."
+  },
+  {
+   "url": "https://www.boe.es/buscar/gazeta.php",
+   "why": "Queda por vaciar: de los 629 documentos de la Gaceta que nombran Benaguacil solo he leído a fondo unos 110. Los de 'Administración Provincial' y 'Administración Municipal' entre 1880 y 1930 son los que dan nombres de vecinos."
+  }
+ ]
+}

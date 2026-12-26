@@ -1,0 +1,442 @@
+{
+ "question": "¿Hay personas reales con nombre y apellidos GÓMEZ MARTÍNEZ (o un GÓMEZ casado con una MARTÍNEZ) en REQUENA (Valencia), nacidas antes de 1920, en documentos abiertos? ¿Y otras casas documentadas de Requena de esa época?",
+ "answer": "GÓMEZ MARTÍNEZ en Requena: NO ENCONTRADO. Se ha rastreado entero el texto de la Gaceta de Madrid y del BOE de 1836 a 1959 (buscador de texto completo de boe.es, que permite frases exactas y dos condiciones unidas por Y). En 124 años de boletines sólo hay DOS documentos que contengan a la vez la frase «Gómez Martínez» y la frase «vecino de Requena», y en los dos el Gómez Martínez es otra persona de otro pueblo. «Felipe Gómez Martínez» aparece sólo 2 veces en todo el corpus y «Dionisio Gómez Martínez» 1 vez, y ninguna de las tres tiene nada que ver con Requena. Es un resultado negativo fuerte y honesto: no hay ningún papel abierto que ponga juntos esos dos apellidos y ese pueblo antes de 1960. Lo que SÍ se ha encontrado, y es nuevo, son 16 personas reales de Requena nacidas antes de 1920, con cita literal, año, página y enlace: una casa entera (madre viuda y cuatro hijos, 1896), tres hermanos (1902), un alcalde y un emigrante de 62 años (1904) y nueve mozos de Requena que fueron soldados en Cuba (1886-1891). Ninguno se apellida Gómez ni Martínez: son las OTRAS casas de Requena, y así hay que contarlo.",
+ "people": [
+  {
+   "name": "Nicolasa (en el texto «Nicolosa») IBÁÑEZ y PLANDOLID",
+   "birth": "antes de 1860 (en 1896 es viuda y madre de hijos mayores y menores)",
+   "place": "Requena (Valencia)",
+   "address": "no consta",
+   "trade": "no consta; viuda",
+   "label": "PROBADO (que existió y vivía en Requena en 1896). NO hay ninguna relación con la familia de Carla.",
+   "evidence": "Sentencia del Juzgado de primera instancia del distrito de Serranos de Valencia, 3 de diciembre de 1896, publicada en la Gaceta de Madrid. Se la llama expresamente «viuda, vecina de Requena» y madre de D. Francisco y Doña Carmen García de Leonardo é Ibáñez, menores de edad, a los que representa.",
+   "against": "Apellidos Ibáñez y Plandolid, no Gómez ni Martínez. Nada la relaciona con la familia de Carla. El documento es una ejecución de deuda: el dato económico NO debe ir a la página.",
+   "quote": "«representados por su madre Doña Nicolosa Ibáñez y Plandolid, viuda, vecina de Requena»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1896/366/A01281-01286.pdf",
+   "page": "Gaceta de Madrid núm. 366, 31/12/1896, pág. 1285 (ref. BOE-A-1896-7588); columna 3, epígrafe «VALENCIA—SERRANOS»",
+   "crop": "photos/n21/n21_crop_1896_requena.png"
+  },
+  {
+   "name": "Elisa GARCÍA DE LEONARDO é IBÁÑEZ",
+   "birth": "mayor de edad en 1896, luego nacida antes de 1873",
+   "place": "Requena (Valencia)",
+   "address": "no consta",
+   "trade": "«dedicada á sus labores»",
+   "label": "PROBADO (existió y vivía en Requena en 1896)",
+   "evidence": "Misma sentencia de 1896. Es la demandada principal. Hija (por los apellidos y por el contexto) de la viuda Nicolasa Ibáñez.",
+   "against": "El papel no dice expresamente que sea hija de Nicolasa: sólo dice que Nicolasa es madre de los dos hermanos menores. Que Elisa y José sean también hijos suyos es PROBABLE, no probado. Nada que ver con Gómez ni Martínez.",
+   "quote": "«contra Doña Elisa García de Leonardo é Ibáñez, dedicada á sus labores, vecina de Requena»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1896/366/A01281-01286.pdf",
+   "page": "Gaceta de Madrid núm. 366, 31/12/1896, pág. 1285",
+   "crop": "photos/n21/n21_crop_1896_requena.png"
+  },
+  {
+   "name": "José GARCÍA DE LEONARDO é IBÁÑEZ",
+   "birth": "mayor de edad en 1896, luego nacido antes de 1873",
+   "place": "Requena (Valencia)",
+   "address": "no consta",
+   "trade": "estudiante",
+   "label": "PROBADO (existió y vivía en Requena en 1896)",
+   "evidence": "Misma sentencia de 1896: «D. José García de Leonardo é Ibáñez, estudiante, vecino de Requena».",
+   "against": "Igual que su hermana: el parentesco con Nicolasa se deduce de los apellidos, no lo dice el papel. Nada que ver con Gómez ni Martínez.",
+   "quote": "«D. José García de Leonardo é Ibáñez, estudiante, vecino de Requena»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1896/366/A01281-01286.pdf",
+   "page": "Gaceta de Madrid núm. 366, 31/12/1896, pág. 1285",
+   "crop": "photos/n21/n21_crop_1896_requena.png"
+  },
+  {
+   "name": "Francisco GARCÍA DE LEONARDO é IBÁÑEZ",
+   "birth": "menor de edad en 1896, luego nacido después de 1873 y antes de 1896",
+   "place": "Requena (Valencia)",
+   "address": "no consta",
+   "trade": "ninguno (menor)",
+   "label": "PROBADO (existió y era hijo de Nicolasa Ibáñez)",
+   "evidence": "La sentencia dice que él y su hermana Carmen son «menores de edad, representados por su madre Doña Nicolosa Ibáñez y Plandolid». El parentesco madre-hijo sí está escrito.",
+   "against": "No se da su edad exacta ni el nombre del padre (sólo que la madre es viuda). Nada que ver con la familia de Carla.",
+   "quote": "«D. Francisco y Doña Carmen García de Leonardo é Ibáñez, menores de edad, representados por su madre Doña Nicolosa Ibáñez y Plandolid, viuda, vecina de Requena»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1896/366/A01281-01286.pdf",
+   "page": "Gaceta de Madrid núm. 366, 31/12/1896, pág. 1285",
+   "crop": "photos/n21/n21_crop_1896_requena.png"
+  },
+  {
+   "name": "Carmen GARCÍA DE LEONARDO é IBÁÑEZ",
+   "birth": "menor de edad en 1896",
+   "place": "Requena (Valencia)",
+   "address": "no consta",
+   "trade": "ninguno (menor)",
+   "label": "PROBADO (existió y era hija de Nicolasa Ibáñez)",
+   "evidence": "Misma frase de la sentencia de 1896.",
+   "against": "Sin edad ni padre. Nada que ver con la familia de Carla.",
+   "quote": "«D. Francisco y Doña Carmen García de Leonardo é Ibáñez, menores de edad, representados por su madre»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1896/366/A01281-01286.pdf",
+   "page": "Gaceta de Madrid núm. 366, 31/12/1896, pág. 1285",
+   "crop": "photos/n21/n21_crop_1896_requena.png"
+  },
+  {
+   "name": "Julián HERNÁNDEZ MONTEL",
+   "birth": "hacia 1842 (en febrero de 1904 tiene 62 años)",
+   "place": "Requena (Valencia); se marchó del pueblo hacia 1890",
+   "address": "no consta",
+   "trade": "no consta",
+   "label": "PROBADO",
+   "evidence": "Anuncio del propio Ayuntamiento de Requena en la Gaceta de Madrid, buscando su paradero para un expediente de quintas. Da la edad, la estatura, el pelo cano y hasta la ropa que llevaba.",
+   "against": "No dice los nombres de sus padres ni su dirección. No se apellida Gómez ni Martínez.",
+   "quote": "«se interesa averiguar el paradero de Julián Hernández Montel, de sesenta y dos años de edad, estatura regular, pelo cano; vestía pantalón de dril, blusa y gorra; que hace catorce años se ausentó de esta población»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1904/059/A00844-00844.pdf",
+   "page": "Gaceta de Madrid núm. 59, 28/02/1904, pág. 844 (ref. BOE-A-1904-1313), epígrafe «Ayuntamiento de Requena»",
+   "crop": "photos/n21/n21_crop_1904_requena_alcalde.png"
+  },
+  {
+   "name": "Bernardo PÉREZ",
+   "birth": "desconocida; adulto y alcalde en 1904, luego nacido bastante antes de 1880",
+   "place": "Requena (Valencia)",
+   "address": "Casa Consistorial de Requena",
+   "trade": "Alcalde de Requena",
+   "label": "PROBADO",
+   "evidence": "Firma el anuncio municipal de Requena de 12 de febrero de 1904 publicado en la Gaceta: «Requena 12 de Febrero de 1904. = El Alcalde, Bernardo Pérez».",
+   "against": "Sólo consta el primer apellido. Cargo público, no familia.",
+   "quote": "«Requena 12 de Febrero de 1904. = El Alcalde, Bernardo Pérez»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1904/059/A00844-00844.pdf",
+   "page": "Gaceta de Madrid núm. 59, 28/02/1904, pág. 844",
+   "crop": "photos/n21/n21_crop_1904_requena_alcalde.png"
+  },
+  {
+   "name": "Eugenio DE MINGO",
+   "birth": "adulto en 1902, luego nacido antes de 1884",
+   "place": "Requena (Valencia)",
+   "address": "no consta",
+   "trade": "no consta",
+   "label": "PROBADO (existió y era vecino de Requena en 1902)",
+   "evidence": "Cédula de citación del Juzgado de instrucción de Albacete, Gaceta de 8 de noviembre de 1902: se cita a «Eugenio, Agustín y Antonio de Mingo, vecinos de Requena» para declarar COMO TESTIGOS.",
+   "against": "El papel no dice que sean hermanos: sólo que comparten apellido y pueblo y se les cita juntos. Que sean hermanos es PROBABLE, no probado. Aparecen en un pleito penal de otra persona: el detalle judicial no debe ir a la página.",
+   "quote": "«se cita á Eugenio, Agustín y Antonio de Mingo, vecinos de Requena, cuyo paradero y circunstancias se ignoran»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1902/312/A00462-00465.pdf",
+   "page": "Gaceta de Madrid núm. 312, 08/11/1902, pág. 464 (ref. BOE-A-1902-7850), epígrafe «Juzgados de primera instancia — ALBACETE»",
+   "crop": "photos/n21/n21_crop_1902_requena.png"
+  },
+  {
+   "name": "Agustín DE MINGO",
+   "birth": "adulto en 1902",
+   "place": "Requena (Valencia)",
+   "address": "no consta",
+   "trade": "no consta",
+   "label": "PROBADO",
+   "evidence": "Misma cédula de 1902.",
+   "against": "Mismo reparo: hermandad no probada; fuente judicial.",
+   "quote": "«se cita á Eugenio, Agustín y Antonio de Mingo, vecinos de Requena»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1902/312/A00462-00465.pdf",
+   "page": "Gaceta de Madrid núm. 312, 08/11/1902, pág. 464",
+   "crop": "photos/n21/n21_crop_1902_requena.png"
+  },
+  {
+   "name": "Antonio DE MINGO",
+   "birth": "adulto en 1902",
+   "place": "Requena (Valencia)",
+   "address": "no consta",
+   "trade": "no consta",
+   "label": "PROBADO",
+   "evidence": "Misma cédula de 1902.",
+   "against": "Mismo reparo.",
+   "quote": "«se cita á Eugenio, Agustín y Antonio de Mingo, vecinos de Requena»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1902/312/A00462-00465.pdf",
+   "page": "Gaceta de Madrid núm. 312, 08/11/1902, pág. 464",
+   "crop": "photos/n21/n21_crop_1902_requena.png"
+  },
+  {
+   "name": "Basilio ARENAS ALARTE",
+   "birth": "hacia 1855-1868 (soldado licenciado del Ejército de Cuba en 1887)",
+   "place": "natural de Requena (Valencia)",
+   "address": "no consta",
+   "trade": "soldado del Ejército de Cuba",
+   "label": "PROBADO",
+   "evidence": "«Inspección de la Caja general de Ultramar. Negociado de Conversión»: relación nominal de individuos que deben solicitar la conversión en títulos de la Deuda del crédito que les resultó a su baja en el Ejército de Cuba. Aparece dos veces en la misma página (la segunda vez el OCR lee «Alorde»).",
+   "against": "No da edad, ni padres, ni calle. No se apellida Gómez ni Martínez.",
+   "quote": "«Idem Basilio Arenas Alarte, natural de Requena, provincia de Valencia.»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1887/011/A00102-00102.pdf",
+   "page": "Gaceta de Madrid núm. 11, 11/01/1887, pág. 102 (ref. BOE-A-1887-240)",
+   "crop": "photos/n21/n21_crop_1887_requena_ultramar.png"
+  },
+  {
+   "name": "Nicolás MOSALVER MONTES",
+   "birth": "hacia 1855-1868",
+   "place": "natural de Requena (Valencia)",
+   "address": "no consta",
+   "trade": "soldado del Ejército de Cuba",
+   "label": "PROBADO (lectura del apellido sujeta a OCR)",
+   "evidence": "Misma serie de relaciones de la Caja general de Ultramar.",
+   "against": "«Mosalver» puede ser mala lectura de «Monsalve» o «Mosalver»; conviene mirar el facsímil. Sin edad ni padres.",
+   "quote": "«Idem Nicolás Mosalver Montes, natural de Requena»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1887/093/A00019-00020.pdf",
+   "page": "Gaceta de Madrid núm. 93, 03/04/1887, págs. 19-20 (ref. BOE-A-1887-2410)",
+   "crop": ""
+  },
+  {
+   "name": "Norberto RUIZ FERNÁNDEZ",
+   "birth": "hacia 1855-1868",
+   "place": "natural de Requena (Valencia)",
+   "address": "no consta",
+   "trade": "soldado del Ejército de Cuba",
+   "label": "PROBADO",
+   "evidence": "Relación de la Caja general de Ultramar, Gaceta de 11 de junio de 1887.",
+   "against": "Sin edad ni padres. No es Gómez ni Martínez.",
+   "quote": "«Idem Norberto Ruiz Fernández, natural de Requena»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1887/162/A00648-00649.pdf",
+   "page": "Gaceta de Madrid núm. 162, 11/06/1887, págs. 648-649 (ref. BOE-A-1887-3959)",
+   "crop": ""
+  },
+  {
+   "name": "Pedro MALCUERDA (segundo apellido ilegible, el OCR da «fíartida», quizá «Partida» o «Hartida»)",
+   "birth": "hacia 1855-1868",
+   "place": "natural de Requena (Valencia)",
+   "address": "no consta",
+   "trade": "soldado del Ejército de Cuba",
+   "label": "PROBADO el nombre y el pueblo; DUDOSO el segundo apellido",
+   "evidence": "Relación de ajustes rectificados de la Caja general de Ultramar, Gaceta de 28 de noviembre de 1887.",
+   "against": "El segundo apellido no se lee bien en el OCR: hay que mirar el facsímil antes de darlo por bueno.",
+   "quote": "«Idem id. Pedro Malcuerda [¿Partida?], natural de Requena»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1887/332/A00576-00577.pdf",
+   "page": "Gaceta de Madrid núm. 332, 28/11/1887, págs. 576-577 (ref. BOE-A-1887-7949)",
+   "crop": ""
+  },
+  {
+   "name": "Demetrio GARCÍA CRUZ",
+   "birth": "hacia 1855-1870",
+   "place": "natural de Requena (Valencia)",
+   "address": "no consta",
+   "trade": "soldado del Ejército de Cuba",
+   "label": "PROBADO",
+   "evidence": "Relación de la Caja general de Ultramar, Gaceta de 23 de octubre de 1888.",
+   "against": "Sin edad ni padres.",
+   "quote": "«Idem Demetrio García Cruz, natural de Requena, provincia [de Valencia]»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1888/297/A00236-00236.pdf",
+   "page": "Gaceta de Madrid núm. 297, 23/10/1888, pág. 236 (ref. BOE-A-1888-6809)",
+   "crop": ""
+  },
+  {
+   "name": "Sandalio RAMÍREZ VARELA",
+   "birth": "hacia 1855-1870",
+   "place": "natural de Requena (Valencia)",
+   "address": "no consta",
+   "trade": "soldado del Ejército de Cuba",
+   "label": "PROBADO",
+   "evidence": "Relación de la Caja general de Ultramar, Gaceta de 20 de febrero de 1890.",
+   "against": "Sin edad ni padres.",
+   "quote": "«Idem Sandalio Ramírez Varela, natural de Requena»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1890/051/A00518-00519.pdf",
+   "page": "Gaceta de Madrid núm. 51, 20/02/1890, págs. 518-519 (ref. BOE-A-1890-1112)",
+   "crop": ""
+  },
+  {
+   "name": "Serapio ROMERO MAÑA",
+   "birth": "hacia 1855-1870",
+   "place": "natural de Requena (Valencia)",
+   "address": "no consta",
+   "trade": "soldado del Ejército de Cuba",
+   "label": "PROBADO",
+   "evidence": "Relación de ajustes rectificados y definitivos de la Caja general de Ultramar, Gaceta de 29 de abril de 1891.",
+   "against": "«Maña» podría ser «Mañas» o «Maña»; sin edad ni padres.",
+   "quote": "«Idem Serapio Romero Maña, natural de Requena»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1891/119/A00347-00348.pdf",
+   "page": "Gaceta de Madrid núm. 119, 29/04/1891, págs. 347-348 (ref. BOE-A-1891-2892)",
+   "crop": ""
+  },
+  {
+   "name": "Vicente CARCELO (¿Carcelén?) POM (lectura dudosa)",
+   "birth": "hacia 1855-1870",
+   "place": "natural de Requena (Valencia)",
+   "address": "no consta",
+   "trade": "soldado del Ejército de Cuba",
+   "label": "PROBADO el pueblo; DUDOSOS los apellidos por el OCR",
+   "evidence": "Relación de la Caja general de Ultramar, Gaceta de 16 de marzo de 1891.",
+   "against": "El OCR del segundo apellido es malo. Hay que ver el facsímil.",
+   "quote": "«Idem Vicente Carcelo Pom, natural de Requena, provin[cia de Valencia]»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1891/075/A00828-00828.pdf",
+   "page": "Gaceta de Madrid núm. 75, 16/03/1891, pág. 828 (ref. BOE-A-1891-1777)",
+   "crop": ""
+  },
+  {
+   "name": "Joaquín MONTURDE ROCALES (lectura dudosa)",
+   "birth": "hacia 1855-1870",
+   "place": "natural de Requena (Valencia)",
+   "address": "no consta",
+   "trade": "soldado del Ejército de Cuba",
+   "label": "PROBADO el pueblo; DUDOSOS los apellidos por el OCR",
+   "evidence": "Relación de ajustes de la Caja general de Ultramar, Gaceta de 9 de mayo de 1891: «Soldado Joaquín Monturde Rocales, natural de Requena».",
+   "against": "Apellidos mal leídos por el OCR; hay que ver el facsímil.",
+   "quote": "«Soldado Joaquín Monturde Rocales, natural de Requena»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1891/129/A00473-00473.pdf",
+   "page": "Gaceta de Madrid núm. 129, 09/05/1891, pág. 473 (ref. BOE-A-1891-3113)",
+   "crop": ""
+  }
+ ],
+ "casas": [
+  {
+   "titulo": "La casa de la viuda Nicolasa Ibáñez, en Requena (1896)",
+   "miembros": [
+    "Nicolasa (Nicolosa) Ibáñez y Plandolid, viuda, vecina de Requena",
+    "Elisa García de Leonardo é Ibáñez, dedicada a sus labores, vecina de Requena",
+    "José García de Leonardo é Ibáñez, estudiante, vecino de Requena",
+    "Francisco García de Leonardo é Ibáñez, menor de edad",
+    "Carmen García de Leonardo é Ibáñez, menor de edad"
+   ],
+   "parentesco_propuesto": "Madre viuda con cuatro hijos. PROBADO para Francisco y Carmen («representados por su madre»). PROBABLE para Elisa y José, por los dos apellidos idénticos y por ser vecinos del mismo pueblo y parte del mismo pleito. El padre, un García de Leonardo, había muerto antes de 1896.",
+   "evidence": "Una sola sentencia nombra a los cinco, con su pueblo, su estado y su oficio: es un retrato de familia completo.",
+   "against": "No es la familia de Carla ni se parece: no hay Gómez, ni Martínez, ni Navarro, ni Cangas. Y la fuente es un pleito de deudas, así que a la página sólo deberían ir los nombres y el parentesco, nunca el motivo."
+  },
+  {
+   "titulo": "Los tres hermanos De Mingo, de Requena (1902)",
+   "miembros": [
+    "Eugenio de Mingo",
+    "Agustín de Mingo",
+    "Antonio de Mingo"
+   ],
+   "parentesco_propuesto": "Hermanos (PROBABLE): tres varones del mismo apellido, del mismo pueblo, citados juntos en el mismo renglón.",
+   "evidence": "«se cita á Eugenio, Agustín y Antonio de Mingo, vecinos de Requena».",
+   "against": "Podrían ser primos o simplemente tres vecinos del mismo apellido. El papel no dice el parentesco. Además la fuente es penal (eran testigos, no acusados), así que ese detalle no debe ir a la página."
+  },
+  {
+   "titulo": "Los mozos de Requena que volvieron de Cuba (1886-1891)",
+   "miembros": [
+    "Basilio Arenas Alarte",
+    "Nicolás Mosalver Montes",
+    "Norberto Ruiz Fernández",
+    "Pedro Malcuerda",
+    "Demetrio García Cruz",
+    "Sandalio Ramírez Varela",
+    "Serapio Romero Maña",
+    "Vicente Carcelo Pom",
+    "Joaquín Monturde Rocales"
+   ],
+   "parentesco_propuesto": "Ninguno entre ellos: no es una casa, es una quinta. Son nueve requenenses de la misma generación (nacidos más o menos entre 1855 y 1870) que sirvieron en el Ejército de Cuba y a los que el Estado reclamaba para pagarles lo que les debía.",
+   "evidence": "Las «relaciones nominales» de la Inspección de la Caja general de Ultramar, publicadas en la Gaceta, dan nombre, dos apellidos y pueblo de nacimiento.",
+   "against": "No dan edad, ni padres, ni calle, así que no se pueden encadenar entre sí ni con nadie. Y ninguno es Gómez ni Martínez."
+  }
+ ],
+ "places": [
+  {
+   "place": "Requena",
+   "province": "Valencia (hasta 1851, provincia y obispado de Cuenca)",
+   "branch": "GÓMEZ-MARTÍNEZ: sin ninguna prueba documental",
+   "label": "NO ENCONTRADO",
+   "evidence": "Se ha buscado en todo el texto de la Gaceta de Madrid y del BOE (1836-1959) con búsqueda de frase exacta. Requena aparece muchísimo y hay requenenses con nombre y apellidos, pero ni uno solo se llama Gómez Martínez.",
+   "against": "El único indicio sigue siendo el del BOE moderno (fincas de «Gómez Martínez, Dionisio (Herederos de)» en el polígono 35 de Requena, 2023-2024), que es de hace dos años y no dice nada de antes de 1920."
+  }
+ ],
+ "facts": [
+  {
+   "year": 1904,
+   "text_es": "En febrero de 1904 el Ayuntamiento de Requena puso un anuncio en la Gaceta de Madrid buscando a Julián Hernández Montel, de 62 años, que se había ido del pueblo catorce años antes. Lo describían con todo detalle: estatura regular, pelo cano, pantalón de dril, blusa y gorra. Era lo que se hacía cuando un hijo entraba en quintas y había que demostrar que su padre o su hermano estaba ausente.",
+   "quote": "«se interesa averiguar el paradero de Julián Hernández Montel, de sesenta y dos años de edad, estatura regular, pelo cano; vestía pantalón de dril, blusa y gorra; que hace catorce años se ausentó de esta población»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1904/059/A00844-00844.pdf",
+   "page": "Gaceta de Madrid núm. 59, 28/02/1904, pág. 844",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1891,
+   "text_es": "Entre 1886 y 1891 la Gaceta publicó listas de soldados licenciados del Ejército de Cuba a los que el Estado debía dinero. En esas listas salen al menos nueve hombres «naturales de Requena». Es, hoy por hoy, la lista más larga de requenenses del siglo XIX con nombre y dos apellidos que se puede consultar gratis desde casa.",
+   "quote": "«Idem Basilio Arenas Alarte, natural de Requena, provincia de Valencia.»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1887/011/A00102-00102.pdf",
+   "page": "Gaceta de Madrid núm. 11, 11/01/1887, pág. 102",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1959,
+   "text_es": "En los 124 años de Gaceta y BOE digitalizados a texto completo (1836-1959) sólo hay dos documentos que contengan a la vez «Gómez Martínez» y «vecino de Requena», y en los dos se trata de personas distintas que no son de Requena. «Felipe Gómez Martínez» aparece dos veces en todo ese corpus y «Dionisio Gómez Martínez» una sola vez, y ninguna tiene relación con Requena.",
+   "quote": "Búsqueda de frase exacta en https://www.boe.es/buscar/gazeta.php, campo DOC: «Gómez Martínez» Y «vecino de Requena» → 2 resultados; «Felipe Gómez Martínez» → 2; «Dionisio Gómez Martínez» → 1",
+   "url": "https://www.boe.es/buscar/gazeta.php",
+   "page": "buscador de texto completo de la Gaceta/BOE, 1836-1959",
+   "confidence": "PROBADO (resultado negativo)"
+  }
+ ],
+ "photos": [
+  {
+   "file": "photos/n21/n21_crop_1896_requena.png",
+   "title": "La casa de los García de Leonardo, de Requena, en la Gaceta de 1896",
+   "caption_es": "Recorte de la Gaceta de Madrid del 31 de diciembre de 1896: una sentencia nombra a la viuda Nicolasa Ibáñez y a sus cuatro hijos, todos vecinos de Requena.",
+   "year": 1896,
+   "place": "Requena (Valencia)",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público (publicación oficial española anterior a 1960)",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1896/366/A01281-01286.pdf",
+   "quote": "«viuda, vecina de Requena»",
+   "note": "Recorte hecho de la página 1285, columna derecha, a 200 ppp."
+  },
+  {
+   "file": "photos/n21/n21_crop_1904_requena_alcalde.png",
+   "title": "Anuncio del Ayuntamiento de Requena, 1904",
+   "caption_es": "El Ayuntamiento de Requena busca a Julián Hernández Montel, de 62 años, ausente del pueblo desde hacía catorce. Firma el alcalde, Bernardo Pérez.",
+   "year": 1904,
+   "place": "Requena (Valencia)",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1904/059/A00844-00844.pdf",
+   "quote": "«Requena 12 de Febrero de 1904. = El Alcalde, Bernardo Pérez»",
+   "note": "Página 844 completa en una sola hoja."
+  },
+  {
+   "file": "photos/n21/n21_crop_1887_requena_ultramar.png",
+   "title": "Un soldado de Requena en las listas de Cuba, 1887",
+   "caption_es": "«Idem Basilio Arenas Alarte, natural de Requena, provincia de Valencia»: una línea de las listas de la Caja general de Ultramar.",
+   "year": 1887,
+   "place": "Requena (Valencia)",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1887/011/A00102-00102.pdf",
+   "quote": "«Idem Basilio Arenas Alarte, natural de Requena, provincia de Valencia.»",
+   "note": "Recorte de la página 102."
+  },
+  {
+   "file": "photos/n21/n21_crop_1902_requena.png",
+   "title": "Los tres De Mingo, vecinos de Requena, 1902",
+   "caption_es": "Una citación de 1902 llama juntos a Eugenio, Agustín y Antonio de Mingo, vecinos de Requena.",
+   "year": 1902,
+   "place": "Requena (Valencia)",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1902/312/A00462-00465.pdf",
+   "quote": "«Eugenio, Agustín y Antonio de Mingo, vecinos de Requena»",
+   "note": "Ojo: la fuente es una causa penal contra un tercero; los tres sólo eran testigos. Si se usa la imagen en la página, conviene recortar aún más para que no se lea el delito."
+  },
+  {
+   "file": "photos/n21/n21_crop_1906_requena.png",
+   "title": "(NO PUBLICAR) Requisitoria de 1906",
+   "caption_es": "Recorte guardado sólo como prueba interna.",
+   "year": 1906,
+   "place": "Requena / Valencia",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1906/232/A00747-00751.pdf",
+   "quote": "«natural de Requena, hijo de Andrés y de Dolores»",
+   "note": "Es una requisitoria penal. NO debe ir a la página: va en sensitive."
+  }
+ ],
+ "sensitive": "(retirado de la copia pública: podía nombrar a personas vivas o contener datos delicados)",
+ "dead_ends": [
+  "«Felipe Gómez Martínez» en toda la Gaceta/BOE 1836-1959: sólo 2 documentos (Gaceta 19/10/1928 núm. 293, lista de la Junta Calificadora de aspirantes a destinos públicos; y BOE 13/12/1958 núm. 298). Se bajaron y se leyeron los dos: NINGUNO menciona Requena. Son homónimos sin lugar.",
+  "«Dionisio Gómez Martínez»: 1 solo documento en 1836-1959 (Gaceta 15/04/1923 núm. 105, pág. 249, relación de facturas de créditos de Ultramar). Se bajó y se leyó: no menciona Requena. Homónimo sin lugar.",
+  "«Gómez Martínez» + «Juzgado de Requena»: 0 resultados.",
+  "«Ayuntamiento de Requena» + «paradero», 1890-1936: 1 solo anuncio (el de 1904).",
+  "Centro de Estudios Requenenses / revista Oleana: no se ha localizado ningún número digitalizado con padrones o listas nominales accesible en abierto.",
+  "Anuario del comercio Bailly-Baillière: no se encontró ningún ejemplar digitalizado y descargable con la sección de Requena en el tiempo disponible. Está en la Hemeroteca Digital de la BNE (1879-1911) y es la vía más prometedora que queda.",
+  "www.boe.es cortó la conexión muchas veces (el proxy de la sesión estaba saturado): algunas descargas necesitaron 5 o 6 intentos. No se llegó a abrir ninguna de las 64 «Administración de Justicia» con «vecino de Requena» + «Gómez» de los años 1877-1959, salvo las cuatro que se citan. Ahí puede estar todavía un Gómez de Requena.",
+  "bivaldi.gva.es (Biblioteca Valenciana Digital) no respondió en ninguno de los intentos durante esta sesión."
+ ],
+ "manual_visits": [
+  {
+   "url": "https://www.boe.es/buscar/gazeta.php",
+   "why": "Repetir la búsqueda de frase con los campos DOC: «vecino de Requena» Y «Gómez» da 64 documentos de 1850 a 1959, casi todos edictos judiciales. Quedan 60 por abrir. Es el filón más barato que queda para encontrar un Gómez de Requena con nombre."
+  },
+  {
+   "url": "https://hemerotecadigital.bne.es/",
+   "why": "Anuario del comercio Bailly-Baillière (1879-1911): la sección de Requena lista por oficios a los cosecheros de vino, comerciantes y propietarios del pueblo con nombre y dos apellidos. Es la mejor fuente abierta que existe para sacar decenas de requenenses de esa época de golpe."
+  },
+  {
+   "url": "https://www.familysearch.org/search/catalog/results?q.place=Requena%2C%20Valencia",
+   "why": "El Archivo Municipal de Requena está siendo microfilmado por FamilySearch. El catálogo dice qué padrones y registros existen aunque las imágenes no se vean desde casa."
+  },
+  {
+   "url": "https://www.requena.es/",
+   "why": "Archivo Municipal de Requena: padrones municipales y censos electorales de 1890-1955. Es el único sitio donde aparecerá, si existe, la casa de un Gómez casado con una Martínez."
+  }
+ ]
+}

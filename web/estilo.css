@@ -189,3 +189,8 @@ figcaption,.t .pf,.alb span,.src span,.mg span,.sr p,footer,.cer,.fil button{fon
 .ori .mapa span{text-align:right;font-variant-numeric:tabular-nums}
 .ori .mapa i{grid-column:1/-1;display:block;height:9px;background:color-mix(in srgb,var(--fam) 20%,#fff);border-radius:5px}
 .ori .mapa i span{display:block;height:100%;background:var(--fam);border-radius:5px}
+
+nav{display:flex;align-items:center;gap:10px}#sec{flex:1;min-width:0}
+.otra{flex:none;margin-right:max(5vw,16px);padding:8px 14px;border:1.5px solid var(--fam);border-radius:4px;color:var(--famt);text-decoration:none;font-weight:600;font-size:17px;white-space:nowrap}
+.otra:hover{background:var(--fam);color:#fff}
+@media(max-width:860px){.otra{display:none}}

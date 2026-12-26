@@ -18,5 +18,5 @@ for(const k in FAM){const F=FAM[k],M=META[k],D=R+'publicado/'+k+'/';fs.rmSync(D,
  for(const x of mi){const o=R+`mini/${x}.jpg`,g=R+`img/${x}.jpg`;if(!fs.existsSync(o)||fs.statSync(o).mtimeMs<fs.statSync(g).mtimeMs)require('child_process').execFileSync('convert',[g,'-resize','520x520>','-strip','-quality','78',o]);fs.copyFileSync(o,D+`img/${x}.m.jpg`)}
 [...ss].forEach(x=>SRC[x].img&&fs.copyFileSync(R+`src/${SRC[x].img}.jpg`,D+`src/${SRC[x].img}.jpg`));
  fs.copyFileSync(R+'estilo.css',D+'estilo.css');fs.copyFileSync(R+'app.js',D+'app.js');
- fs.writeFileSync(D+'index.html',fs.readFileSync(R+'plantilla.html','utf8').replace(/\{\{(\w+)\}\}/g,(_,x)=>({t:M.t,s:M.s,img:M.img,alt:M.alt,cl:F.clase,p:F.pueblo,fecha:FECHA})[x]));
+ fs.writeFileSync(D+'index.html',fs.readFileSync(R+'plantilla.html','utf8').replace(/\{\{(\w+)\}\}/g,(_,x)=>({t:M.t,s:M.s,img:M.img,alt:M.alt,cl:F.clase,p:F.pueblo,fecha:FECHA,otra:M.otra||'../',otrat:M.otrat||'La otra rama'})[x]));
  console.log(k,ps.size,'personas',ss.size,'fuentes',F.album.length,'fotos',fs.readdirSync(D+'img').length+fs.readdirSync(D+'src').length+4,'archivos')}

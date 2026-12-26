@@ -1,0 +1,45 @@
+// Repaso de errores. Va lo último de todo y manda sobre lo anterior.
+{
+const {SRC,P,FAM}=globalThis.X,A=FAM.arus,G=FAM.gomez;
+// --- 1. Textos cortados a mitad de palabra
+const limpia=s=>{if(!s)return s;s=String(s).replace(/\s+$/,'');
+ if(/[a-záéíóúñ,]$/i.test(s)&&!/[.!?»)]$/.test(s)&&s.length>35){const i=s.lastIndexOf(' ');if(i>20)s=s.slice(0,i)}
+ return s.replace(/[\s,;]+$/,'')};
+for(const F of [A,G])for(const a of F.album){a.t=limpia(a.t);a.a=limpia(a.a);a.y=limpia(a.y);a.c=limpia(a.c);
+ if(/^sin fecha/i.test(a.y||''))a.y='Sin fecha';
+ if(/Army Map Service/.test(a.a||''))a.a='Army Map Service de Estados Unidos. Publicada por el Instituto Geográfico Nacional, CC BY 4.0';
+ if(/Diputación Provincial de Cáceres/.test(a.a||''))a.a='Colección de la Diputación Provincial de Cáceres';
+ if(/Juan Ramón Marchena/.test(a.a||''))a.a='Colección de Juan Ramón Marchena Pérez, Archivo de la Diputación de Cáceres';}
+{const b=A.album.find(a=>a.f==='bg01');if(b)b.t='Benaguasil, el casco viejo desde el aire';}
+
+// --- 2. La página de los Gómez tenía capítulos copiados de la otra
+G.caps=G.caps.filter(c=>!/Por qué llevamos dos apellidos|Un apellido que es una pista|Lo que sabemos hoy/.test(c.h));
+G.caps.push(
+ {h:'Lo que sabemos hoy',p:['Esta página empieza por el final: Carla y Pablo, su madre Ana María y sus abuelos maternos, Felipe Gómez Martínez y Ángeles Navarro Cangas. Todo eso lo ha contado la familia y es seguro.','De ahí para atrás se abren cuatro bisabuelos de los que sabemos que existieron, porque sus apellidos llegaron hasta aquí, pero no sabemos ni sus nombres ni de qué pueblo eran.','La otra mitad de la familia, los Arús y los Castillo, tiene su propia página.'],s:['familia']},
+ {h:'Por qué llevamos dos apellidos',p:['En España cada persona lleva el primer apellido de su padre y el primero de su madre. Para buscar es una suerte enorme: el apellido de una mujer no se pierde al casarse, como pasa en casi toda Europa.','Por eso, aunque no sepamos sus nombres, sabemos seguro que el padre de Felipe se apellidaba Gómez y su madre Martínez, y que el padre de Ángeles se apellidaba Navarro y su madre Cangas. Cada hueco del árbol es una pregunta con respuesta posible.'],s:['familia']},
+ {h:'Un apellido raro y tres de los más corrientes',p:['Cangas lo llevan unas 430 personas en toda España. Es tan raro que, cuando aparezca uno en un papel antiguo, será casi seguro de la familia.','Gómez, Martínez y Navarro son justo lo contrario: entre los tres suman más de un millón y medio de personas. Con ellos, un nombre suelto no demuestra nada; hace falta además el pueblo, la casa o la edad.','Por eso toda la esperanza de esta rama está en el apellido Cangas.'],s:['ine']});
+
+// --- 3. Datos mal dichos
+{const m=G.origen.ap.find(x=>x.n==='Martínez');if(m)m.t=m.t.replace('El tercero más frecuente de España, y el más corriente de los ocho.','El sexto apellido más frecuente de España, y el más corriente de los ocho.')}
+{const a=A.origen.ap.find(x=>x.n==='Arús');if(a)a.mapa=[['Molins de Rei',12],['Cerdanyola del Vallès',13],['Ripollet',11],['Rubí',10],['Martorell',6]];}
+{const c=A.caps.find(x=>/Benaguasil: la pista/.test(x.h));if(c){
+ c.p[1]='Allí nacieron 207 personas con el apellido Cervera: en proporción, noventa y una veces más que en la media de España. Y 136 con Castillo, ocho veces y media más de lo normal. Sumando los dos apellidos, ningún pueblo de la provincia se le acerca, aunque en Vilamarxant, que está al lado, hay todavía más Cervera en proporción: es el segundo sitio donde habría que mirar.';
+ c.p[3]='Requena, en cambio, no destaca para estos dos apellidos. Si la familia también es de Requena, será por la otra rama: los Gómez o los Navarro.';}}
+
+// --- 4. Luis Arús fuera del dibujo del árbol: no está probado que sea hermano
+delete A.pos.luisA;delete A.col.luisA;
+A.panel=A.panel.map(([ks,c,t])=>[ks.filter(k=>k!=='luisA'),c,t]);
+A.lin=A.lin.filter(([a,b])=>a!=='luisA'&&b!=='luisA');A.bodas=A.bodas.filter(([a,b])=>a!=='luisA'&&b!=='luisA');
+for(const k in P)if(P[k].r)P[k].r=P[k].r.filter(x=>x[1]!=='luisA');
+{const c=A.caps.find(x=>/Luis Arús Rodríguez/.test(x.h));if(c)c.p[2]='No sabemos si es de la familia, y por eso no lo hemos dibujado en el árbol. Pero el apellido es tan raro y la época cuadra tan bien que, si alguien en casa recuerda un tío Luis, aquí hay un hilo del que tirar.';}
+
+// --- 5. Lo que la página promete y lo que enseña
+for(const [F,q] of [[A,'Esta página es la familia del padre de Carla: los Arús y los Castillo. La de la madre, los Gómez y los Navarro, va aparte.'],[G,'Esta página es la familia de la madre de Carla: los Gómez y los Navarro. La del padre, los Arús y los Castillo, va aparte.']]){
+ const c=F.caps.find(x=>x.h==='Lo que sabemos hoy');if(c&&!c.p.some(p=>/va aparte/.test(p)))c.p.push(q);}
+{const c=A.caps.find(x=>x.h==='Lo que sabemos hoy');if(c)c.p[1]='De ahí para atrás se abren cuatro bisabuelos de los que sabemos que existieron, porque sus apellidos llegaron hasta aquí, pero todavía no sabemos ni sus nombres ni de qué pueblo eran.';}
+
+// --- 6. El dato de archivo que estaba mal y manda a la familia al sitio equivocado
+A.limite='De la familia misma sabemos hasta los abuelos. De los bisabuelos solo conocemos el apellido. Lo que sale debajo del árbol son vecinos de los pueblos con nuestros apellidos: gente real, pero sin ningún papel que los una a la familia. Lo siguiente está en «Para preguntar».';
+G.limite=A.limite;
+G.caps.push({h:'Un aviso para quien vaya a buscar',p:['Requena pasó de la provincia de Cuenca a la de Valencia en 1851. Pero sus parroquias siguieron dependiendo del obispado de Cuenca hasta mediados del siglo XX.','Eso importa mucho a la hora de buscar: los papeles civiles antiguos pueden estar en Cuenca, y los libros de bautismos siguieron rigiéndose desde allí durante otro siglo. El propio archivo de Requena dice que su archivo arciprestal está hoy en la iglesia del Carmen del pueblo.','Es el tipo de detalle que ahorra un viaje en balde.'],s:[]});
+}
