@@ -4272,191 +4272,6 @@ const F={
    1
   ],
   [
-   "q_nicolasa",
-   "q_elisa",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_jose",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_fco",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_carmen",
-   1
-  ],
-  [
-   "q_tomas+q_salva",
-   "q_ocho",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_elisa",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_jose",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_fco",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_carmen",
-   1
-  ],
-  [
-   "q_tomas+q_salva",
-   "q_ocho",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_elisa",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_jose",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_fco",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_carmen",
-   1
-  ],
-  [
-   "q_tomas+q_salva",
-   "q_ocho",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_elisa",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_jose",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_fco",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_carmen",
-   1
-  ],
-  [
-   "q_tomas+q_salva",
-   "q_ocho",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_elisa",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_jose",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_fco",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_carmen",
-   1
-  ],
-  [
-   "q_tomas+q_salva",
-   "q_ocho",
-   1
-  ],
-  [
-   "rc_fernando+rc_marian",
-   "rc_sinforosa",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_elisa",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_jose",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_fco",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_carmen",
-   1
-  ],
-  [
-   "q_tomas+q_salva",
-   "q_ocho",
-   1
-  ],
-  [
-   "rc_fernando+rc_marian",
-   "rc_sinforosa",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_elisa",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_jose",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_fco",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_carmen",
-   1
-  ],
-  [
-   "q_tomas+q_salva",
-   "q_ocho",
-   1
-  ],
-  [
    "rc_fernando+rc_marian",
    "rc_sinforosa",
    1
@@ -4512,51 +4327,6 @@ const F={
    "anaM",
    "javier",
    1
-  ],
-  [
-   "q_tomas",
-   "q_salva",
-   1
-  ],
-  [
-   "q_tomas",
-   "q_salva",
-   1
-  ],
-  [
-   "q_tomas",
-   "q_salva",
-   1
-  ],
-  [
-   "q_tomas",
-   "q_salva",
-   1
-  ],
-  [
-   "q_tomas",
-   "q_salva",
-   1
-  ],
-  [
-   "q_tomas",
-   "q_salva",
-   1
-  ],
-  [
-   "rc_fernando",
-   "rc_marian",
-   0
-  ],
-  [
-   "q_tomas",
-   "q_salva",
-   1
-  ],
-  [
-   "rc_fernando",
-   "rc_marian",
-   0
   ],
   [
    "q_tomas",
@@ -4755,224 +4525,224 @@ const F={
   ],
   "q_nicolasa": [
    675,
-   20960
+   2670
   ],
   "q_elisa": [
    306,
-   21340
+   3050
   ],
   "q_jose": [
    552,
-   21340
+   3050
   ],
   "q_fco": [
    798,
-   21340
+   3050
   ],
   "q_carmen": [
    1044,
-   21340
+   3050
   ],
   "q_tomas": [
    1386,
-   20960
+   2670
   ],
   "q_salva": [
    1748,
-   20960
+   2670
   ],
   "q_ocho": [
    1567,
-   21340
+   3050
   ],
   "q_atanasio": [
    2090,
-   20960
+   2670
   ],
   "q_emilio": [
    2336,
-   20960
+   2670
   ],
   "q_atanasio2": [
    2582,
-   20960
+   2670
   ],
   "q_juan": [
    2828,
-   20960
+   2670
   ],
   "u_simeon": [
-   306,
-   21870
+   3170,
+   2670
   ],
   "u_vicente": [
-   552,
-   21870
+   3416,
+   2670
   ],
   "u_francisco": [
-   798,
-   21870
+   3662,
+   2670
   ],
   "u_joaquin": [
-   1140,
-   21870
+   4004,
+   2670
   ],
   "u_manuelC": [
-   1386,
-   21870
+   4250,
+   2670
   ],
   "u_ramonC": [
-   1632,
-   21870
+   4496,
+   2670
   ],
   "u_lorenzo": [
-   1974,
-   21870
+   4838,
+   2670
   ],
   "u_victorio": [
-   2220,
-   21870
+   5084,
+   2670
   ],
   "rc_genaro": [
    306,
-   22400
+   3580
   ],
   "rc_romualda": [
    552,
-   22400
+   3580
   ],
   "rc_pablo": [
    798,
-   22400
+   3580
   ],
   "rc_angela": [
    1044,
-   22400
+   3580
   ],
   "rc_tomas": [
    1290,
-   22400
+   3580
   ],
   "rc_joaquina": [
    1536,
-   22400
+   3580
   ],
   "rc_ignacio": [
    1782,
-   22400
+   3580
   ],
   "rc_juanam": [
    2028,
-   22400
+   3580
   ],
   "rc_manuelm": [
    2274,
-   22400
+   3580
   ],
   "rc_casilda": [
    2520,
-   22400
+   3580
   ],
   "rc_fernandov": [
    2766,
-   22400
+   3580
   ],
   "rc_mariana": [
    3012,
-   22400
+   3580
   ],
   "rc_fernando": [
-   306,
-   22930
+   3354,
+   3580
   ],
   "rc_marian": [
-   668,
-   22930
+   3716,
+   3580
   ],
   "rc_sinforosa": [
-   487,
-   23310
+   3535,
+   3960
   ],
   "rc_juanc": [
-   1010,
-   22930
+   4058,
+   3580
   ],
   "r_isidro": [
-   1786,
-   22930
+   4834,
+   3580
   ],
   "r_agustina": [
-   2148,
-   22930
+   5196,
+   3580
   ],
   "r_h1": [
-   1352,
-   23310
+   4400,
+   3960
   ],
   "r_h2": [
-   1598,
-   23310
+   4646,
+   3960
   ],
   "r_h3": [
-   1844,
-   23310
+   4892,
+   3960
   ],
   "r_h4": [
-   2090,
-   23310
+   5138,
+   3960
   ],
   "r_h5": [
-   2336,
-   23310
+   5384,
+   3960
   ],
   "r_h6": [
-   2582,
-   23310
+   5630,
+   3960
   ],
   "r_antonio": [
-   2924,
-   22930
+   306,
+   4490
   ],
   "r_maria": [
-   3286,
-   22930
+   668,
+   4490
   ],
   "r_gines": [
-   306,
-   23840
+   1010,
+   4490
   ],
   "r_mariag": [
-   668,
-   23840
+   1372,
+   4490
   ],
   "r_aniceto": [
-   1010,
-   23840
+   1714,
+   4490
   ],
   "r_herme": [
-   1256,
-   23840
+   1960,
+   4490
   ],
   "r_tomas": [
-   1502,
-   23840
+   2206,
+   4490
   ],
   "r_nicolas": [
-   1844,
-   23840
+   2548,
+   4490
   ],
   "r_juan": [
-   2090,
-   23840
+   2794,
+   4490
   ],
   "r_genaro": [
-   2336,
-   23840
+   3040,
+   4490
   ]
  },
  "mundo": [
-  3848,
-  24390
+  6066,
+  5040
  ],
  "eras": [
   [
@@ -4993,34 +4763,6 @@ const F={
   ],
   [
    2430,
-   "Vecinos con nuestros apellidos"
-  ],
-  [
-   5130,
-   "Vecinos con nuestros apellidos"
-  ],
-  [
-   7830,
-   "Vecinos con nuestros apellidos"
-  ],
-  [
-   9620,
-   "Vecinos con nuestros apellidos"
-  ],
-  [
-   11410,
-   "Vecinos con nuestros apellidos"
-  ],
-  [
-   13730,
-   "Vecinos con nuestros apellidos"
-  ],
-  [
-   17490,
-   "Vecinos con nuestros apellidos"
-  ],
-  [
-   20720,
    "En 1857"
   ]
  ],
@@ -5038,50 +4780,8 @@ const F={
    "#4c7638"
   ],
   [
-   894,
+   3100,
    2450,
-   "Las otras casas del pueblo",
-   "#7d7169"
-  ],
-  [
-   994,
-   5150,
-   "Las otras casas del pueblo",
-   "#7d7169"
-  ],
-  [
-   1094,
-   7850,
-   "Las otras casas del pueblo",
-   "#7d7169"
-  ],
-  [
-   1194,
-   9640,
-   "Las otras casas del pueblo",
-   "#7d7169"
-  ],
-  [
-   1294,
-   11430,
-   "Las otras casas del pueblo",
-   "#7d7169"
-  ],
-  [
-   1394,
-   13750,
-   "Las otras casas del pueblo",
-   "#7d7169"
-  ],
-  [
-   1724,
-   17510,
-   "Las otras casas del pueblo",
-   "#7d7169"
-  ],
-  [
-   1824,
-   20740,
    "Las casas de Requena en 1857",
    "#7d7169"
   ]
@@ -5133,362 +4833,6 @@ const F={
    ],
    "#a35c16",
    ""
-  ],
-  [
-   [
-    "q_nicolasa",
-    "q_elisa",
-    "q_jose",
-    "q_fco",
-    "q_carmen"
-   ],
-   "#7d7169",
-   "La casa de la viuda Nicolasa, 1896"
-  ],
-  [
-   [
-    "q_tomas",
-    "q_salva",
-    "q_ocho"
-   ],
-   "#7d7169",
-   "Ocho hermanos en Utiel, 1893"
-  ],
-  [
-   [
-    "q_atanasio",
-    "q_emilio",
-    "q_atanasio2",
-    "q_juan"
-   ],
-   "#7d7169",
-   "Otros vecinos de la comarca"
-  ],
-  [
-   [
-    "q_nicolasa",
-    "q_elisa",
-    "q_jose",
-    "q_fco",
-    "q_carmen"
-   ],
-   "#7d7169",
-   "La casa de la viuda Nicolasa, 1896"
-  ],
-  [
-   [
-    "q_tomas",
-    "q_salva",
-    "q_ocho"
-   ],
-   "#7d7169",
-   "Ocho hermanos en Utiel, 1893"
-  ],
-  [
-   [
-    "q_atanasio",
-    "q_emilio",
-    "q_atanasio2",
-    "q_juan"
-   ],
-   "#7d7169",
-   "Otros vecinos de la comarca"
-  ],
-  [
-   [
-    "q_nicolasa",
-    "q_elisa",
-    "q_jose",
-    "q_fco",
-    "q_carmen"
-   ],
-   "#7d7169",
-   "La casa de la viuda Nicolasa, 1896"
-  ],
-  [
-   [
-    "q_tomas",
-    "q_salva",
-    "q_ocho"
-   ],
-   "#7d7169",
-   "Ocho hermanos en Utiel, 1893"
-  ],
-  [
-   [
-    "q_atanasio",
-    "q_emilio",
-    "q_atanasio2",
-    "q_juan"
-   ],
-   "#7d7169",
-   "Otros vecinos de la comarca"
-  ],
-  [
-   [
-    "q_nicolasa",
-    "q_elisa",
-    "q_jose",
-    "q_fco",
-    "q_carmen"
-   ],
-   "#7d7169",
-   "La casa de la viuda Nicolasa, 1896"
-  ],
-  [
-   [
-    "q_tomas",
-    "q_salva",
-    "q_ocho"
-   ],
-   "#7d7169",
-   "Ocho hermanos en Utiel, 1893"
-  ],
-  [
-   [
-    "q_atanasio",
-    "q_emilio",
-    "q_atanasio2",
-    "q_juan"
-   ],
-   "#7d7169",
-   "Otros vecinos de la comarca"
-  ],
-  [
-   [
-    "q_nicolasa",
-    "q_elisa",
-    "q_jose",
-    "q_fco",
-    "q_carmen"
-   ],
-   "#7d7169",
-   "La casa de la viuda Nicolasa, 1896"
-  ],
-  [
-   [
-    "q_tomas",
-    "q_salva",
-    "q_ocho"
-   ],
-   "#7d7169",
-   "Ocho hermanos en Utiel, 1893"
-  ],
-  [
-   [
-    "q_atanasio",
-    "q_emilio",
-    "q_atanasio2",
-    "q_juan"
-   ],
-   "#7d7169",
-   "Otros vecinos de la comarca"
-  ],
-  [
-   [
-    "u_simeon",
-    "u_vicente",
-    "u_francisco"
-   ],
-   "#7d7169",
-   "Los hermanos Navarro Rodríguez de Marines"
-  ],
-  [
-   [
-    "u_joaquin",
-    "u_manuelC",
-    "u_ramonC"
-   ],
-   "#7d7169",
-   "Los Cervera de Villar del Arzobispo"
-  ],
-  [
-   [
-    "u_lorenzo",
-    "u_victorio"
-   ],
-   "#7d7169",
-   "Y en Utiel, un solo Gómez Martínez"
-  ],
-  [
-   [
-    "q_nicolasa",
-    "q_elisa",
-    "q_jose",
-    "q_fco",
-    "q_carmen"
-   ],
-   "#7d7169",
-   "La casa de la viuda Nicolasa, 1896"
-  ],
-  [
-   [
-    "q_tomas",
-    "q_salva",
-    "q_ocho"
-   ],
-   "#7d7169",
-   "Ocho hermanos en Utiel, 1893"
-  ],
-  [
-   [
-    "q_atanasio",
-    "q_emilio",
-    "q_atanasio2",
-    "q_juan"
-   ],
-   "#7d7169",
-   "Otros vecinos de la comarca"
-  ],
-  [
-   [
-    "u_simeon",
-    "u_vicente",
-    "u_francisco"
-   ],
-   "#7d7169",
-   "Los hermanos Navarro Rodríguez de Marines"
-  ],
-  [
-   [
-    "u_joaquin",
-    "u_manuelC",
-    "u_ramonC"
-   ],
-   "#7d7169",
-   "Los Cervera de Villar del Arzobispo"
-  ],
-  [
-   [
-    "u_lorenzo",
-    "u_victorio"
-   ],
-   "#7d7169",
-   "Y en Utiel, un solo Gómez Martínez"
-  ],
-  [
-   [
-    "rc_genaro",
-    "rc_romualda",
-    "rc_pablo",
-    "rc_angela",
-    "rc_tomas",
-    "rc_joaquina",
-    "rc_ignacio",
-    "rc_juanam",
-    "rc_manuelm",
-    "rc_casilda",
-    "rc_fernandov",
-    "rc_mariana"
-   ],
-   "#7d7169",
-   "Una boda de Requena de 1841, con los cuatro abuelos"
-  ],
-  [
-   [
-    "rc_fernando",
-    "rc_marian",
-    "rc_sinforosa"
-   ],
-   "#7d7169",
-   "Cervera y Navarro, en Requena, 1840"
-  ],
-  [
-   [
-    "rc_juanc"
-   ],
-   "#7d7169",
-   "Y uno que vino de Chelva"
-  ],
-  [
-   [
-    "q_nicolasa",
-    "q_elisa",
-    "q_jose",
-    "q_fco",
-    "q_carmen"
-   ],
-   "#7d7169",
-   "La casa de la viuda Nicolasa, 1896"
-  ],
-  [
-   [
-    "q_tomas",
-    "q_salva",
-    "q_ocho"
-   ],
-   "#7d7169",
-   "Ocho hermanos en Utiel, 1893"
-  ],
-  [
-   [
-    "q_atanasio",
-    "q_emilio",
-    "q_atanasio2",
-    "q_juan"
-   ],
-   "#7d7169",
-   "Otros vecinos de la comarca"
-  ],
-  [
-   [
-    "u_simeon",
-    "u_vicente",
-    "u_francisco"
-   ],
-   "#7d7169",
-   "Los hermanos Navarro Rodríguez de Marines"
-  ],
-  [
-   [
-    "u_joaquin",
-    "u_manuelC",
-    "u_ramonC"
-   ],
-   "#7d7169",
-   "Los Cervera de Villar del Arzobispo"
-  ],
-  [
-   [
-    "u_lorenzo",
-    "u_victorio"
-   ],
-   "#7d7169",
-   "Y en Utiel, un solo Gómez Martínez"
-  ],
-  [
-   [
-    "rc_genaro",
-    "rc_romualda",
-    "rc_pablo",
-    "rc_angela",
-    "rc_tomas",
-    "rc_joaquina",
-    "rc_ignacio",
-    "rc_juanam",
-    "rc_manuelm",
-    "rc_casilda",
-    "rc_fernandov",
-    "rc_mariana"
-   ],
-   "#7d7169",
-   "Una boda de Requena de 1841, con los cuatro abuelos"
-  ],
-  [
-   [
-    "rc_fernando",
-    "rc_marian",
-    "rc_sinforosa"
-   ],
-   "#7d7169",
-   "Cervera y Navarro, en Requena, 1840"
-  ],
-  [
-   [
-    "rc_juanc"
-   ],
-   "#7d7169",
-   "Y uno que vino de Chelva"
   ],
   [
    [
@@ -5728,47 +5072,14 @@ const F={
    1940
   ],
   [
-   "Las otras casas",
+   "Las casas de Requena",
    894,
    2900
-  ],
-  [
-   "Las otras casas",
-   994,
-   5600
-  ],
-  [
-   "Las otras casas",
-   1094,
-   8300
-  ],
-  [
-   "Las otras casas",
-   1194,
-   10090
-  ],
-  [
-   "Las otras casas",
-   1294,
-   11880
-  ],
-  [
-   "Las otras casas",
-   1394,
-   14200
-  ],
-  [
-   "Las otras casas",
-   1724,
-   17960
-  ],
-  [
-   "Las casas de Requena",
-   1824,
-   21190
   ]
  ],
- "frente": 20630,
+ "baseCasas": 2340,
+ "anchoCasas": 1788,
+ "frente": 2340,
  "tcasas": "Las casas de Requena en 1857",
  "ecasas": "En 1857",
  "icasas": "Las casas de Requena",

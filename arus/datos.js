@@ -4237,261 +4237,6 @@ const F={
    1
   ],
   [
-   "a_vicenc+a_maria",
-   "a_joan",
-   1
-  ],
-  [
-   "a_vicenc+a_maria",
-   "a_joan",
-   1
-  ],
-  [
-   "a_vicenc+a_maria",
-   "a_joan",
-   1
-  ],
-  [
-   "bn_pcast+bn_alonso",
-   "bn_ant",
-   0
-  ],
-  [
-   "bn_pcast+bn_alonso",
-   "bn_mar",
-   0
-  ],
-  [
-   "bn_pcerv+bn_percha",
-   "bn_fper",
-   0
-  ],
-  [
-   "bn_pcerv+bn_percha",
-   "bn_mper",
-   0
-  ],
-  [
-   "bn_pcerv+bn_percha",
-   "bn_mrper",
-   0
-  ],
-  [
-   "a_vicenc+a_maria",
-   "a_joan",
-   1
-  ],
-  [
-   "bn_pcast+bn_alonso",
-   "bn_ant",
-   0
-  ],
-  [
-   "bn_pcast+bn_alonso",
-   "bn_mar",
-   0
-  ],
-  [
-   "bn_pcerv+bn_percha",
-   "bn_fper",
-   0
-  ],
-  [
-   "bn_pcerv+bn_percha",
-   "bn_mper",
-   0
-  ],
-  [
-   "bn_pcerv+bn_percha",
-   "bn_mrper",
-   0
-  ],
-  [
-   "a_vicenc+a_maria",
-   "a_joan",
-   1
-  ],
-  [
-   "bn_pcast+bn_alonso",
-   "bn_ant",
-   0
-  ],
-  [
-   "bn_pcast+bn_alonso",
-   "bn_mar",
-   0
-  ],
-  [
-   "bn_pcerv+bn_percha",
-   "bn_fper",
-   0
-  ],
-  [
-   "bn_pcerv+bn_percha",
-   "bn_mper",
-   0
-  ],
-  [
-   "bn_pcerv+bn_percha",
-   "bn_mrper",
-   0
-  ],
-  [
-   "t_ramonf+t_trias",
-   "t_pedro",
-   0
-  ],
-  [
-   "t_ramonf+t_trias",
-   "t_arturo",
-   0
-  ],
-  [
-   "a_vicenc+a_maria",
-   "a_joan",
-   1
-  ],
-  [
-   "bn_pcast+bn_alonso",
-   "bn_ant",
-   0
-  ],
-  [
-   "bn_pcast+bn_alonso",
-   "bn_mar",
-   0
-  ],
-  [
-   "bn_pcerv+bn_percha",
-   "bn_fper",
-   0
-  ],
-  [
-   "bn_pcerv+bn_percha",
-   "bn_mper",
-   0
-  ],
-  [
-   "bn_pcerv+bn_percha",
-   "bn_mrper",
-   0
-  ],
-  [
-   "t_ramonf+t_trias",
-   "t_pedro",
-   0
-  ],
-  [
-   "t_ramonf+t_trias",
-   "t_arturo",
-   0
-  ],
-  [
-   "a_vicenc+a_maria",
-   "a_joan",
-   1
-  ],
-  [
-   "bn_pcast+bn_alonso",
-   "bn_ant",
-   0
-  ],
-  [
-   "bn_pcast+bn_alonso",
-   "bn_mar",
-   0
-  ],
-  [
-   "bn_pcerv+bn_percha",
-   "bn_fper",
-   0
-  ],
-  [
-   "bn_pcerv+bn_percha",
-   "bn_mper",
-   0
-  ],
-  [
-   "bn_pcerv+bn_percha",
-   "bn_mrper",
-   0
-  ],
-  [
-   "t_ramonf+t_trias",
-   "t_pedro",
-   0
-  ],
-  [
-   "t_ramonf+t_trias",
-   "t_arturo",
-   0
-  ],
-  [
-   "a_vicenc+a_maria",
-   "a_joan",
-   1
-  ],
-  [
-   "bn_pcast+bn_alonso",
-   "bn_ant",
-   0
-  ],
-  [
-   "bn_pcast+bn_alonso",
-   "bn_mar",
-   0
-  ],
-  [
-   "bn_pcerv+bn_percha",
-   "bn_fper",
-   0
-  ],
-  [
-   "bn_pcerv+bn_percha",
-   "bn_mper",
-   0
-  ],
-  [
-   "bn_pcerv+bn_percha",
-   "bn_mrper",
-   0
-  ],
-  [
-   "t_ramonf+t_trias",
-   "t_pedro",
-   0
-  ],
-  [
-   "t_ramonf+t_trias",
-   "t_arturo",
-   0
-  ],
-  [
-   "bc_pcerv+bc_cala",
-   "bc_anselmo",
-   0
-  ],
-  [
-   "bc_pcerv+bc_cala",
-   "bc_juan",
-   0
-  ],
-  [
-   "bc_pcerv+bc_cala",
-   "bc_manuel",
-   0
-  ],
-  [
-   "bc_pcerv+bc_cala",
-   "bc_victo",
-   0
-  ],
-  [
-   "a_vicenc+a_maria",
-   "a_joan",
-   1
-  ],
-  [
    "bn_pcast+bn_alonso",
    "bn_ant",
    0
@@ -4567,156 +4312,6 @@ const F={
    "javier",
    "anaM",
    1
-  ],
-  [
-   "a_vicenc",
-   "a_maria",
-   1
-  ],
-  [
-   "a_vicenc",
-   "a_maria",
-   1
-  ],
-  [
-   "a_vicenc",
-   "a_maria",
-   1
-  ],
-  [
-   "a_vicenc",
-   "a_maria",
-   1
-  ],
-  [
-   "bn_pcast",
-   "bn_alonso",
-   0
-  ],
-  [
-   "bn_pcerv",
-   "bn_percha",
-   0
-  ],
-  [
-   "a_vicenc",
-   "a_maria",
-   1
-  ],
-  [
-   "bn_pcast",
-   "bn_alonso",
-   0
-  ],
-  [
-   "bn_pcerv",
-   "bn_percha",
-   0
-  ],
-  [
-   "a_vicenc",
-   "a_maria",
-   1
-  ],
-  [
-   "bn_pcast",
-   "bn_alonso",
-   0
-  ],
-  [
-   "bn_pcerv",
-   "bn_percha",
-   0
-  ],
-  [
-   "t_pele",
-   "t_fran",
-   1
-  ],
-  [
-   "t_ramonf",
-   "t_trias",
-   0
-  ],
-  [
-   "a_vicenc",
-   "a_maria",
-   1
-  ],
-  [
-   "bn_pcast",
-   "bn_alonso",
-   0
-  ],
-  [
-   "bn_pcerv",
-   "bn_percha",
-   0
-  ],
-  [
-   "t_pele",
-   "t_fran",
-   1
-  ],
-  [
-   "t_ramonf",
-   "t_trias",
-   0
-  ],
-  [
-   "a_vicenc",
-   "a_maria",
-   1
-  ],
-  [
-   "bn_pcast",
-   "bn_alonso",
-   0
-  ],
-  [
-   "bn_pcerv",
-   "bn_percha",
-   0
-  ],
-  [
-   "t_pele",
-   "t_fran",
-   1
-  ],
-  [
-   "t_ramonf",
-   "t_trias",
-   0
-  ],
-  [
-   "a_vicenc",
-   "a_maria",
-   1
-  ],
-  [
-   "bn_pcast",
-   "bn_alonso",
-   0
-  ],
-  [
-   "bn_pcerv",
-   "bn_percha",
-   0
-  ],
-  [
-   "t_pele",
-   "t_fran",
-   1
-  ],
-  [
-   "t_ramonf",
-   "t_trias",
-   0
-  ],
-  [
-   "bc_pcerv",
-   "bc_cala",
-   0
   ],
   [
    "a_vicenc",
@@ -4932,272 +4527,272 @@ const F={
   ],
   "a_vicenc": [
    306,
-   33640
+   2670
   ],
   "a_maria": [
    668,
-   33640
+   2670
   ],
   "a_joan": [
    487,
-   34020
+   3050
   ],
   "a_jaime": [
    1010,
-   33640
+   2670
   ],
   "a_francisco": [
    1256,
-   33640
+   2670
   ],
   "a_ramon": [
    1598,
-   33640
+   2670
   ],
   "a_juan": [
    1844,
-   33640
+   2670
   ],
   "a_miguel": [
    2090,
-   33640
+   2670
   ],
   "a_isidoro": [
    2336,
-   33640
+   2670
   ],
   "c_vicenteC": [
    2678,
-   33640
+   2670
   ],
   "c_miguelC": [
    2924,
-   33640
+   2670
   ],
   "c_bautistaC": [
    3170,
-   33640
+   2670
   ],
   "c_miguel": [
-   306,
-   34550
+   3512,
+   2670
   ],
   "c_juanb": [
-   552,
-   34550
+   3758,
+   2670
   ],
   "bn_pcast": [
-   894,
-   34550
+   4100,
+   2670
   ],
   "bn_alonso": [
-   1256,
-   34550
+   4462,
+   2670
   ],
   "bn_ant": [
-   952,
-   34930
+   4158,
+   3050
   ],
   "bn_mar": [
-   1198,
-   34930
+   4404,
+   3050
   ],
   "bn_pcerv": [
-   1663,
-   34550
+   4869,
+   2670
   ],
   "bn_percha": [
-   2025,
-   34550
+   5231,
+   2670
   ],
   "bn_fper": [
-   1598,
-   34930
+   4804,
+   3050
   ],
   "bn_mper": [
-   1844,
-   34930
+   5050,
+   3050
   ],
   "bn_mrper": [
-   2090,
-   34930
+   5296,
+   3050
   ],
   "bn_vcc": [
-   2432,
-   34550
+   5638,
+   2670
   ],
   "bn_icc": [
-   2678,
-   34550
+   5884,
+   2670
   ],
   "bn_bdu": [
    306,
-   35460
+   3580
   ],
   "bn_jdu": [
    552,
-   35460
+   3580
   ],
   "bn_mdu": [
    798,
-   35460
+   3580
   ],
   "bn_vher": [
    1140,
-   35460
+   3580
   ],
   "bn_eher": [
    1386,
-   35460
+   3580
   ],
   "bn_sher": [
    1632,
-   35460
+   3580
   ],
   "bn_fbal": [
    1974,
-   35460
+   3580
   ],
   "bn_sbal": [
    2220,
-   35460
+   3580
   ],
   "bn_jbal": [
    2466,
-   35460
+   3580
   ],
   "li_modesto": [
    2808,
-   35460
+   3580
   ],
   "li_panta": [
    3054,
-   35460
+   3580
   ],
   "li_pascu": [
    3300,
-   35460
+   3580
   ],
   "t_antonia": [
-   306,
-   35990
+   3642,
+   3580
   ],
   "t_juan": [
-   552,
-   35990
+   3888,
+   3580
   ],
   "t_pele": [
-   894,
-   35990
+   4230,
+   3580
   ],
   "t_fran": [
-   1256,
-   35990
+   4592,
+   3580
   ],
   "t_ramonf": [
-   1598,
-   35990
+   4934,
+   3580
   ],
   "t_trias": [
-   1960,
-   35990
+   5296,
+   3580
   ],
   "t_pedro": [
-   1656,
-   36370
+   4992,
+   3960
   ],
   "t_arturo": [
-   1902,
-   36370
+   5238,
+   3960
   ],
   "bc_pcerv": [
-   2490,
-   35990
+   494,
+   4490
   ],
   "bc_cala": [
-   2852,
-   35990
+   856,
+   4490
   ],
   "bc_anselmo": [
-   2302,
-   36370
+   306,
+   4870
   ],
   "bc_juan": [
-   2548,
-   36370
+   552,
+   4870
   ],
   "bc_manuel": [
-   2794,
-   36370
+   798,
+   4870
   ],
   "bc_victo": [
-   3040,
-   36370
+   1044,
+   4870
   ],
   "bc_estan": [
-   306,
-   36900
+   1386,
+   4490
   ],
   "bc_seve": [
-   552,
-   36900
+   1632,
+   4490
   ],
   "bc_conce": [
-   894,
-   36900
+   1974,
+   4490
   ],
   "l_manuel": [
-   1236,
-   36900
+   2316,
+   4490
   ],
   "l_mauricio": [
-   1482,
-   36900
+   2562,
+   4490
   ],
   "l_vicente": [
-   1728,
-   36900
+   2808,
+   4490
   ],
   "l_matias": [
-   1974,
-   36900
+   3054,
+   4490
   ],
   "l_gaspar": [
-   2220,
-   36900
+   3300,
+   4490
   ],
   "l_matias2": [
-   2466,
-   36900
+   3546,
+   4490
   ],
   "l_modesto": [
-   2808,
-   36900
+   3888,
+   4490
   ],
   "l_ramon": [
-   3054,
-   36900
+   4134,
+   4490
   ],
   "b_miguel": [
-   306,
-   37430
+   4476,
+   4490
   ],
   "b_viuda": [
-   552,
-   37430
+   4722,
+   4490
   ],
   "b_vicent": [
-   798,
-   37430
+   4968,
+   4490
   ],
   "b_gomes": [
-   1044,
-   37430
+   5214,
+   4490
   ]
  },
  "mundo": [
-  3999,
-  37980
+  6320,
+  5420
  ],
  "eras": [
   [
@@ -5218,42 +4813,6 @@ const F={
   ],
   [
    2430,
-   "Entre 1851 y 1958"
-  ],
-  [
-   4220,
-   "Entre 1851 y 1958"
-  ],
-  [
-   6540,
-   "Entre 1851 y 1958"
-  ],
-  [
-   8860,
-   "Entre 1851 y 1958"
-  ],
-  [
-   12620,
-   "Entre 1851 y 1958"
-  ],
-  [
-   16230,
-   "Entre 1851 y 1958"
-  ],
-  [
-   20750,
-   "Entre 1851 y 1958"
-  ],
-  [
-   25270,
-   "Entre 1851 y 1958"
-  ],
-  [
-   28880,
-   "Entre 1851 y 1958"
-  ],
-  [
-   33400,
    "Entre 1646 y 1911"
   ]
  ],
@@ -5271,62 +4830,8 @@ const F={
    "#1d5a78"
   ],
   [
-   999.5,
+   3100,
    2450,
-   "Los Arús que hemos encontrado",
-   "#7d7169"
-  ],
-  [
-   1099.5,
-   4240,
-   "Los Arús que hemos encontrado",
-   "#7d7169"
-  ],
-  [
-   1199.5,
-   6560,
-   "Los Arús que hemos encontrado",
-   "#7d7169"
-  ],
-  [
-   1299.5,
-   8880,
-   "Los Arús que hemos encontrado",
-   "#7d7169"
-  ],
-  [
-   1399.5,
-   12640,
-   "Los Arús que hemos encontrado",
-   "#7d7169"
-  ],
-  [
-   1499.5,
-   16250,
-   "Los Arús que hemos encontrado",
-   "#7d7169"
-  ],
-  [
-   1599.5,
-   20770,
-   "Los Arús que hemos encontrado",
-   "#7d7169"
-  ],
-  [
-   1699.5,
-   25290,
-   "Los Arús que hemos encontrado",
-   "#7d7169"
-  ],
-  [
-   1799.5,
-   28900,
-   "Los Arús que hemos encontrado",
-   "#7d7169"
-  ],
-  [
-   1899.5,
-   33420,
    "Castillo y Cervera por el Camp de Túria",
    "#7d7169"
   ]
@@ -5381,897 +4886,6 @@ const F={
    ],
    "#6d2a45",
    ""
-  ],
-  [
-   [
-    "a_vicenc",
-    "a_maria",
-    "a_joan"
-   ],
-   "#7d7169",
-   "La casa de Castellar del Vallès"
-  ],
-  [
-   [
-    "a_jaime",
-    "a_francisco"
-   ],
-   "#7d7169",
-   "Los hermanos Arús Font"
-  ],
-  [
-   [
-    "a_ramon",
-    "a_juan",
-    "a_miguel",
-    "a_isidoro"
-   ],
-   "#7d7169",
-   "Y uno en Valencia"
-  ],
-  [
-   [
-    "a_vicenc",
-    "a_maria",
-    "a_joan"
-   ],
-   "#7d7169",
-   "La casa de Castellar del Vallès"
-  ],
-  [
-   [
-    "a_jaime",
-    "a_francisco"
-   ],
-   "#7d7169",
-   "Los hermanos Arús Font"
-  ],
-  [
-   [
-    "a_ramon",
-    "a_juan",
-    "a_miguel",
-    "a_isidoro"
-   ],
-   "#7d7169",
-   "Y uno en Valencia"
-  ],
-  [
-   [
-    "c_vicenteC",
-    "c_miguelC",
-    "c_bautistaC"
-   ],
-   "#7d7169",
-   "Los Cervera del campo, en el plano de 1905"
-  ],
-  [
-   [
-    "c_miguel",
-    "c_juanb"
-   ],
-   "#7d7169",
-   "Y dos que mandaron en el pueblo"
-  ],
-  [
-   [
-    "a_vicenc",
-    "a_maria",
-    "a_joan"
-   ],
-   "#7d7169",
-   "La casa de Castellar del Vallès"
-  ],
-  [
-   [
-    "a_jaime",
-    "a_francisco"
-   ],
-   "#7d7169",
-   "Los hermanos Arús Font"
-  ],
-  [
-   [
-    "a_ramon",
-    "a_juan",
-    "a_miguel",
-    "a_isidoro"
-   ],
-   "#7d7169",
-   "Y uno en Valencia"
-  ],
-  [
-   [
-    "c_vicenteC",
-    "c_miguelC",
-    "c_bautistaC"
-   ],
-   "#7d7169",
-   "Los Cervera del campo, en el plano de 1905"
-  ],
-  [
-   [
-    "c_miguel",
-    "c_juanb"
-   ],
-   "#7d7169",
-   "Y dos que mandaron en el pueblo"
-  ],
-  [
-   [
-    "a_vicenc",
-    "a_maria",
-    "a_joan"
-   ],
-   "#7d7169",
-   "La casa de Castellar del Vallès"
-  ],
-  [
-   [
-    "a_jaime",
-    "a_francisco"
-   ],
-   "#7d7169",
-   "Los hermanos Arús Font"
-  ],
-  [
-   [
-    "a_ramon",
-    "a_juan",
-    "a_miguel",
-    "a_isidoro"
-   ],
-   "#7d7169",
-   "Y uno en Valencia"
-  ],
-  [
-   [
-    "c_vicenteC",
-    "c_miguelC",
-    "c_bautistaC"
-   ],
-   "#7d7169",
-   "Los Cervera del campo, en el plano de 1905"
-  ],
-  [
-   [
-    "c_miguel",
-    "c_juanb"
-   ],
-   "#7d7169",
-   "Y dos que mandaron en el pueblo"
-  ],
-  [
-   [
-    "bn_pcast",
-    "bn_alonso",
-    "bn_ant",
-    "bn_mar"
-   ],
-   "#7d7169",
-   "Los Castillo Alonso, 1877"
-  ],
-  [
-   [
-    "bn_pcerv",
-    "bn_percha",
-    "bn_fper",
-    "bn_mper",
-    "bn_mrper"
-   ],
-   "#7d7169",
-   "Los Cervera Percha, 1868"
-  ],
-  [
-   [
-    "bn_vcc",
-    "bn_icc"
-   ],
-   "#7d7169",
-   "Cervera Castillo, en Benaguasil"
-  ],
-  [
-   [
-    "bn_bdu",
-    "bn_jdu",
-    "bn_mdu"
-   ],
-   "#7d7169",
-   "Los Castillo Durá"
-  ],
-  [
-   [
-    "bn_vher",
-    "bn_eher",
-    "bn_sher"
-   ],
-   "#7d7169",
-   "Los Castillo Herráez"
-  ],
-  [
-   [
-    "bn_fbal",
-    "bn_sbal",
-    "bn_jbal"
-   ],
-   "#7d7169",
-   "Los Castillo Balaguer"
-  ],
-  [
-   [
-    "a_vicenc",
-    "a_maria",
-    "a_joan"
-   ],
-   "#7d7169",
-   "La casa de Castellar del Vallès"
-  ],
-  [
-   [
-    "a_jaime",
-    "a_francisco"
-   ],
-   "#7d7169",
-   "Los hermanos Arús Font"
-  ],
-  [
-   [
-    "a_ramon",
-    "a_juan",
-    "a_miguel",
-    "a_isidoro"
-   ],
-   "#7d7169",
-   "Y uno en Valencia"
-  ],
-  [
-   [
-    "c_vicenteC",
-    "c_miguelC",
-    "c_bautistaC"
-   ],
-   "#7d7169",
-   "Los Cervera del campo, en el plano de 1905"
-  ],
-  [
-   [
-    "c_miguel",
-    "c_juanb"
-   ],
-   "#7d7169",
-   "Y dos que mandaron en el pueblo"
-  ],
-  [
-   [
-    "bn_pcast",
-    "bn_alonso",
-    "bn_ant",
-    "bn_mar"
-   ],
-   "#7d7169",
-   "Los Castillo Alonso, 1877"
-  ],
-  [
-   [
-    "bn_pcerv",
-    "bn_percha",
-    "bn_fper",
-    "bn_mper",
-    "bn_mrper"
-   ],
-   "#7d7169",
-   "Los Cervera Percha, 1868"
-  ],
-  [
-   [
-    "bn_vcc",
-    "bn_icc"
-   ],
-   "#7d7169",
-   "Cervera Castillo, en Benaguasil"
-  ],
-  [
-   [
-    "bn_bdu",
-    "bn_jdu",
-    "bn_mdu"
-   ],
-   "#7d7169",
-   "Los Castillo Durá"
-  ],
-  [
-   [
-    "bn_vher",
-    "bn_eher",
-    "bn_sher"
-   ],
-   "#7d7169",
-   "Los Castillo Herráez"
-  ],
-  [
-   [
-    "bn_fbal",
-    "bn_sbal",
-    "bn_jbal"
-   ],
-   "#7d7169",
-   "Los Castillo Balaguer"
-  ],
-  [
-   [
-    "li_modesto",
-    "li_panta",
-    "li_pascu"
-   ],
-   "#7d7169",
-   "Castillo Cervera en Llíria, antes de la guerra"
-  ],
-  [
-   [
-    "a_vicenc",
-    "a_maria",
-    "a_joan"
-   ],
-   "#7d7169",
-   "La casa de Castellar del Vallès"
-  ],
-  [
-   [
-    "a_jaime",
-    "a_francisco"
-   ],
-   "#7d7169",
-   "Los hermanos Arús Font"
-  ],
-  [
-   [
-    "a_ramon",
-    "a_juan",
-    "a_miguel",
-    "a_isidoro"
-   ],
-   "#7d7169",
-   "Y uno en Valencia"
-  ],
-  [
-   [
-    "c_vicenteC",
-    "c_miguelC",
-    "c_bautistaC"
-   ],
-   "#7d7169",
-   "Los Cervera del campo, en el plano de 1905"
-  ],
-  [
-   [
-    "c_miguel",
-    "c_juanb"
-   ],
-   "#7d7169",
-   "Y dos que mandaron en el pueblo"
-  ],
-  [
-   [
-    "bn_pcast",
-    "bn_alonso",
-    "bn_ant",
-    "bn_mar"
-   ],
-   "#7d7169",
-   "Los Castillo Alonso, 1877"
-  ],
-  [
-   [
-    "bn_pcerv",
-    "bn_percha",
-    "bn_fper",
-    "bn_mper",
-    "bn_mrper"
-   ],
-   "#7d7169",
-   "Los Cervera Percha, 1868"
-  ],
-  [
-   [
-    "bn_vcc",
-    "bn_icc"
-   ],
-   "#7d7169",
-   "Cervera Castillo, en Benaguasil"
-  ],
-  [
-   [
-    "bn_bdu",
-    "bn_jdu",
-    "bn_mdu"
-   ],
-   "#7d7169",
-   "Los Castillo Durá"
-  ],
-  [
-   [
-    "bn_vher",
-    "bn_eher",
-    "bn_sher"
-   ],
-   "#7d7169",
-   "Los Castillo Herráez"
-  ],
-  [
-   [
-    "bn_fbal",
-    "bn_sbal",
-    "bn_jbal"
-   ],
-   "#7d7169",
-   "Los Castillo Balaguer"
-  ],
-  [
-   [
-    "li_modesto",
-    "li_panta",
-    "li_pascu"
-   ],
-   "#7d7169",
-   "Castillo Cervera en Llíria, antes de la guerra"
-  ],
-  [
-   [
-    "t_antonia",
-    "t_juan"
-   ],
-   "#7d7169",
-   "La casa más antigua: Terrassa, calle Quemada"
-  ],
-  [
-   [
-    "t_pele",
-    "t_fran"
-   ],
-   "#7d7169",
-   "Una boda en Terrassa, 1904"
-  ],
-  [
-   [
-    "t_ramonf",
-    "t_trias",
-    "t_pedro",
-    "t_arturo"
-   ],
-   "#7d7169",
-   "Los de la fábrica de Sabadell"
-  ],
-  [
-   [
-    "a_vicenc",
-    "a_maria",
-    "a_joan"
-   ],
-   "#7d7169",
-   "La casa de Castellar del Vallès"
-  ],
-  [
-   [
-    "a_jaime",
-    "a_francisco"
-   ],
-   "#7d7169",
-   "Los hermanos Arús Font"
-  ],
-  [
-   [
-    "a_ramon",
-    "a_juan",
-    "a_miguel",
-    "a_isidoro"
-   ],
-   "#7d7169",
-   "Y uno en Valencia"
-  ],
-  [
-   [
-    "c_vicenteC",
-    "c_miguelC",
-    "c_bautistaC"
-   ],
-   "#7d7169",
-   "Los Cervera del campo, en el plano de 1905"
-  ],
-  [
-   [
-    "c_miguel",
-    "c_juanb"
-   ],
-   "#7d7169",
-   "Y dos que mandaron en el pueblo"
-  ],
-  [
-   [
-    "bn_pcast",
-    "bn_alonso",
-    "bn_ant",
-    "bn_mar"
-   ],
-   "#7d7169",
-   "Los Castillo Alonso, 1877"
-  ],
-  [
-   [
-    "bn_pcerv",
-    "bn_percha",
-    "bn_fper",
-    "bn_mper",
-    "bn_mrper"
-   ],
-   "#7d7169",
-   "Los Cervera Percha, 1868"
-  ],
-  [
-   [
-    "bn_vcc",
-    "bn_icc"
-   ],
-   "#7d7169",
-   "Cervera Castillo, en Benaguasil"
-  ],
-  [
-   [
-    "bn_bdu",
-    "bn_jdu",
-    "bn_mdu"
-   ],
-   "#7d7169",
-   "Los Castillo Durá"
-  ],
-  [
-   [
-    "bn_vher",
-    "bn_eher",
-    "bn_sher"
-   ],
-   "#7d7169",
-   "Los Castillo Herráez"
-  ],
-  [
-   [
-    "bn_fbal",
-    "bn_sbal",
-    "bn_jbal"
-   ],
-   "#7d7169",
-   "Los Castillo Balaguer"
-  ],
-  [
-   [
-    "li_modesto",
-    "li_panta",
-    "li_pascu"
-   ],
-   "#7d7169",
-   "Castillo Cervera en Llíria, antes de la guerra"
-  ],
-  [
-   [
-    "t_antonia",
-    "t_juan"
-   ],
-   "#7d7169",
-   "La casa más antigua: Terrassa, calle Quemada"
-  ],
-  [
-   [
-    "t_pele",
-    "t_fran"
-   ],
-   "#7d7169",
-   "Una boda en Terrassa, 1904"
-  ],
-  [
-   [
-    "t_ramonf",
-    "t_trias",
-    "t_pedro",
-    "t_arturo"
-   ],
-   "#7d7169",
-   "Los de la fábrica de Sabadell"
-  ],
-  [
-   [
-    "a_vicenc",
-    "a_maria",
-    "a_joan"
-   ],
-   "#7d7169",
-   "La casa de Castellar del Vallès"
-  ],
-  [
-   [
-    "a_jaime",
-    "a_francisco"
-   ],
-   "#7d7169",
-   "Los hermanos Arús Font"
-  ],
-  [
-   [
-    "a_ramon",
-    "a_juan",
-    "a_miguel",
-    "a_isidoro"
-   ],
-   "#7d7169",
-   "Y uno en Valencia"
-  ],
-  [
-   [
-    "c_vicenteC",
-    "c_miguelC",
-    "c_bautistaC"
-   ],
-   "#7d7169",
-   "Los Cervera del campo, en el plano de 1905"
-  ],
-  [
-   [
-    "c_miguel",
-    "c_juanb"
-   ],
-   "#7d7169",
-   "Y dos que mandaron en el pueblo"
-  ],
-  [
-   [
-    "bn_pcast",
-    "bn_alonso",
-    "bn_ant",
-    "bn_mar"
-   ],
-   "#7d7169",
-   "Los Castillo Alonso, 1877"
-  ],
-  [
-   [
-    "bn_pcerv",
-    "bn_percha",
-    "bn_fper",
-    "bn_mper",
-    "bn_mrper"
-   ],
-   "#7d7169",
-   "Los Cervera Percha, 1868"
-  ],
-  [
-   [
-    "bn_vcc",
-    "bn_icc"
-   ],
-   "#7d7169",
-   "Cervera Castillo, en Benaguasil"
-  ],
-  [
-   [
-    "bn_bdu",
-    "bn_jdu",
-    "bn_mdu"
-   ],
-   "#7d7169",
-   "Los Castillo Durá"
-  ],
-  [
-   [
-    "bn_vher",
-    "bn_eher",
-    "bn_sher"
-   ],
-   "#7d7169",
-   "Los Castillo Herráez"
-  ],
-  [
-   [
-    "bn_fbal",
-    "bn_sbal",
-    "bn_jbal"
-   ],
-   "#7d7169",
-   "Los Castillo Balaguer"
-  ],
-  [
-   [
-    "li_modesto",
-    "li_panta",
-    "li_pascu"
-   ],
-   "#7d7169",
-   "Castillo Cervera en Llíria, antes de la guerra"
-  ],
-  [
-   [
-    "t_antonia",
-    "t_juan"
-   ],
-   "#7d7169",
-   "La casa más antigua: Terrassa, calle Quemada"
-  ],
-  [
-   [
-    "t_pele",
-    "t_fran"
-   ],
-   "#7d7169",
-   "Una boda en Terrassa, 1904"
-  ],
-  [
-   [
-    "t_ramonf",
-    "t_trias",
-    "t_pedro",
-    "t_arturo"
-   ],
-   "#7d7169",
-   "Los de la fábrica de Sabadell"
-  ],
-  [
-   [
-    "a_vicenc",
-    "a_maria",
-    "a_joan"
-   ],
-   "#7d7169",
-   "La casa de Castellar del Vallès"
-  ],
-  [
-   [
-    "a_jaime",
-    "a_francisco"
-   ],
-   "#7d7169",
-   "Los hermanos Arús Font"
-  ],
-  [
-   [
-    "a_ramon",
-    "a_juan",
-    "a_miguel",
-    "a_isidoro"
-   ],
-   "#7d7169",
-   "Y uno en Valencia"
-  ],
-  [
-   [
-    "c_vicenteC",
-    "c_miguelC",
-    "c_bautistaC"
-   ],
-   "#7d7169",
-   "Los Cervera del campo, en el plano de 1905"
-  ],
-  [
-   [
-    "c_miguel",
-    "c_juanb"
-   ],
-   "#7d7169",
-   "Y dos que mandaron en el pueblo"
-  ],
-  [
-   [
-    "bn_pcast",
-    "bn_alonso",
-    "bn_ant",
-    "bn_mar"
-   ],
-   "#7d7169",
-   "Los Castillo Alonso, 1877"
-  ],
-  [
-   [
-    "bn_pcerv",
-    "bn_percha",
-    "bn_fper",
-    "bn_mper",
-    "bn_mrper"
-   ],
-   "#7d7169",
-   "Los Cervera Percha, 1868"
-  ],
-  [
-   [
-    "bn_vcc",
-    "bn_icc"
-   ],
-   "#7d7169",
-   "Cervera Castillo, en Benaguasil"
-  ],
-  [
-   [
-    "bn_bdu",
-    "bn_jdu",
-    "bn_mdu"
-   ],
-   "#7d7169",
-   "Los Castillo Durá"
-  ],
-  [
-   [
-    "bn_vher",
-    "bn_eher",
-    "bn_sher"
-   ],
-   "#7d7169",
-   "Los Castillo Herráez"
-  ],
-  [
-   [
-    "bn_fbal",
-    "bn_sbal",
-    "bn_jbal"
-   ],
-   "#7d7169",
-   "Los Castillo Balaguer"
-  ],
-  [
-   [
-    "li_modesto",
-    "li_panta",
-    "li_pascu"
-   ],
-   "#7d7169",
-   "Castillo Cervera en Llíria, antes de la guerra"
-  ],
-  [
-   [
-    "t_antonia",
-    "t_juan"
-   ],
-   "#7d7169",
-   "La casa más antigua: Terrassa, calle Quemada"
-  ],
-  [
-   [
-    "t_pele",
-    "t_fran"
-   ],
-   "#7d7169",
-   "Una boda en Terrassa, 1904"
-  ],
-  [
-   [
-    "t_ramonf",
-    "t_trias",
-    "t_pedro",
-    "t_arturo"
-   ],
-   "#7d7169",
-   "Los de la fábrica de Sabadell"
-  ],
-  [
-   [
-    "bc_pcerv",
-    "bc_cala",
-    "bc_anselmo",
-    "bc_juan",
-    "bc_manuel",
-    "bc_victo"
-   ],
-   "#7d7169",
-   "Los Cervera Calaforra, 1882"
-  ],
-  [
-   [
-    "bc_estan",
-    "bc_seve"
-   ],
-   "#7d7169",
-   "Y los Castillo Calaforra"
-  ],
-  [
-   [
-    "bc_conce"
-   ],
-   "#7d7169",
-   "Otra Concepción Castillo, en 1926"
   ],
   [
    [
@@ -6580,59 +5194,16 @@ const F={
    1940
   ],
   [
-   "Todos los Arús",
+   "Las casas del pueblo",
    999.5,
    2900
-  ],
-  [
-   "Todos los Arús",
-   1099.5,
-   4690
-  ],
-  [
-   "Todos los Arús",
-   1199.5,
-   7010
-  ],
-  [
-   "Todos los Arús",
-   1299.5,
-   9330
-  ],
-  [
-   "Todos los Arús",
-   1399.5,
-   13090
-  ],
-  [
-   "Todos los Arús",
-   1499.5,
-   16700
-  ],
-  [
-   "Todos los Arús",
-   1599.5,
-   21220
-  ],
-  [
-   "Todos los Arús",
-   1699.5,
-   25740
-  ],
-  [
-   "Todos los Arús",
-   1799.5,
-   29350
-  ],
-  [
-   "Las casas del pueblo",
-   1899.5,
-   33870
   ]
  ],
  "tcasas": "Castillo y Cervera por el Camp de Túria",
  "ecasas": "Entre 1646 y 1911",
  "icasas": "Las casas del pueblo",
- "frente": 33310,
+ "baseCasas": 2340,
+ "anchoCasas": 1999,
+ "frente": 2340,
  "tr": "Así se vivía en Benaguasil"
 };
