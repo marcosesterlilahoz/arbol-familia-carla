@@ -693,6 +693,123 @@ const P={
    ]
   ]
  },
+ "ca_juan": {
+  "n": "Juan Cangas Larrinúa",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1895",
+  "mote": "Valencia",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1895"
+   ],
+   [
+    "Vivía en",
+    "Valencia"
+   ]
+  ],
+  "p": [
+   "Otro probable hermano, en Valencia en 1929."
+  ],
+  "s": [
+   "maestra34"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "ca_angeles"
+   ],
+   [
+    "¿Hermanos?",
+    "ca_nunila"
+   ]
+  ]
+ },
+ "ca_nunila": {
+  "n": "Nunila Cangas Larrinúa",
+  "fem": 1,
+  "rel": "maestra",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1893",
+  "mote": "Sagunto y Dos Aguas",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1893"
+   ],
+   [
+    "Trabajo",
+    "maestra"
+   ],
+   [
+    "Vivía en",
+    "Sagunto y Dos Aguas"
+   ]
+  ],
+  "p": [
+   "Probablemente su hermana. Nació en Vizcaya el 28 de marzo de 1893 y también fue maestra, en Sagunto y en Dos Aguas.",
+   "Que las dos nacieran lejos, una en Vizcaya y otra en Valencia, encaja con una familia que se movía: los Cangas del norte."
+  ],
+  "s": [
+   "maestra34"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "ca_angeles"
+   ],
+   [
+    "¿Hermanos?",
+    "ca_juan"
+   ]
+  ]
+ },
+ "ca_angeles": {
+  "n": "Ángeles Cangas Fernández-Larrinaga",
+  "fem": 1,
+  "rel": "maestra nacional",
+  "cer": "hip",
+  "y": "Por el papel, de hacia 1906",
+  "mote": "el Rebollar y el Villar, aldeas de Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1906"
+   ],
+   [
+    "Trabajo",
+    "maestra nacional"
+   ],
+   [
+    "Vivía en",
+    "el Rebollar y el Villar, aldeas de Requena"
+   ]
+  ],
+  "p": [
+   "Nació en Valencia el 12 de agosto de 1906. Era maestra.",
+   "En septiembre de 1934 la destinaron a dos aldeas de Requena, el Rebollar y el Villar, porque había pedido volver a su provincia. Y en febrero de 1936 figura en el censo electoral de Requena.",
+   "La abuela de Carla se llama Ángeles Navarro Cangas. Una mujer llamada Ángeles Cangas, viviendo en Requena en los años treinta, cuando solo hay cuatrocientas treinta personas con ese apellido en toda España, es lo más cerca que hemos estado de encontrar a una bisabuela.",
+   "No está probado. Pero si lo fuera, la bisabuela de Carla era la maestra del pueblo."
+  ],
+  "s": [
+   "maestra34",
+   "censo36"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "ca_nunila"
+   ],
+   [
+    "¿Hermanos?",
+    "ca_juan"
+   ]
+  ],
+  "cl": "Podría ser la bisabuela. Sin probar",
+  "abu": 1
+ },
  "gn_federico": {
   "n": "Federico Gómez",
   "fem": 0,
@@ -3220,6 +3337,20 @@ const SRC={
   "q": "Salvadora Gómez, hija de Pedro Gómez y Victorina Navarro; abuelos paternos Nicolás Gómez y Josefa Calomarde",
   "u": "https://requena.es/sites/www.requena.es/files/Departamentos/archivo/registrocivil/registros.html"
  },
+ "maestra34": {
+  "t": "Ángeles Cangas, destinada a dos aldeas de Requena en 1934",
+  "c": "el nombramiento de 1934",
+  "d": "Gaceta de Madrid, número 273 de 1934, páginas 2844 a 2851. Lista de destinos de maestros nacionales",
+  "q": "La de doña Ángeles Cangas y F. Larrinúa […] se la nombra para Rebollar y Villar, Requena",
+  "u": "https://www.boe.es/datos/pdfs/BOE//1934/273/A02844-02851.pdf"
+ },
+ "censo36": {
+  "t": "Ángeles Cangas en el censo de Requena de 1936",
+  "c": "el censo de 1936",
+  "d": "Boletín Oficial de la Provincia de Valencia, 5 de febrero de 1936, página 14, bajo el epígrafe de Requena",
+  "q": "Cangas",
+  "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=7669&view=general&lang=es&page=14"
+ },
  "padron1857": {
   "t": "El padrón de Requena de 1857",
   "c": "el padrón de 1857",
@@ -3456,6 +3587,20 @@ const F={
     "Es el tipo de detalle que ahorra un viaje en balde."
    ],
    "s": []
+  },
+  {
+   "h": "La maestra que se llamaba como la abuela",
+   "p": [
+    "El apellido Cangas es rarísimo: lo llevan cuatrocientas treinta personas en toda España, y casi ninguna en Valencia. Por eso, cada vez que aparece uno, merece la pena mirarlo de cerca.",
+    "Y ha aparecido. En septiembre de 1934, la Gaceta de Madrid publica los destinos de los maestros nacionales, y dice: «La de doña Ángeles Cangas y F. Larrinúa… se la nombra para Rebollar y Villar, Requena». Dos aldeas del término. Había nacido en Valencia el 12 de agosto de 1906, y en febrero de 1936 está en el censo electoral de Requena.",
+    "La abuela de Carla se llama Ángeles Navarro Cangas. Su madre, por fuerza, era una Cangas. Y aquí hay una Ángeles Cangas, con la edad justa, viviendo en el pueblo justo, con un apellido que casi no existe.",
+    "Tenía además dos hermanos probables, Nunila y Juan, con el mismo segundo apellido: Larrinúa. Nunila nació en Vizcaya y también era maestra. Eso encaja con lo que ya sabíamos del apellido, que es del norte.",
+    "No lo podemos probar. Pero si alguien en la familia recuerda que una bisabuela era maestra, o que los Cangas venían del País Vasco, esto deja de ser una casualidad."
+   ],
+   "s": [
+    "maestra34",
+    "censo36"
+   ]
   }
  ],
  "tiempo": [
@@ -4659,6 +4804,8 @@ const F={
   "madoz",
   "req1877",
   "rcNac",
+  "maestra34",
+  "censo36",
   "padron1857",
   "requena1859",
   "bop1992",
@@ -4668,6 +4815,7 @@ const F={
  ],
  "preg": [
   "¿Tenían Felipe y Dionisio tierras en el camino de los Molinos de Requena? ¿Y alguien recuerda la aldea de Batadejos?",
+  "¿Era maestra la madre de la abuela Ángeles? ¿Y se llamaba Ángeles también? ¿Suena en casa el apellido Larrinúa, o que los Cangas vinieran del norte?",
   "¿Los abuelos Felipe y Ángeles eran de Requena? ¿Hay o hubo tierras o una viña de la familia por allí?",
   "¿De qué pueblo era cada uno de los cuatro abuelos? Es lo primero y lo más importante: con el pueblo se puede buscar en los archivos; sin él, casi nada.",
   "El apellido Cangas también es raro, unas 430 personas. Es asturiano y gallego de origen. ¿Se sabe cómo llegó a la familia?",
@@ -5212,76 +5360,88 @@ const F={
    3300,
    4490
   ],
+  "ca_angeles": [
+   3696,
+   4490
+  ],
+  "ca_nunila": [
+   3996,
+   4490
+  ],
+  "ca_juan": [
+   4242,
+   4490
+  ],
   "r_isidro": [
-   4076,
+   5018,
    4490
   ],
   "r_agustina": [
-   4438,
+   5380,
    4490
   ],
   "r_h1": [
-   3642,
+   4584,
    4870
   ],
   "r_h2": [
-   3888,
+   4830,
    4870
   ],
   "r_h3": [
-   4134,
+   5076,
    4870
   ],
   "r_h4": [
-   4380,
+   5322,
    4870
   ],
   "r_h5": [
-   4626,
+   5568,
    4870
   ],
   "r_h6": [
-   4872,
+   5814,
    4870
   ],
   "r_antonio": [
-   5214,
-   4490
-  ],
-  "r_maria": [
-   5576,
-   4490
-  ],
-  "r_gines": [
    306,
    5780
   ],
-  "r_mariag": [
+  "r_maria": [
    668,
    5780
   ],
-  "r_aniceto": [
+  "r_gines": [
    1010,
    5780
   ],
+  "r_mariag": [
+   1372,
+   5780
+  ],
+  "r_aniceto": [
+   1714,
+   5780
+  ],
   "r_herme": [
-   1256,
+   1960,
    5780
   ],
   "r_tomas": [
-   1502,
+   2206,
    5780
   ],
   "r_nicolas": [
-   1844,
+   2548,
    5780
   ],
   "r_juan": [
-   2090,
+   2794,
    5780
   ],
   "r_genaro": [
-   2336,
+   3040,
    5780
   ]
  },
@@ -5509,6 +5669,15 @@ const F={
   ],
   [
    [
+    "ca_angeles",
+    "ca_nunila",
+    "ca_juan"
+   ],
+   "#7d7169",
+   "Los Cangas, la pista más fuerte"
+  ],
+  [
+   [
     "r_isidro",
     "r_agustina",
     "r_h1",
@@ -5618,6 +5787,9 @@ const F={
   "gn_manuela": "#7d7169",
   "gn_zacarias": "#7d7169",
   "gn_federico": "#7d7169",
+  "ca_angeles": "#7d7169",
+  "ca_nunila": "#7d7169",
+  "ca_juan": "#7d7169",
   "r_isidro": "#7d7169",
   "r_agustina": "#7d7169",
   "r_h1": "#7d7169",
