@@ -3392,6 +3392,13 @@ const SRC={
   "d": "raicesreinovalencia.com, índice de parroquias digitalizadas",
   "q": "Requena, San Nicolás: índice de bautismos desde 1532",
   "u": "https://www.raicesreinovalencia.com/sala/parroquias/indexadas/parroquias_digit.php"
+ },
+ "arroyo": {
+  "t": "Un solo Cangas en todo el archivo de Mérida-Badajoz",
+  "c": "el archivo de Mérida-Badajoz",
+  "d": "Archivo Eclesiástico de Mérida-Badajoz. Se buscó «Cangas» en 255 inventarios de 162 pueblos, unas 180.000 líneas, y en el catálogo de la Orden de Santiago de 1528 a 1871",
+  "q": "23 1889 Severino Cangas Cordero e Isabel García Machio",
+  "u": "https://archivoeclesiastico.meridabadajoz.net/wp-content/uploads/2025/07/Arroyo-de-San-Servan.pdf"
  }
 };
 const F={
@@ -3474,15 +3481,17 @@ const F={
    ]
   },
   {
-   "h": "El pueblo de los Cangas está donde nadie lo esperaba",
+   "h": "El apellido Cangas, y por dónde se movió",
    "p": [
-    "Cangas suena a Asturias, y de allí viene el nombre. Pero el pueblo de España donde más gente nace con ese apellido no está en el norte: está en Extremadura.",
-    "Es Arroyo de San Serván, al lado de Mérida. Allí nacieron 58 personas con Cangas de primer apellido y 47 de segundo. En un pueblo de unos cuatro mil vecinos eso es, más o menos, uno de cada treinta y seis: diez veces más que en cualquier otro sitio de España.",
-    "Nadie ha escrito todavía por qué. Puede ser una sola familia del norte asentada allí hace siglos, o los caminos de la trashumancia, que durante siglos bajaron pastores de Asturias y de León a invernar justo en esa comarca. Es una pista, no una prueba. Pero si algún día aparece un Cangas en los papeles de la familia, Arroyo de San Serván es el primer sitio donde mirar."
+    "Cangas es el apellido raro de esta familia: lo llevan cuatrocientas treinta personas en toda España. Y durante un tiempo creímos que venía de Extremadura, porque el pueblo donde más hay, con diferencia, es Arroyo de San Serván, al lado de Mérida: allí es de uno de cada treinta y seis nacidos.",
+    "Pero eso no se sostiene, y conviene decirlo. Se ha buscado «Cangas» en los inventarios de ciento sesenta y dos pueblos de la diócesis de Mérida-Badajoz, unas ciento ochenta mil líneas, y en el catálogo de la Orden de Santiago desde 1528. Aparece una sola vez: Severino Cangas Cordero, casado en Arroyo en 1889.",
+    "O sea que allí el apellido tampoco es antiguo: entra en el siglo XIX y luego se multiplica, como pasa cuando llega una familia y echa raíces.",
+    "Y en Valencia pasa lo mismo, y en las mismas fechas. Los Cangas que hemos encontrado aquí, Ángeles, Nunila y Juan, llevan todos el segundo apellido Larrinúa, y Nunila nació en Vizcaya.",
+    "Así que el apellido es del norte, de Asturias y del País Vasco, y en el siglo XIX baja por dos caminos distintos: uno hacia Extremadura y otro hacia Valencia. El de esta familia es el segundo."
    ],
    "s": [
-    "ineNac",
-    "rae"
+    "arroyo",
+    "maestra34"
    ]
   },
   {
@@ -4811,7 +4820,8 @@ const F={
   "bop1992",
   "bop1959",
   "lopez1788",
-  "libros"
+  "libros",
+  "arroyo"
  ],
  "preg": [
   "¿Tenían Felipe y Dionisio tierras en el camino de los Molinos de Requena? ¿Y alguien recuerda la aldea de Batadejos?",
