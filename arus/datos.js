@@ -3002,20 +3002,6 @@ const F={
  "lead": "Toca a cualquiera para abrir su ficha. Desde ella se salta a sus parientes.",
  "caps": [
   {
-   "h": "Benaguasil: la pista que sí encaja",
-   "p": [
-    "La familia cree que son de Requena y de Benaguasil. Hemos mirado los 266 pueblos de la provincia de Valencia, uno a uno, a ver dónde pesan más los apellidos Castillo y Cervera a la vez. Y sale Benaguasil el primero, de calle.",
-    "Allí nacieron 207 personas con el apellido Cervera: en proporción, noventa y una veces más que en la media de España. Y 136 con Castillo, ocho veces y media más de lo normal. Sumando los dos apellidos, ningún pueblo de la provincia se le acerca, aunque en Vilamarxant, que está al lado, hay todavía más Cervera en proporción: es el segundo sitio donde habría que mirar.",
-    "Así que la abuela Concepción Castillo Cervera casi con seguridad era de Benaguasil, o de allí venía su familia. Es lo más sólido que ha salido en toda la búsqueda, y vino de una frase dicha de memoria.",
-    "Requena, en cambio, no destaca para estos dos apellidos. Si la familia también es de Requena, será por la otra rama: los Gómez o los Navarro."
-   ],
-   "img": "benaguasil",
-   "pie": "Benaguasil al atardecer, visto desde la Pobla de Vallbona. Foto de Enrique Íñiguez Rodríguez, CC BY-SA 3.0.",
-   "s": [
-    "ineBen"
-   ]
-  },
-  {
    "h": "Lo que sabemos hoy",
    "p": [
     "Esta página empieza por el final: Carla y Pablo, sus padres y sus cuatro abuelos. Todo eso lo ha contado la familia y es seguro.",
@@ -3038,17 +3024,6 @@ const F={
    ]
   },
   {
-   "h": "Un apellido que es una pista",
-   "p": [
-    "Arús lo llevan unas 255 personas en toda España como primer apellido. Es tan raro que, cuando aparezca uno en un papel antiguo, será casi seguro de la familia.",
-    "Cangas, el de la otra rama, lo llevan unas 430. También es una buena pista.",
-    "Los otros seis (Castillo, Cervera, Gómez, Martínez, Navarro y Rodríguez) son de los más corrientes de España: con ellos, un nombre suelto no demuestra nada."
-   ],
-   "s": [
-    "ine"
-   ]
-  },
-  {
    "h": "El apellido Arús lleva a Barcelona",
    "p": [
     "De los ocho apellidos, Arús es el que más puede contar, porque casi no hay. De las 255 personas que lo llevan en España, 207 nacieron en la provincia de Barcelona. En Valencia, cinco.",
@@ -3058,39 +3033,6 @@ const F={
    "s": [
     "idescat",
     "dcvb"
-   ]
-  },
-  {
-   "h": "Dos Arús que no son de la familia",
-   "p": [
-    "Si buscáis «Arús» en internet saldrán dos personas. Rossend Arús, de Barcelona, que al morir en 1891 dejó su dinero para abrir una biblioteca pública: sigue abierta, con su nombre, en el paseo de Sant Joan.",
-    "Y el poeta Joan Arús, de Castellar del Vallès, que vivió de 1891 a 1982.",
-    "No consta parentesco con ninguno. Pero confirman que en el Vallès había Arús desde hace mucho."
-   ],
-   "s": [
-    "idescat"
-   ]
-  },
-  {
-   "h": "Un Luis Arús Rodríguez, en 1957",
-   "p": [
-    "Hemos buscado los dos apellidos juntos, Arús Rodríguez, en toda la prensa catalana que está digitalizada. Sale una sola vez.",
-    "Es un Luis Arús Rodríguez, en el periódico Tarrasa Información del 13 de junio de 1957, en una lista del sindicato textil.",
-    "No sabemos si es de la familia, y por eso no lo hemos dibujado en el árbol. Pero el apellido es tan raro y la época cuadra tan bien que, si alguien en casa recuerda un tío Luis, aquí hay un hilo del que tirar."
-   ],
-   "s": [
-    "terrassa57"
-   ]
-  },
-  {
-   "h": "Un Arús en Valencia, en 1933",
-   "p": [
-    "Hemos buscado el apellido Arús en todo lo que publicó el Estado desde 1661 hasta 1959, documento a documento. Aparece unas veinte veces, y casi siempre en la provincia de Barcelona.",
-    "Solo una vez en Valencia: en 1933, Ramón Arús Net era vocal obrero del Jurado Mixto de la Industria Hotelera de Valencia. Representaba a los camareros.",
-    "No sabemos si era pariente. Pero si la familia bajó de Cataluña a Valencia, alguien tuvo que hacer ese viaje, y este es el único que hemos podido ver haciéndolo."
-   ],
-   "s": [
-    "gaceta33"
    ]
   },
   {
@@ -3107,16 +3049,83 @@ const F={
    ]
   },
   {
-   "h": "Tres casillas seguidas en el mapa",
+   "h": "La Arús más antigua con fecha: 1819",
    "p": [
-    "En 1905 el Instituto Geográfico levantó el plano del término de Benaguasil y, en un cuadro al margen, numeró las cuarenta y tres casas que había repartidas por el campo, con el apellido del dueño de cada una.",
-    "Tres van seguidas y son Cervera: la 22 de Vicente, la 23 de Miguel y la 24 de Bautista. Casas pegadas y mismo apellido: o eran hermanos, o un padre y sus hijos.",
-    "No sabemos si la abuela Concepción venía de esa casa. Pero es lo más cerca que hemos estado de ver, sobre un mapa, dónde dormía gente que se apellidaba como ella."
+    "Los periódicos de Terrassa publicaban cada semana el registro civil del pueblo: quién había nacido, quién se había casado y quién había muerto, con la edad y la calle. Es una mina, y están digitalizados.",
+    "Ahí aparece Antonia Arús Lluís, muerta en 1912 con noventa y tres años. Había nacido hacia 1819, reinando Fernando VII. Vivía en la calle Quemada, número 4, y dos años después murió en la misma casa Juan Feiner Arús, de sesenta y ocho.",
+    "Es la Arús más antigua de la que tenemos una fecha. Si la familia de Carla viene de alguna casa de Terrassa, esta es la primera puerta a la que llamar."
    ],
-   "img": "mapa1905",
-   "pie": "El plano del término de Benaguasil, 1905. Instituto Geográfico y Estadístico, Universitat de València, CC BY-NC 3.0.",
    "s": [
-    "mapa1905"
+    "trencadis"
+   ]
+  },
+  {
+   "h": "Un Arús en Valencia, en 1933",
+   "p": [
+    "Hemos buscado el apellido Arús en todo lo que publicó el Estado desde 1661 hasta 1959, documento a documento. Aparece unas veinte veces, y casi siempre en la provincia de Barcelona.",
+    "Solo una vez en Valencia: en 1933, Ramón Arús Net era vocal obrero del Jurado Mixto de la Industria Hotelera de Valencia. Representaba a los camareros.",
+    "No sabemos si era pariente. Pero si la familia bajó de Cataluña a Valencia, alguien tuvo que hacer ese viaje, y este es el único que hemos podido ver haciéndolo."
+   ],
+   "s": [
+    "gaceta33"
+   ]
+  },
+  {
+   "h": "Un Luis Arús Rodríguez, en 1957",
+   "p": [
+    "Hemos buscado los dos apellidos juntos, Arús Rodríguez, en toda la prensa catalana que está digitalizada. Sale una sola vez.",
+    "Es un Luis Arús Rodríguez, en el periódico Tarrasa Información del 13 de junio de 1957, en una lista del sindicato textil.",
+    "No sabemos si es de la familia, y por eso no lo hemos dibujado en el árbol. Pero el apellido es tan raro y la época cuadra tan bien que, si alguien en casa recuerda un tío Luis, aquí hay un hilo del que tirar."
+   ],
+   "s": [
+    "terrassa57"
+   ]
+  },
+  {
+   "h": "Dos Arús que no son de la familia",
+   "p": [
+    "Si buscáis «Arús» en internet saldrán dos personas. Rossend Arús, de Barcelona, que al morir en 1891 dejó su dinero para abrir una biblioteca pública: sigue abierta, con su nombre, en el paseo de Sant Joan.",
+    "Y el poeta Joan Arús, de Castellar del Vallès, que vivió de 1891 a 1982.",
+    "No consta parentesco con ninguno. Pero confirman que en el Vallès había Arús desde hace mucho."
+   ],
+   "s": [
+    "idescat"
+   ]
+  },
+  {
+   "h": "Un apellido que es una pista",
+   "p": [
+    "Arús lo llevan unas 255 personas en toda España como primer apellido. Es tan raro que, cuando aparezca uno en un papel antiguo, será casi seguro de la familia.",
+    "Cangas, el de la otra rama, lo llevan unas 430. También es una buena pista.",
+    "Los otros seis (Castillo, Cervera, Gómez, Martínez, Navarro y Rodríguez) son de los más corrientes de España: con ellos, un nombre suelto no demuestra nada."
+   ],
+   "s": [
+    "ine"
+   ]
+  },
+  {
+   "h": "Benaguasil, la primera pista",
+   "p": [
+    "La familia cree que son de Requena y de Benaguasil. Hemos mirado los 266 pueblos de la provincia de Valencia, uno a uno, a ver dónde pesan más los apellidos Castillo y Cervera a la vez. Y sale Benaguasil el primero, de calle.",
+    "Allí nacieron 207 personas con el apellido Cervera: en proporción, noventa y una veces más que en la media de España. Y 136 con Castillo, ocho veces y media más de lo normal. Sumando los dos apellidos, ningún pueblo de la provincia se le acerca, aunque en Vilamarxant, que está al lado, hay todavía más Cervera en proporción: es el segundo sitio donde habría que mirar.",
+    "Así que la abuela Concepción Castillo Cervera casi con seguridad era de Benaguasil, o de allí venía su familia. Es lo más sólido que ha salido en toda la búsqueda, y vino de una frase dicha de memoria.",
+    "Requena, en cambio, no destaca para estos dos apellidos. Si la familia también es de Requena, será por la otra rama: los Gómez o los Navarro."
+   ],
+   "img": "benaguasil",
+   "pie": "Benaguasil al atardecer, visto desde la Pobla de Vallbona. Foto de Enrique Íñiguez Rodríguez, CC BY-SA 3.0.",
+   "s": [
+    "ineBen"
+   ]
+  },
+  {
+   "h": "Ciento dos de setecientos sesenta y tres",
+   "p": [
+    "La lista de electores de Benaguasil de 1882 trae setecientos sesenta y tres hombres, uno debajo de otro, con su número. Se ha leído entera, sobre la imagen original.",
+    "De esos setecientos sesenta y tres, ciento dos se apellidan Castillo o Cervera: sesenta y ocho Cervera y treinta y cuatro Castillo. Uno de cada siete hombres del pueblo.",
+    "Eso es lo que quieren decir los números fríos de antes. En Benaguasil, estos dos apellidos no eran uno más: eran el pueblo."
+   ],
+   "s": [
+    "ben1882"
    ]
   },
   {
@@ -3134,6 +3143,30 @@ const F={
    ]
   },
   {
+   "h": "Cuatro de los dieciséis mayores propietarios eran Cervera",
+   "p": [
+    "Los anuarios del comercio traían también, de cada pueblo, la lista de sus mayores propietarios. La de Benaguasil es la misma en 1904 y en 1908, y de sus dieciséis nombres, cuatro son Cervera.",
+    "Y el alcalde del pueblo en 1905 y 1908 se llamaba Juan Bautista Cervera Arrué.",
+    "No sabemos si la abuela Concepción venía de esa casa o de otra de las muchas Cervera del pueblo. Pero el apellido no era allí un apellido cualquiera."
+   ],
+   "s": [
+    "anuarioBen"
+   ]
+  },
+  {
+   "h": "Tres casillas seguidas en el mapa",
+   "p": [
+    "En 1905 el Instituto Geográfico levantó el plano del término de Benaguasil y, en un cuadro al margen, numeró las cuarenta y tres casas que había repartidas por el campo, con el apellido del dueño de cada una.",
+    "Tres van seguidas y son Cervera: la 22 de Vicente, la 23 de Miguel y la 24 de Bautista. Casas pegadas y mismo apellido: o eran hermanos, o un padre y sus hijos.",
+    "No sabemos si la abuela Concepción venía de esa casa. Pero es lo más cerca que hemos estado de ver, sobre un mapa, dónde dormía gente que se apellidaba como ella."
+   ],
+   "img": "mapa1905",
+   "pie": "El plano del término de Benaguasil, 1905. Instituto Geográfico y Estadístico, Universitat de València, CC BY-NC 3.0.",
+   "s": [
+    "mapa1905"
+   ]
+  },
+  {
    "h": "El apellido doble sigue allí",
    "p": [
     "Los dos apellidos de la abuela juntos, Castillo Cervera, aparecen muy pocas veces en cien años de Boletín. Y casi todas en el mismo sitio: Llíria y Benaguasil.",
@@ -3143,39 +3176,6 @@ const F={
    ],
    "s": [
     "bopLiria"
-   ]
-  },
-  {
-   "h": "La Arús más antigua con fecha: 1819",
-   "p": [
-    "Los periódicos de Terrassa publicaban cada semana el registro civil del pueblo: quién había nacido, quién se había casado y quién había muerto, con la edad y la calle. Es una mina, y están digitalizados.",
-    "Ahí aparece Antonia Arús Lluís, muerta en 1912 con noventa y tres años. Había nacido hacia 1819, reinando Fernando VII. Vivía en la calle Quemada, número 4, y dos años después murió en la misma casa Juan Feiner Arús, de sesenta y ocho.",
-    "Es la Arús más antigua de la que tenemos una fecha. Si la familia de Carla viene de alguna casa de Terrassa, esta es la primera puerta a la que llamar."
-   ],
-   "s": [
-    "trencadis"
-   ]
-  },
-  {
-   "h": "Ciento dos de setecientos sesenta y tres",
-   "p": [
-    "La lista de electores de Benaguasil de 1882 trae setecientos sesenta y tres hombres, uno debajo de otro, con su número. Se ha leído entera, sobre la imagen original.",
-    "De esos setecientos sesenta y tres, ciento dos se apellidan Castillo o Cervera: sesenta y ocho Cervera y treinta y cuatro Castillo. Uno de cada siete hombres del pueblo.",
-    "Eso es lo que quieren decir los números fríos de antes. En Benaguasil, estos dos apellidos no eran uno más: eran el pueblo."
-   ],
-   "s": [
-    "ben1882"
-   ]
-  },
-  {
-   "h": "Cuatro de los dieciséis mayores propietarios eran Cervera",
-   "p": [
-    "Los anuarios del comercio traían también, de cada pueblo, la lista de sus mayores propietarios. La de Benaguasil es la misma en 1904 y en 1908, y de sus dieciséis nombres, cuatro son Cervera.",
-    "Y el alcalde del pueblo en 1905 y 1908 se llamaba Juan Bautista Cervera Arrué.",
-    "No sabemos si la abuela Concepción venía de esa casa o de otra de las muchas Cervera del pueblo. Pero el apellido no era allí un apellido cualquiera."
-   ],
-   "s": [
-    "anuarioBen"
    ]
   },
   {
@@ -3190,6 +3190,17 @@ const F={
    "s": [
     "liria1882",
     "vilam"
+   ]
+  },
+  {
+   "h": "El pueblo se quedó vacío, y lo volvieron a llenar",
+   "p": [
+    "En 1609 el rey expulsó de España a los moriscos, los musulmanes convertidos a la fuerza. Benaguasil tenía entonces doscientas cincuenta casas moriscas y ninguna cristiana. De un día para otro se quedó vacío. La carta de repoblación lo dice sin rodeos: «ha restat despoblada y deserta la present Vila de Benaguazir».",
+    "El 9 de octubre de 1611 llegaron ciento treinta y dos pobladores nuevos. Año y medio después, en abril de 1613, solo quedaban setenta y seis: a muchos no les salió bien. Tres de cada cuatro eran labradores y casi todos valencianos.",
+    "Eso significa que casi todos los apellidos de Benaguasil, los Cervera incluidos, arrancan ahí. La pregunta bonita es si algún Cervera venía en aquella lista de 1611. Los nombres existen, en el archivo de los duques de Medinaceli, pero no están en internet."
+   ],
+   "s": [
+    "repobla"
    ]
   },
   {
@@ -3212,17 +3223,6 @@ const F={
    ],
    "s": [
     "libros"
-   ]
-  },
-  {
-   "h": "El pueblo se quedó vacío, y lo volvieron a llenar",
-   "p": [
-    "En 1609 el rey expulsó de España a los moriscos, los musulmanes convertidos a la fuerza. Benaguasil tenía entonces doscientas cincuenta casas moriscas y ninguna cristiana. De un día para otro se quedó vacío. La carta de repoblación lo dice sin rodeos: «ha restat despoblada y deserta la present Vila de Benaguazir».",
-    "El 9 de octubre de 1611 llegaron ciento treinta y dos pobladores nuevos. Año y medio después, en abril de 1613, solo quedaban setenta y seis: a muchos no les salió bien. Tres de cada cuatro eran labradores y casi todos valencianos.",
-    "Eso significa que casi todos los apellidos de Benaguasil, los Cervera incluidos, arrancan ahí. La pregunta bonita es si algún Cervera venía en aquella lista de 1611. Los nombres existen, en el archivo de los duques de Medinaceli, pero no están en internet."
-   ],
-   "s": [
-    "repobla"
    ]
   }
  ],

@@ -3591,6 +3591,28 @@ const F={
  "lead": "Toca a cualquiera para abrir su ficha. Desde ella se salta a sus parientes.",
  "caps": [
   {
+   "h": "Lo que sabemos hoy",
+   "p": [
+    "Esta página empieza por el final: Carla y Pablo, su madre Ana María y sus abuelos maternos, Felipe Gómez Martínez y Ángeles Navarro Cangas. Todo eso lo ha contado la familia y es seguro.",
+    "De ahí para atrás se abren cuatro bisabuelos de los que sabemos que existieron, porque sus apellidos llegaron hasta aquí, pero no sabemos ni sus nombres ni de qué pueblo eran.",
+    "La otra mitad de la familia, los Arús y los Castillo, tiene su propia página.",
+    "Esta página es la familia de la madre de Carla: los Gómez y los Navarro. La del padre, los Arús y los Castillo, va aparte."
+   ],
+   "s": [
+    "familia"
+   ]
+  },
+  {
+   "h": "Por qué llevamos dos apellidos",
+   "p": [
+    "En España cada persona lleva el primer apellido de su padre y el primero de su madre. Para buscar es una suerte enorme: el apellido de una mujer no se pierde al casarse, como pasa en casi toda Europa.",
+    "Por eso, aunque no sepamos sus nombres, sabemos seguro que el padre de Felipe se apellidaba Gómez y su madre Martínez, y que el padre de Ángeles se apellidaba Navarro y su madre Cangas. Cada hueco del árbol es una pregunta con respuesta posible."
+   ],
+   "s": [
+    "familia"
+   ]
+  },
+  {
    "h": "Felipe y Dionisio, juntos, en Requena",
    "p": [
     "De todo lo que hemos buscado, esto es lo que más cerca está de una prueba.",
@@ -3619,6 +3641,30 @@ const F={
    ]
   },
   {
+   "h": "Requena no es un pueblo, son diez",
+   "p": [
+    "Requena tiene el término municipal más grande de todo el País Valenciano, y la gente no vivía solo en el casco: vivía repartida en aldeas, a horas de camino unas de otras.",
+    "En 1849, el diccionario de Madoz las contó una por una. San Antonio tenía 192 vecinos; el Derramador, 111; la Albosa, 82; Campo Arcís, 81; la Casa de Lázaro, 70; los Pedrones, 61; Villar de Olmos, 46; Hortunas, 41; el Rebollar, 40; la Portera, 35. Entre todas, setecientos cincuenta y nueve de los dos mil seiscientos dieciséis vecinos del término.",
+    "Eso importa para buscar: si la familia era de una aldea, sus bautismos no están en la parroquia del casco, sino en la que le tocara a su aldea. Y el abuelo Dionisio figuraba en Batadejos, que es otro de esos pagos.",
+    "Y en la lista de electores de 1877 ya hay un Agustín Gómez Martínez, con los dos apellidos del abuelo Felipe, y dos Gómez Navarro, con los dos de su hija."
+   ],
+   "s": [
+    "madoz",
+    "req1877"
+   ]
+  },
+  {
+   "h": "Un apellido raro y tres de los más corrientes",
+   "p": [
+    "Cangas lo llevan unas 430 personas en toda España. Es tan raro que, cuando aparezca uno en un papel antiguo, será casi seguro de la familia.",
+    "Gómez, Martínez y Navarro son justo lo contrario: entre los tres suman más de un millón y medio de personas. Con ellos, un nombre suelto no demuestra nada; hace falta además el pueblo, la casa o la edad.",
+    "Por eso toda la esperanza de esta rama está en el apellido Cangas."
+   ],
+   "s": [
+    "ine"
+   ]
+  },
+  {
    "h": "El pueblo de los Cangas está donde nadie lo esperaba",
    "p": [
     "Cangas suena a Asturias, y de allí viene el nombre. Pero el pueblo de España donde más gente nace con ese apellido no está en el norte: está en Extremadura.",
@@ -3631,14 +3677,15 @@ const F={
    ]
   },
   {
-   "h": "Cómo se llamaba la gente entonces",
+   "h": "Los anuarios, o quién era quién en cada pueblo",
    "p": [
-    "Buscando a los Gómez y a los Navarro han ido apareciendo vecinos de Requena y de Utiel con nombre y apellidos, en papeles de hace más de cien años. No sabemos si son familia, pero cuentan cómo era aquello.",
-    "En 1893, un comerciante de Utiel pidió cambiarse el apellido: se llamaba Tomás de San José, que era el apellido que se les ponía a los niños criados en la inclusa. Tenía treinta y siete años, una mujer, Salvadora, y ocho hijos. El papel los nombra a todos: Luis, Tadeo, Pilar, Toribia, Bienvenida Tadea, Vicente Judas Tadeo, Hormidas-Eusebio y Milagro.",
-    "Leer esos ocho nombres seguidos dice más de cómo se vivía allí que cualquier estadística."
+    "Entre finales del XIX y la guerra se publicaban unos tomos enormes que listaban, pueblo por pueblo, a todo el que tenía un negocio o unas tierras: el alcalde, el médico, el herrero, los cosecheros de vino. Con nombre y dos apellidos. Hemos leído los de 1903 a 1911.",
+    "En Requena aparece Bonifacio Gómez Navarro, cosechero de vinos, tres años seguidos. Gómez Navarro: los dos apellidos de la madre de Carla.",
+    "Y aparece también Justiniano Navarro Cárcel, uno de los siete mayores contribuyentes del pueblo en 1910, y los propietarios Mariano y Modesto Gómez.",
+    "Ninguno está probado como pariente. Pero esto es lo que había en Requena cuando los bisabuelos de Carla eran niños."
    ],
    "s": [
-    "gaz1893"
+    "anuario"
    ]
   },
   {
@@ -3653,16 +3700,26 @@ const F={
    ]
   },
   {
-   "h": "Mil ochocientos cuarenta y uno: cinco generaciones de golpe",
+   "h": "Cómo se llamaba la gente entonces",
    "p": [
-    "El Ayuntamiento de Requena ha escaneado sus libros del Registro Civil de 1837 a 1870 y los ha puesto gratis en internet. Son manuscritos, sin transcribir, y hay que leerlos a ojo página a página. Se han leído doscientas.",
-    "Ahí está la mejor página de toda la búsqueda. En abril de 1841 se casaron Bonifacio Gómez, de treinta y cuatro años y viudo, y Eusebia Juana Martínez, de veinticuatro. Gómez y Martínez: los dos apellidos del abuelo Felipe, noventa años antes.",
-    "Y la partida, como se hacía entonces, nombra también a sus padres y a sus cuatro abuelos: Genaro Gómez y Romualda Díez, Pablo Martínez y Ángela Valero, Tomás Gómez y Joaquina Calomarde, Ignacio Díez y Juana María García, Manuel Martínez y Casilda Carrascosa, Fernando Valero y Mariana Morales.",
-    "Tomás Gómez tuvo que nacer hacia 1750. Es la persona más antigua de todo este árbol, y salió de una sola página.",
-    "Que ninguno esté probado como pariente no quita lo que enseña: así están los papeles, y así se puede llegar hasta el siglo XVIII si alguien va a buscarlos."
+    "Buscando a los Gómez y a los Navarro han ido apareciendo vecinos de Requena y de Utiel con nombre y apellidos, en papeles de hace más de cien años. No sabemos si son familia, pero cuentan cómo era aquello.",
+    "En 1893, un comerciante de Utiel pidió cambiarse el apellido: se llamaba Tomás de San José, que era el apellido que se les ponía a los niños criados en la inclusa. Tenía treinta y siete años, una mujer, Salvadora, y ocho hijos. El papel los nombra a todos: Luis, Tadeo, Pilar, Toribia, Bienvenida Tadea, Vicente Judas Tadeo, Hormidas-Eusebio y Milagro.",
+    "Leer esos ocho nombres seguidos dice más de cómo se vivía allí que cualquier estadística."
    ],
    "s": [
-    "rc1841"
+    "gaz1893"
+   ]
+  },
+  {
+   "h": "Cómo era un libro de nacimientos de entonces",
+   "p": [
+    "El libro de nacimientos de Requena no son partidas escritas en prosa: es una tabla de ocho columnas. El sexo, el nombre del niño, el día y hasta la hora, la parroquia, el padre, la madre con sus dos apellidos, los abuelos paternos y los abuelos maternos.",
+    "Tres generaciones en cada renglón, y treinta y tres renglones por plana. Hay cuatrocientas sesenta planas, o sea unas doce mil partidas. Se han leído cincuenta.",
+    "Con solo esas cincuenta ya ha salido una casa entera de cuatro generaciones: Nicolás Gómez y Josefa Calomarde, su hijo Pedro casado con Victorina Navarro, sus nietas Salvadora y Manuela, y su bisnieto Zacarías, nacido en 1864.",
+    "Imagina lo que hay en las cuatrocientas diez planas que quedan."
+   ],
+   "s": [
+    "rcNac"
    ]
   },
   {
@@ -3679,83 +3736,17 @@ const F={
    ]
   },
   {
-   "h": "Los anuarios, o quién era quién en cada pueblo",
+   "h": "Mil ochocientos cuarenta y uno: cinco generaciones de golpe",
    "p": [
-    "Entre finales del XIX y la guerra se publicaban unos tomos enormes que listaban, pueblo por pueblo, a todo el que tenía un negocio o unas tierras: el alcalde, el médico, el herrero, los cosecheros de vino. Con nombre y dos apellidos. Hemos leído los de 1903 a 1911.",
-    "En Requena aparece Bonifacio Gómez Navarro, cosechero de vinos, tres años seguidos. Gómez Navarro: los dos apellidos de la madre de Carla.",
-    "Y aparece también Justiniano Navarro Cárcel, uno de los siete mayores contribuyentes del pueblo en 1910, y los propietarios Mariano y Modesto Gómez.",
-    "Ninguno está probado como pariente. Pero esto es lo que había en Requena cuando los bisabuelos de Carla eran niños."
+    "El Ayuntamiento de Requena ha escaneado sus libros del Registro Civil de 1837 a 1870 y los ha puesto gratis en internet. Son manuscritos, sin transcribir, y hay que leerlos a ojo página a página. Se han leído doscientas.",
+    "Ahí está la mejor página de toda la búsqueda. En abril de 1841 se casaron Bonifacio Gómez, de treinta y cuatro años y viudo, y Eusebia Juana Martínez, de veinticuatro. Gómez y Martínez: los dos apellidos del abuelo Felipe, noventa años antes.",
+    "Y la partida, como se hacía entonces, nombra también a sus padres y a sus cuatro abuelos: Genaro Gómez y Romualda Díez, Pablo Martínez y Ángela Valero, Tomás Gómez y Joaquina Calomarde, Ignacio Díez y Juana María García, Manuel Martínez y Casilda Carrascosa, Fernando Valero y Mariana Morales.",
+    "Tomás Gómez tuvo que nacer hacia 1750. Es la persona más antigua de todo este árbol, y salió de una sola página.",
+    "Que ninguno esté probado como pariente no quita lo que enseña: así están los papeles, y así se puede llegar hasta el siglo XVIII si alguien va a buscarlos."
    ],
    "s": [
-    "anuario"
+    "rc1841"
    ]
-  },
-  {
-   "h": "Requena no es un pueblo, son diez",
-   "p": [
-    "Requena tiene el término municipal más grande de todo el País Valenciano, y la gente no vivía solo en el casco: vivía repartida en aldeas, a horas de camino unas de otras.",
-    "En 1849, el diccionario de Madoz las contó una por una. San Antonio tenía 192 vecinos; el Derramador, 111; la Albosa, 82; Campo Arcís, 81; la Casa de Lázaro, 70; los Pedrones, 61; Villar de Olmos, 46; Hortunas, 41; el Rebollar, 40; la Portera, 35. Entre todas, setecientos cincuenta y nueve de los dos mil seiscientos dieciséis vecinos del término.",
-    "Eso importa para buscar: si la familia era de una aldea, sus bautismos no están en la parroquia del casco, sino en la que le tocara a su aldea. Y el abuelo Dionisio figuraba en Batadejos, que es otro de esos pagos.",
-    "Y en la lista de electores de 1877 ya hay un Agustín Gómez Martínez, con los dos apellidos del abuelo Felipe, y dos Gómez Navarro, con los dos de su hija."
-   ],
-   "s": [
-    "madoz",
-    "req1877"
-   ]
-  },
-  {
-   "h": "Cómo era un libro de nacimientos de entonces",
-   "p": [
-    "El libro de nacimientos de Requena no son partidas escritas en prosa: es una tabla de ocho columnas. El sexo, el nombre del niño, el día y hasta la hora, la parroquia, el padre, la madre con sus dos apellidos, los abuelos paternos y los abuelos maternos.",
-    "Tres generaciones en cada renglón, y treinta y tres renglones por plana. Hay cuatrocientas sesenta planas, o sea unas doce mil partidas. Se han leído cincuenta.",
-    "Con solo esas cincuenta ya ha salido una casa entera de cuatro generaciones: Nicolás Gómez y Josefa Calomarde, su hijo Pedro casado con Victorina Navarro, sus nietas Salvadora y Manuela, y su bisnieto Zacarías, nacido en 1864.",
-    "Imagina lo que hay en las cuatrocientas diez planas que quedan."
-   ],
-   "s": [
-    "rcNac"
-   ]
-  },
-  {
-   "h": "Lo que sabemos hoy",
-   "p": [
-    "Esta página empieza por el final: Carla y Pablo, su madre Ana María y sus abuelos maternos, Felipe Gómez Martínez y Ángeles Navarro Cangas. Todo eso lo ha contado la familia y es seguro.",
-    "De ahí para atrás se abren cuatro bisabuelos de los que sabemos que existieron, porque sus apellidos llegaron hasta aquí, pero no sabemos ni sus nombres ni de qué pueblo eran.",
-    "La otra mitad de la familia, los Arús y los Castillo, tiene su propia página.",
-    "Esta página es la familia de la madre de Carla: los Gómez y los Navarro. La del padre, los Arús y los Castillo, va aparte."
-   ],
-   "s": [
-    "familia"
-   ]
-  },
-  {
-   "h": "Por qué llevamos dos apellidos",
-   "p": [
-    "En España cada persona lleva el primer apellido de su padre y el primero de su madre. Para buscar es una suerte enorme: el apellido de una mujer no se pierde al casarse, como pasa en casi toda Europa.",
-    "Por eso, aunque no sepamos sus nombres, sabemos seguro que el padre de Felipe se apellidaba Gómez y su madre Martínez, y que el padre de Ángeles se apellidaba Navarro y su madre Cangas. Cada hueco del árbol es una pregunta con respuesta posible."
-   ],
-   "s": [
-    "familia"
-   ]
-  },
-  {
-   "h": "Un apellido raro y tres de los más corrientes",
-   "p": [
-    "Cangas lo llevan unas 430 personas en toda España. Es tan raro que, cuando aparezca uno en un papel antiguo, será casi seguro de la familia.",
-    "Gómez, Martínez y Navarro son justo lo contrario: entre los tres suman más de un millón y medio de personas. Con ellos, un nombre suelto no demuestra nada; hace falta además el pueblo, la casa o la edad.",
-    "Por eso toda la esperanza de esta rama está en el apellido Cangas."
-   ],
-   "s": [
-    "ine"
-   ]
-  },
-  {
-   "h": "Un aviso para quien vaya a buscar",
-   "p": [
-    "Requena pasó de la provincia de Cuenca a la de Valencia en 1851. Pero sus parroquias siguieron dependiendo del obispado de Cuenca hasta mediados del siglo XX.",
-    "Eso importa mucho a la hora de buscar: los papeles civiles antiguos pueden estar en Cuenca, y los libros de bautismos siguieron rigiéndose desde allí durante otro siglo. El propio archivo de Requena dice que su archivo arciprestal está hoy en la iglesia del Carmen del pueblo.",
-    "Es el tipo de detalle que ahorra un viaje en balde."
-   ],
-   "s": []
   },
   {
    "h": "Dos reinos, sesenta kilómetros",
@@ -3778,6 +3769,15 @@ const F={
    "s": [
     "libros"
    ]
+  },
+  {
+   "h": "Un aviso para quien vaya a buscar",
+   "p": [
+    "Requena pasó de la provincia de Cuenca a la de Valencia en 1851. Pero sus parroquias siguieron dependiendo del obispado de Cuenca hasta mediados del siglo XX.",
+    "Eso importa mucho a la hora de buscar: los papeles civiles antiguos pueden estar en Cuenca, y los libros de bautismos siguieron rigiéndose desde allí durante otro siglo. El propio archivo de Requena dice que su archivo arciprestal está hoy en la iglesia del Carmen del pueblo.",
+    "Es el tipo de detalle que ahorra un viaje en balde."
+   ],
+   "s": []
   }
  ],
  "tiempo": [
