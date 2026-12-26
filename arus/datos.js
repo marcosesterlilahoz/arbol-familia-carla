@@ -285,6 +285,263 @@ const P={
   ],
   "r": []
  },
+ "t_arturo": {
+  "n": "Arturo Arús Trías",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1893",
+  "mote": "Sabadell",
+  "d": [
+   [
+    "Nació",
+    "hacia 1893"
+   ],
+   [
+    "Vivía en",
+    "Sabadell"
+   ]
+  ],
+  "p": [
+   "Hijo de Ramón."
+  ],
+  "s": [
+   "trencadis"
+  ],
+  "r": [
+   [
+    "¿Padres?",
+    "t_ramonf"
+   ],
+   [
+    "¿Padres?",
+    "t_trias"
+   ],
+   [
+    "¿Hermanos?",
+    "t_pedro"
+   ]
+  ]
+ },
+ "t_pedro": {
+  "n": "Pedro Arús Trías",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1890",
+  "mote": "Sabadell",
+  "d": [
+   [
+    "Nació",
+    "hacia 1890"
+   ],
+   [
+    "Vivía en",
+    "Sabadell"
+   ]
+  ],
+  "p": [
+   "Hijo de Ramón."
+  ],
+  "s": [
+   "trencadis"
+  ],
+  "r": [
+   [
+    "¿Padres?",
+    "t_ramonf"
+   ],
+   [
+    "¿Padres?",
+    "t_trias"
+   ],
+   [
+    "¿Hermanos?",
+    "t_arturo"
+   ]
+  ]
+ },
+ "t_trias": {
+  "n": "¿…? Trías",
+  "fem": 1,
+  "rel": "La mujer de Ramón",
+  "cer": "prob",
+  "mis": 1,
+  "cl": "Existió seguro, falta su nombre",
+  "y": "",
+  "d": [],
+  "p": [
+   "Lo sabemos por el segundo apellido de sus hijos."
+  ],
+  "s": [],
+  "r": [
+   [
+    "¿Se casó con?",
+    "t_ramonf"
+   ],
+   [
+    "¿Hijos?",
+    "t_pedro"
+   ],
+   [
+    "¿Hijos?",
+    "t_arturo"
+   ]
+  ]
+ },
+ "t_ramonf": {
+  "n": "Ramón Arús Fontanet",
+  "fem": 0,
+  "rel": "fabricante de tejidos",
+  "cer": "prob",
+  "y": "Nacido hacia 1860",
+  "mote": "Sabadell",
+  "d": [
+   [
+    "Nació",
+    "hacia 1860"
+   ],
+   [
+    "Trabajo",
+    "fabricante de tejidos"
+   ],
+   [
+    "Vivía en",
+    "Sabadell"
+   ]
+  ],
+  "p": [
+   "Fundó con un socio la casa Durán y Arús, fabricantes de tejidos de lana de Sabadell. La empresa seguía existiendo en 1946 como «Sucesores de Durán y Arús»."
+  ],
+  "s": [
+   "trencadis"
+  ],
+  "r": [
+   [
+    "¿Se casó con?",
+    "t_trias"
+   ],
+   [
+    "¿Hijos?",
+    "t_pedro"
+   ],
+   [
+    "¿Hijos?",
+    "t_arturo"
+   ]
+  ]
+ },
+ "t_fran": {
+  "n": "Francisca Saura Ortí",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1880",
+  "mote": "Terrassa",
+  "d": [
+   [
+    "Nació",
+    "hacia 1880"
+   ],
+   [
+    "Vivía en",
+    "Terrassa"
+   ]
+  ],
+  "p": [
+   "Se casó con Pelegrín en 1904."
+  ],
+  "s": [
+   "trencadis"
+  ],
+  "r": [
+   [
+    "Se casó con",
+    "t_pele"
+   ]
+  ]
+ },
+ "t_pele": {
+  "n": "Pelegrín Arús Alàs",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1878",
+  "mote": "Terrassa",
+  "d": [
+   [
+    "Nació",
+    "hacia 1878"
+   ],
+   [
+    "Vivía en",
+    "Terrassa"
+   ]
+  ],
+  "p": [
+   "Se casó en 1904 con Francisca Saura Ortí. La familia vivía en la calle Rutlla, 7, y después en Baix Plaça, 29."
+  ],
+  "s": [
+   "trencadis"
+  ],
+  "r": [
+   [
+    "Se casó con",
+    "t_fran"
+   ]
+  ]
+ },
+ "t_juan": {
+  "n": "Juan Feiner Arús",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1846",
+  "mote": "Terrassa, calle Quemada, 4",
+  "d": [
+   [
+    "Nació",
+    "hacia 1846"
+   ],
+   [
+    "Vivía en",
+    "Terrassa, calle Quemada, 4"
+   ]
+  ],
+  "p": [
+   "Murió en 1914, a los sesenta y ocho años, en la misma casa que Antonia. Llevaba Arús de segundo apellido: su madre era una Arús."
+  ],
+  "s": [
+   "trencadis"
+  ],
+  "r": []
+ },
+ "t_antonia": {
+  "n": "Antonia Arús Lluís",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1819",
+  "mote": "Terrassa, calle Quemada, 4",
+  "d": [
+   [
+    "Nació",
+    "hacia 1819"
+   ],
+   [
+    "Vivía en",
+    "Terrassa, calle Quemada, 4"
+   ]
+  ],
+  "p": [
+   "Es la Arús más antigua que hemos podido documentar con fecha. Murió en Terrassa en 1912, con noventa y tres años, así que había nacido hacia 1819, cuando aún reinaba Fernando VII.",
+   "Vivía en la calle Quemada, número 4. En la misma casa murió, dos años después, Juan Feiner Arús, de sesenta y ocho."
+  ],
+  "s": [
+   "trencadis"
+  ],
+  "r": []
+ },
  "li_pascu": {
   "n": "Pascuala Castillo Cervera",
   "fem": 1,
@@ -1319,7 +1576,7 @@ const P={
   "rel": "hostelería",
   "cer": "prob",
   "y": "Nacido hacia 1913",
-  "mote": "Valencia",
+  "mote": "camarero, de Barcelona a Alcira",
   "d": [
    [
     "Nació",
@@ -1335,11 +1592,13 @@ const P={
    ]
   ],
   "p": [
-   "Es el único Arús que hemos encontrado viviendo en Valencia. En 1933 era vocal obrero del Jurado Mixto de la Industria Hotelera de Valencia, o sea que representaba a los camareros.",
-   "Si la familia bajó de Cataluña a Valencia, alguien como él tuvo que hacerlo. No sabemos si era pariente, pero es el puente más parecido que hay."
+   "Es el Arús que hemos encontrado más al sur, y ahora sabemos de dónde venía. Un documento de 1938 lo dice entero: «Ramón Arús Net, camarero, natural de Barcelona, vecino de Alcira».",
+   "Nacido en Barcelona y viviendo en Alcira, en la provincia de Valencia. En 1933 había sido vocal obrero del Jurado Mixto de la Hostelería de Valencia, representando a los camareros.",
+   "No sabemos si era pariente. Pero demuestra que lo que esta familia necesita que ocurriera, un Arús catalán bajando a Valencia, ocurría de verdad."
   ],
   "s": [
-   "gaceta33"
+   "gaceta33",
+   "alcira38"
   ],
   "r": []
  },
@@ -2127,6 +2386,20 @@ const SRC={
   "q": "254 Castillo Cervera, Manuel · Modesto Castillo Cervera · Pantaleón Castillo Cervera · Pascuala Castillo Cervera",
   "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=0000007004&view=general&lang=es&page=18"
  },
+ "trencadis": {
+  "t": "Los Arús en los periódicos de Terrassa",
+  "c": "la prensa de Terrassa",
+  "d": "Trencadís, el archivo digital de la Diputació de Barcelona. Los periódicos publicaban cada semana el registro civil del pueblo, con la edad y la calle",
+  "q": "Antonia Arús Lluís, 93 años, calle Quemada 4",
+  "u": "https://trencadis.diba.cat/"
+ },
+ "alcira38": {
+  "t": "Un Arús de Barcelona, vecino de Alcira, en 1938",
+  "c": "el Boletín de 1938",
+  "d": "Boletín Oficial de la Provincia de Valencia, 16 de abril de 1938",
+  "q": "Ramón Arús Net, camarero, natural de Barcelona, vecino de Alcira",
+  "u": "https://fondosdigitales.dival.es/pandora/"
+ },
  "liria1882": {
   "t": "La lista de electores de Llíria, 1882",
   "c": "la lista de 1882",
@@ -2317,6 +2590,17 @@ const F={
    ],
    "s": [
     "bopLiria"
+   ]
+  },
+  {
+   "h": "La Arús más antigua con fecha: 1819",
+   "p": [
+    "Los periódicos de Terrassa publicaban cada semana el registro civil del pueblo: quién había nacido, quién se había casado y quién había muerto, con la edad y la calle. Es una mina, y están digitalizados.",
+    "Ahí aparece Antonia Arús Lluís, muerta en 1912 con noventa y tres años. Había nacido hacia 1819, reinando Fernando VII. Vivía en la calle Quemada, número 4, y dos años después murió en la misma casa Juan Feiner Arús, de sesenta y ocho.",
+    "Es la Arús más antigua de la que tenemos una fecha. Si la familia de Carla viene de alguna casa de Terrassa, esta es la primera puerta a la que llamar."
+   ],
+   "s": [
+    "trencadis"
    ]
   },
   {
@@ -3501,6 +3785,8 @@ const F={
   "bop1900",
   "bop1924",
   "bopLiria",
+  "trencadis",
+  "alcira38",
   "liria1882",
   "liria1911",
   "benag1646",
@@ -3680,6 +3966,96 @@ const F={
    "bn_pcerv+bn_percha",
    "bn_mrper",
    0
+  ],
+  [
+   "t_ramonf+t_trias",
+   "t_pedro",
+   0
+  ],
+  [
+   "t_ramonf+t_trias",
+   "t_arturo",
+   0
+  ],
+  [
+   "a_vicenc+a_maria",
+   "a_joan",
+   1
+  ],
+  [
+   "bn_pcast+bn_alonso",
+   "bn_ant",
+   0
+  ],
+  [
+   "bn_pcast+bn_alonso",
+   "bn_mar",
+   0
+  ],
+  [
+   "bn_pcerv+bn_percha",
+   "bn_fper",
+   0
+  ],
+  [
+   "bn_pcerv+bn_percha",
+   "bn_mper",
+   0
+  ],
+  [
+   "bn_pcerv+bn_percha",
+   "bn_mrper",
+   0
+  ],
+  [
+   "t_ramonf+t_trias",
+   "t_pedro",
+   0
+  ],
+  [
+   "t_ramonf+t_trias",
+   "t_arturo",
+   0
+  ],
+  [
+   "a_vicenc+a_maria",
+   "a_joan",
+   1
+  ],
+  [
+   "bn_pcast+bn_alonso",
+   "bn_ant",
+   0
+  ],
+  [
+   "bn_pcast+bn_alonso",
+   "bn_mar",
+   0
+  ],
+  [
+   "bn_pcerv+bn_percha",
+   "bn_fper",
+   0
+  ],
+  [
+   "bn_pcerv+bn_percha",
+   "bn_mper",
+   0
+  ],
+  [
+   "bn_pcerv+bn_percha",
+   "bn_mrper",
+   0
+  ],
+  [
+   "t_ramonf+t_trias",
+   "t_pedro",
+   0
+  ],
+  [
+   "t_ramonf+t_trias",
+   "t_arturo",
+   0
   ]
  ],
  "bodas": [
@@ -3761,6 +4137,66 @@ const F={
   [
    "bn_pcerv",
    "bn_percha",
+   0
+  ],
+  [
+   "t_pele",
+   "t_fran",
+   1
+  ],
+  [
+   "t_ramonf",
+   "t_trias",
+   0
+  ],
+  [
+   "a_vicenc",
+   "a_maria",
+   1
+  ],
+  [
+   "bn_pcast",
+   "bn_alonso",
+   0
+  ],
+  [
+   "bn_pcerv",
+   "bn_percha",
+   0
+  ],
+  [
+   "t_pele",
+   "t_fran",
+   1
+  ],
+  [
+   "t_ramonf",
+   "t_trias",
+   0
+  ],
+  [
+   "a_vicenc",
+   "a_maria",
+   1
+  ],
+  [
+   "bn_pcast",
+   "bn_alonso",
+   0
+  ],
+  [
+   "bn_pcerv",
+   "bn_percha",
+   0
+  ],
+  [
+   "t_pele",
+   "t_fran",
+   1
+  ],
+  [
+   "t_ramonf",
+   "t_trias",
    0
   ]
  ],
@@ -3947,204 +4383,236 @@ const F={
   ],
   "a_vicenc": [
    306,
-   16470
+   25510
   ],
   "a_maria": [
    668,
-   16470
+   25510
   ],
   "a_joan": [
    487,
-   16850
+   25890
   ],
   "a_jaime": [
    1010,
-   16470
+   25510
   ],
   "a_francisco": [
    1256,
-   16470
+   25510
   ],
   "a_ramon": [
    1598,
-   16470
+   25510
   ],
   "a_juan": [
    1844,
-   16470
+   25510
   ],
   "a_miguel": [
    2090,
-   16470
+   25510
   ],
   "a_isidoro": [
    2336,
-   16470
+   25510
   ],
   "c_vicenteC": [
    306,
-   17380
+   26420
   ],
   "c_miguelC": [
    552,
-   17380
+   26420
   ],
   "c_bautistaC": [
    798,
-   17380
+   26420
   ],
   "c_miguel": [
    1140,
-   17380
+   26420
   ],
   "c_juanb": [
    1386,
-   17380
+   26420
   ],
   "bn_pcast": [
    1728,
-   17380
+   26420
   ],
   "bn_alonso": [
    2090,
-   17380
+   26420
   ],
   "bn_ant": [
    1786,
-   17760
+   26800
   ],
   "bn_mar": [
    2032,
-   17760
+   26800
   ],
   "bn_pcerv": [
-   371,
-   18290
+   2497,
+   26420
   ],
   "bn_percha": [
-   733,
-   18290
+   2859,
+   26420
   ],
   "bn_fper": [
-   306,
-   18670
+   2432,
+   26800
   ],
   "bn_mper": [
-   552,
-   18670
+   2678,
+   26800
   ],
   "bn_mrper": [
-   798,
-   18670
+   2924,
+   26800
   ],
   "bn_vcc": [
-   1140,
-   18290
+   306,
+   27330
   ],
   "bn_icc": [
-   1386,
-   18290
+   552,
+   27330
   ],
   "bn_bdu": [
-   1728,
-   18290
+   894,
+   27330
   ],
   "bn_jdu": [
-   1974,
-   18290
+   1140,
+   27330
   ],
   "bn_mdu": [
-   2220,
-   18290
+   1386,
+   27330
   ],
   "bn_vher": [
-   306,
-   19200
+   1728,
+   27330
   ],
   "bn_eher": [
-   552,
-   19200
+   1974,
+   27330
   ],
   "bn_sher": [
-   798,
-   19200
+   2220,
+   27330
   ],
   "bn_fbal": [
-   1140,
-   19200
+   2562,
+   27330
   ],
   "bn_sbal": [
-   1386,
-   19200
+   2808,
+   27330
   ],
   "bn_jbal": [
-   1632,
-   19200
+   3054,
+   27330
   ],
   "li_modesto": [
-   1974,
-   19200
+   306,
+   27860
   ],
   "li_panta": [
-   2220,
-   19200
+   552,
+   27860
   ],
   "li_pascu": [
-   2466,
-   19200
+   798,
+   27860
+  ],
+  "t_antonia": [
+   1140,
+   27860
+  ],
+  "t_juan": [
+   1386,
+   27860
+  ],
+  "t_pele": [
+   1728,
+   27860
+  ],
+  "t_fran": [
+   2090,
+   27860
+  ],
+  "t_ramonf": [
+   2432,
+   27860
+  ],
+  "t_trias": [
+   2794,
+   27860
+  ],
+  "t_pedro": [
+   2490,
+   28240
+  ],
+  "t_arturo": [
+   2736,
+   28240
   ],
   "l_manuel": [
    306,
-   19730
+   28770
   ],
   "l_mauricio": [
    552,
-   19730
+   28770
   ],
   "l_vicente": [
    798,
-   19730
+   28770
   ],
   "l_matias": [
    1044,
-   19730
+   28770
   ],
   "l_gaspar": [
    1290,
-   19730
+   28770
   ],
   "l_matias2": [
    1536,
-   19730
+   28770
   ],
   "l_modesto": [
    1878,
-   19730
+   28770
   ],
   "l_ramon": [
    2124,
-   19730
+   28770
   ],
   "b_miguel": [
    306,
-   20260
+   29300
   ],
   "b_viuda": [
    552,
-   20260
+   29300
   ],
   "b_vicent": [
    798,
-   20260
+   29300
   ],
   "b_gomes": [
    1044,
-   20260
+   29300
   ]
  },
  "mundo": [
-  3199,
-  20810
+  3599,
+  29850
  ],
  "eras": [
   [
@@ -4185,6 +4653,14 @@ const F={
   ],
   [
    16230,
+   "Entre 1851 y 1958"
+  ],
+  [
+   20750,
+   "Entre 1851 y 1958"
+  ],
+  [
+   25270,
    "Entre 1646 y 1911"
   ]
  ],
@@ -4234,6 +4710,18 @@ const F={
   [
    1499.5,
    16250,
+   "Los Arús que hemos encontrado",
+   "#7d7169"
+  ],
+  [
+   1599.5,
+   20770,
+   "Los Arús que hemos encontrado",
+   "#7d7169"
+  ],
+  [
+   1699.5,
+   25290,
    "Castillo y Cervera por el Camp de Túria",
    "#7d7169"
   ]
@@ -4724,6 +5212,302 @@ const F={
   ],
   [
    [
+    "t_antonia",
+    "t_juan"
+   ],
+   "#7d7169",
+   "La casa más antigua: Terrassa, calle Quemada"
+  ],
+  [
+   [
+    "t_pele",
+    "t_fran"
+   ],
+   "#7d7169",
+   "Una boda en Terrassa, 1904"
+  ],
+  [
+   [
+    "t_ramonf",
+    "t_trias",
+    "t_pedro",
+    "t_arturo"
+   ],
+   "#7d7169",
+   "Los de la fábrica de Sabadell"
+  ],
+  [
+   [
+    "a_vicenc",
+    "a_maria",
+    "a_joan"
+   ],
+   "#7d7169",
+   "La casa de Castellar del Vallès"
+  ],
+  [
+   [
+    "a_jaime",
+    "a_francisco"
+   ],
+   "#7d7169",
+   "Los hermanos Arús Font"
+  ],
+  [
+   [
+    "a_ramon",
+    "a_juan",
+    "a_miguel",
+    "a_isidoro"
+   ],
+   "#7d7169",
+   "Y uno en Valencia"
+  ],
+  [
+   [
+    "c_vicenteC",
+    "c_miguelC",
+    "c_bautistaC"
+   ],
+   "#7d7169",
+   "Los Cervera del campo, en el plano de 1905"
+  ],
+  [
+   [
+    "c_miguel",
+    "c_juanb"
+   ],
+   "#7d7169",
+   "Y dos que mandaron en el pueblo"
+  ],
+  [
+   [
+    "bn_pcast",
+    "bn_alonso",
+    "bn_ant",
+    "bn_mar"
+   ],
+   "#7d7169",
+   "Los Castillo Alonso, 1877"
+  ],
+  [
+   [
+    "bn_pcerv",
+    "bn_percha",
+    "bn_fper",
+    "bn_mper",
+    "bn_mrper"
+   ],
+   "#7d7169",
+   "Los Cervera Percha, 1868"
+  ],
+  [
+   [
+    "bn_vcc",
+    "bn_icc"
+   ],
+   "#7d7169",
+   "Cervera Castillo, en Benaguasil"
+  ],
+  [
+   [
+    "bn_bdu",
+    "bn_jdu",
+    "bn_mdu"
+   ],
+   "#7d7169",
+   "Los Castillo Durá"
+  ],
+  [
+   [
+    "bn_vher",
+    "bn_eher",
+    "bn_sher"
+   ],
+   "#7d7169",
+   "Los Castillo Herráez"
+  ],
+  [
+   [
+    "bn_fbal",
+    "bn_sbal",
+    "bn_jbal"
+   ],
+   "#7d7169",
+   "Los Castillo Balaguer"
+  ],
+  [
+   [
+    "li_modesto",
+    "li_panta",
+    "li_pascu"
+   ],
+   "#7d7169",
+   "Castillo Cervera en Llíria, antes de la guerra"
+  ],
+  [
+   [
+    "t_antonia",
+    "t_juan"
+   ],
+   "#7d7169",
+   "La casa más antigua: Terrassa, calle Quemada"
+  ],
+  [
+   [
+    "t_pele",
+    "t_fran"
+   ],
+   "#7d7169",
+   "Una boda en Terrassa, 1904"
+  ],
+  [
+   [
+    "t_ramonf",
+    "t_trias",
+    "t_pedro",
+    "t_arturo"
+   ],
+   "#7d7169",
+   "Los de la fábrica de Sabadell"
+  ],
+  [
+   [
+    "a_vicenc",
+    "a_maria",
+    "a_joan"
+   ],
+   "#7d7169",
+   "La casa de Castellar del Vallès"
+  ],
+  [
+   [
+    "a_jaime",
+    "a_francisco"
+   ],
+   "#7d7169",
+   "Los hermanos Arús Font"
+  ],
+  [
+   [
+    "a_ramon",
+    "a_juan",
+    "a_miguel",
+    "a_isidoro"
+   ],
+   "#7d7169",
+   "Y uno en Valencia"
+  ],
+  [
+   [
+    "c_vicenteC",
+    "c_miguelC",
+    "c_bautistaC"
+   ],
+   "#7d7169",
+   "Los Cervera del campo, en el plano de 1905"
+  ],
+  [
+   [
+    "c_miguel",
+    "c_juanb"
+   ],
+   "#7d7169",
+   "Y dos que mandaron en el pueblo"
+  ],
+  [
+   [
+    "bn_pcast",
+    "bn_alonso",
+    "bn_ant",
+    "bn_mar"
+   ],
+   "#7d7169",
+   "Los Castillo Alonso, 1877"
+  ],
+  [
+   [
+    "bn_pcerv",
+    "bn_percha",
+    "bn_fper",
+    "bn_mper",
+    "bn_mrper"
+   ],
+   "#7d7169",
+   "Los Cervera Percha, 1868"
+  ],
+  [
+   [
+    "bn_vcc",
+    "bn_icc"
+   ],
+   "#7d7169",
+   "Cervera Castillo, en Benaguasil"
+  ],
+  [
+   [
+    "bn_bdu",
+    "bn_jdu",
+    "bn_mdu"
+   ],
+   "#7d7169",
+   "Los Castillo Durá"
+  ],
+  [
+   [
+    "bn_vher",
+    "bn_eher",
+    "bn_sher"
+   ],
+   "#7d7169",
+   "Los Castillo Herráez"
+  ],
+  [
+   [
+    "bn_fbal",
+    "bn_sbal",
+    "bn_jbal"
+   ],
+   "#7d7169",
+   "Los Castillo Balaguer"
+  ],
+  [
+   [
+    "li_modesto",
+    "li_panta",
+    "li_pascu"
+   ],
+   "#7d7169",
+   "Castillo Cervera en Llíria, antes de la guerra"
+  ],
+  [
+   [
+    "t_antonia",
+    "t_juan"
+   ],
+   "#7d7169",
+   "La casa más antigua: Terrassa, calle Quemada"
+  ],
+  [
+   [
+    "t_pele",
+    "t_fran"
+   ],
+   "#7d7169",
+   "Una boda en Terrassa, 1904"
+  ],
+  [
+   [
+    "t_ramonf",
+    "t_trias",
+    "t_pedro",
+    "t_arturo"
+   ],
+   "#7d7169",
+   "Los de la fábrica de Sabadell"
+  ],
+  [
+   [
     "l_manuel",
     "l_mauricio",
     "l_vicente",
@@ -4806,6 +5590,14 @@ const F={
   "li_modesto": "#7d7169",
   "li_panta": "#7d7169",
   "li_pascu": "#7d7169",
+  "t_antonia": "#7d7169",
+  "t_juan": "#7d7169",
+  "t_pele": "#7d7169",
+  "t_fran": "#7d7169",
+  "t_ramonf": "#7d7169",
+  "t_trias": "#7d7169",
+  "t_pedro": "#7d7169",
+  "t_arturo": "#7d7169",
   "l_manuel": "#7d7169",
   "l_mauricio": "#7d7169",
   "l_vicente": "#7d7169",
@@ -4875,14 +5667,24 @@ const F={
    13090
   ],
   [
-   "Las casas del pueblo",
+   "Todos los Arús",
    1499.5,
    16700
+  ],
+  [
+   "Todos los Arús",
+   1599.5,
+   21220
+  ],
+  [
+   "Las casas del pueblo",
+   1699.5,
+   25740
   ]
  ],
  "tcasas": "Castillo y Cervera por el Camp de Túria",
  "ecasas": "Entre 1646 y 1911",
  "icasas": "Las casas del pueblo",
- "frente": 16140,
+ "frente": 25180,
  "tr": "Así se vivía en Benaguasil"
 };

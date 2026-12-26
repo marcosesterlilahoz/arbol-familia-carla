@@ -693,6 +693,261 @@ const P={
    ]
   ]
  },
+ "u_victorio": {
+  "n": "Victorio Cervera Estevan",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1813",
+  "mote": "Villar del Arzobispo",
+  "d": [
+   [
+    "Nació",
+    "hacia 1813"
+   ],
+   [
+    "Vivía en",
+    "Villar del Arzobispo"
+   ]
+  ],
+  "p": [
+   "Setenta años en 1883 y el que más contribución pagaba de los Cervera del pueblo: 305 pesetas. Villar del Arzobispo es el pueblo donde más Cervera hay de toda la comarca, veinticinco de cuatrocientos veintisiete electores."
+  ],
+  "s": [
+   "utiel1883"
+  ],
+  "r": []
+ },
+ "u_lorenzo": {
+  "n": "Lorenzo Gómez Martínez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1858",
+  "mote": "Utiel, calle Doncellas",
+  "d": [
+   [
+    "Nació",
+    "hacia 1858"
+   ],
+   [
+    "Vivía en",
+    "Utiel, calle Doncellas"
+   ]
+  ],
+  "p": [
+   "En los 1.488 electores de Utiel de 1883 hay 129 Martínez y 39 Gómez. Pero con los dos apellidos juntos, Gómez Martínez, solo hay uno: él.",
+   "Vivía en la calle Doncellas. Utiel está a doce kilómetros de Requena."
+  ],
+  "s": [
+   "utiel1883"
+  ],
+  "r": []
+ },
+ "u_ramonC": {
+  "n": "Ramón Cervera Martínez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1832",
+  "mote": "Villar del Arzobispo",
+  "d": [
+   [
+    "Nació",
+    "hacia 1832"
+   ],
+   [
+    "Vivía en",
+    "Villar del Arzobispo"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "utiel1883"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "u_joaquin"
+   ],
+   [
+    "¿Hermanos?",
+    "u_manuelC"
+   ]
+  ]
+ },
+ "u_manuelC": {
+  "n": "Manuel Cervera Martínez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1834",
+  "mote": "Villar del Arzobispo",
+  "d": [
+   [
+    "Nació",
+    "hacia 1834"
+   ],
+   [
+    "Vivía en",
+    "Villar del Arzobispo"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "utiel1883"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "u_joaquin"
+   ],
+   [
+    "¿Hermanos?",
+    "u_ramonC"
+   ]
+  ]
+ },
+ "u_joaquin": {
+  "n": "Joaquín Cervera Martínez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1833",
+  "mote": "Villar del Arzobispo",
+  "d": [
+   [
+    "Nació",
+    "hacia 1833"
+   ],
+   [
+    "Vivía en",
+    "Villar del Arzobispo"
+   ]
+  ],
+  "p": [
+   "Tres hermanos Cervera Martínez, de 50, 49 y 51 años."
+  ],
+  "s": [
+   "utiel1883"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "u_manuelC"
+   ],
+   [
+    "¿Hermanos?",
+    "u_ramonC"
+   ]
+  ]
+ },
+ "u_francisco": {
+  "n": "Francisco Navarro Rodríguez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1841",
+  "mote": "Marines",
+  "d": [
+   [
+    "Nació",
+    "hacia 1841"
+   ],
+   [
+    "Vivía en",
+    "Marines"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "utiel1883"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "u_simeon"
+   ],
+   [
+    "¿Hermanos?",
+    "u_vicente"
+   ]
+  ]
+ },
+ "u_vicente": {
+  "n": "Vicente Navarro Rodríguez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1837",
+  "mote": "Marines",
+  "d": [
+   [
+    "Nació",
+    "hacia 1837"
+   ],
+   [
+    "Vivía en",
+    "Marines"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "utiel1883"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "u_simeon"
+   ],
+   [
+    "¿Hermanos?",
+    "u_francisco"
+   ]
+  ]
+ },
+ "u_simeon": {
+  "n": "Simeón Navarro Rodríguez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1829",
+  "mote": "Marines",
+  "d": [
+   [
+    "Nació",
+    "hacia 1829"
+   ],
+   [
+    "Vivía en",
+    "Marines"
+   ]
+  ],
+  "p": [
+   "Tres hermanos Navarro Rodríguez en Marines, con sus edades en el censo: Simeón de 54 años, Vicente de 46 y Francisco de 42."
+  ],
+  "s": [
+   "utiel1883"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "u_vicente"
+   ],
+   [
+    "¿Hermanos?",
+    "u_francisco"
+   ]
+  ]
+ },
  "q_juan": {
   "n": "Juan Troy Tomás",
   "fem": 0,
@@ -1532,6 +1787,13 @@ const SRC={
   "q": "Doña Elisa García de Leonardo é Ibáñez, dedicada á sus labores, vecina de Requena",
   "u": "https://www.boe.es/datos/pdfs/BOE//1896/366/A01281-01286.pdf"
  },
+ "utiel1883": {
+  "t": "El censo electoral de 1883 de Utiel",
+  "c": "el censo de 1883",
+  "d": "Diputació de València. 64 páginas, 1.488 electores con su calle y su contribución",
+  "q": "904 Lorenzo Gómez Martínez, calle Doncellas",
+  "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es"
+ },
  "padron1857": {
   "t": "El padrón de Requena de 1857",
   "c": "el padrón de 1857",
@@ -1629,6 +1891,17 @@ const F={
    ],
    "s": [
     "gaz1893"
+   ]
+  },
+  {
+   "h": "Dos mil trescientos vecinos, leídos uno a uno",
+   "p": [
+    "En 1883 se imprimieron los censos electorales de la provincia, pueblo por pueblo, con el número de cada elector, sus dos apellidos, su calle y lo que pagaba de contribución. Hemos leído los de Utiel, Villar del Arzobispo, Casinos, Marines y Olocau: dos mil trescientos ochenta y cuatro hombres.",
+    "En Utiel hay 129 Martínez, 72 Navarro y 39 Gómez. Pero con los dos apellidos juntos, Gómez Martínez, hay uno solo en todo el pueblo: Lorenzo, de la calle Doncellas.",
+    "Y una cosa que no esperábamos: ni un solo Arús y ni un solo Cangas entre los dos mil trescientos. Esos dos apellidos no eran de aquí."
+   ],
+   "s": [
+    "utiel1883"
    ]
   },
   {
@@ -2917,6 +3190,7 @@ const F={
   "gaz1892",
   "gaz1893",
   "gaz1896",
+  "utiel1883",
   "padron1857",
   "requena1859",
   "bop1992",
@@ -3076,6 +3350,56 @@ const F={
    1
   ],
   [
+   "q_nicolasa",
+   "q_elisa",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_jose",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_fco",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_carmen",
+   1
+  ],
+  [
+   "q_tomas+q_salva",
+   "q_ocho",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_elisa",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_jose",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_fco",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_carmen",
+   1
+  ],
+  [
+   "q_tomas+q_salva",
+   "q_ocho",
+   1
+  ],
+  [
    "r_isidro+r_agustina",
    "r_h1",
    1
@@ -3125,6 +3449,16 @@ const F={
   [
    "anaM",
    "javier",
+   1
+  ],
+  [
+   "q_tomas",
+   "q_salva",
+   1
+  ],
+  [
+   "q_tomas",
+   "q_salva",
    1
   ],
   [
@@ -3334,128 +3668,160 @@ const F={
   ],
   "q_nicolasa": [
    675,
-   9860
+   13970
   ],
   "q_elisa": [
    306,
-   10240
+   14350
   ],
   "q_jose": [
    552,
-   10240
+   14350
   ],
   "q_fco": [
    798,
-   10240
+   14350
   ],
   "q_carmen": [
    1044,
-   10240
+   14350
   ],
   "q_tomas": [
    1386,
-   9860
+   13970
   ],
   "q_salva": [
    1748,
-   9860
+   13970
   ],
   "q_ocho": [
    1567,
-   10240
+   14350
   ],
   "q_atanasio": [
    306,
-   10770
+   14880
   ],
   "q_emilio": [
    552,
-   10770
+   14880
   ],
   "q_atanasio2": [
    798,
-   10770
+   14880
   ],
   "q_juan": [
    1044,
-   10770
+   14880
+  ],
+  "u_simeon": [
+   1386,
+   14880
+  ],
+  "u_vicente": [
+   1632,
+   14880
+  ],
+  "u_francisco": [
+   1878,
+   14880
+  ],
+  "u_joaquin": [
+   306,
+   15410
+  ],
+  "u_manuelC": [
+   552,
+   15410
+  ],
+  "u_ramonC": [
+   798,
+   15410
+  ],
+  "u_lorenzo": [
+   1140,
+   15410
+  ],
+  "u_victorio": [
+   1386,
+   15410
   ],
   "r_isidro": [
    740,
-   11300
+   15940
   ],
   "r_agustina": [
    1102,
-   11300
+   15940
   ],
   "r_h1": [
    306,
-   11680
+   16320
   ],
   "r_h2": [
    552,
-   11680
+   16320
   ],
   "r_h3": [
    798,
-   11680
+   16320
   ],
   "r_h4": [
    1044,
-   11680
+   16320
   ],
   "r_h5": [
    1290,
-   11680
+   16320
   ],
   "r_h6": [
    1536,
-   11680
+   16320
   ],
   "r_antonio": [
-   306,
-   12210
+   1878,
+   15940
   ],
   "r_maria": [
-   668,
-   12210
+   2240,
+   15940
   ],
   "r_gines": [
-   1010,
-   12210
+   306,
+   16850
   ],
   "r_mariag": [
-   1372,
-   12210
+   668,
+   16850
   ],
   "r_aniceto": [
-   306,
-   12740
+   1010,
+   16850
   ],
   "r_herme": [
-   552,
-   12740
+   1256,
+   16850
   ],
   "r_tomas": [
-   798,
-   12740
+   1502,
+   16850
   ],
   "r_nicolas": [
-   1140,
-   12740
+   1844,
+   16850
   ],
   "r_juan": [
-   1386,
-   12740
+   2090,
+   16850
   ],
   "r_genaro": [
-   1632,
-   12740
+   2336,
+   16850
   ]
  },
  "mundo": [
-  2588,
-  13290
+  2988,
+  17400
  ],
  "eras": [
   [
@@ -3488,6 +3854,14 @@ const F={
   ],
   [
    9620,
+   "Vecinos con nuestros apellidos"
+  ],
+  [
+   11410,
+   "Vecinos con nuestros apellidos"
+  ],
+  [
+   13730,
    "En 1857"
   ]
  ],
@@ -3525,6 +3899,18 @@ const F={
   [
    1194,
    9640,
+   "Las otras casas del pueblo",
+   "#7d7169"
+  ],
+  [
+   1294,
+   11430,
+   "Las otras casas del pueblo",
+   "#7d7169"
+  ],
+  [
+   1394,
+   13750,
    "Las casas de Requena en 1857",
    "#7d7169"
   ]
@@ -3699,6 +4085,118 @@ const F={
   ],
   [
    [
+    "q_nicolasa",
+    "q_elisa",
+    "q_jose",
+    "q_fco",
+    "q_carmen"
+   ],
+   "#7d7169",
+   "La casa de la viuda Nicolasa, 1896"
+  ],
+  [
+   [
+    "q_tomas",
+    "q_salva",
+    "q_ocho"
+   ],
+   "#7d7169",
+   "Ocho hermanos en Utiel, 1893"
+  ],
+  [
+   [
+    "q_atanasio",
+    "q_emilio",
+    "q_atanasio2",
+    "q_juan"
+   ],
+   "#7d7169",
+   "Otros vecinos de la comarca"
+  ],
+  [
+   [
+    "u_simeon",
+    "u_vicente",
+    "u_francisco"
+   ],
+   "#7d7169",
+   "Los hermanos Navarro Rodríguez de Marines"
+  ],
+  [
+   [
+    "u_joaquin",
+    "u_manuelC",
+    "u_ramonC"
+   ],
+   "#7d7169",
+   "Los Cervera de Villar del Arzobispo"
+  ],
+  [
+   [
+    "u_lorenzo",
+    "u_victorio"
+   ],
+   "#7d7169",
+   "Y en Utiel, un solo Gómez Martínez"
+  ],
+  [
+   [
+    "q_nicolasa",
+    "q_elisa",
+    "q_jose",
+    "q_fco",
+    "q_carmen"
+   ],
+   "#7d7169",
+   "La casa de la viuda Nicolasa, 1896"
+  ],
+  [
+   [
+    "q_tomas",
+    "q_salva",
+    "q_ocho"
+   ],
+   "#7d7169",
+   "Ocho hermanos en Utiel, 1893"
+  ],
+  [
+   [
+    "q_atanasio",
+    "q_emilio",
+    "q_atanasio2",
+    "q_juan"
+   ],
+   "#7d7169",
+   "Otros vecinos de la comarca"
+  ],
+  [
+   [
+    "u_simeon",
+    "u_vicente",
+    "u_francisco"
+   ],
+   "#7d7169",
+   "Los hermanos Navarro Rodríguez de Marines"
+  ],
+  [
+   [
+    "u_joaquin",
+    "u_manuelC",
+    "u_ramonC"
+   ],
+   "#7d7169",
+   "Los Cervera de Villar del Arzobispo"
+  ],
+  [
+   [
+    "u_lorenzo",
+    "u_victorio"
+   ],
+   "#7d7169",
+   "Y en Utiel, un solo Gómez Martínez"
+  ],
+  [
+   [
     "r_isidro",
     "r_agustina",
     "r_h1",
@@ -3771,6 +4269,14 @@ const F={
   "q_emilio": "#7d7169",
   "q_atanasio2": "#7d7169",
   "q_juan": "#7d7169",
+  "u_simeon": "#7d7169",
+  "u_vicente": "#7d7169",
+  "u_francisco": "#7d7169",
+  "u_joaquin": "#7d7169",
+  "u_manuelC": "#7d7169",
+  "u_ramonC": "#7d7169",
+  "u_lorenzo": "#7d7169",
+  "u_victorio": "#7d7169",
   "r_isidro": "#7d7169",
   "r_agustina": "#7d7169",
   "r_h1": "#7d7169",
@@ -3836,12 +4342,22 @@ const F={
    8300
   ],
   [
-   "Las casas de Requena",
+   "Las otras casas",
    1194,
    10090
+  ],
+  [
+   "Las otras casas",
+   1294,
+   11880
+  ],
+  [
+   "Las casas de Requena",
+   1394,
+   14200
   ]
  ],
- "frente": 9530,
+ "frente": 13640,
  "tcasas": "Las casas de Requena en 1857",
  "ecasas": "En 1857",
  "icasas": "Las casas de Requena",
