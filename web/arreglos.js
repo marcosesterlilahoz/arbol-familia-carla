@@ -269,3 +269,9 @@ if(c){c.h='El apellido Cangas, y por dónde se movió';
   'Así que el apellido es del norte, de Asturias y del País Vasco, y en el siglo XIX baja por dos caminos distintos: uno hacia Extremadura y otro hacia Valencia. El de esta familia es el segundo.'];
  c.s=['arroyo','maestra34'];}
 }
+{
+// El matiz que faltaba sobre los Cangas, con los números del INE.
+const {FAM}=globalThis.X,G=FAM.gomez;
+const c=G.caps.find(x=>/apellido Cangas, y por dónde/.test(x.h));
+if(c)c.p.splice(4,0,'Los números lo confirman. En Valencia no consta ni una sola persona nacida con el apellido Cangas, y sin embargo viven aquí seis que lo llevan de primero y trece de segundo. Es decir: llegaron de fuera, y el apellido se transmite sobre todo por vía de madre. Que es exactamente el caso de la abuela, Ángeles Navarro Cangas.');
+}
