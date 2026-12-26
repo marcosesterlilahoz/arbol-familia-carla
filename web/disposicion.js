@@ -15,7 +15,7 @@ o.fila(r[0],['bis1','~','bis2',240,'bis3','~','bis4'],{i:60});
 o.fila(r[1],['luisA','aurelio','anaMaria','abuelo1','~','abuela1','lina'],{m:['abuelo1','abuela1'],x:(o.med('bis1','bis2')+o.med('bis3','bis4'))/2});
 o.fila(r[2],['monica','david','javier','~','anaM'],{k:['monica','david','javier'],x:o.cen(['abuelo1','abuela1'])});
 o.fila(r[3],['carla','pablo'],{x:o.med('javier','anaM')});
-A.pos=o.pos;A.mundo=[Math.round(o.der(['bis3','bis4'])+320),r[3]+560];
+A.pos=o.pos;A.mundo=[0,r[3]+560];
 A.eras=[[r[0]-20,'Los bisabuelos'],[r[1]-20,'Los abuelos'],[r[2]-20,'Los padres'],[r[3]-20,'Carla y Pablo']];
 A.grupos=[[o.med('bis1','bis2'),r[0]-96,'Los Arús',PL],[o.med('bis3','bis4'),r[0]-96,'Los Castillo',AZ]];
 A.panel=[[['bis1','bis2'],PL,'Los padres de Francisco'],[['bis3','bis4'],AZ,'Los padres de Concepción'],
@@ -34,7 +34,7 @@ o.fila(r[0],['bis5','~','bis6',240,'bis7','~','bis8'],{i:60});
 o.fila(r[1],['dionisio','abuelo2','~','abuela2'],{m:['abuelo2','abuela2'],x:(o.med('bis5','bis6')+o.med('bis7','bis8'))/2});
 o.fila(r[2],['mangeles','anaM','~','javier'],{k:['mangeles','anaM'],x:o.cen(['abuelo2','abuela2'])});
 o.fila(r[3],['carla','pablo'],{x:o.med('anaM','javier')});
-G.pos=o.pos;G.mundo=[Math.round(o.der(['bis7','bis8'])+320),r[3]+560];
+G.pos=o.pos;G.mundo=[0,r[3]+560];
 G.eras=[[r[0]-20,'Los bisabuelos'],[r[1]-20,'Los abuelos'],[r[2]-20,'Los padres'],[r[3]-20,'Carla y Pablo']];
 G.grupos=[[o.med('bis5','bis6'),r[0]-96,'Los Gómez',OC],[o.med('bis7','bis8'),r[0]-96,'Los Navarro',VE]];
 G.panel=[[['bis5','bis6'],OC,'Los padres de Felipe'],[['bis7','bis8'],VE,'Los padres de Ángeles'],
@@ -46,5 +46,17 @@ G.lin=[['bis5+bis6','abuelo2',1],['bis5+bis6','dionisio',1],['bis7+bis8','abuela
 G.bodas=[['bis5','bis6',1],['bis7','bis8',1],['abuelo2','abuela2',1],['anaM','javier',1]];
 G.centro=[o.med('anaM','javier'),r[2]+180];
 G.ir=[['Los padres',o.med('anaM','javier'),r[2]+180],['Los abuelos',o.med('abuelo2','abuela2'),r[1]+180],['Los Gómez',o.med('bis5','bis6'),r[0]+160],['Los Navarro',o.med('bis7','bis8'),r[0]+160],['Carla y Pablo',o.med('carla','pablo'),r[3]+160]];
+}
+
+// El lienzo se ajusta solo: deja un margen a los lados y nadie se sale.
+for(const F of [A,G]){
+ const W=k=>P[k].abu?320:P[k].viv?172:P[k].f?250:212, M=200;
+ const ks=Object.keys(F.pos), izq=Math.min(...ks.map(k=>F.pos[k][0]-W(k)/2));
+ const d=Math.round(M-izq);
+ if(d) for(const k of ks)F.pos[k][0]+=d;
+ if(d) for(const g of F.grupos)g[0]+=d;
+ if(d) for(const x of F.ir)x[1]+=d;
+ if(d) F.centro[0]+=d;
+ F.mundo[0]=Math.round(Math.max(...ks.map(k=>F.pos[k][0]+W(k)/2))+M);
 }
 }
