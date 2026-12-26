@@ -1332,6 +1332,13 @@ const SRC={
   "d": "Transcripción de raicesreinovalencia.com. Es el de La Pobla de Vallbona, que entonces se llamaba «als. de Beniguacil»",
   "q": "Jh. miguel martines. Jh. Viuda de Batiste martines",
   "u": "https://www.raicesreinovalencia.com/sala/censos/manuscritos/1646/benaguacil_1646.pdf"
+ },
+ "lopez1788": {
+  "t": "El mapa del Reino de Valencia de Tomás López, 1788",
+  "c": "el mapa de 1788",
+  "d": "Tomás López, 1788. Dominio público",
+  "q": "Mojón divisorio de Castilla y Valencia",
+  "u": "https://commons.wikimedia.org/wiki/Category:Maps_of_the_Kingdom_of_Valencia"
  }
 };
 const F={
@@ -1455,6 +1462,17 @@ const F={
    "pie": "El plano del término de Benaguasil, 1905. Instituto Geográfico y Estadístico, Universitat de València, CC BY-NC 3.0.",
    "s": [
     "mapa1905"
+   ]
+  },
+  {
+   "h": "Dos reinos, sesenta kilómetros",
+   "p": [
+    "Hay un detalle que a primera vista no se ve y que lo cambia todo. Hasta 1851, Requena no era valenciana: pertenecía a Castilla, a la provincia de Cuenca, y sus parroquias al obispado de Cuenca. Benaguasil, en cambio, siempre fue del Reino de Valencia.",
+    "O sea que las dos mitades de esta familia vivían en reinos distintos, con leyes distintas y lengua distinta, separadas por sesenta kilómetros. En el mapa de Tomás López de 1788 todavía se lee, entre los dos pueblos, «mojón divisorio de Castilla y Valencia».",
+    "Que acabaran juntas en Carla y en Pablo, dos siglos después, tiene su gracia."
+   ],
+   "s": [
+    "lopez1788"
    ]
   }
  ],
@@ -2593,6 +2611,78 @@ const F={
    "a": "Salvany i Blanch, Josep, 1866-1929",
    "u": "https://mdc.csuc.cat/digital/collection/bcsalvany/id/5089",
    "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "mp01",
+   "t": "Planimetria del termino de Requena, Instituto Geografico y",
+   "c": "El plano a mano de Requena, acabado el 1 de febrero de 1903. Un topografo recorrio el termino con una libreta y fue poniendo el nombre de cada cosa: la Fuente de Flores, El Regajo, las Ollerias, la Casa del Trillero, la Casa de Pichel, los Hondos del Pino, el Capote, el Gollizno. Si una familia vivia en el campo, su casa esta aqui dibujada y escrita.",
+   "y": "1903 (1 de febrero)",
+   "a": "Instituto Geográfico Nacional",
+   "u": "https://www.ign.es/wms/minutas-cartograficas?request=GetCapabilities&service=WMS",
+   "k": "Mapas antiguos"
+  },
+  {
+   "f": "mp02",
+   "t": "Planimetria del termino de Benaguasil, Instituto Geografico y",
+   "c": "El mismo trabajo, en Benaguasil, acabado el 22 de noviembre de 1905. Aqui los nombres estan en valenciano: Topairet, Picador, Els Yesares, Cremals, el Marjal, el Fondo, la Senda de Beniaro. En medio del plano, el cerro de Montiel con su ermita, y cruzandolo todo la acequia de Benaguacil, que es la que da de beber a la huerta desde hace siglos.",
+   "y": "1905 (22 de noviembre)",
+   "a": "Instituto Geográfico Nacional",
+   "u": "https://www.ign.es/wms/minutas-cartograficas?request=GetCapabilities&service=WMS",
+   "k": "Mapas antiguos"
+  },
+  {
+   "f": "mp03",
+   "t": "Requena, Benaguacil y la raya de Castilla, en el mapa de Tomas Lopez",
+   "c": "Una franja del gran mapa del Reyno de Valencia que grabo Tomas Lopez en 1788. A la izquierda, fuera del reino, Utiel y Requena; a la derecha, dentro, Benaguacil y la Puebla de Benaguacil, Liria y Valencia con su Albufera. Y en medio, escrito con letra fina sobre el camino de Madrid, el detalle que lo explica todo: 'Mojon divisorio de Castilla y Valencia'.",
+   "y": "1788",
+   "a": "«Public domain» (plantillas PD-old-100-expired y CC-PD-Mark en la",
+   "u": "https://commons.wikimedia.org/wiki/File:(Composite_map)_Mapa_geografico_del_reyno_de_Valencia_-_dividido_en_sus_trece_Gobernaciones_o_Partidos_..._Por_Don_Thomas_(IA_dr_composite-map-mapa-geografico-del-reyno-de-valencia-dividido-en-sus-tre-11510110).jpg",
+   "k": "Mapas antiguos"
+  },
+  {
+   "f": "mp04",
+   "t": "El Reyno de Valencia dividido en sus dos goviernos, 1752 (segun el",
+   "c": "Un mapa de 1752 que mira al oeste en vez de al norte, asi que la costa queda abajo y el mar a los pies. En la cartela hay dos galeones, una serpiente marina y un triton con tridente. Si se busca despacio aparecen los dos pueblos: 'Requena' bajo la palabra CASTILLA, y 'Benaguacil' en la huerta, al lado de Benisanos y de Liria.",
+   "y": "1752",
+   "a": "«Public domain» (PD-old-100-expired y PD-scan en la ficha de",
+   "u": "https://commons.wikimedia.org/wiki/File:El_reyno_de_Valencia_dividido_en_sus_dos_goviernos_(1752).jpg",
+   "k": "Mapas antiguos"
+  },
+  {
+   "f": "mp07",
+   "t": "Benaguasil en la primera edicion del Mapa Topografico Nacional 1:50.000",
+   "c": "Benaguasil a mitad del siglo XX, con su casco apretado en rojo, la estacion del trenet al lado, el cerro de Montiel a poniente y toda la huerta cruzada de acequias azules. Alrededor, los nombres de siempre: Picador, BenialI, El Campes, El Fondo, Els Cremants, la Nahora.",
+   "y": "1951 (hoja 695 'Liria'; hay ta",
+   "a": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN')",
+   "u": "https://www.ign.es/wms/primera-edicion-mtn?request=GetCapabilities&service=WMS",
+   "k": "Mapas antiguos"
+  },
+  {
+   "f": "mp08",
+   "t": "Minuta cartografica de la hoja 695 (Liria):",
+   "c": "La minuta: el borrador dibujado a mano del que luego salio el mapa impreso. Esta en tinta sepia y verde, sin colores chillones, y se lee todavia mejor: 'Acequia de Benaguacil', 'Marjal', 'Montiel', 'Villamarchante', 'Els Cremants'. Tiene el aire de un cuaderno de campo.",
+   "y": "1950 (ano de edicion de la min",
+   "a": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN'",
+   "u": "https://www.ign.es/wms/primera-edicion-mtn?request=GetCapabilities&service=WMS",
+   "k": "Mapas antiguos"
+  },
+  {
+   "f": "mp10",
+   "t": "Ntra. Sra. de Montiel, venerada en la Villa de",
+   "c": "La Virgen de Montiel, la patrona del cerro que se ve desde toda la huerta de Benaguasil. Un grabado del siglo XVIII, firmado 'Romero', con la Virgen en su altar, corona de doce estrellas y el Nino en el brazo derecho, y a sus pies dos religiosas de rodillas. Es la estampa que la gente del pueblo tenia en casa.",
+   "y": "siglo XVIII (la Biblioteca Val",
+   "a": "Dominio público",
+   "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=6962",
+   "k": "Mapas antiguos"
+  },
+  {
+   "f": "mp11",
+   "t": "Mapa geografico del Reyno de Valencia, dividido en sus trece",
+   "c": "El mapa entero de Tomas Lopez, de 1788, coloreado a mano: el reino en vertical con el Mediterraneo a un lado, una cartela con lazos y guirnaldas, un mapa pequeno de la huerta de Valencia en una esquina y, a la derecha, la lista impresa de todos los curas y conventos del reino.",
+   "y": "1788",
+   "a": "«Public domain» (PD-old-100-expired, CC-PD-Mark)",
+   "u": "https://commons.wikimedia.org/wiki/File:(Composite_map)_Mapa_geografico_del_reyno_de_Valencia_-_dividido_en_sus_trece_Gobernaciones_o_Partidos_..._Por_Don_Thomas_(IA_dr_composite-map-mapa-geografico-del-reyno-de-valencia-dividido-en-sus-tre-11510110).jpg",
+   "k": "Mapas antiguos"
   }
  ],
  "fuentes": [
@@ -2615,7 +2705,8 @@ const F={
   "gaceta05",
   "liria1882",
   "liria1911",
-  "benag1646"
+  "benag1646",
+  "lopez1788"
  ],
  "preg": [
   "La abuela Concepción, ¿era de Benaguasil? Todo apunta a que sí: es el pueblo de España donde más pesan sus dos apellidos juntos.",
@@ -2698,6 +2789,11 @@ const F={
    "a_vicenc+a_maria",
    "a_joan",
    1
+  ],
+  [
+   "a_vicenc+a_maria",
+   "a_joan",
+   1
   ]
  ],
  "bodas": [
@@ -2719,6 +2815,11 @@ const F={
   [
    "javier",
    "anaM",
+   1
+  ],
+  [
+   "a_vicenc",
+   "a_maria",
    1
   ],
   [
@@ -2920,112 +3021,112 @@ const F={
   ],
   "a_vicenc": [
    306,
-   6780
+   9100
   ],
   "a_maria": [
    668,
-   6780
+   9100
   ],
   "a_joan": [
    487,
-   7160
+   9480
   ],
   "a_jaime": [
    1010,
-   6780
+   9100
   ],
   "a_francisco": [
    1256,
-   6780
+   9100
   ],
   "a_ramon": [
    306,
-   7690
+   10010
   ],
   "a_juan": [
    552,
-   7690
+   10010
   ],
   "a_miguel": [
    798,
-   7690
+   10010
   ],
   "a_isidoro": [
    1044,
-   7690
+   10010
   ],
   "c_vicenteC": [
    1386,
-   7690
+   10010
   ],
   "c_miguelC": [
    1632,
-   7690
+   10010
   ],
   "c_bautistaC": [
    1878,
-   7690
+   10010
   ],
   "c_miguel": [
    306,
-   8220
+   10540
   ],
   "c_juanb": [
    552,
-   8220
+   10540
   ],
   "l_manuel": [
-   306,
-   8750
+   894,
+   10540
   ],
   "l_mauricio": [
-   552,
-   8750
+   1140,
+   10540
   ],
   "l_vicente": [
-   798,
-   8750
+   1386,
+   10540
   ],
   "l_matias": [
-   1044,
-   8750
+   1632,
+   10540
   ],
   "l_gaspar": [
-   1290,
-   8750
+   1878,
+   10540
   ],
   "l_matias2": [
-   1536,
-   8750
+   2124,
+   10540
   ],
   "l_modesto": [
    306,
-   9280
+   11070
   ],
   "l_ramon": [
    552,
-   9280
+   11070
   ],
   "b_miguel": [
    894,
-   9280
+   11070
   ],
   "b_viuda": [
    1140,
-   9280
+   11070
   ],
   "b_vicent": [
    1386,
-   9280
+   11070
   ],
   "b_gomes": [
    1632,
-   9280
+   11070
   ]
  },
  "mundo": [
-  2599,
-  9830
+  2799,
+  11620
  ],
  "eras": [
   [
@@ -3054,6 +3155,10 @@ const F={
   ],
   [
    6540,
+   "Entre 1851 y 1958"
+  ],
+  [
+   8860,
    "Entre 1646 y 1911"
   ]
  ],
@@ -3085,6 +3190,12 @@ const F={
   [
    1199.5,
    6560,
+   "Los Arús que hemos encontrado",
+   "#7d7169"
+  ],
+  [
+   1299.5,
+   8880,
    "Castillo y Cervera por el Camp de Túria",
    "#7d7169"
   ]
@@ -3166,6 +3277,50 @@ const F={
    ],
    "#7d7169",
    "Y uno en Valencia"
+  ],
+  [
+   [
+    "a_vicenc",
+    "a_maria",
+    "a_joan"
+   ],
+   "#7d7169",
+   "La casa de Castellar del Vallès"
+  ],
+  [
+   [
+    "a_jaime",
+    "a_francisco"
+   ],
+   "#7d7169",
+   "Los hermanos Arús Font"
+  ],
+  [
+   [
+    "a_ramon",
+    "a_juan",
+    "a_miguel",
+    "a_isidoro"
+   ],
+   "#7d7169",
+   "Y uno en Valencia"
+  ],
+  [
+   [
+    "c_vicenteC",
+    "c_miguelC",
+    "c_bautistaC"
+   ],
+   "#7d7169",
+   "Los Cervera del campo, en el plano de 1905"
+  ],
+  [
+   [
+    "c_miguel",
+    "c_juanb"
+   ],
+   "#7d7169",
+   "Y dos que mandaron en el pueblo"
   ],
   [
    [
@@ -3370,13 +3525,18 @@ const F={
    4690
   ],
   [
-   "Las casas del pueblo",
+   "Todos los Arús",
    1199.5,
    7010
+  ],
+  [
+   "Las casas del pueblo",
+   1299.5,
+   9330
   ]
  ],
  "tcasas": "Castillo y Cervera por el Camp de Túria",
  "ecasas": "Entre 1646 y 1911",
  "icasas": "Las casas del pueblo",
- "frente": 6450
+ "frente": 8770
 };

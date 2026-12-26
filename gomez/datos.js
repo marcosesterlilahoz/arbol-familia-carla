@@ -693,6 +693,430 @@ const P={
    ]
   ]
  },
+ "q_juan": {
+  "n": "Juan Troy Tomás",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1870",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1870"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "gaz1892"
+  ],
+  "r": []
+ },
+ "q_atanasio2": {
+  "n": "Vicente Jiménez Pardo",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1870",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1870"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "gaz1892"
+  ],
+  "r": []
+ },
+ "q_emilio": {
+  "n": "Emilio García y Claramunt",
+  "fem": 0,
+  "rel": "juez municipal",
+  "cer": "prob",
+  "y": "Nacido hacia 1865",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1865"
+   ],
+   [
+    "Trabajo",
+    "juez municipal"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Abogado y juez municipal de Requena en 1893."
+  ],
+  "s": [
+   "gaz1896"
+  ],
+  "r": []
+ },
+ "q_atanasio": {
+  "n": "Atanasio Navarro Sancho",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1870",
+  "mote": "Utiel",
+  "d": [
+   [
+    "Nació",
+    "hacia 1870"
+   ],
+   [
+    "Vivía en",
+    "Utiel"
+   ]
+  ],
+  "p": [
+   "Es el Navarro más antiguo que hemos podido ver con nombre y dos apellidos en la comarca de Requena. Sale en la Gaceta de Madrid en 1892, como vecino de Utiel."
+  ],
+  "s": [
+   "gaz1892"
+  ],
+  "r": []
+ },
+ "q_ocho": {
+  "n": "Luis, Tadeo, Pilar, Toribia, Bienvenida, Vicente, Hormidas y Milagro",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "",
+  "mote": "Utiel",
+  "d": [
+   [
+    "Vivía en",
+    "Utiel"
+   ]
+  ],
+  "p": [
+   "Los ocho hijos, nombrados uno a uno en el papel de 1893. Fíjate en los nombres: Toribia, Hormidas, Bienvenida Tadea. Así se llamaba la gente entonces."
+  ],
+  "s": [
+   "gaz1893"
+  ],
+  "r": [
+   [
+    "Padres",
+    "q_tomas"
+   ],
+   [
+    "Padres",
+    "q_salva"
+   ]
+  ]
+ },
+ "q_salva": {
+  "n": "Salvadora Ferrando Rivelles",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1860",
+  "mote": "Utiel",
+  "d": [
+   [
+    "Nació",
+    "hacia 1860"
+   ],
+   [
+    "Vivía en",
+    "Utiel"
+   ]
+  ],
+  "p": [
+   "Su mujer, y madre de los ocho."
+  ],
+  "s": [
+   "gaz1893"
+  ],
+  "r": [
+   [
+    "Se casó con",
+    "q_tomas"
+   ],
+   [
+    "Hijos",
+    "q_ocho"
+   ]
+  ]
+ },
+ "q_tomas": {
+  "n": "Tomás de San José",
+  "fem": 0,
+  "rel": "comerciante",
+  "cer": "prob",
+  "y": "Nacido hacia 1856",
+  "mote": "Utiel",
+  "d": [
+   [
+    "Nació",
+    "hacia 1856"
+   ],
+   [
+    "Trabajo",
+    "comerciante"
+   ],
+   [
+    "Vivía en",
+    "Utiel"
+   ]
+  ],
+  "p": [
+   "Tenía treinta y siete años en 1893 y ocho hijos. Pidió cambiarse el apellido, porque «de San José» era el que se ponía a los niños criados en la inclusa."
+  ],
+  "s": [
+   "gaz1893"
+  ],
+  "r": [
+   [
+    "Se casó con",
+    "q_salva"
+   ],
+   [
+    "Hijos",
+    "q_ocho"
+   ]
+  ]
+ },
+ "q_carmen": {
+  "n": "Carmen García de Leonardo é Ibáñez",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1882",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1882"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Hijo de Nicolasa. El documento de 1896 los nombra a los cuatro y dice que los dos pequeños eran menores de edad."
+  ],
+  "s": [
+   "gaz1896"
+  ],
+  "r": [
+   [
+    "Padres",
+    "q_nicolasa"
+   ],
+   [
+    "¿Hermanos?",
+    "q_elisa"
+   ],
+   [
+    "¿Hermanos?",
+    "q_jose"
+   ],
+   [
+    "¿Hermanos?",
+    "q_fco"
+   ]
+  ]
+ },
+ "q_fco": {
+  "n": "Francisco García de Leonardo é Ibáñez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1880",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1880"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Hijo de Nicolasa. El documento de 1896 los nombra a los cuatro y dice que los dos pequeños eran menores de edad."
+  ],
+  "s": [
+   "gaz1896"
+  ],
+  "r": [
+   [
+    "Padres",
+    "q_nicolasa"
+   ],
+   [
+    "¿Hermanos?",
+    "q_elisa"
+   ],
+   [
+    "¿Hermanos?",
+    "q_jose"
+   ],
+   [
+    "¿Hermanos?",
+    "q_carmen"
+   ]
+  ]
+ },
+ "q_jose": {
+  "n": "José García de Leonardo é Ibáñez",
+  "fem": 0,
+  "rel": "estudiante",
+  "cer": "prob",
+  "y": "Nacido hacia 1876",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1876"
+   ],
+   [
+    "Trabajo",
+    "estudiante"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Hijo de Nicolasa. El documento de 1896 los nombra a los cuatro y dice que los dos pequeños eran menores de edad."
+  ],
+  "s": [
+   "gaz1896"
+  ],
+  "r": [
+   [
+    "Padres",
+    "q_nicolasa"
+   ],
+   [
+    "¿Hermanos?",
+    "q_elisa"
+   ],
+   [
+    "¿Hermanos?",
+    "q_fco"
+   ],
+   [
+    "¿Hermanos?",
+    "q_carmen"
+   ]
+  ]
+ },
+ "q_elisa": {
+  "n": "Elisa García de Leonardo é Ibáñez",
+  "fem": 1,
+  "rel": "sus labores",
+  "cer": "prob",
+  "y": "Nacida hacia 1875",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1875"
+   ],
+   [
+    "Trabajo",
+    "sus labores"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Hijo de Nicolasa. El documento de 1896 los nombra a los cuatro y dice que los dos pequeños eran menores de edad."
+  ],
+  "s": [
+   "gaz1896"
+  ],
+  "r": [
+   [
+    "Padres",
+    "q_nicolasa"
+   ],
+   [
+    "¿Hermanos?",
+    "q_jose"
+   ],
+   [
+    "¿Hermanos?",
+    "q_fco"
+   ],
+   [
+    "¿Hermanos?",
+    "q_carmen"
+   ]
+  ]
+ },
+ "q_nicolasa": {
+  "n": "Nicolasa Ibáñez y Plandolid",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1865",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1865"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Viuda, con cuatro hijos, en 1896. Es de las pocas veces que un papel oficial dice en voz alta que una mujer llevaba la casa."
+  ],
+  "s": [
+   "gaz1896"
+  ],
+  "r": [
+   [
+    "Hijos",
+    "q_elisa"
+   ],
+   [
+    "Hijos",
+    "q_jose"
+   ],
+   [
+    "Hijos",
+    "q_fco"
+   ],
+   [
+    "Hijos",
+    "q_carmen"
+   ]
+  ]
+ },
  "pablo": {
   "n": "Pablo",
   "ap": "Arús Gómez",
@@ -1079,6 +1503,27 @@ const SRC={
   "q": "Requena: Martínez 986 (46,8 por mil) · Gómez 438 (20,8) · Navarro 389 (18,5)",
   "u": "https://www.ine.es/apellidos/"
  },
+ "gaz1892": {
+  "t": "Vecinos de Utiel y de Requena, 1892",
+  "c": "la Gaceta de 1892",
+  "d": "Gaceta de Madrid, 16 de enero de 1892, página 177",
+  "q": "Atanasio Navarro Sancho, vecino de Utiel; Vicente Jiménez Pardo […] de Requena",
+  "u": "https://www.boe.es/datos/pdfs/BOE//1892/016/A00173-00179.pdf"
+ },
+ "gaz1893": {
+  "t": "Una casa de Utiel con ocho hijos, 1893",
+  "c": "la Gaceta de 1893",
+  "d": "Gaceta de Madrid, 1893, páginas 570-572",
+  "q": "casado con Salvadora Ferrando Rivelles […] sus hijos Luis, Tadeo, Pilar, Toribia, Bienvenida Tadea, Vicente Judas Tadeo, Hormidas-Eusebio y Milagro",
+  "u": "https://www.boe.es/datos/pdfs/BOE//1893/225/A00570-00572.pdf"
+ },
+ "gaz1896": {
+  "t": "Una viuda de Requena y sus cuatro hijos, 1896",
+  "c": "la Gaceta de 1896",
+  "d": "Gaceta de Madrid, 31 de diciembre de 1896, página 1285",
+  "q": "Doña Elisa García de Leonardo é Ibáñez, dedicada á sus labores, vecina de Requena",
+  "u": "https://www.boe.es/datos/pdfs/BOE//1896/366/A01281-01286.pdf"
+ },
  "padron1857": {
   "t": "El padrón de Requena de 1857",
   "c": "el padrón de 1857",
@@ -1092,6 +1537,13 @@ const SRC={
   "d": "Boletín Oficial de la Provincia de Valencia, digitalizado por la Diputación",
   "q": "1859.—Genaro Gómez Martínez.— Por su mandado: Isidoro de Escobar",
   "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=37979&view=general&lang=es&page=3"
+ },
+ "lopez1788": {
+  "t": "El mapa del Reino de Valencia de Tomás López, 1788",
+  "c": "el mapa de 1788",
+  "d": "Tomás López, 1788. Dominio público",
+  "q": "Mojón divisorio de Castilla y Valencia",
+  "u": "https://commons.wikimedia.org/wiki/Category:Maps_of_the_Kingdom_of_Valencia"
  }
 };
 const F={
@@ -1123,6 +1575,17 @@ const F={
    "s": [
     "ineNac",
     "rae"
+   ]
+  },
+  {
+   "h": "Cómo se llamaba la gente entonces",
+   "p": [
+    "Buscando a los Gómez y a los Navarro han ido apareciendo vecinos de Requena y de Utiel con nombre y apellidos, en papeles de hace más de cien años. No sabemos si son familia, pero cuentan cómo era aquello.",
+    "En 1893, un comerciante de Utiel pidió cambiarse el apellido: se llamaba Tomás de San José, que era el apellido que se les ponía a los niños criados en la inclusa. Tenía treinta y siete años, una mujer, Salvadora, y ocho hijos. El papel los nombra a todos: Luis, Tadeo, Pilar, Toribia, Bienvenida Tadea, Vicente Judas Tadeo, Hormidas-Eusebio y Milagro.",
+    "Leer esos ocho nombres seguidos dice más de cómo se vivía allí que cualquier estadística."
+   ],
+   "s": [
+    "gaz1893"
    ]
   },
   {
@@ -1166,6 +1629,17 @@ const F={
     "Es el tipo de detalle que ahorra un viaje en balde."
    ],
    "s": []
+  },
+  {
+   "h": "Dos reinos, sesenta kilómetros",
+   "p": [
+    "Hay un detalle que a primera vista no se ve y que lo cambia todo. Hasta 1851, Requena no era valenciana: pertenecía a Castilla, a la provincia de Cuenca, y sus parroquias al obispado de Cuenca. Benaguasil, en cambio, siempre fue del Reino de Valencia.",
+    "O sea que las dos mitades de esta familia vivían en reinos distintos, con leyes distintas y lengua distinta, separadas por sesenta kilómetros. En el mapa de Tomás López de 1788 todavía se lee, entre los dos pueblos, «mojón divisorio de Castilla y Valencia».",
+    "Que acabaran juntas en Carla y en Pablo, dos siglos después, tiene su gracia."
+   ],
+   "s": [
+    "lopez1788"
+   ]
   }
  ],
  "tiempo": [
@@ -2144,6 +2618,105 @@ const F={
    "a": "sin autor en la ficha (postal núm. 38), dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=9166",
    "k": "La huerta"
+  },
+  {
+   "f": "mp01",
+   "t": "Planimetria del termino de Requena, Instituto Geografico y",
+   "c": "El plano a mano de Requena, acabado el 1 de febrero de 1903. Un topografo recorrio el termino con una libreta y fue poniendo el nombre de cada cosa: la Fuente de Flores, El Regajo, las Ollerias, la Casa del Trillero, la Casa de Pichel, los Hondos del Pino, el Capote, el Gollizno. Si una familia vivia en el campo, su casa esta aqui dibujada y escrita.",
+   "y": "1903 (1 de febrero)",
+   "a": "Instituto Geográfico Nacional",
+   "u": "https://www.ign.es/wms/minutas-cartograficas?request=GetCapabilities&service=WMS",
+   "k": "Mapas antiguos"
+  },
+  {
+   "f": "mp02",
+   "t": "Planimetria del termino de Benaguasil, Instituto Geografico y",
+   "c": "El mismo trabajo, en Benaguasil, acabado el 22 de noviembre de 1905. Aqui los nombres estan en valenciano: Topairet, Picador, Els Yesares, Cremals, el Marjal, el Fondo, la Senda de Beniaro. En medio del plano, el cerro de Montiel con su ermita, y cruzandolo todo la acequia de Benaguacil, que es la que da de beber a la huerta desde hace siglos.",
+   "y": "1905 (22 de noviembre)",
+   "a": "Instituto Geográfico Nacional",
+   "u": "https://www.ign.es/wms/minutas-cartograficas?request=GetCapabilities&service=WMS",
+   "k": "Mapas antiguos"
+  },
+  {
+   "f": "mp03",
+   "t": "Requena, Benaguacil y la raya de Castilla, en el mapa de Tomas Lopez",
+   "c": "Una franja del gran mapa del Reyno de Valencia que grabo Tomas Lopez en 1788. A la izquierda, fuera del reino, Utiel y Requena; a la derecha, dentro, Benaguacil y la Puebla de Benaguacil, Liria y Valencia con su Albufera. Y en medio, escrito con letra fina sobre el camino de Madrid, el detalle que lo explica todo: 'Mojon divisorio de Castilla y Valencia'.",
+   "y": "1788",
+   "a": "«Public domain» (plantillas PD-old-100-expired y CC-PD-Mark en la",
+   "u": "https://commons.wikimedia.org/wiki/File:(Composite_map)_Mapa_geografico_del_reyno_de_Valencia_-_dividido_en_sus_trece_Gobernaciones_o_Partidos_..._Por_Don_Thomas_(IA_dr_composite-map-mapa-geografico-del-reyno-de-valencia-dividido-en-sus-tre-11510110).jpg",
+   "k": "Mapas antiguos"
+  },
+  {
+   "f": "mp04",
+   "t": "El Reyno de Valencia dividido en sus dos goviernos, 1752 (segun el",
+   "c": "Un mapa de 1752 que mira al oeste en vez de al norte, asi que la costa queda abajo y el mar a los pies. En la cartela hay dos galeones, una serpiente marina y un triton con tridente. Si se busca despacio aparecen los dos pueblos: 'Requena' bajo la palabra CASTILLA, y 'Benaguacil' en la huerta, al lado de Benisanos y de Liria.",
+   "y": "1752",
+   "a": "«Public domain» (PD-old-100-expired y PD-scan en la ficha de",
+   "u": "https://commons.wikimedia.org/wiki/File:El_reyno_de_Valencia_dividido_en_sus_dos_goviernos_(1752).jpg",
+   "k": "Mapas antiguos"
+  },
+  {
+   "f": "mp05",
+   "t": "Environs de Requena, Royaume de",
+   "c": "La imagen mas antigua que tenemos de Requena, de 1824. Unas casas agarradas a la pena en la entrada del pueblo, dos figuras pequenas en el camino, pitas y una palmera al fondo. La dibujo el general Bacler d'Albe, que fue el cartografo de Napoleon y estuvo en la guerra de Espana: es la lamina 70 del tomo II de sus 'Recuerdos pintorescos'.",
+   "y": "1824",
+   "a": "Dominio público",
+   "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=8014",
+   "k": "Mapas antiguos"
+  },
+  {
+   "f": "mp06",
+   "t": "Requena en la primera edicion del Mapa Topografico Nacional 1:50.000",
+   "c": "Requena vista desde arriba a mitad del siglo XX. En verde, la huerta larga y estrecha que va siguiendo el rio; en rojo, el caserio y la carretera de Madrid a Valencia que pasa por debajo del pueblo; y alrededor, nombres que llevan siglos ahi: Fuencaliente, El Regajo, la Fuente de Flores, el Capote, San Blas, Casa Blanca.",
+   "y": "1951 (hoja 720 'Requena'; hay",
+   "a": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN')",
+   "u": "https://www.ign.es/wms/primera-edicion-mtn?request=GetCapabilities&service=WMS",
+   "k": "Mapas antiguos"
+  },
+  {
+   "f": "mp07",
+   "t": "Benaguasil en la primera edicion del Mapa Topografico Nacional 1:50.000",
+   "c": "Benaguasil a mitad del siglo XX, con su casco apretado en rojo, la estacion del trenet al lado, el cerro de Montiel a poniente y toda la huerta cruzada de acequias azules. Alrededor, los nombres de siempre: Picador, BenialI, El Campes, El Fondo, Els Cremants, la Nahora.",
+   "y": "1951 (hoja 695 'Liria'; hay ta",
+   "a": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN')",
+   "u": "https://www.ign.es/wms/primera-edicion-mtn?request=GetCapabilities&service=WMS",
+   "k": "Mapas antiguos"
+  },
+  {
+   "f": "mp08",
+   "t": "Minuta cartografica de la hoja 695 (Liria):",
+   "c": "La minuta: el borrador dibujado a mano del que luego salio el mapa impreso. Esta en tinta sepia y verde, sin colores chillones, y se lee todavia mejor: 'Acequia de Benaguacil', 'Marjal', 'Montiel', 'Villamarchante', 'Els Cremants'. Tiene el aire de un cuaderno de campo.",
+   "y": "1950 (ano de edicion de la min",
+   "a": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN'",
+   "u": "https://www.ign.es/wms/primera-edicion-mtn?request=GetCapabilities&service=WMS",
+   "k": "Mapas antiguos"
+  },
+  {
+   "f": "mp09",
+   "t": "Minuta cartografica de la hoja 720:",
+   "c": "La version a mano de la hoja de Requena, en sepia y verde. Los mismos caminos y las mismas casas que el mapa impreso, pero con letra de pluma.",
+   "y": "1950 (ano de edicion de la min",
+   "a": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN'",
+   "u": "https://www.ign.es/wms/primera-edicion-mtn?request=GetCapabilities&service=WMS",
+   "k": "Mapas antiguos"
+  },
+  {
+   "f": "mp10",
+   "t": "Ntra. Sra. de Montiel, venerada en la Villa de",
+   "c": "La Virgen de Montiel, la patrona del cerro que se ve desde toda la huerta de Benaguasil. Un grabado del siglo XVIII, firmado 'Romero', con la Virgen en su altar, corona de doce estrellas y el Nino en el brazo derecho, y a sus pies dos religiosas de rodillas. Es la estampa que la gente del pueblo tenia en casa.",
+   "y": "siglo XVIII (la Biblioteca Val",
+   "a": "Dominio público",
+   "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=6962",
+   "k": "Mapas antiguos"
+  },
+  {
+   "f": "mp11",
+   "t": "Mapa geografico del Reyno de Valencia, dividido en sus trece",
+   "c": "El mapa entero de Tomas Lopez, de 1788, coloreado a mano: el reino en vertical con el Mediterraneo a un lado, una cartela con lazos y guirnaldas, un mapa pequeno de la huerta de Valencia en una esquina y, a la derecha, la lista impresa de todos los curas y conventos del reino.",
+   "y": "1788",
+   "a": "«Public domain» (PD-old-100-expired, CC-PD-Mark)",
+   "u": "https://commons.wikimedia.org/wiki/File:(Composite_map)_Mapa_geografico_del_reyno_de_Valencia_-_dividido_en_sus_trece_Gobernaciones_o_Partidos_..._Por_Don_Thomas_(IA_dr_composite-map-mapa-geografico-del-reyno-de-valencia-dividido-en-sus-tre-11510110).jpg",
+   "k": "Mapas antiguos"
   }
  ],
  "fuentes": [
@@ -2155,8 +2728,12 @@ const F={
   "rae",
   "boeReq",
   "ineReq",
+  "gaz1892",
+  "gaz1893",
+  "gaz1896",
   "padron1857",
-  "requena1859"
+  "requena1859",
+  "lopez1788"
  ],
  "preg": [
   "¿Los abuelos Felipe y Ángeles eran de Requena? ¿Hay o hubo tierras o una viña de la familia por allí?",
@@ -2209,6 +2786,56 @@ const F={
    1
   ],
   [
+   "q_nicolasa",
+   "q_elisa",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_jose",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_fco",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_carmen",
+   1
+  ],
+  [
+   "q_tomas+q_salva",
+   "q_ocho",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_elisa",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_jose",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_fco",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_carmen",
+   1
+  ],
+  [
+   "q_tomas+q_salva",
+   "q_ocho",
+   1
+  ],
+  [
    "r_isidro+r_agustina",
    "r_h1",
    1
@@ -2258,6 +2885,16 @@ const F={
   [
    "anaM",
    "javier",
+   1
+  ],
+  [
+   "q_tomas",
+   "q_salva",
+   1
+  ],
+  [
+   "q_tomas",
+   "q_salva",
    1
   ],
   [
@@ -2445,82 +3082,130 @@ const F={
    1261,
    1780
   ],
+  "q_nicolasa": [
+   675,
+   5370
+  ],
+  "q_elisa": [
+   306,
+   5750
+  ],
+  "q_jose": [
+   552,
+   5750
+  ],
+  "q_fco": [
+   798,
+   5750
+  ],
+  "q_carmen": [
+   1044,
+   5750
+  ],
+  "q_tomas": [
+   306,
+   6280
+  ],
+  "q_salva": [
+   668,
+   6280
+  ],
+  "q_ocho": [
+   487,
+   6660
+  ],
+  "q_atanasio": [
+   306,
+   7190
+  ],
+  "q_emilio": [
+   552,
+   7190
+  ],
+  "q_atanasio2": [
+   798,
+   7190
+  ],
+  "q_juan": [
+   1044,
+   7190
+  ],
   "r_isidro": [
    740,
-   2670
+   7720
   ],
   "r_agustina": [
    1102,
-   2670
+   7720
   ],
   "r_h1": [
    306,
-   3050
+   8100
   ],
   "r_h2": [
    552,
-   3050
+   8100
   ],
   "r_h3": [
    798,
-   3050
+   8100
   ],
   "r_h4": [
    1044,
-   3050
+   8100
   ],
   "r_h5": [
    1290,
-   3050
+   8100
   ],
   "r_h6": [
    1536,
-   3050
+   8100
   ],
   "r_antonio": [
    306,
-   3580
+   8630
   ],
   "r_maria": [
    668,
-   3580
+   8630
   ],
   "r_gines": [
    1010,
-   3580
+   8630
   ],
   "r_mariag": [
    1372,
-   3580
+   8630
   ],
   "r_aniceto": [
    306,
-   4110
+   9160
   ],
   "r_herme": [
    552,
-   4110
+   9160
   ],
   "r_tomas": [
    798,
-   4110
+   9160
   ],
   "r_nicolas": [
-   306,
-   4640
+   1140,
+   9160
   ],
   "r_juan": [
-   552,
-   4640
+   1386,
+   9160
   ],
   "r_genaro": [
-   798,
-   4640
+   1632,
+   9160
   ]
  },
  "mundo": [
-  1988,
-  5190
+  2188,
+  9710
  ],
  "eras": [
   [
@@ -2541,6 +3226,10 @@ const F={
   ],
   [
    2430,
+   "Vecinos con nuestros apellidos"
+  ],
+  [
+   5130,
    "En 1857"
   ]
  ],
@@ -2560,6 +3249,12 @@ const F={
   [
    894,
    2450,
+   "Las otras casas del pueblo",
+   "#7d7169"
+  ],
+  [
+   994,
+   5150,
    "Las casas de Requena en 1857",
    "#7d7169"
   ]
@@ -2611,6 +3306,66 @@ const F={
    ],
    "#a35c16",
    ""
+  ],
+  [
+   [
+    "q_nicolasa",
+    "q_elisa",
+    "q_jose",
+    "q_fco",
+    "q_carmen"
+   ],
+   "#7d7169",
+   "La casa de la viuda Nicolasa, 1896"
+  ],
+  [
+   [
+    "q_tomas",
+    "q_salva",
+    "q_ocho"
+   ],
+   "#7d7169",
+   "Ocho hermanos en Utiel, 1893"
+  ],
+  [
+   [
+    "q_atanasio",
+    "q_emilio",
+    "q_atanasio2",
+    "q_juan"
+   ],
+   "#7d7169",
+   "Otros vecinos de la comarca"
+  ],
+  [
+   [
+    "q_nicolasa",
+    "q_elisa",
+    "q_jose",
+    "q_fco",
+    "q_carmen"
+   ],
+   "#7d7169",
+   "La casa de la viuda Nicolasa, 1896"
+  ],
+  [
+   [
+    "q_tomas",
+    "q_salva",
+    "q_ocho"
+   ],
+   "#7d7169",
+   "Ocho hermanos en Utiel, 1893"
+  ],
+  [
+   [
+    "q_atanasio",
+    "q_emilio",
+    "q_atanasio2",
+    "q_juan"
+   ],
+   "#7d7169",
+   "Otros vecinos de la comarca"
   ],
   [
    [
@@ -2674,6 +3429,18 @@ const F={
   "carla": "#a35c16",
   "pablo": "#a35c16",
   "javier": "#6d2a45",
+  "q_nicolasa": "#7d7169",
+  "q_elisa": "#7d7169",
+  "q_jose": "#7d7169",
+  "q_fco": "#7d7169",
+  "q_carmen": "#7d7169",
+  "q_tomas": "#7d7169",
+  "q_salva": "#7d7169",
+  "q_ocho": "#7d7169",
+  "q_atanasio": "#7d7169",
+  "q_emilio": "#7d7169",
+  "q_atanasio2": "#7d7169",
+  "q_juan": "#7d7169",
   "r_isidro": "#7d7169",
   "r_agustina": "#7d7169",
   "r_h1": "#7d7169",
@@ -2724,13 +3491,18 @@ const F={
    1940
   ],
   [
-   "Las casas de Requena",
+   "Las otras casas",
    894,
    2900
+  ],
+  [
+   "Las casas de Requena",
+   994,
+   5600
   ]
  ],
+ "frente": 5040,
  "tcasas": "Las casas de Requena en 1857",
  "ecasas": "En 1857",
- "icasas": "Las casas de Requena",
- "frente": 2340
+ "icasas": "Las casas de Requena"
 };
