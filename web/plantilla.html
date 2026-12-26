@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>{{t}}</title>
+<meta name="claude:search" content="Álbum familiar de {{p}}: árbol genealógico que se arrastra y se amplía como un mapa, con fichas, línea del tiempo ilustrada, historia de la familia, fotos antiguas y fuentes con pantallazos. Fondo blanco, letra de imprenta antigua y fotos en sepia. También: genealogía, historia familiar, recuerdos del pueblo.">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="{{t}}">
+<meta property="og:description" content="{{s}}">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=IM+Fell+DW+Pica:ital@0;1&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head><body class="{{cl}} va">
+<nav aria-label="Secciones"><div class="scroll" id="sec"></div></nav>
+<section id="lienzo" tabindex="0" aria-label="Árbol genealógico. Arrastra para moverte">
+  <div id="mundo"></div>
+  <p id="pista">Arrastra para moverte. Pellizca o usa la rueda para acercarte.</p>
+  <p id="ley"><b>?</b> y línea de puntos: sin confirmar</p>
+  <div id="ir" class="scroll"></div>
+  <div class="ctl"><button data-z="+" aria-label="Acercar">+</button><button data-z="-" aria-label="Alejar">−</button><button data-z="0" class="todo">Ver todo</button></div>
+  <div id="mini" aria-hidden="true"></div>
+</section>
+<div id="web">
+<header><div class="tit"><h1>{{t}}</h1><p>{{s}}</p></div>
+<img src="img/{{img}}.jpg" alt="{{alt}}"></header>
+<main id="m"></main>
+<footer><p>Hecho con fuentes públicas y con lo que ha contado la familia, en {{fecha}}. Cada dato lleva su fuente. Si algo está mal, manda la familia.</p><p>Las fotos antiguas son de sus autores y archivos, citados en cada una. Esta página es para uso de la familia.</p></footer>
+</div>
+<dialog id="ficha" aria-label="Ficha"></dialog>
+<dialog id="foto" aria-label="Foto"></dialog>
+<script src="datos.js"></script>
+<script src="app.js"></script>
+</body></html>
