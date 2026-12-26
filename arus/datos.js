@@ -438,36 +438,6 @@ const P={
    ]
   ]
  },
- "an_jbca": {
-  "n": "Juan Bautista Cervera Arrué",
-  "fem": 0,
-  "rel": "alcalde de Benaguasil",
-  "cer": "prob",
-  "y": "Nacido hacia 1860",
-  "mote": "Benaguasil",
-  "d": [
-   [
-    "Nació",
-    "hacia 1860"
-   ],
-   [
-    "Trabajo",
-    "alcalde de Benaguasil"
-   ],
-   [
-    "Vivía en",
-    "Benaguasil"
-   ]
-  ],
-  "p": [
-   "Fue alcalde de Benaguasil en 1905 y seguía siéndolo en 1908. Lo dicen los anuarios del comercio, que traían las autoridades de cada pueblo.",
-   "De los dieciséis mayores propietarios de Benaguasil, cuatro eran Cervera. Era una de las familias que mandaban en el pueblo."
-  ],
-  "s": [
-   "anuarioBen"
-  ],
-  "r": []
- },
  "bc_conce": {
   "n": "Concepción Castillo",
   "fem": 1,
@@ -1865,8 +1835,8 @@ const P={
    ]
   ],
   "p": [
-   "Fue alcalde constitucional de Benaguasil. El 24 de octubre de 1905 firmó tres edictos que salieron en la Gaceta de Madrid.",
-   "Si la abuela Concepción era de Benaguasil, este hombre pudo ser tío abuelo suyo, o nada. Pero mandaba en el pueblo de sus apellidos."
+   "Fue alcalde constitucional de Benaguasil. El 24 de octubre de 1905 firmó un documento oficial del pueblo, y en 1908 seguía siéndolo según los anuarios del comercio.",
+   "Era uno de cuatro hermanos Cervera Arrué que votaban en Benaguasil en 1882: Juan Bautista, Luis, Miguel y Victoriano."
   ],
   "s": [
    "gaceta05"
@@ -1874,7 +1844,7 @@ const P={
   "r": []
  },
  "c_miguel": {
-  "n": "Miguel Cervera Durá",
+  "n": "Miguel Cervera Arrué",
   "fem": 0,
   "rel": "concejal de Benaguasil",
   "cer": "prob",
@@ -1891,7 +1861,8 @@ const P={
    ]
   ],
   "p": [
-   "En noviembre de 1896 lo suspendieron del cargo de concejal junto con otros seis del Ayuntamiento. Era un pulso político de los de entonces, y por eso quedó escrito en la Gaceta de Madrid."
+   "En noviembre de 1896 era concejal de Benaguasil: lo nombra, junto a los otros ocho del ayuntamiento, un papel de la Gaceta de Madrid.",
+   "El papel solo dice «Miguel Cervera». Que fuera Arrué lo deducimos de que en el censo del pueblo de 1882 no hay ningún otro Miguel Cervera."
   ],
   "s": [
    "gaceta97"
@@ -3146,7 +3117,7 @@ const F={
    "h": "Cuatro de los dieciséis mayores propietarios eran Cervera",
    "p": [
     "Los anuarios del comercio traían también, de cada pueblo, la lista de sus mayores propietarios. La de Benaguasil es la misma en 1904 y en 1908, y de sus dieciséis nombres, cuatro son Cervera.",
-    "Y el alcalde del pueblo en 1905 y 1908 se llamaba Juan Bautista Cervera Arrué.",
+    "Y el alcalde del pueblo en 1905 y 1908 era Juan Bautista Cervera Arrué, uno de cuatro hermanos con esos dos apellidos que ya votaban allí en 1882.",
     "No sabemos si la abuela Concepción venía de esa casa o de otra de las muchas Cervera del pueblo. Pero el apellido no era allí un apellido cualquiera."
    ],
    "s": [
@@ -4967,10 +4938,6 @@ const F={
    1974,
    4490
   ],
-  "an_jbca": [
-   2316,
-   4490
-  ],
   "l_mauricio": [
    4572,
    4490
@@ -5297,13 +5264,6 @@ const F={
   ],
   [
    [
-    "an_jbca"
-   ],
-   "#7d7169",
-   "El alcalde Cervera"
-  ],
-  [
-   [
     "l_mauricio",
     "l_juan2",
     "l_ramon2",
@@ -5421,7 +5381,6 @@ const F={
   "bc_estan": "#7d7169",
   "bc_seve": "#7d7169",
   "bc_conce": "#7d7169",
-  "an_jbca": "#7d7169",
   "l_mauricio": "#7d7169",
   "l_juan2": "#7d7169",
   "l_ramon2": "#7d7169",
