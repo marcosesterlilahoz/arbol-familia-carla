@@ -1,5 +1,290 @@
 // Contenido de la página: personas, fuentes, historia, tiempo y álbum
 const P={
+ "b_gomes": {
+  "n": "Miguel Gomes",
+  "fem": 0,
+  "rel": "cabeza de casa",
+  "cer": "prob",
+  "y": "",
+  "mote": "",
+  "d": [
+   [
+    "Trabajo",
+    "cabeza de casa"
+   ]
+  ],
+  "p": [
+   "Gomes es como se escribía Gómez en valenciano."
+  ],
+  "s": [
+   "benag1646"
+  ],
+  "r": []
+ },
+ "b_vicent": {
+  "n": "Vicent Martines",
+  "fem": 0,
+  "rel": "cabeza de casa",
+  "cer": "prob",
+  "y": "",
+  "mote": "",
+  "d": [
+   [
+    "Trabajo",
+    "cabeza de casa"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "benag1646"
+  ],
+  "r": []
+ },
+ "b_viuda": {
+  "n": "La viuda de Batiste Martines",
+  "fem": 1,
+  "rel": "cabeza de casa",
+  "cer": "prob",
+  "y": "",
+  "mote": "",
+  "d": [
+   [
+    "Trabajo",
+    "cabeza de casa"
+   ]
+  ],
+  "p": [
+   "Llevaba la casa ella sola. En aquellas listas las viudas salen con el nombre del marido."
+  ],
+  "s": [
+   "benag1646"
+  ],
+  "r": []
+ },
+ "b_miguel": {
+  "n": "Miguel Martines",
+  "fem": 0,
+  "rel": "cabeza de casa",
+  "cer": "prob",
+  "y": "",
+  "mote": "",
+  "d": [
+   [
+    "Trabajo",
+    "cabeza de casa"
+   ]
+  ],
+  "p": [
+   "Sale en el vecindario de 1646, escrito a la valenciana: «Jh.» delante quiere decir «Jaume», o sea casa."
+  ],
+  "s": [
+   "benag1646"
+  ],
+  "r": []
+ },
+ "l_ramon": {
+  "n": "Ramón Cervera Castillo",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1888",
+  "mote": "Llíria",
+  "d": [
+   [
+    "Nació",
+    "hacia 1888"
+   ],
+   [
+    "Vivía en",
+    "Llíria"
+   ]
+  ],
+  "p": [
+   "En la misma lista de 1911, unas líneas antes que Modesto."
+  ],
+  "s": [
+   "liria1911"
+  ],
+  "r": []
+ },
+ "l_modesto": {
+  "n": "Modesto Castillo Cervera",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1888",
+  "mote": "Llíria",
+  "d": [
+   [
+    "Nació",
+    "hacia 1888"
+   ],
+   [
+    "Vivía en",
+    "Llíria"
+   ]
+  ],
+  "p": [
+   "Casi treinta años después, en 1911, el apellido doble sigue en Llíria."
+  ],
+  "s": [
+   "liria1911"
+  ],
+  "r": []
+ },
+ "l_matias2": {
+  "n": "Matías Castillo Civera",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1857",
+  "mote": "Llíria",
+  "d": [
+   [
+    "Nació",
+    "hacia 1857"
+   ],
+   [
+    "Vivía en",
+    "Llíria"
+   ]
+  ],
+  "p": [
+   "Número 182."
+  ],
+  "s": [
+   "liria1882"
+  ],
+  "r": []
+ },
+ "l_gaspar": {
+  "n": "Gaspar Castillo Civera",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1857",
+  "mote": "Llíria",
+  "d": [
+   [
+    "Nació",
+    "hacia 1857"
+   ],
+   [
+    "Vivía en",
+    "Llíria"
+   ]
+  ],
+  "p": [
+   "Número 200. «Civera» y «Cervera» son el mismo apellido escrito de dos maneras."
+  ],
+  "s": [
+   "liria1882"
+  ],
+  "r": []
+ },
+ "l_matias": {
+  "n": "Matías Cervera Castillo",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1857",
+  "mote": "Llíria",
+  "d": [
+   [
+    "Nació",
+    "hacia 1857"
+   ],
+   [
+    "Vivía en",
+    "Llíria"
+   ]
+  ],
+  "p": [
+   "Número 268."
+  ],
+  "s": [
+   "liria1882"
+  ],
+  "r": []
+ },
+ "l_vicente": {
+  "n": "Vicente Cervera Castillo",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1857",
+  "mote": "Llíria",
+  "d": [
+   [
+    "Nació",
+    "hacia 1857"
+   ],
+   [
+    "Vivía en",
+    "Llíria"
+   ]
+  ],
+  "p": [
+   "Número 199."
+  ],
+  "s": [
+   "liria1882"
+  ],
+  "r": []
+ },
+ "l_mauricio": {
+  "n": "Mauricio Cervera Castillo",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1857",
+  "mote": "Llíria",
+  "d": [
+   [
+    "Nació",
+    "hacia 1857"
+   ],
+   [
+    "Vivía en",
+    "Llíria"
+   ]
+  ],
+  "p": [
+   "Número 142 de la misma lista. Lleva los dos apellidos al revés que Concepción: señal de que las dos familias se casaban entre sí."
+  ],
+  "s": [
+   "liria1882"
+  ],
+  "r": []
+ },
+ "l_manuel": {
+  "n": "Manuel Castillo Cervera",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1857",
+  "mote": "Llíria",
+  "d": [
+   [
+    "Nació",
+    "hacia 1857"
+   ],
+   [
+    "Vivía en",
+    "Llíria"
+   ]
+  ],
+  "p": [
+   "Es el número 254 de la lista de electores de Llíria de 1882. Lleva exactamente los dos apellidos de la abuela Concepción, y Llíria está pegada a Benaguasil.",
+   "Para votar en 1882 había que tener veinticinco años, así que nació antes de 1857."
+  ],
+  "s": [
+   "liria1882"
+  ],
+  "r": []
+ },
  "pablo": {
   "n": "Pablo",
   "ap": "Arús Gómez",
@@ -571,6 +856,27 @@ const SRC={
   "d": "Instituto Nacional de Estadística, censo de 1 de enero de 2025. Los 266 pueblos de la provincia de Valencia, comparados",
   "q": "Benaguasil: Cervera 207 personas (24,91 por mil) · Castillo 136 (16,37 por mil)",
   "u": "https://www.ine.es/apellidos/"
+ },
+ "liria1882": {
+  "t": "La lista de electores de Llíria, 1882",
+  "c": "la lista de 1882",
+  "d": "Boletín Oficial de la Provincia de Valencia, digitalizado por la Diputación, 4 de octubre de 1882, página 18",
+  "q": "254 Castillo Cervera, Manuel. · 142 Cervera Castillo, Mauricio. · 199 Cervera Castillo, Vicente. · 268 Cervera Castillo, Matías.",
+  "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=7004&view=general&lang=es&page=18"
+ },
+ "liria1911": {
+  "t": "El censo electoral de Llíria, 1911",
+  "c": "el censo de 1911",
+  "d": "Boletín Oficial de la Provincia de Valencia, digitalizado por la Diputación, 23 de mayo de 1911, página 15",
+  "q": "Modesto Castillo Cervera · Ramón Cervera Castillo",
+  "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=41990&view=general&lang=es&page=15"
+ },
+ "benag1646": {
+  "t": "El vecindario de 1646",
+  "c": "el vecindario de 1646",
+  "d": "Transcripción de raicesreinovalencia.com. Es el de La Pobla de Vallbona, que entonces se llamaba «als. de Beniguacil»",
+  "q": "Jh. miguel martines. Jh. Viuda de Batiste martines",
+  "u": "https://www.raicesreinovalencia.com/sala/censos/manuscritos/1646/benaguacil_1646.pdf"
  }
 };
 const F={
@@ -1373,7 +1679,10 @@ const F={
   "fogaje",
   "terrassa57",
   "ineMun",
-  "ineBen"
+  "ineBen",
+  "liria1882",
+  "liria1911",
+  "benag1646"
  ],
  "preg": [
   "La abuela Concepción, ¿era de Benaguasil? Todo apunta a que sí: es el pueblo de España donde más pesan sus dos apellidos juntos.",
@@ -1652,11 +1961,59 @@ const F={
   "pablo": [
    1575,
    1780
+  ],
+  "l_manuel": [
+   306,
+   2670
+  ],
+  "l_mauricio": [
+   552,
+   2670
+  ],
+  "l_vicente": [
+   798,
+   2670
+  ],
+  "l_matias": [
+   1044,
+   2670
+  ],
+  "l_gaspar": [
+   1290,
+   2670
+  ],
+  "l_matias2": [
+   1536,
+   2670
+  ],
+  "l_modesto": [
+   306,
+   3200
+  ],
+  "l_ramon": [
+   552,
+   3200
+  ],
+  "b_miguel": [
+   894,
+   3200
+  ],
+  "b_viuda": [
+   1140,
+   3200
+  ],
+  "b_vicent": [
+   1386,
+   3200
+  ],
+  "b_gomes": [
+   1632,
+   3200
   ]
  },
  "mundo": [
-  1999,
-  2340
+  2199,
+  3750
  ],
  "eras": [
   [
@@ -1674,6 +2031,10 @@ const F={
   [
    1760,
    "Carla y Pablo"
+  ],
+  [
+   2430,
+   "Entre 1646 y 1911"
   ]
  ],
  "grupos": [
@@ -1688,6 +2049,12 @@ const F={
    384,
    "Los Castillo",
    "#1d5a78"
+  ],
+  [
+   999.5,
+   2450,
+   "Castillo y Cervera por el Camp de Túria",
+   "#7d7169"
   ]
  ],
  "panel": [
@@ -1741,6 +2108,36 @@ const F={
    ],
    "#6d2a45",
    ""
+  ],
+  [
+   [
+    "l_manuel",
+    "l_mauricio",
+    "l_vicente",
+    "l_matias",
+    "l_gaspar",
+    "l_matias2"
+   ],
+   "#7d7169",
+   "Los Castillo Cervera de Llíria, en 1882"
+  ],
+  [
+   [
+    "l_modesto",
+    "l_ramon"
+   ],
+   "#7d7169",
+   "Y en 1911 seguían allí"
+  ],
+  [
+   [
+    "b_miguel",
+    "b_viuda",
+    "b_vicent",
+    "b_gomes"
+   ],
+   "#7d7169",
+   "Cuatro casas de 1646"
   ]
  ],
  "col": {
@@ -1759,7 +2156,19 @@ const F={
   "javier": "#6d2a45",
   "carla": "#6d2a45",
   "pablo": "#6d2a45",
-  "anaM": "#4c7638"
+  "anaM": "#4c7638",
+  "l_manuel": "#7d7169",
+  "l_mauricio": "#7d7169",
+  "l_vicente": "#7d7169",
+  "l_matias": "#7d7169",
+  "l_gaspar": "#7d7169",
+  "l_matias2": "#7d7169",
+  "l_modesto": "#7d7169",
+  "l_ramon": "#7d7169",
+  "b_miguel": "#7d7169",
+  "b_viuda": "#7d7169",
+  "b_vicent": "#7d7169",
+  "b_gomes": "#7d7169"
  },
  "centro": [
   1472,
@@ -1790,6 +2199,15 @@ const F={
    "Carla y Pablo",
    1472,
    1940
+  ],
+  [
+   "Las casas del pueblo",
+   999.5,
+   2900
   ]
- ]
+ ],
+ "tcasas": "Castillo y Cervera por el Camp de Túria",
+ "ecasas": "Entre 1646 y 1911",
+ "icasas": "Las casas del pueblo",
+ "frente": 2340
 };

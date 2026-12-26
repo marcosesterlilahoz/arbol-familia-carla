@@ -1,5 +1,698 @@
 // Contenido de la página: personas, fuentes, historia, tiempo y álbum
 const P={
+ "r_genaro": {
+  "n": "Genaro Gómez Martínez",
+  "fem": 0,
+  "rel": "escribano",
+  "cer": "prob",
+  "y": "Nacido hacia 1839",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1839"
+   ],
+   [
+    "Trabajo",
+    "escribano"
+   ]
+  ],
+  "p": [
+   "En 1859 firma un pliego del Ayuntamiento de Requena junto al alcalde. Lleva los dos apellidos del abuelo Felipe, ochenta años antes."
+  ],
+  "s": [
+   "requena1859"
+  ],
+  "r": []
+ },
+ "r_juan": {
+  "n": "Juan Molina y Navarro",
+  "fem": 0,
+  "rel": "corredor",
+  "cer": "prob",
+  "y": "Nacido hacia 1812",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1812"
+   ],
+   [
+    "Trabajo",
+    "corredor"
+   ]
+  ],
+  "p": [
+   "Cuarenta y cinco años, viudo. Un corredor era el que casaba a compradores y vendedores en el mercado."
+  ],
+  "s": [
+   "padron1857"
+  ],
+  "r": []
+ },
+ "r_nicolas": {
+  "n": "Nicolás Carrasco y Gómez",
+  "fem": 0,
+  "rel": "tejedor",
+  "cer": "prob",
+  "y": "Nacido hacia 1779",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1779"
+   ],
+   [
+    "Trabajo",
+    "tejedor"
+   ]
+  ],
+  "p": [
+   "Setenta y ocho años en 1857: es la persona más antigua de todo este árbol, nacida en el siglo XVIII. Era tejedor, y vivía con Tomasa Labara, de setenta."
+  ],
+  "s": [
+   "padron1857"
+  ],
+  "r": []
+ },
+ "r_tomas": {
+  "n": "Tomás Martínez y Tolo",
+  "fem": 0,
+  "rel": "pastor",
+  "cer": "prob",
+  "y": "Nacido hacia 1841",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1841"
+   ],
+   [
+    "Trabajo",
+    "pastor"
+   ]
+  ],
+  "p": [
+   "Dieciséis años y ya pastor, en la misma casa."
+  ],
+  "s": [
+   "padron1857"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "r_aniceto"
+   ],
+   [
+    "¿Hermanos?",
+    "r_herme"
+   ]
+  ]
+ },
+ "r_herme": {
+  "n": "Hermenegildo Martínez y González",
+  "fem": 0,
+  "rel": "labrador",
+  "cer": "prob",
+  "y": "Nacido hacia 1835",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1835"
+   ],
+   [
+    "Trabajo",
+    "labrador"
+   ]
+  ],
+  "p": [
+   "La misma edad que Aniceto y los mismos apellidos."
+  ],
+  "s": [
+   "padron1857"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "r_aniceto"
+   ],
+   [
+    "¿Hermanos?",
+    "r_tomas"
+   ]
+  ]
+ },
+ "r_aniceto": {
+  "n": "Aniceto Martínez y González",
+  "fem": 0,
+  "rel": "labrador",
+  "cer": "prob",
+  "y": "Nacido hacia 1835",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1835"
+   ],
+   [
+    "Trabajo",
+    "labrador"
+   ]
+  ],
+  "p": [
+   "Veintidós años, soltero, y vivía con otro Martínez González de la misma edad: o mellizos, o la edad está redondeada."
+  ],
+  "s": [
+   "padron1857"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "r_herme"
+   ],
+   [
+    "¿Hermanos?",
+    "r_tomas"
+   ]
+  ]
+ },
+ "r_mariag": {
+  "n": "María García y Pardo",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1797",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1797"
+   ]
+  ],
+  "p": [
+   "También sesenta años."
+  ],
+  "s": [
+   "padron1857"
+  ],
+  "r": [
+   [
+    "Se casó con",
+    "r_gines"
+   ]
+  ]
+ },
+ "r_gines": {
+  "n": "Ginés Martínez y García",
+  "fem": 0,
+  "rel": "jornalero",
+  "cer": "prob",
+  "y": "Nacido hacia 1797",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1797"
+   ],
+   [
+    "Trabajo",
+    "jornalero"
+   ]
+  ],
+  "p": [
+   "Sesenta años en 1857. Nació cuando aún reinaba Carlos IV."
+  ],
+  "s": [
+   "padron1857"
+  ],
+  "r": [
+   [
+    "Se casó con",
+    "r_mariag"
+   ]
+  ]
+ },
+ "r_maria": {
+  "n": "María Navarro y López",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1834",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1834"
+   ]
+  ],
+  "p": [
+   "Veintitrés años en 1857."
+  ],
+  "s": [
+   "padron1857"
+  ],
+  "r": [
+   [
+    "Se casó con",
+    "r_antonio"
+   ]
+  ]
+ },
+ "r_antonio": {
+  "n": "Antonio Gómez y García",
+  "fem": 0,
+  "rel": "jornalero",
+  "cer": "prob",
+  "y": "Nacido hacia 1832",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1832"
+   ],
+   [
+    "Trabajo",
+    "jornalero"
+   ]
+  ],
+  "p": [
+   "Veinticinco años en 1857, recién casado. Un Gómez casado con una Navarro: los dos apellidos del abuelo y de la abuela maternos, juntos en Requena, ochenta años antes de que ellos nacieran."
+  ],
+  "s": [
+   "padron1857"
+  ],
+  "r": [
+   [
+    "Se casó con",
+    "r_maria"
+   ]
+  ]
+ },
+ "r_h6": {
+  "n": "Cleta Pérez y Navarro",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1853",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1853"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "padron1857"
+  ],
+  "r": [
+   [
+    "Padres",
+    "r_isidro"
+   ],
+   [
+    "Padres",
+    "r_agustina"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h1"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h2"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h3"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h4"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h5"
+   ]
+  ]
+ },
+ "r_h5": {
+  "n": "Tomasa Pérez y Navarro",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1846",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1846"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "padron1857"
+  ],
+  "r": [
+   [
+    "Padres",
+    "r_isidro"
+   ],
+   [
+    "Padres",
+    "r_agustina"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h1"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h2"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h3"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h4"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h6"
+   ]
+  ]
+ },
+ "r_h4": {
+  "n": "Nicolás Pérez y Navarro",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1844",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1844"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "padron1857"
+  ],
+  "r": [
+   [
+    "Padres",
+    "r_isidro"
+   ],
+   [
+    "Padres",
+    "r_agustina"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h1"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h2"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h3"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h5"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h6"
+   ]
+  ]
+ },
+ "r_h3": {
+  "n": "Pedro Pérez y Navarro",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1839",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1839"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "padron1857"
+  ],
+  "r": [
+   [
+    "Padres",
+    "r_isidro"
+   ],
+   [
+    "Padres",
+    "r_agustina"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h1"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h2"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h4"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h5"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h6"
+   ]
+  ]
+ },
+ "r_h2": {
+  "n": "Casimiro Pérez y Navarro",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1837",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1837"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "padron1857"
+  ],
+  "r": [
+   [
+    "Padres",
+    "r_isidro"
+   ],
+   [
+    "Padres",
+    "r_agustina"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h1"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h3"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h4"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h5"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h6"
+   ]
+  ]
+ },
+ "r_h1": {
+  "n": "Felicia Pérez y Navarro",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1836",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1836"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "padron1857"
+  ],
+  "r": [
+   [
+    "Padres",
+    "r_isidro"
+   ],
+   [
+    "Padres",
+    "r_agustina"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h2"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h3"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h4"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h5"
+   ],
+   [
+    "¿Hermanos?",
+    "r_h6"
+   ]
+  ]
+ },
+ "r_agustina": {
+  "n": "María Agustina Navarro y Herrero",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1812",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1812"
+   ]
+  ],
+  "p": [
+   "Tenía 45 años. Sus seis hijos llevan Navarro de segundo apellido, igual que la abuela Ángeles."
+  ],
+  "s": [
+   "padron1857"
+  ],
+  "r": [
+   [
+    "Se casó con",
+    "r_isidro"
+   ],
+   [
+    "Hijos",
+    "r_h1"
+   ],
+   [
+    "Hijos",
+    "r_h2"
+   ],
+   [
+    "Hijos",
+    "r_h3"
+   ],
+   [
+    "Hijos",
+    "r_h4"
+   ],
+   [
+    "Hijos",
+    "r_h5"
+   ],
+   [
+    "Hijos",
+    "r_h6"
+   ]
+  ]
+ },
+ "r_isidro": {
+  "n": "Isidro Pérez y Atienza",
+  "fem": 0,
+  "rel": "labrador",
+  "cer": "prob",
+  "y": "Nacido hacia 1813",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1813"
+   ],
+   [
+    "Trabajo",
+    "labrador"
+   ]
+  ],
+  "p": [
+   "En el padrón de 1857 tenía 44 años. Vivía con su mujer y seis hijos: la casa más grande que hemos encontrado con un apellido nuestro."
+  ],
+  "s": [
+   "padron1857"
+  ],
+  "r": [
+   [
+    "Se casó con",
+    "r_agustina"
+   ],
+   [
+    "Hijos",
+    "r_h1"
+   ],
+   [
+    "Hijos",
+    "r_h2"
+   ],
+   [
+    "Hijos",
+    "r_h3"
+   ],
+   [
+    "Hijos",
+    "r_h4"
+   ],
+   [
+    "Hijos",
+    "r_h5"
+   ],
+   [
+    "Hijos",
+    "r_h6"
+   ]
+  ]
+ },
  "pablo": {
   "n": "Pablo",
   "ap": "Arús Gómez",
@@ -392,6 +1085,20 @@ const SRC={
   "d": "Gaceta de Madrid, 18 de octubre de 1932, y BOE de 1945",
   "q": "Doña María Ángeles Cangas Fernández-Larrínaga, Valencia",
   "u": "https://www.boe.es/datos/pdfs/BOE//1945/224/A01101-01102.pdf"
+ },
+ "padron1857": {
+  "t": "El padrón de Requena de 1857",
+  "c": "el padrón de 1857",
+  "d": "Boletín Oficial de la Provincia de Valencia, digitalizado por la Diputación. 352 páginas, casa por casa, con la edad y el oficio de cada vecino",
+  "q": "Padrón de los habitantes que en la noche del día 21 de Mayo pernoctaron en esta Ciudad de Requena",
+  "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es"
+ },
+ "requena1859": {
+  "t": "Un Gómez Martínez firma en el Ayuntamiento de Requena, 1859",
+  "c": "un pliego de 1859",
+  "d": "Boletín Oficial de la Provincia de Valencia, digitalizado por la Diputación",
+  "q": "1859.—Genaro Gómez Martínez.— Por su mandado: Isidoro de Escobar",
+  "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=37979&view=general&lang=es&page=3"
  }
 };
 const F={
@@ -1366,7 +2073,9 @@ const F={
   "rae",
   "boeReq",
   "ineReq",
-  "maestra"
+  "maestra",
+  "padron1857",
+  "requena1859"
  ],
  "preg": [
   "¿Los abuelos Felipe y Ángeles eran de Requena? ¿Hay o hubo tierras o una viña de la familia por allí?",
@@ -1418,6 +2127,36 @@ const F={
    "anaM+javier",
    "pablo",
    1
+  ],
+  [
+   "r_isidro+r_agustina",
+   "r_h1",
+   1
+  ],
+  [
+   "r_isidro+r_agustina",
+   "r_h2",
+   1
+  ],
+  [
+   "r_isidro+r_agustina",
+   "r_h3",
+   1
+  ],
+  [
+   "r_isidro+r_agustina",
+   "r_h4",
+   1
+  ],
+  [
+   "r_isidro+r_agustina",
+   "r_h5",
+   1
+  ],
+  [
+   "r_isidro+r_agustina",
+   "r_h6",
+   1
   ]
  ],
  "bodas": [
@@ -1439,6 +2178,21 @@ const F={
   [
    "anaM",
    "javier",
+   1
+  ],
+  [
+   "r_isidro",
+   "r_agustina",
+   1
+  ],
+  [
+   "r_antonio",
+   "r_maria",
+   1
+  ],
+  [
+   "r_gines",
+   "r_mariag",
    1
   ]
  ],
@@ -1610,11 +2364,83 @@ const F={
   "pablo": [
    1261,
    1780
+  ],
+  "r_isidro": [
+   740,
+   2670
+  ],
+  "r_agustina": [
+   1102,
+   2670
+  ],
+  "r_h1": [
+   306,
+   3050
+  ],
+  "r_h2": [
+   552,
+   3050
+  ],
+  "r_h3": [
+   798,
+   3050
+  ],
+  "r_h4": [
+   1044,
+   3050
+  ],
+  "r_h5": [
+   1290,
+   3050
+  ],
+  "r_h6": [
+   1536,
+   3050
+  ],
+  "r_antonio": [
+   306,
+   3580
+  ],
+  "r_maria": [
+   668,
+   3580
+  ],
+  "r_gines": [
+   1010,
+   3580
+  ],
+  "r_mariag": [
+   1372,
+   3580
+  ],
+  "r_aniceto": [
+   306,
+   4110
+  ],
+  "r_herme": [
+   552,
+   4110
+  ],
+  "r_tomas": [
+   798,
+   4110
+  ],
+  "r_nicolas": [
+   306,
+   4640
+  ],
+  "r_juan": [
+   552,
+   4640
+  ],
+  "r_genaro": [
+   798,
+   4640
   ]
  },
  "mundo": [
-  1788,
-  2340
+  1988,
+  5190
  ],
  "eras": [
   [
@@ -1632,6 +2458,10 @@ const F={
   [
    1760,
    "Carla y Pablo"
+  ],
+  [
+   2430,
+   "En 1857"
   ]
  ],
  "grupos": [
@@ -1646,6 +2476,12 @@ const F={
    384,
    "Los Navarro",
    "#4c7638"
+  ],
+  [
+   894,
+   2450,
+   "Las casas de Requena en 1857",
+   "#7d7169"
   ]
  ],
  "panel": [
@@ -1695,6 +2531,54 @@ const F={
    ],
    "#a35c16",
    ""
+  ],
+  [
+   [
+    "r_isidro",
+    "r_agustina",
+    "r_h1",
+    "r_h2",
+    "r_h3",
+    "r_h4",
+    "r_h5",
+    "r_h6"
+   ],
+   "#7d7169",
+   "La casa de los Pérez Navarro"
+  ],
+  [
+   [
+    "r_antonio",
+    "r_maria"
+   ],
+   "#7d7169",
+   "Un Gómez casado con una Navarro"
+  ],
+  [
+   [
+    "r_gines",
+    "r_mariag"
+   ],
+   "#7d7169",
+   "Los Martínez García"
+  ],
+  [
+   [
+    "r_aniceto",
+    "r_herme",
+    "r_tomas"
+   ],
+   "#7d7169",
+   "Los Martínez de la misma casa"
+  ],
+  [
+   [
+    "r_nicolas",
+    "r_juan",
+    "r_genaro"
+   ],
+   "#7d7169",
+   "Otros vecinos de Requena"
   ]
  ],
  "col": {
@@ -1709,7 +2593,25 @@ const F={
   "anaM": "#a35c16",
   "carla": "#a35c16",
   "pablo": "#a35c16",
-  "javier": "#6d2a45"
+  "javier": "#6d2a45",
+  "r_isidro": "#7d7169",
+  "r_agustina": "#7d7169",
+  "r_h1": "#7d7169",
+  "r_h2": "#7d7169",
+  "r_h3": "#7d7169",
+  "r_h4": "#7d7169",
+  "r_h5": "#7d7169",
+  "r_h6": "#7d7169",
+  "r_antonio": "#7d7169",
+  "r_maria": "#7d7169",
+  "r_gines": "#7d7169",
+  "r_mariag": "#7d7169",
+  "r_aniceto": "#7d7169",
+  "r_herme": "#7d7169",
+  "r_tomas": "#7d7169",
+  "r_nicolas": "#7d7169",
+  "r_juan": "#7d7169",
+  "r_genaro": "#7d7169"
  },
  "centro": [
   1158,
@@ -1740,6 +2642,15 @@ const F={
    "Carla y Pablo",
    1158,
    1940
+  ],
+  [
+   "Las casas de Requena",
+   894,
+   2900
   ]
- ]
+ ],
+ "tcasas": "Las casas de Requena en 1857",
+ "ecasas": "En 1857",
+ "icasas": "Las casas de Requena",
+ "frente": 2340
 };
