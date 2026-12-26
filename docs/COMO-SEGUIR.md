@@ -127,3 +127,72 @@ y su grado de certeza. Léelos antes de repetir una búsqueda.
 Lo que se sabe con seguridad llega hasta los cuatro abuelos. De los ocho bisabuelos solo sabemos
 que existieron y qué apellido tenían. **El siguiente paso real no está en internet: está en
 preguntar en casa de qué pueblo era cada abuelo.**
+
+---
+
+# Lo concreto para esta familia (comprobado en diciembre de 2026)
+
+Todo lo de arriba es general. Esto es lo que vale para Requena, Benaguasil y el Vallès,
+con direcciones y enlaces que hemos abierto uno a uno.
+
+## Hasta dónde se puede llegar
+
+- **Requena: 1532.** Es la fecha del libro de bautismos más antiguo que se conserva, el de la
+  parroquia de San Nicolás. Los matrimonios arrancan en 1564 y los difuntos de San Salvador en
+  1554. Índice: https://www.raicesreinovalencia.com/sala/parroquias/indexadas/parroquias_digit.php
+- **Benaguasil:** sus libros no están inventariados ahí. El pueblo era morisco hasta 1609 y se
+  repobló en 1611 y 1613, así que es muy difícil que haya nada anterior.
+- **Llíria:** 1848-1900 en ese mismo índice.
+
+## Lo que ya está escaneado y gratis
+
+1. **Registro Civil de Requena, 1837-1870**, los tres libros en PDF:
+   https://requena.es/sites/www.requena.es/files/Departamentos/archivo/registrocivil/registros.html
+2. **Padrón de Requena de 1857**, 352 páginas, casa por casa:
+   https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es
+3. **Boletín Oficial de la Provincia de Valencia**, de 1833 a hoy, con buscador de texto:
+   https://fondosdigitales.dival.es/pandora/
+4. **Censos electorales de 1883** de 47 pueblos, entre ellos Utiel:
+   https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es
+5. **Inventario del Archivo Municipal de Requena**, con la signatura de cada serie:
+   https://www.requena.es/sites/www.requena.es/files/Cuadro%20clasificaci%C3%B3n%20unificado%20Requena%202006%20septiembre.pdf
+
+## A quién escribir
+
+| | dónde | contacto |
+|---|---|---|
+| **Archivo Municipal de Requena** | C/ Santa María, 24 | 96 230 42 28 · archivo@requena.es. La consulta es gratis y se pueden hacer fotos |
+| **Archivo Municipal de Benaguasil** | Plaza Mayor, 6 | 96 273 00 11. Lunes a viernes de 8 a 14. No tiene web ni inventario, y el acceso figura como restringido: hay que llamar |
+| **Registro Civil de Requena** | Honrubia s/n | 963 967 736 |
+| **Registro Civil de Llíria** (le toca Benaguasil) | Plà de l'Arc s/n | 963 967 711 |
+| **Archivo del Reino de Valencia** | Alameda, 22 | 96 120 67 30 · arv@gva.es |
+| **Diputació de València** (listas electorales 1883-1974, 266 cajas) | | archivo.general@dival.es |
+
+**Ojo con Requena y Cuenca.** Requena pasó a la provincia de Valencia en 1851, pero sus
+parroquias siguieron dependiendo del obispado de **Cuenca** hasta mediados del siglo XX. Su
+archivo arciprestal está hoy en la iglesia del Carmen del propio pueblo, pero los expedientes
+matrimoniales antiguos están en Cuenca, que pide permiso por escrito al Vicario General y
+avisa de que no hace búsquedas genealógicas por ti.
+
+## FamilySearch: dónde sirve y dónde no
+
+Hay que hacerse una cuenta, que es gratis. Y conviene saber esto antes de perder una tarde:
+
+- **Valencia: casi nada.** Su tabla de cobertura da **0 bautismos** indexados de la provincia de
+  Valencia. Sus registros municipales valencianos solo cubren Alzira, Carcaixent, Corbera,
+  Gandia, Sueca y Torrent. Ni Requena ni Benaguasil.
+- **Lo que sí sirve en Valencia:** la colección de la Diputación, con quintas de 1916 a 1950 y
+  censos de 1926 a 1940 de toda la provincia: https://www.familysearch.org/en/search/collection/1511103
+- **Barcelona: la mina.** 813.399 bautismos indexados. Para el apellido **Arús** es el sitio.
+- **Badajoz:** 15.647 bautismos, pero sus registros municipales solo cubren Fregenal e Higuera
+  la Real, no Arroyo de San Serván.
+- Busca con las grafías antiguas: «Benaguacil», «Liria», «Molins de Rey», «Cerdañola».
+
+## El orden que yo seguiría
+
+1. Preguntar en casa el pueblo de cada abuelo. Sin eso, lo demás es a ciegas.
+2. Pedir al Registro Civil la partida **literal** de nacimiento de cada abuelo. Es la que trae
+   los nombres de los padres; si no se pide «literal», mandan un extracto que no sirve.
+3. Con los nombres de los bisabuelos, escribir al archivo municipal del pueblo pidiendo el
+   padrón del año que toque. Ahí sale la casa entera.
+4. Y solo entonces, a la parroquia, a por los bautismos.

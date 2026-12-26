@@ -54,3 +54,17 @@ const C={h:'Dos reinos, sesenta kilómetros',p:[
  'Que acabaran juntas en Carla y en Pablo, dos siglos después, tiene su gracia.'],s:['lopez1788']};
 A.caps.push(C);G.caps.push({...C});
 }
+{
+const {SRC,FAM}=globalThis.X,A=FAM.arus,G=FAM.gomez;
+SRC.libros={t:'Qué libros de bautismo se conservan',c:'el índice de parroquias',d:'raicesreinovalencia.com, índice de parroquias digitalizadas',
+ q:'Requena, San Nicolás: índice de bautismos desde 1532',u:'https://www.raicesreinovalencia.com/sala/parroquias/indexadas/parroquias_digit.php'};
+G.fuentes.push('libros');
+G.caps.push({h:'Hasta dónde se podría llegar',p:[
+ 'El libro de bautismos más antiguo que se conserva de Requena es de 1532. Los matrimonios arrancan en 1564 y los difuntos en 1554.',
+ 'O sea que, si la familia es de Requena y los papeles acompañan, se podría llegar casi al siglo XVI. Cinco siglos. Está todo en la parroquia y en el archivo del pueblo, no en internet, pero existe.',
+ 'En Benaguasil es distinto: el pueblo era morisco y lo vaciaron en 1609, así que allí casi nada es anterior a la repoblación de 1611 y 1613.'],s:['libros']});
+A.caps.push({h:'Hasta dónde se podría llegar',p:[
+ 'Benaguasil tiene una historia que corta en seco: era un pueblo morisco, y en 1609 echaron a sus vecinos. Se repobló con cartas de 1611 y 1613, y casi todos los apellidos de hoy arrancan ahí.',
+ 'Así que el techo de esta rama está en el siglo XVII, y la pregunta bonita es si los Cervera llegaron con aquellos repobladores.',
+ 'Del apellido Arús, en cambio, la mina está en Barcelona: FamilySearch tiene indexados más de ochocientos mil bautismos de esa provincia.'],s:['libros']});
+}
