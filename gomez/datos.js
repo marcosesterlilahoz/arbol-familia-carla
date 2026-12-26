@@ -1827,7 +1827,7 @@ const F={
   {
    "h": "La Fiesta de la Vendimia: el pisado y la bendición del mosto",
    "k": "Requena",
-   "p": "La Feria y Fiesta de la Vendimia de Requena nació a finales de los años cuarenta y se presenta como la más antigua de España; las fuentes no se ponen de acuerdo en el año, unas dicen 1947 y otras que los primeros bailes y la primera reina fueron en septiembre de 1948. Los abuelos la recuerdan como dos días de baile en el Patio del Mercado del Arrabal. El acto que todo el mundo espera es el pisado de la uva y la bendición del primer mosto, y después la gran cabalgata de carrozas, con la gente del pueblo desfilando con los trajes regionales guardados en el armario todo el año.",
+   "p": "La Feria y Fiesta de la Vendimia de Requena nació a finales de los años cuarenta y se presenta como la más antigua de España; las fuentes no se ponen de acuerdo en el año, unas dicen 1947 y otras que los primeros bailes y la primera reina fueron en septiembre de 1948. Quien lo vivió lo recuerda como dos días de baile en el Patio del Mercado del Arrabal. El acto que todo el mundo espera es el pisado de la uva y la bendición del primer mosto, y después la gran cabalgata de carrozas, con la gente del pueblo desfilando con los trajes regionales guardados en el armario todo el año.",
    "q": "Desde 1947, Requena celebra la fiesta de la Vendimia más antigua de España.",
    "u": "https://es.wikipedia.org/wiki/Requena_(Valencia)"
   },
@@ -1846,13 +1846,6 @@ const F={
    "u": "https://www.uv.es/serranoj/lamatanzadelcerdo.htm"
   },
   {
-   "h": "Las morcillas de cebolla",
-   "k": "Requena",
-   "p": "Lo más característico de Requena son la güeña, el \"perro\" y las morcillas de cebolla. Se hacían en casa el día de la matanza, con la cebolla cocida la víspera, y cada carnicería y cada familia tenía su punto de especias. Se colgaban a orear y se iban gastando todo el invierno. Hoy están amparadas por una marca de calidad, pero la receta es la de siempre.",
-   "q": "lo más característico es la güeña, el perro y las legendarias morcillas de cebolla",
-   "u": "https://turisme.dival.es/wp-content/uploads/2022/01/Requena_Connecta.pdf"
-  },
-  {
    "h": "El jamón en la artesa, bajo la sal",
    "k": "Comarca Requena-Utiel (uso de interior)",
    "p": "Los jamones se colocaban en la artesa y se cubrían de sal, y allí se quedaban. Después venía el oreo en la cámara, colgados, con el frío seco del invierno trabajando a favor. Pasados unos siete u ocho meses ya se podían empezar. La sal es desde hace siglos la base del embutido de esta tierra.",
@@ -1862,7 +1855,7 @@ const F={
   {
    "h": "El mortero de barro con su mano de madera",
    "k": "Comarca Requena-Utiel (Tierra Bobal)",
-   "p": "En ninguna cocina de esta comarca faltaba el mortero de barro con la mano de madera. Con él se hacía el ajoaceite, el morteruelo y el ajoarriero, siempre dando vueltas en el mismo sentido. Era el único \"aparato\" de la cocina y lo manejaban las mujeres de la casa con una muñeca de hierro. Muchos abuelos reconocen el sonido antes que el objeto.",
+   "p": "En ninguna cocina de esta comarca faltaba el mortero de barro con la mano de madera. Con él se hacía el ajoaceite, el morteruelo y el ajoarriero, siempre dando vueltas en el mismo sentido. Era el único \"aparato\" de la cocina y lo manejaban las mujeres de la casa con una muñeca de hierro. Mucha gente de allí reconoce el sonido antes que el objeto.",
    "q": "En ninguna cocina de Tierra Bobal falta el tradicional mortero de barro con su mano de madera.",
    "u": "https://tierrabobal.es/wp-content/uploads/2023/02/Gastronomia_TierraBobal_DeSalYDeMiel.pdf"
   },
@@ -1951,83 +1944,6 @@ const F={
    "u": "https://turisme.dival.es/wp-content/uploads/2022/01/Requena_Connecta.pdf"
   },
   {
-   "h": "La cebolla, el motor de Benaguasil",
-   "k": "Benaguasil (Camp de Túria)",
-   "p": "En Benaguasil lo que mandaba no era la naranja, era la cebolla. Fue el principal pilar de la economía del pueblo hasta mediados del siglo XX, y de ahí vienen las cebollas de Benaguasil, la Pobla de Vallbona y Llíria. Se arrancaba, se dejaba secar al sol y se enristraba para venderla. Familias enteras vivían de la cebolla y del almacén.",
-   "q": "El cultivo de la cebolla sería el principal pilar en la economía hasta mediados del siglo XX.",
-   "u": "https://es.wikipedia.org/wiki/Benaguasil"
-  },
-  {
-   "h": "El museo en el antiguo matadero",
-   "k": "Benaguasil (Camp de Túria)",
-   "p": "El museo etnológico de Benaguasil está en el antiguo matadero municipal, un edificio del siglo XIX. Dentro hay una colección grande de aperos de labranza que usaron los antepasados del pueblo, y una parte dedicada a la producción y el envasado de la cebolla. Muchas piezas las donaron los propios vecinos al dejar sus oficios. Es una de las primeras colecciones museísticas de la provincia de Valencia.",
-   "q": "a representative collection of the production and packaging of onions, the economic engine of the time in Benaguasil",
-   "u": "https://turisme.dival.es/en/lugar_interes/museo-etnologico/"
-  },
-  {
-   "h": "La cebera, el almacén de la cebolla",
-   "k": "Huerta valenciana (uso también en los pueblos cebolleros)",
-   "p": "Para guardar la cebolla se levantaban ceberas: cobertizos estrechos de madera y caña, levantados un palmo del suelo para que corriera el aire y la cebolla se secara sin pudrirse. Se usaban cuando la cosecha era mucha o cuando el precio no convenía, y se esperaba al comprador. Tenían dos puertas, una en cada punta, y recordaban a la barraca valenciana. Casi todas han desaparecido con el cultivo.",
-   "q": "Gracias a esta separación el interior disponía de una continua ventilación, útil para secar las cebollas",
-   "u": "https://www.valenciabonita.es/2018/05/18/la-cebera-un-elemento-tradicional-de-la-huerta-valenciana/"
-  },
-  {
-   "h": "Las acequias de la huerta",
-   "k": "Benaguasil (Camp de Túria)",
-   "p": "La huerta de Benaguasil se riega con agua del Túria por una densa red de acequias y construcciones hidráulicas que viene de época islámica. El riego se repartía por turnos y por tandas, y quien se saltaba el turno tenía problema con todo el vecindario. En los papeles antiguos aparecen pleitos por el agua entre los pueblos de esta parte del río. Aviso importante: Benaguasil NO es una de las ocho acequias del Tribunal de las Aguas de Valencia, que son las de la Vega de abajo.",
-   "q": "la densa red de acequias y construcciones hidráulicas",
-   "u": "https://es.wikipedia.org/wiki/Benaguasil"
-  },
-  {
-   "h": "Naranjos y hortalizas",
-   "k": "Benaguasil (Camp de Túria)",
-   "p": "A mediados del siglo XX el regadío de Benaguasil se amplió y el naranjo fue ganando terreno: la mitad de la tierra de riego pasó a cítricos y el resto siguió de hortalizas. La naranja se recogía en invierno, con cuadrilla de collidores, y se llevaba al almacén a confeccionar. En los almacenes de la comarca trabajaban sobre todo mujeres, envolviendo y clasificando la fruta. Fue el relevo de la cebolla.",
-   "q": "la mitad del cual se dedica a cítricos y el resto a hortalizas",
-   "u": "https://es.wikipedia.org/wiki/Benaguasil"
-  },
-  {
-   "h": "Las fiestas de la Virgen de Montiel",
-   "k": "Benaguasil (Camp de Túria)",
-   "p": "En septiembre Benaguasil celebra sus fiestas en honor a la Virgen de Montiel, patrona del municipio. Empiezan con la romería de bajada de la Virgen desde el monasterio de Montiel al pueblo, siguen con los días grandes en torno al 8 de septiembre, la novena y los festejos taurinos, y acaban con la subida de la patrona a su santuario. Todo el pueblo se organiza por calles y por peñas. Es la fiesta que marca el final del verano.",
-   "q": "En septiembre se celebran las fiestas en honor a la Virgen de Montiel, Patrona del municipio.",
-   "u": "https://es.wikipedia.org/wiki/Benaguasil"
-  },
-  {
-   "h": "Las Fallas y las carrozas de papel de seda",
-   "k": "Benaguasil (Camp de Túria)",
-   "p": "Benaguasil tiene una tradición fallera muy fuerte, con sus comisiones repartidas por el pueblo. Las carrozas se hacían a mano: se dibujaba el diseño en cartón y se iba pegando papel de seda con engrudo de agua y harina. También está el Tren Fallero, que sale de la estación del Barranquet, y los campeonatos de botifarra y parchís. Son fiestas que se viven en la calle y no en casa.",
-   "q": "la rica tradición fallera del municipio",
-   "u": "https://www.comunitatvalenciana.com/es/valencia/benaguasil/fiestas/las-fallas"
-  },
-  {
-   "h": "El arroz de los domingos",
-   "k": "Camp de Túria",
-   "p": "En esta comarca el arroz se hace de muchas maneras y cada casa defiende la suya. Las de siempre son la paella de pollo y conejo, la de col y costillas, el arròs amb fesols i naps del invierno y el arròs amb bledes. Se hacía con leña de naranjo o de sarmiento, al aire libre cuando se podía. El domingo y las fiestas no se entendían sin arroz.",
-   "q": "Destacan especialmente, las paellas de pollo y conejo, de col y costillas, el arròs amb fesols i naps y el arròs amb bledes.",
-   "u": "https://turisme.dival.es/wp-content/uploads/2022/01/Camp-Turia_Connecta.pdf"
-  },
-  {
-   "h": "La repostería de casa y las longanizas de Pascua",
-   "k": "Camp de Túria",
-   "p": "En el Camp de Túria hay mucha tradición de repostería casera: pasteles de boniato, rollos de aguardiente, les reganyaes y la coca de almendra. Se hacían en casa para Navidad, para Pascua y para las fiestas del pueblo. Y están las longanizas de Pascua de las carnicerías, que se comían en el campo el día de la mona y que hoy se venden todo el año. Son sabores de fecha fija.",
-   "q": "Hay una gran tradición en repostería casera, destacando los pasteles de boniato, los rollos de aguardiente, les reganyaes y la coca de almendra.",
-   "u": "https://turisme.dival.es/wp-content/uploads/2022/01/Camp-Turia_Connecta.pdf"
-  },
-  {
-   "h": "El lavadero, y lavar en invierno",
-   "k": "Camp de Túria",
-   "p": "Hasta bien entrado el siglo XX se lavaba en el lavadero público, de rodillas sobre la piedra, con jabón de casa y agua de la acequia o del barranco. En la comarca se conservan varios con fecha: el lavadero público de Gátova es de 1915 y el de Serra de 1938, y en Riba-roja queda el Llavador Vell, que estuvo sin tejado hasta 1956. En invierno el agua cortaba las manos y había que romper el hielo. Era también el sitio donde se enteraba una de todo lo que pasaba en el pueblo.",
-   "q": "el Lavadero público del 1915",
-   "u": "https://turisme.dival.es/wp-content/uploads/2022/01/Camp-Turia_Connecta.pdf"
-  },
-  {
-   "h": "San Antonio Abad, el de los animales",
-   "k": "Camp de Túria",
-   "p": "En enero también aquí se celebra San Antonio Abad, con hogueras y la bendición de los animales de labor: la mula, el burro, las gallinas. En Olocau la fiesta está declarada de interés turístico local. Era el santo de los que trabajaban con animales, que en un pueblo de huerta eran casi todos. Se bendecía al animal porque de él dependía la cosecha.",
-   "q": "-San Antonio Abad en enero, en Olocau declarado de interés turístico local.",
-   "u": "https://turisme.dival.es/wp-content/uploads/2022/01/Camp-Turia_Connecta.pdf"
-  },
-  {
    "h": "La marcha a la ciudad",
    "k": "Requena, Benaguasil y sus comarcas",
    "p": "En los años cincuenta y sesenta mucha gente joven dejó el pueblo y se fue a la ciudad a buscar trabajo en la industria. La mecanización del campo hizo que sobraran brazos justo cuando Valencia pedía mano de obra. Las aldeas de Requena fueron de las más afectadas, y en la Plana de Utiel-Requena el éxodo rural se nota todavía hoy. Casi todas las familias de estos pueblos tienen una rama que se bajó a Valencia en esos años.",
@@ -2037,7 +1953,7 @@ const F={
   {
    "h": "La Zurra y la Muestra del Embutido: lo que vino después",
    "k": "Requena",
-   "p": "Dos de las cosas que hoy parecen de toda la vida son en realidad posteriores a 1970. La Noche de la Zurra, en que la gente sigue a un camión que reparte vino mientras desde los balcones les tiran cubos de agua, se celebra desde 1977, en la XXX Fiesta de la Vendimia. Y la Muestra del Embutido Artesano y de Calidad de Requena, de febrero, fue declarada de interés turístico autonómico el 4 de diciembre de 2009. Conviene saberlo para no atribuirlas a los abuelos de joven.",
+   "p": "Dos de las cosas que hoy parecen de toda la vida son en realidad posteriores a 1970. La Noche de la Zurra, en que la gente sigue a un camión que reparte vino mientras desde los balcones les tiran cubos de agua, se celebra desde 1977, en la XXX Fiesta de la Vendimia. Y la Muestra del Embutido Artesano y de Calidad de Requena, de febrero, fue declarada de interés turístico autonómico el 4 de diciembre de 2009.",
    "q": "La tradicional Zurra (que lleva desde 1977 celebrandose)",
    "u": "https://www.valenciabonita.es/2015/08/15/la-noche-de-la-zurra-en-requena/"
   }
@@ -3523,5 +3439,6 @@ const F={
  "frente": 5040,
  "tcasas": "Las casas de Requena en 1857",
  "ecasas": "En 1857",
- "icasas": "Las casas de Requena"
+ "icasas": "Las casas de Requena",
+ "tr": "Así se vivía en Requena"
 };
