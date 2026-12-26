@@ -1,4 +1,14 @@
 {
- "arus": {"t":"Los Arús y los Castillo","s":"La familia del padre de Carla: Arús, Rodríguez, Castillo y Cervera.","img":"portada-arus","alt":"Fotografía antigua de un pueblo"},
- "gomez": {"t":"Los Gómez y los Navarro","s":"La familia de la madre de Carla: Gómez, Martínez, Navarro y Cangas.","img":"portada-gomez","alt":"Fotografía antigua de un pueblo"}
+ "arus": {
+  "t": "Los Arús y los Castillo",
+  "s": "La familia del padre de Carla: Arús, Rodríguez, Castillo y Cervera.",
+  "img": "benaguasil",
+  "alt": "Benaguasil al atardecer"
+ },
+ "gomez": {
+  "t": "Los Gómez y los Navarro",
+  "s": "La familia de la madre de Carla: Gómez, Martínez, Navarro y Cangas.",
+  "img": "p01",
+  "alt": "Requena antigua, vista desde el campo"
+ }
 }

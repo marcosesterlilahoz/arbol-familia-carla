@@ -54,6 +54,6 @@ for(const [a,b] of [['bis1','bis2'],['bis3','bis4'],['bis5','bis6'],['bis7','bis
 const base=(clase)=>({clase,titulo:'El árbol',lead:'Toca a cualquiera para abrir su ficha. Desde ella se salta a sus parientes.',
  caps:[],tiempo:[],recuerdos:[],album:[],fuentes:['familia','ine'],preg:[],lin:[],bodas:[],origen:null,linaje:null,
  limite:'Todavía no sabemos de qué pueblos viene la familia. Es lo primero que hay que averiguar, y está explicado en «Para preguntar».'});
-FAM.arus={...base('b'),pueblo:'los Arús',cabeza:'Los Arús y los Castillo',foto:'portada-arus',th:'La historia de los Arús'};
-FAM.gomez={...base('c'),pueblo:'los Gómez',cabeza:'Los Gómez y los Navarro',foto:'portada-gomez',th:'La historia de los Gómez'};
+FAM.arus={...base('b'),pueblo:'los Arús',cabeza:'Los Arús y los Castillo',foto:'benaguasil',th:'La historia de los Arús'};
+FAM.gomez={...base('c'),pueblo:'los Gómez',cabeza:'Los Gómez y los Navarro',foto:'p01',th:'La historia de los Gómez'};
 }
