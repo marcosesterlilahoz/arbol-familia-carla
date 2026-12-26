@@ -451,7 +451,141 @@ const F={
    ]
   }
  ],
- "tiempo": [],
+ "tiempo": [
+  {
+   "y": "c. 100000-7000 a. C.",
+   "t": "Las primeras manos en la piedra",
+   "d": "Mucho antes de que hubiera pueblo, por las ramblas de Requena ya vivía gente. Allí se han encontrado herramientas de piedra de neandertales y pinturas rupestres en los abrigos.",
+   "u": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "n": 0
+  },
+  {
+   "y": "s. VII a. C.",
+   "t": "Nace la ciudad, en tiempos de los iberos",
+   "d": "Las excavaciones dentro de la Fortaleza y en la plaza del Castillo encontraron las huellas más antiguas de gente viviendo allí: cerámicas y hogares de arcilla del Ibérico Antiguo. Ese es el origen de la ciudad.",
+   "u": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "n": 0
+  },
+  {
+   "y": "s. VII-VI a. C.",
+   "t": "El vino más antiguo: la Solana de las Pilillas",
+   "d": "A las afueras de Requena, excavados en la roca, hay unos lagares iberos donde ya se pisaba uva. Está considerado el sitio de producción de vino más antiguo de toda la península. El vino de Requena tiene, literalmente, 2.700 años.",
+   "u": "https://www.valenciabonita.es/2020/06/25/la-solana-de-las-pilillas/",
+   "n": 0
+  },
+  {
+   "y": "201 a. C. - s. II d. C.",
+   "t": "Llegan los romanos y la gente baja al llano",
+   "d": "Con el final de la segunda guerra púnica, Roma deshace la organización ibérica. La gente deja los poblados de los cerros y se instala abajo, junto a las tierras buenas y los ríos.",
+   "u": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "n": 0
+  },
+  {
+   "y": "s. X",
+   "t": "Rakka'na, el nombre árabe",
+   "d": "En época musulmana la ciudad se llamaba Rakka'na, y con ese nombre aparece escrita en las crónicas de las tropas del Califato de Córdoba. De ahí viene 'Requena'.",
+   "u": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "n": 0
+  },
+  {
+   "y": "s. XI-XII",
+   "t": "La Alcazaba y la Fortaleza",
+   "d": "En lo más alto de La Villa los almohades levantaron la Alcazaba, con sus dos torres y su puerta. Y a finales del siglo XII se construyó la Fortaleza, de factura mudéjar, con las casas pegadas a la muralla.",
+   "u": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "n": 0
+  },
+  {
+   "y": "1238",
+   "t": "Dos reyes se ven las caras en Requena",
+   "d": "Fernando III el Santo tomó Requena, seguramente el mismo año en que Jaime I entraba en Valencia. Aquí se entrevistaron los dos reyes para arreglar sus pleitos de frontera.",
+   "u": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "n": 0
+  },
+  {
+   "y": "4 de agosto de 1257",
+   "t": "La carta puebla de Alfonso X",
+   "d": "Alfonso X el Sabio le dio a Requena su carta puebla y el Fuero de Cuenca para gobernarse sola. Así entró en Castilla, se convirtió en cabeza de una Comunidad de Villa y Tierra y pasó a ser aduana del reino.",
+   "u": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "n": 0
+  },
+  {
+   "y": "1264",
+   "t": "Puerto seco: todo pasa por aquí",
+   "d": "Siete años después, Requena consiguió el privilegio de puerto seco y almojarifazgo: cobraba por el ganado, la lana y el trigo que cruzaban entre Castilla y Aragón. Ser frontera daba de comer.",
+   "u": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "n": 0
+  },
+  {
+   "y": "1355",
+   "t": "Utiel se separa",
+   "d": "Pedro I separó Utiel de Requena y le dio su propia carta y el título de Leal Villa. Desde entonces son dos pueblos hermanos y distintos, los dos nombres de la comarca.",
+   "u": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "n": 0
+  },
+  {
+   "y": "1380-1533",
+   "t": "Tres iglesias en un puñado de calles",
+   "d": "La Villa guarda tres templos. San Nicolás es la más antigua, del siglo XIII. Santa María, del XIV, es la más grande, gótico florido isabelino. Y la del Salvador se empezó en 1380 y se acabó en 1533.",
+   "u": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "n": 0
+  },
+  {
+   "y": "s. XVIII",
+   "t": "Ochocientos telares de seda",
+   "d": "Antes del vino, Requena vivió de la seda. Llegó a tener 800 telares y fue el cuarto centro sedero de España. En ese siglo el pueblo pasó de unos 4.000 vecinos a casi 10.000.",
+   "u": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "n": 0
+  },
+  {
+   "y": "s. XVIII",
+   "t": "La Casa del Arte Mayor de la Seda",
+   "d": "En un callejón sin salida de La Villa, un antiguo adarve musulmán, está la casa de los sederos. En la fachada todavía se ve el retablo de San Jerónimo, el patrón del oficio. Hoy es casa-museo.",
+   "u": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "n": 0
+  },
+  {
+   "y": "1833 y junio de 1851",
+   "t": "De Cuenca a Valencia",
+   "d": "Requena fue de la provincia de Cuenca desde la división de 1833. En junio de 1851 pasó a la de Valencia: pesaron el río Cabriel, que separaba de verdad, y el vino, que tenía que salir por el puerto de Valencia camino de Francia.",
+   "u": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "n": 0
+  },
+  {
+   "y": "1 de octubre de 1885",
+   "t": "Llega el tren",
+   "d": "Se abrió el tramo de ferrocarril de Sieteaguas a Utiel, que pasa por Requena. El vino podía bajar en vagón hasta el puerto de Valencia. Hasta 1947 Utiel fue punta de línea, esperando la conexión con Cuenca.",
+   "u": "https://www.fcmaf.es/Rutometros/RT-310_02.pdf",
+   "n": 0
+  },
+  {
+   "y": "1912",
+   "t": "La filoxera llega tarde, y el viñedo gana",
+   "d": "La plaga que arrasó Francia desde 1868 y España desde 1878 no llegó a Requena hasta 1912. Ese retraso fue su suerte: mientras otros perdían las cepas, aquí se plantaba viña, y la viña ya no se fue.",
+   "u": "https://www.uv.es/cuadernosgeo/CG77_101_136.pdf",
+   "n": 0
+  },
+  {
+   "y": "1948",
+   "t": "La primera Fiesta de la Vendimia",
+   "d": "A la antigua feria medieval se le sumó en 1948 la Fiesta de la Vendimia: la más antigua de España. En 1967 fue declarada de Interés Turístico. Desde entonces, cada agosto, la reina vendimial, el pisado de la uva y la bendición del mosto.",
+   "u": "https://www.valenciabonita.es/2017/08/05/sabias-que-la-fiesta-de-la-vendimia-mas-antigua-de-espana-se-celebra-en-agosto-en-requena/",
+   "n": 0
+  },
+  {
+   "y": "1966",
+   "t": "La Villa, protegida",
+   "d": "El barrio de La Villa, el casco antiguo amurallado, fue declarado conjunto histórico-artístico nacional. Sus murallas, sus torres y sus cuevas quedaron a salvo.",
+   "u": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "n": 0
+  },
+  {
+   "y": "1842-1970",
+   "t": "La gente de Requena, censo a censo",
+   "d": "Los censos cuentan bien la historia: 10.404 vecinos en 1842, 16.271 en 1900, el máximo de 20.477 en 1950 y luego la bajada de los años del éxodo, 17.940 en 1970.",
+   "u": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=46&codigoMunicipio=213&btnBuscarCod=Consultar+selecci%C3%B3n",
+   "n": 0
+  }
+ ],
  "recuerdos": [
   {
    "h": "El año empezaba y acababa con la vendimia",

@@ -368,6 +368,7 @@ const P={
    "Por los apellidos y por la época podría ser un cuarto hermano de Francisco, Aurelio y Ana María. O podría no tener nada que ver: no hay ni un papel que los una.",
    "Si la familia recuerda un tío Luis, esto deja de ser una casualidad y pasa a ser el hilo del que tirar."
   ],
+  "fem": 0,
   "s": [
    "terrassa57"
   ],
@@ -658,7 +659,120 @@ const F={
    ]
   }
  ],
- "tiempo": [],
+ "tiempo": [
+  {
+   "y": "c. 2000 a. C. - s. III a. C.",
+   "t": "Edetanos junto al Turia",
+   "d": "En los cerros de alrededor hay poblados de la Edad del Bronce y una atalaya ibérica, el Puntal de Estevenet. Esta tierra fue de los edetanos, con el río cerca y el suelo fértil.",
+   "u": "https://es.wikipedia.org/wiki/Benaguacil",
+   "n": 0
+  },
+  {
+   "y": "s. I-II d. C.",
+   "t": "Villas romanas y las primeras acequias",
+   "d": "En época romana el término se llenó de pequeñas villas que vivían de la huerta. Ya entonces había una red densa de acequias, con el azud del Turia y la Acequia Mayor, que siguen siendo la base del riego.",
+   "u": "https://es.wikipedia.org/wiki/Benaguacil",
+   "n": 0
+  },
+  {
+   "y": "Edad Media",
+   "t": "El nombre: los hijos del visir",
+   "d": "Benaguasil viene de Bani-l-Wazir, 'los hijos del visir'. Era el apellido de la familia que mandaba en el lugar, y el apellido se quedó convertido en nombre de pueblo.",
+   "u": "https://es.wikipedia.org/wiki/Benaguacil",
+   "n": 0
+  },
+  {
+   "y": "1237-1252",
+   "t": "La villa, el castillo y la alquería de Felx",
+   "d": "El Llibre del Repartiment describe Benaguasil como villa y castillo con tres barrios de fuera: la alquería de Felx, con una torre y un molino; la de Aldaya, con molinos y hornos; y Beniaró, hoy dentro del pueblo.",
+   "u": "https://es.wikipedia.org/wiki/Benaguacil",
+   "n": 0
+  },
+  {
+   "y": "s. XII-XIII",
+   "t": "La torre que sigue en pie",
+   "d": "De aquella alquería queda la Torre de Felx, también llamada Torre Félix, sobre una loma que domina un meandro del Turia. Está declarada bien de interés cultural. Del castillo del pueblo queda la antigua cárcel.",
+   "u": "https://es.wikipedia.org/wiki/Benaguacil",
+   "n": 0
+  },
+  {
+   "y": "1237",
+   "t": "La villa se rinde a Jaime I",
+   "d": "Antes de entrar en Valencia, Jaime I dio la villa de Benaguasil, Beniaró y la alquería de Felx al noble aragonés Ferrando Díaz. La mezquita siguió abierta casi cuatro siglos más.",
+   "u": "https://es.wikipedia.org/wiki/Benaguacil",
+   "n": 0
+  },
+  {
+   "y": "1476-1670",
+   "t": "Duques de Segorbe, Cardona y Medinaceli",
+   "d": "En 1476 Juan II nombró a Enrique de Aragón duque de Segorbe y señor de las baronías de Benaguasil, la Pobla y Paterna. En 1516 el señorío pasó por boda a la casa de Cardona, y en 1670 a la casa ducal de Medinaceli.",
+   "u": "https://es.wikipedia.org/wiki/Benaguacil",
+   "n": 0
+  },
+  {
+   "y": "s. XIII-XVI",
+   "t": "Los Abenámir, cuatro siglos mandando",
+   "d": "La familia musulmana de los Abenámir controló casi toda la vida del pueblo durante cerca de cuatrocientos años. Su casa, renacentista y de tres plantas, todavía está en pie.",
+   "u": "https://es.wikipedia.org/wiki/Benaguacil",
+   "n": 0
+  },
+  {
+   "y": "1525",
+   "t": "El bautismo forzoso y la revuelta",
+   "d": "Cuando Carlos I obligó a bautizarse a los musulmanes, los de Benaguasil se sublevaron con los de Benissanó, Bétera, Vilamarxant, Pedralba, Gestalgar y Paterna. Unos huyeron a la sierra de Espadán; los demás se bautizaron a la fuerza y pasaron a llamarse moriscos.",
+   "u": "https://es.wikipedia.org/wiki/Benaguacil",
+   "n": 0
+  },
+  {
+   "y": "septiembre de 1609",
+   "t": "La expulsión: el pueblo se queda vacío",
+   "d": "En septiembre de 1609 se expulsó a los moriscos. Benaguasil, que era casi todo morisco, se quedó desierto. La mezquita, que había seguido funcionando desde la conquista, cerró para siempre.",
+   "u": "https://es.wikipedia.org/wiki/Benaguacil",
+   "n": 0
+  },
+  {
+   "y": "1613",
+   "t": "La carta puebla: gente nueva de la huerta",
+   "d": "Tras varios intentos fallidos de repoblar, en 1613 Enric Ramon Folch de Cardona otorgó por fin la carta puebla. Los nuevos vecinos vinieron sobre todo de la huerta de Valencia. De ahí arranca la mayoría de los apellidos de hoy.",
+   "u": "https://es.wikipedia.org/wiki/Benaguacil",
+   "n": 0
+  },
+  {
+   "y": "1639-1957",
+   "t": "El assut, siglos reparando la presa",
+   "d": "La huerta depende del azud que desvía el agua del Turia hacia la Acequia Mayor. Hay constancia de obras de recrecido y cimentación en 1639, 1653, 1894 y 1957: generación tras generación arreglando la misma presa.",
+   "u": "https://www.valenciabonita.es/2024/08/19/assut-de-benaguasil/",
+   "n": 0
+  },
+  {
+   "y": "1737",
+   "t": "La iglesia de la Asunción",
+   "d": "La iglesia grande del pueblo, barroca y de tres naves, se levantó en el primer tercio del siglo XVIII y se inauguró en 1737, aunque en la fachada pone 1731. Es donde se han bautizado y casado los de Benaguasil desde entonces.",
+   "u": "https://es.wikipedia.org/wiki/Benaguacil",
+   "n": 0
+  },
+  {
+   "y": "1936-1939",
+   "t": "Los años de la guerra",
+   "d": "En octubre de 1936 el comité del pueblo se enfrentó a un grupo de la Columna de Hierro que venía de Valencia, y hubo muertos por los dos lados. El pueblo quedó marcado por aquellos tres años.",
+   "u": "https://es.wikipedia.org/wiki/Benaguacil",
+   "n": 0
+  },
+  {
+   "y": "1959-1991",
+   "t": "De la cebolla a la naranja",
+   "d": "Durante medio siglo Benaguasil vivió de exportar cebolla a Inglaterra y Alemania, con marcas propias. Después se extendió el regadío y la mitad se fue a los cítricos: la naranja pasó a mandar en la huerta.",
+   "u": "https://es.wikipedia.org/wiki/Benaguacil",
+   "n": 0
+  },
+  {
+   "y": "1842-1981",
+   "t": "Los vecinos de Benaguasil, censo a censo",
+   "d": "3.577 en 1842, 5.816 en 1900, un salto grande hasta 8.024 en 1940 y luego medio siglo casi plano: 8.525 en 1970 y 8.668 en 1981. Un pueblo de huerta no se vacía, pero tampoco estalla.",
+   "u": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=46&codigoMunicipio=051&btnBuscarCod=Consultar+selecci%C3%B3n",
+   "n": 0
+  }
+ ],
  "recuerdos": [
   {
    "h": "El año empezaba y acababa con la vendimia",
