@@ -3,18 +3,18 @@ const P={
  "r_genaro": {
   "n": "Genaro Gómez Martínez",
   "fem": 0,
-  "rel": "escribano",
+  "rel": "juez de primera instancia",
   "cer": "prob",
-  "y": "Nacido hacia 1839",
+  "y": "Por el papel, de hacia 1839",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1839"
    ],
    [
     "Trabajo",
-    "escribano"
+    "juez de primera instancia"
    ]
   ],
   "p": [
@@ -30,11 +30,11 @@ const P={
   "fem": 0,
   "rel": "corredor",
   "cer": "prob",
-  "y": "Nacido hacia 1812",
+  "y": "Por el papel, de hacia 1812",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1812"
    ],
    [
@@ -55,11 +55,11 @@ const P={
   "fem": 0,
   "rel": "tejedor",
   "cer": "prob",
-  "y": "Nacido hacia 1779",
+  "y": "Por el papel, de hacia 1779",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1779"
    ],
    [
@@ -80,11 +80,11 @@ const P={
   "fem": 0,
   "rel": "pastor",
   "cer": "prob",
-  "y": "Nacido hacia 1841",
+  "y": "Por el papel, de hacia 1841",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1841"
    ],
    [
@@ -114,11 +114,11 @@ const P={
   "fem": 0,
   "rel": "labrador",
   "cer": "prob",
-  "y": "Nacido hacia 1835",
+  "y": "Por el papel, de hacia 1835",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1835"
    ],
    [
@@ -148,11 +148,11 @@ const P={
   "fem": 0,
   "rel": "labrador",
   "cer": "prob",
-  "y": "Nacido hacia 1835",
+  "y": "Por el papel, de hacia 1835",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1835"
    ],
    [
@@ -182,11 +182,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1797",
+  "y": "Por el papel, de hacia 1797",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1797"
    ]
   ],
@@ -208,11 +208,11 @@ const P={
   "fem": 0,
   "rel": "jornalero",
   "cer": "prob",
-  "y": "Nacido hacia 1797",
+  "y": "Por el papel, de hacia 1797",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1797"
    ],
    [
@@ -238,11 +238,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1834",
+  "y": "Por el papel, de hacia 1834",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1834"
    ]
   ],
@@ -264,11 +264,11 @@ const P={
   "fem": 0,
   "rel": "jornalero",
   "cer": "prob",
-  "y": "Nacido hacia 1832",
+  "y": "Por el papel, de hacia 1832",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1832"
    ],
    [
@@ -294,11 +294,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1853",
+  "y": "Por el papel, de hacia 1853",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1853"
    ]
   ],
@@ -344,11 +344,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1846",
+  "y": "Por el papel, de hacia 1846",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1846"
    ]
   ],
@@ -394,11 +394,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1844",
+  "y": "Por el papel, de hacia 1844",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1844"
    ]
   ],
@@ -444,11 +444,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1839",
+  "y": "Por el papel, de hacia 1839",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1839"
    ]
   ],
@@ -494,11 +494,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1837",
+  "y": "Por el papel, de hacia 1837",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1837"
    ]
   ],
@@ -544,11 +544,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1836",
+  "y": "Por el papel, de hacia 1836",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1836"
    ]
   ],
@@ -594,11 +594,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1812",
+  "y": "Por el papel, de hacia 1812",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1812"
    ]
   ],
@@ -644,11 +644,11 @@ const P={
   "fem": 0,
   "rel": "labrador",
   "cer": "prob",
-  "y": "Nacido hacia 1813",
+  "y": "Por el papel, de hacia 1813",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1813"
    ],
    [
@@ -698,11 +698,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1869",
+  "y": "Por el papel, de hacia 1869",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1869"
    ],
    [
@@ -723,11 +723,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1864",
+  "y": "Por el papel, de hacia 1864",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1864"
    ],
    [
@@ -761,11 +761,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1840",
+  "y": "Por el papel, de hacia 1840",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1840"
    ],
    [
@@ -799,11 +799,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1837",
+  "y": "Por el papel, de hacia 1837",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1837"
    ],
    [
@@ -837,11 +837,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1780",
+  "y": "Por el papel, de hacia 1780",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1780"
    ],
    [
@@ -871,11 +871,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1775",
+  "y": "Por el papel, de hacia 1775",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1775"
    ],
    [
@@ -905,11 +905,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1850",
+  "y": "Por el papel, de hacia 1850",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1850"
    ],
    [
@@ -930,11 +930,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1848",
+  "y": "Por el papel, de hacia 1848",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1848"
    ],
    [
@@ -955,11 +955,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1845",
+  "y": "Por el papel, de hacia 1845",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1845"
    ],
    [
@@ -980,11 +980,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1845",
+  "y": "Por el papel, de hacia 1845",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1845"
    ],
    [
@@ -1005,11 +1005,11 @@ const P={
   "fem": 0,
   "rel": "propietario",
   "cer": "prob",
-  "y": "Nacido hacia 1858",
+  "y": "Por el papel, de hacia 1858",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1858"
    ],
    [
@@ -1034,11 +1034,11 @@ const P={
   "fem": 0,
   "rel": "propietario",
   "cer": "prob",
-  "y": "Nacido hacia 1855",
+  "y": "Por el papel, de hacia 1855",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1855"
    ],
    [
@@ -1063,11 +1063,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1860",
+  "y": "Por el papel, de hacia 1860",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1860"
    ],
    [
@@ -1088,11 +1088,11 @@ const P={
   "fem": 0,
   "rel": "cosechero de vinos",
   "cer": "prob",
-  "y": "Nacido hacia 1865",
+  "y": "Por el papel, de hacia 1865",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1865"
    ],
    [
@@ -1119,11 +1119,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1833",
+  "y": "Por el papel, de hacia 1833",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1833"
    ],
    [
@@ -1157,11 +1157,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1830",
+  "y": "Por el papel, de hacia 1830",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1830"
    ],
    [
@@ -1195,11 +1195,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1805",
+  "y": "Por el papel, de hacia 1805",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1805"
    ],
    [
@@ -1233,11 +1233,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1800",
+  "y": "Por el papel, de hacia 1800",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1800"
    ],
    [
@@ -1291,11 +1291,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1790",
+  "y": "Por el papel, de hacia 1790",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1790"
    ],
    [
@@ -1329,11 +1329,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1785",
+  "y": "Por el papel, de hacia 1785",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1785"
    ],
    [
@@ -1423,11 +1423,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1844",
+  "y": "Por el papel, de hacia 1844",
   "mote": "de Chelva, casado en Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1844"
    ],
    [
@@ -1448,11 +1448,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1810",
+  "y": "Por el papel, de hacia 1810",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1810"
    ],
    [
@@ -1482,11 +1482,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1785",
+  "y": "Por el papel, de hacia 1785",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1785"
    ],
    [
@@ -1516,11 +1516,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1780",
+  "y": "Por el papel, de hacia 1780",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1780"
    ],
    [
@@ -1550,11 +1550,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1768",
+  "y": "Por el papel, de hacia 1768",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1768"
    ],
    [
@@ -1620,11 +1620,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1762",
+  "y": "Por el papel, de hacia 1762",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1762"
    ],
    [
@@ -1690,11 +1690,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1765",
+  "y": "Por el papel, de hacia 1765",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1765"
    ],
    [
@@ -1760,11 +1760,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1760",
+  "y": "Por el papel, de hacia 1760",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1760"
    ],
    [
@@ -1830,11 +1830,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1760",
+  "y": "Por el papel, de hacia 1760",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1760"
    ],
    [
@@ -1900,11 +1900,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1755",
+  "y": "Por el papel, de hacia 1755",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1755"
    ],
    [
@@ -1970,11 +1970,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1755",
+  "y": "Por el papel, de hacia 1755",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1755"
    ],
    [
@@ -2040,11 +2040,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1750",
+  "y": "Por el papel, de hacia 1750",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1750"
    ],
    [
@@ -2110,11 +2110,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1793",
+  "y": "Por el papel, de hacia 1793",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1793"
    ],
    [
@@ -2180,11 +2180,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1790",
+  "y": "Por el papel, de hacia 1790",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1790"
    ],
    [
@@ -2250,11 +2250,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1785",
+  "y": "Por el papel, de hacia 1785",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1785"
    ],
    [
@@ -2320,11 +2320,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1780",
+  "y": "Por el papel, de hacia 1780",
   "mote": "Requena",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1780"
    ],
    [
@@ -2390,11 +2390,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1813",
+  "y": "Por el papel, de hacia 1813",
   "mote": "Villar del Arzobispo",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1813"
    ],
    [
@@ -2415,11 +2415,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1858",
+  "y": "Por el papel, de hacia 1858",
   "mote": "Utiel, calle Doncellas",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1858"
    ],
    [
@@ -2441,11 +2441,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1832",
+  "y": "Por el papel, de hacia 1832",
   "mote": "Villar del Arzobispo",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1832"
    ],
    [
@@ -2475,11 +2475,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1834",
+  "y": "Por el papel, de hacia 1834",
   "mote": "Villar del Arzobispo",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1834"
    ],
    [
@@ -2509,11 +2509,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1833",
+  "y": "Por el papel, de hacia 1833",
   "mote": "Villar del Arzobispo",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1833"
    ],
    [
@@ -2543,11 +2543,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1841",
+  "y": "Por el papel, de hacia 1841",
   "mote": "Marines",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1841"
    ],
    [
@@ -2577,11 +2577,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1837",
+  "y": "Por el papel, de hacia 1837",
   "mote": "Marines",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1837"
    ],
    [
@@ -2611,11 +2611,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1829",
+  "y": "Por el papel, de hacia 1829",
   "mote": "Marines",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1829"
    ],
    [
@@ -2639,110 +2639,6 @@ const P={
     "u_francisco"
    ]
   ]
- },
- "q_juan": {
-  "n": "Juan Troy Tomás",
-  "fem": 0,
-  "rel": "Vecino",
-  "cer": "prob",
-  "y": "Nacido hacia 1870",
-  "mote": "Requena",
-  "d": [
-   [
-    "Nació",
-    "hacia 1870"
-   ],
-   [
-    "Vivía en",
-    "Requena"
-   ]
-  ],
-  "p": [
-   ""
-  ],
-  "s": [
-   "gaz1892"
-  ],
-  "r": []
- },
- "q_atanasio2": {
-  "n": "Vicente Jiménez Pardo",
-  "fem": 0,
-  "rel": "Vecino",
-  "cer": "prob",
-  "y": "Nacido hacia 1870",
-  "mote": "Requena",
-  "d": [
-   [
-    "Nació",
-    "hacia 1870"
-   ],
-   [
-    "Vivía en",
-    "Requena"
-   ]
-  ],
-  "p": [
-   ""
-  ],
-  "s": [
-   "gaz1892"
-  ],
-  "r": []
- },
- "q_emilio": {
-  "n": "Emilio García y Claramunt",
-  "fem": 0,
-  "rel": "juez municipal",
-  "cer": "prob",
-  "y": "Nacido hacia 1865",
-  "mote": "Requena",
-  "d": [
-   [
-    "Nació",
-    "hacia 1865"
-   ],
-   [
-    "Trabajo",
-    "juez municipal"
-   ],
-   [
-    "Vivía en",
-    "Requena"
-   ]
-  ],
-  "p": [
-   "Abogado y juez municipal de Requena en 1893."
-  ],
-  "s": [
-   "gaz1896"
-  ],
-  "r": []
- },
- "q_atanasio": {
-  "n": "Atanasio Navarro Sancho",
-  "fem": 0,
-  "rel": "Vecino",
-  "cer": "prob",
-  "y": "Nacido hacia 1870",
-  "mote": "Utiel",
-  "d": [
-   [
-    "Nació",
-    "hacia 1870"
-   ],
-   [
-    "Vivía en",
-    "Utiel"
-   ]
-  ],
-  "p": [
-   "Es el Navarro más antiguo que hemos podido ver con nombre y dos apellidos en la comarca de Requena. Sale en la Gaceta de Madrid en 1892, como vecino de Utiel."
-  ],
-  "s": [
-   "gaz1892"
-  ],
-  "r": []
  },
  "q_ocho": {
   "n": "Luis, Tadeo, Pilar, Toribia, Bienvenida, Vicente, Hormidas y Milagro",
@@ -2779,11 +2675,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1860",
+  "y": "Por el papel, de hacia 1860",
   "mote": "Utiel",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1860"
    ],
    [
@@ -2813,11 +2709,11 @@ const P={
   "fem": 0,
   "rel": "comerciante",
   "cer": "prob",
-  "y": "Nacido hacia 1856",
+  "y": "Por el papel, de hacia 1856",
   "mote": "Utiel",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1856"
    ],
    [
@@ -2843,224 +2739,6 @@ const P={
    [
     "Hijos",
     "q_ocho"
-   ]
-  ]
- },
- "q_carmen": {
-  "n": "Carmen García de Leonardo é Ibáñez",
-  "fem": 1,
-  "rel": "Vecina",
-  "cer": "prob",
-  "y": "Nacida hacia 1882",
-  "mote": "Requena",
-  "d": [
-   [
-    "Nació",
-    "hacia 1882"
-   ],
-   [
-    "Vivía en",
-    "Requena"
-   ]
-  ],
-  "p": [
-   "Hijo de Nicolasa. El documento de 1896 los nombra a los cuatro y dice que los dos pequeños eran menores de edad."
-  ],
-  "s": [
-   "gaz1896"
-  ],
-  "r": [
-   [
-    "Padres",
-    "q_nicolasa"
-   ],
-   [
-    "¿Hermanos?",
-    "q_elisa"
-   ],
-   [
-    "¿Hermanos?",
-    "q_jose"
-   ],
-   [
-    "¿Hermanos?",
-    "q_fco"
-   ]
-  ]
- },
- "q_fco": {
-  "n": "Francisco García de Leonardo é Ibáñez",
-  "fem": 0,
-  "rel": "Vecino",
-  "cer": "prob",
-  "y": "Nacido hacia 1880",
-  "mote": "Requena",
-  "d": [
-   [
-    "Nació",
-    "hacia 1880"
-   ],
-   [
-    "Vivía en",
-    "Requena"
-   ]
-  ],
-  "p": [
-   "Hijo de Nicolasa. El documento de 1896 los nombra a los cuatro y dice que los dos pequeños eran menores de edad."
-  ],
-  "s": [
-   "gaz1896"
-  ],
-  "r": [
-   [
-    "Padres",
-    "q_nicolasa"
-   ],
-   [
-    "¿Hermanos?",
-    "q_elisa"
-   ],
-   [
-    "¿Hermanos?",
-    "q_jose"
-   ],
-   [
-    "¿Hermanos?",
-    "q_carmen"
-   ]
-  ]
- },
- "q_jose": {
-  "n": "José García de Leonardo é Ibáñez",
-  "fem": 0,
-  "rel": "estudiante",
-  "cer": "prob",
-  "y": "Nacido hacia 1876",
-  "mote": "Requena",
-  "d": [
-   [
-    "Nació",
-    "hacia 1876"
-   ],
-   [
-    "Trabajo",
-    "estudiante"
-   ],
-   [
-    "Vivía en",
-    "Requena"
-   ]
-  ],
-  "p": [
-   "Hijo de Nicolasa. El documento de 1896 los nombra a los cuatro y dice que los dos pequeños eran menores de edad."
-  ],
-  "s": [
-   "gaz1896"
-  ],
-  "r": [
-   [
-    "Padres",
-    "q_nicolasa"
-   ],
-   [
-    "¿Hermanos?",
-    "q_elisa"
-   ],
-   [
-    "¿Hermanos?",
-    "q_fco"
-   ],
-   [
-    "¿Hermanos?",
-    "q_carmen"
-   ]
-  ]
- },
- "q_elisa": {
-  "n": "Elisa García de Leonardo é Ibáñez",
-  "fem": 1,
-  "rel": "sus labores",
-  "cer": "prob",
-  "y": "Nacida hacia 1875",
-  "mote": "Requena",
-  "d": [
-   [
-    "Nació",
-    "hacia 1875"
-   ],
-   [
-    "Trabajo",
-    "sus labores"
-   ],
-   [
-    "Vivía en",
-    "Requena"
-   ]
-  ],
-  "p": [
-   "Hijo de Nicolasa. El documento de 1896 los nombra a los cuatro y dice que los dos pequeños eran menores de edad."
-  ],
-  "s": [
-   "gaz1896"
-  ],
-  "r": [
-   [
-    "Padres",
-    "q_nicolasa"
-   ],
-   [
-    "¿Hermanos?",
-    "q_jose"
-   ],
-   [
-    "¿Hermanos?",
-    "q_fco"
-   ],
-   [
-    "¿Hermanos?",
-    "q_carmen"
-   ]
-  ]
- },
- "q_nicolasa": {
-  "n": "Nicolasa Ibáñez y Plandolid",
-  "fem": 1,
-  "rel": "Vecina",
-  "cer": "prob",
-  "y": "Nacida hacia 1865",
-  "mote": "Requena",
-  "d": [
-   [
-    "Nació",
-    "hacia 1865"
-   ],
-   [
-    "Vivía en",
-    "Requena"
-   ]
-  ],
-  "p": [
-   "Viuda, con cuatro hijos, en 1896. Es de las pocas veces que un papel oficial dice en voz alta que una mujer llevaba la casa."
-  ],
-  "s": [
-   "gaz1896"
-  ],
-  "r": [
-   [
-    "Hijos",
-    "q_elisa"
-   ],
-   [
-    "Hijos",
-    "q_jose"
-   ],
-   [
-    "Hijos",
-    "q_fco"
-   ],
-   [
-    "Hijos",
-    "q_carmen"
    ]
   ]
  },
@@ -3763,7 +3441,7 @@ const F={
    "h": "Hasta dónde se podría llegar",
    "p": [
     "El libro de bautismos más antiguo que se conserva de Requena es de 1532. Los matrimonios arrancan en 1564 y los difuntos en 1554.",
-    "O sea que, si la familia es de Requena y los papeles acompañan, se podría llegar casi al siglo XVI. Cinco siglos. Está todo en la parroquia y en el archivo del pueblo, no en internet, pero existe.",
+    "O sea que, si la familia es de Requena y los papeles acompañan, se podría llegar casi al siglo XVI. Cinco siglos. Parte está ya en internet y gratis: el padrón de 1857 y los libros del registro civil de 1837 a 1870. Lo anterior está en la parroquia y en el archivo del pueblo, pero existe.",
     "En Benaguasil es distinto: el pueblo era morisco y lo vaciaron en 1609, así que allí casi nada es anterior a la repoblación de 1611 y 1613."
    ],
    "s": [
@@ -3773,7 +3451,7 @@ const F={
   {
    "h": "Un aviso para quien vaya a buscar",
    "p": [
-    "Requena pasó de la provincia de Cuenca a la de Valencia en 1851. Pero sus parroquias siguieron dependiendo del obispado de Cuenca hasta mediados del siglo XX.",
+    "Requena pasó de la provincia de Cuenca a la de Valencia en 1851. Pero sus parroquias siguieron dependiendo del obispado de Cuenca hasta 1957.",
     "Eso importa mucho a la hora de buscar: los papeles civiles antiguos pueden estar en Cuenca, y los libros de bautismos siguieron rigiéndose desde allí durante otro siglo. El propio archivo de Requena dice que su archivo arciprestal está hoy en la iglesia del Carmen del pueblo.",
     "Es el tipo de detalle que ahorra un viaje en balde."
    ],
@@ -4142,7 +3820,7 @@ const F={
   },
   {
    "f": "p07",
-   "t": "Puente sobre el río Cabriel en la carretera de Requena a",
+   "t": "Puente sobre el río Cabriel en la carretera de Requena",
    "c": "El puente de hierro sobre el río Cabriel, en la carretera que sale de Requena hacia Cofrentes, encajado entre los cortados del barranco.",
    "y": "probablemente 1900-1930",
    "a": "Biblioteca Valenciana Digital, dominio",
@@ -4250,7 +3928,7 @@ const F={
   },
   {
    "f": "p20",
-   "t": "Environs de Requena, Royaume de",
+   "t": "Environs de Requena, Royaume",
    "c": "Los alrededores de Requena en una litografía francesa de 1824: un camino entre peñas, con dos figuras y unas casas colgadas de la roca.",
    "y": "1824",
    "a": "Biblioteca Valenciana Digital, dominio",
@@ -4259,7 +3937,7 @@ const F={
   },
   {
    "f": "p21",
-   "t": "Rondalla de Mayos hacia 1925 - La Villa de Requena, Arco de",
+   "t": "Rondalla de Mayos hacia 1925 - La Villa de Requena, Arco",
    "c": "La rondalla de los Mayos de Requena, hacia 1925, apretada bajo el arco medieval del callejón de Paniagua, en La Villa: guitarras, bandurrias, un clarinete y las boinas y gorras de todo el pueblo joven.",
    "y": "hacia 1925",
    "a": "Archivo Municipal de Requena, CC",
@@ -4268,7 +3946,7 @@ const F={
   },
   {
    "f": "p25",
-   "t": "Requena desde el aire, vuelo americano Serie B (1956-1957): La",
+   "t": "Requena desde el aire, vuelo americano Serie B (1956-1957)",
    "c": "Requena vista desde un avión en 1956: se distingue perfectamente el ovillo de callejas de La Villa sobre su cerro, la plaza de toros redonda y las manzanas rectas del ensanche.",
    "y": "1956-1957",
    "a": "Instituto Geográfico Nacional, CC BY 4.0",
@@ -4412,7 +4090,7 @@ const F={
   },
   {
    "f": "e13",
-   "t": "Mercado en la Plaza Mayor de",
+   "t": "Mercado en la Plaza Mayor",
    "c": "Día de mercado en la Plaza Mayor de Plasencia (Cáceres): los cántaros y las cazuelas de barro puestos en el suelo, y la gente regateando.",
    "y": "entre 1950 y 1960",
    "a": "No consta. Archivo de la Diputación Provincial",
@@ -4424,7 +4102,7 @@ const F={
    "t": "Feria de ganado en Trujillo",
    "c": "La feria de ganado de Trujillo (Cáceres) a principios del siglo XX: bueyes echados a la sombra y carros hasta donde alcanza la vista.",
    "y": "hacia 1900-1920",
-   "a": "Colección de la Diputación Provincial de",
+   "a": "Colección de la Diputación Provincial",
    "u": "https://www.europeana.eu/es/item/1041/https___hispana_mcu_es_lod_oai_archivos_dip_caceres_es_00113932_ent0",
    "k": "La España de entonces"
   },
@@ -4466,7 +4144,7 @@ const F={
   },
   {
    "f": "e19",
-   "t": "Mujeres con cántaros cerca de un",
+   "t": "Mujeres con cántaros cerca",
    "c": "Una mujer y una niña descansan con los cántaros sobre el pretil, cerca del pozo. Provincia de Cáceres, primer tercio del siglo XX.",
    "y": "entre 1900 y 1930",
    "a": "Antonio González Martín-Gamero (1880-1949)",
@@ -4484,7 +4162,7 @@ const F={
   },
   {
    "f": "e21",
-   "t": "Sant Mateu. Bodega Cooperativa en",
+   "t": "Sant Mateu. Bodega Cooperativa",
    "c": "Carros tirados por mulas esperan su turno, cargados de uva, a la puerta de la bodega cooperativa de Sant Mateu (Castellón) en tiempo de vendimia.",
    "y": "Sin fecha",
    "a": "No consta. Archivo de la Diputación Provincial",
@@ -4610,7 +4288,7 @@ const F={
   },
   {
    "f": "dc05",
-   "t": "Madoz, 1849: Requena, partido judicial de la provincia de",
+   "t": "Madoz, 1849: Requena, partido judicial de la provincia",
    "c": "La página donde empieza el artículo de Requena en el gran diccionario de Pascual Madoz. Lo primero que dice es lo que más sorprende hoy: que Requena era de la PROVINCIA Y EL OBISPADO DE CUENCA. No pasó a Valencia hasta 1851. Por eso los papeles viejos de Requena hay que buscarlos en Cuenca.",
    "y": "1849 (tomo XIII)",
    "a": "Dominio público",
@@ -4619,7 +4297,7 @@ const F={
   },
   {
    "f": "dc06",
-   "t": "Madoz, 1849: la tabla de distancias del partido de Requena y el comienzo de la",
+   "t": "Madoz, 1849: la tabla de distancias del partido de Requena y el comienzo",
    "c": "Una página preciosa de ver: arriba, un cuadro triangular de leguas que dice cuánto hay de cada pueblo a cada pueblo del partido de Requena (Camporrobles, Caudete, Enguídanos, Fuenterrobles, Minglanilla, Pesquera, Puebla del Salvador, Utiel, Venta del Moro, Villargordo de Cabriel, Villarpardo, Villarta) y de todos ellos a Cuenca, a Albacete y a Madrid: 41 leguas hasta la Corte. Debajo empieza la descripción de la ciudad, con sus tres barrios: la Villa, las Peñas y el Arrabal.",
    "y": "1849 (tomo XIII)",
    "a": "Dominio público",
@@ -4636,17 +4314,8 @@ const F={
    "k": "Papeles antiguos"
   },
   {
-   "f": "dc15",
-   "t": "Lámina de Cavanilles: el Turia se lleva el Puente del Mar, 5 de noviembre de 1776",
-   "c": "Un grabado al cobre de 1795, dibujado por el propio Cavanilles, que muestra el Puente del Mar de Valencia roto por una riada del Turia la noche del 5 de noviembre de 1776. No es de Benaguasil, pero es el mismo río que riega su huerta, el que trae el agua de la acequia y el que de vez en cuando se lo lleva todo. Es la estampa más bonita del libro y queda muy bien como fondo.",
-   "y": "1795 (la riada es de 1776)",
-   "a": "Dominio público",
-   "u": "https://archive.org/details/observaciones-sobre-la-historia-natural-del-reyno-de-valencia/page/n180",
-   "k": "Papeles antiguos"
-  },
-  {
    "f": "hu16",
-   "t": "Barracas en la Huerta, Ruzafa :",
+   "t": "Barracas en la Huerta, Ruzafa",
    "c": "Postal coloreada de una barraca de la huerta de Ruzafa, en Valencia, bajo un árbol grande. De las que se mandaban por correo a los parientes.",
    "y": "[entre 1900 y 1950?]",
    "a": "sin autor en la ficha (postal editada en Valencia), dominio",
@@ -4655,7 +4324,7 @@ const F={
   },
   {
    "f": "hu17",
-   "t": "Recolección de la naranja :",
+   "t": "Recolección de la naranja",
    "c": "La recolección de la naranja en la huerta de Valencia: los hombres y los chiquillos se llevan al hombro los capazos llenos por el camino del naranjal. Es la postal número 123 del fotógrafo Durá.",
    "y": "1936",
    "a": "Durá (editor de la postal), dominio",
@@ -4664,7 +4333,7 @@ const F={
   },
   {
    "f": "hu18",
-   "t": "Cooperativa naranjera \"La Paz\" :",
+   "t": "Cooperativa naranjera \"La Paz\"",
    "c": "Etiqueta de caja de naranjas de la Cooperativa Naranjera \"La Paz\" de Guadasuar: una valenciana con el ramo de azahar y naranjas y, detrás, una barraca y el campo. Con etiquetas así viajaban las naranjas valencianas a media Europa.",
    "y": "entre 1919 y 1928",
    "a": "Litografía A. Ruiz, Valencia, dominio",
@@ -4682,20 +4351,11 @@ const F={
   },
   {
    "f": "mp01",
-   "t": "Planimetria del termino de Requena, Instituto Geografico y",
+   "t": "Planimetria del termino de Requena, Instituto Geografico",
    "c": "El plano a mano de Requena, acabado el 1 de febrero de 1903. Un topografo recorrio el termino con una libreta y fue poniendo el nombre de cada cosa: la Fuente de Flores, El Regajo, las Ollerias, la Casa del Trillero, la Casa de Pichel, los Hondos del Pino, el Capote, el Gollizno. Si una familia vivia en el campo, su casa esta aqui dibujada y escrita.",
    "y": "1903 (1 de febrero)",
    "a": "Instituto Geográfico Nacional",
-   "u": "https://www.ign.es/wms/minutas-cartograficas?request=GetCapabilities&service=WMS",
-   "k": "Mapas antiguos"
-  },
-  {
-   "f": "mp02",
-   "t": "Planimetria del termino de Benaguasil, Instituto Geografico y",
-   "c": "El mismo trabajo, en Benaguasil, acabado el 22 de noviembre de 1905. Aqui los nombres estan en valenciano: Topairet, Picador, Els Yesares, Cremals, el Marjal, el Fondo, la Senda de Beniaro. En medio del plano, el cerro de Montiel con su ermita, y cruzandolo todo la acequia de Benaguacil, que es la que da de beber a la huerta desde hace siglos.",
-   "y": "1905 (22 de noviembre)",
-   "a": "Instituto Geográfico Nacional",
-   "u": "https://www.ign.es/wms/minutas-cartograficas?request=GetCapabilities&service=WMS",
+   "u": "",
    "k": "Mapas antiguos"
   },
   {
@@ -4703,22 +4363,22 @@ const F={
    "t": "Requena, Benaguacil y la raya de Castilla, en el mapa de Tomas Lopez",
    "c": "Una franja del gran mapa del Reyno de Valencia que grabo Tomas Lopez en 1788. A la izquierda, fuera del reino, Utiel y Requena; a la derecha, dentro, Benaguacil y la Puebla de Benaguacil, Liria y Valencia con su Albufera. Y en medio, escrito con letra fina sobre el camino de Madrid, el detalle que lo explica todo: 'Mojon divisorio de Castilla y Valencia'.",
    "y": "1788",
-   "a": "«Public domain» (plantillas PD-old-100-expired y CC-PD-Mark en la",
+   "a": "«Public domain» (plantillas PD-old-100-expired y CC-PD-Mark",
    "u": "https://commons.wikimedia.org/wiki/File:(Composite_map)_Mapa_geografico_del_reyno_de_Valencia_-_dividido_en_sus_trece_Gobernaciones_o_Partidos_..._Por_Don_Thomas_(IA_dr_composite-map-mapa-geografico-del-reyno-de-valencia-dividido-en-sus-tre-11510110).jpg",
    "k": "Mapas antiguos"
   },
   {
    "f": "mp04",
-   "t": "El Reyno de Valencia dividido en sus dos goviernos, 1752 (segun el",
+   "t": "El Reyno de Valencia dividido en sus dos goviernos, 1752 (segun",
    "c": "Un mapa de 1752 que mira al oeste en vez de al norte, asi que la costa queda abajo y el mar a los pies. En la cartela hay dos galeones, una serpiente marina y un triton con tridente. Si se busca despacio aparecen los dos pueblos: 'Requena' bajo la palabra CASTILLA, y 'Benaguacil' en la huerta, al lado de Benisanos y de Liria.",
    "y": "1752",
-   "a": "«Public domain» (PD-old-100-expired y PD-scan en la ficha de",
+   "a": "«Public domain» (PD-old-100-expired y PD-scan en la ficha",
    "u": "https://commons.wikimedia.org/wiki/File:El_reyno_de_Valencia_dividido_en_sus_dos_goviernos_(1752).jpg",
    "k": "Mapas antiguos"
   },
   {
    "f": "mp05",
-   "t": "Environs de Requena, Royaume de",
+   "t": "Environs de Requena, Royaume",
    "c": "La imagen mas antigua que tenemos de Requena, de 1824. Unas casas agarradas a la pena en la entrada del pueblo, dos figuras pequenas en el camino, pitas y una palmera al fondo. La dibujo el general Bacler d'Albe, que fue el cartografo de Napoleon y estuvo en la guerra de Espana: es la lamina 70 del tomo II de sus 'Recuerdos pintorescos'.",
    "y": "1824",
    "a": "Dominio público",
@@ -4731,43 +4391,25 @@ const F={
    "c": "Requena vista desde arriba a mitad del siglo XX. En verde, la huerta larga y estrecha que va siguiendo el rio; en rojo, el caserio y la carretera de Madrid a Valencia que pasa por debajo del pueblo; y alrededor, nombres que llevan siglos ahi: Fuencaliente, El Regajo, la Fuente de Flores, el Capote, San Blas, Casa Blanca.",
    "y": "1951 (hoja 720 'Requena'; hay",
    "a": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN')",
-   "u": "https://www.ign.es/wms/primera-edicion-mtn?request=GetCapabilities&service=WMS",
-   "k": "Mapas antiguos"
-  },
-  {
-   "f": "mp07",
-   "t": "Benaguasil en la primera edicion del Mapa Topografico Nacional 1:50.000",
-   "c": "Benaguasil a mitad del siglo XX, con su casco apretado en rojo, la estacion del trenet al lado, el cerro de Montiel a poniente y toda la huerta cruzada de acequias azules. Alrededor, los nombres de siempre: Picador, BenialI, El Campes, El Fondo, Els Cremants, la Nahora.",
-   "y": "1951 (hoja 695 'Liria'; hay ta",
-   "a": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN')",
-   "u": "https://www.ign.es/wms/primera-edicion-mtn?request=GetCapabilities&service=WMS",
+   "u": "",
    "k": "Mapas antiguos"
   },
   {
    "f": "mp08",
-   "t": "Minuta cartografica de la hoja 695 (Liria):",
+   "t": "Minuta cartografica de la hoja 695 (Liria)",
    "c": "La minuta: el borrador dibujado a mano del que luego salio el mapa impreso. Esta en tinta sepia y verde, sin colores chillones, y se lee todavia mejor: 'Acequia de Benaguacil', 'Marjal', 'Montiel', 'Villamarchante', 'Els Cremants'. Tiene el aire de un cuaderno de campo.",
    "y": "1950 (ano de edicion de la min",
    "a": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN'",
-   "u": "https://www.ign.es/wms/primera-edicion-mtn?request=GetCapabilities&service=WMS",
+   "u": "",
    "k": "Mapas antiguos"
   },
   {
    "f": "mp09",
-   "t": "Minuta cartografica de la hoja 720:",
+   "t": "Minuta cartografica de la hoja 720",
    "c": "La version a mano de la hoja de Requena, en sepia y verde. Los mismos caminos y las mismas casas que el mapa impreso, pero con letra de pluma.",
    "y": "1950 (ano de edicion de la min",
    "a": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN'",
-   "u": "https://www.ign.es/wms/primera-edicion-mtn?request=GetCapabilities&service=WMS",
-   "k": "Mapas antiguos"
-  },
-  {
-   "f": "mp10",
-   "t": "Ntra. Sra. de Montiel, venerada en la Villa de",
-   "c": "La Virgen de Montiel, la patrona del cerro que se ve desde toda la huerta de Benaguasil. Un grabado del siglo XVIII, firmado 'Romero', con la Virgen en su altar, corona de doce estrellas y el Nino en el brazo derecho, y a sus pies dos religiosas de rodillas. Es la estampa que la gente del pueblo tenia en casa.",
-   "y": "siglo XVIII (la Biblioteca Val",
-   "a": "Dominio público",
-   "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=6962",
+   "u": "",
    "k": "Mapas antiguos"
   },
   {
@@ -4781,7 +4423,7 @@ const F={
   },
   {
    "f": "vn01",
-   "t": "Rondalla de Mayos hacia 1925 - La Villa de Requena, arco del callejon de",
+   "t": "Rondalla de Mayos hacia 1925 - La Villa de Requena, arco del callejon",
    "c": "Una rondalla de mayos hacia 1925, apretada bajo el arco medieval del callejon de Paniagua, en La Villa, el casco viejo de Requena. Son unos treinta mozos con gorra: guitarras, una bandurria, un violin, un clarinete y una flauta. Los mayos se cantaban la noche del 30 de abril, de puerta en puerta, y esta es la foto mas viva que hemos encontrado de la Requena de aquellos anos.",
    "y": "hacia 1925",
    "a": "Archivo Municipal de Requena, CC BY-SA 4.0",
@@ -4844,7 +4486,7 @@ const F={
   },
   {
    "f": "vn08",
-   "t": "Requena. - 17. - Plaza portal de",
+   "t": "Requena. - 17. - Plaza portal",
    "c": "El dia de mercado en la plaza del Portal de Madrid, en Requena: toldos de lona, puestos en el suelo, serones, una caballeria cargada en primer termino y muchisima gente. La plaza esta cerrada por casas de tres alturas y por el caseron grande del fondo. Es la Requena de trabajo, no la de postal bonita.",
    "y": "Sin fecha",
    "a": "Biblioteca Valenciana Digital, dominio",
@@ -4871,7 +4513,7 @@ const F={
   },
   {
    "f": "vn11",
-   "t": "Requena (Valencia). - Plaza de",
+   "t": "Requena (Valencia). - Plaza",
    "c": "La plaza de toros de Requena, de ladrillo y arqueria, vista desde fuera y rodeada de campo sembrado. Las fiestas de agosto de toda la vida.",
    "y": "Sin fecha",
    "a": "Biblioteca Valenciana Digital, dominio",
@@ -4898,7 +4540,7 @@ const F={
   },
   {
    "f": "vn14",
-   "t": "Utiel. - «La Noria» hermosa granja agricola, inmediata a la",
+   "t": "Utiel. - «La Noria» hermosa granja agricola, inmediata",
    "c": "La granja de La Noria, a las afueras de Utiel: una casa de recreo con galeria y tejados de pizarra, un camino recto entre setos y, a los lados, las vinas y el arbolado. La cara amable del negocio del vino.",
    "y": "Sin fecha",
    "a": "Biblioteca Valenciana Digital, dominio",
@@ -4934,7 +4576,7 @@ const F={
   },
   {
    "f": "vn18",
-   "t": "Siete Aguas. - 4. - Fuente del",
+   "t": "Siete Aguas. - 4. - Fuente",
    "c": "El camino de la fuente del Garbanzo, con su muro de piedra, y dos hombres parados: uno sentado en el pretil y otro de pie, saludando. Detras, la ladera con los bancales.",
    "y": "Sin fecha",
    "a": "Biblioteca Valenciana Digital, dominio",
@@ -4952,7 +4594,7 @@ const F={
   },
   {
    "f": "vn20",
-   "t": "Siete Aguas. - 7. - Fuente de la",
+   "t": "Siete Aguas. - 7. - Fuente",
    "c": "El barranco de la fuente de la Tejeria, con el camino subiendo entre penas y arboles y, abajo a la derecha, un grupo de mujeres con faldas largas junto al agua: el lavadero.",
    "y": "Sin fecha",
    "a": "Biblioteca Valenciana Digital, dominio",
@@ -4979,7 +4621,7 @@ const F={
   },
   {
    "f": "vn23",
-   "t": "Fuente Podrida (Requena). - 3. - Llegada del",
+   "t": "Fuente Podrida (Requena). - 3. - Llegada",
    "c": "La llegada del automovil al balneario de Fuente Podrida, en el termino de Requena: un coche descapotado de los primeros, y todo el mundo -senoras de blanco, ninos, el personal de la casa- saliendo al patio a verlo. El dia que el siglo XX entro en el campo de Requena.",
    "y": "Sin fecha",
    "a": "Biblioteca Valenciana Digital, dominio",
@@ -4988,7 +4630,7 @@ const F={
   },
   {
    "f": "vn24",
-   "t": "Fuente Podrida (Requena). - Vista posterior del",
+   "t": "Fuente Podrida (Requena). - Vista posterior",
    "c": "El balneario de Fuente Podrida por detras, con sus edificios blancos, y delante un bancal entero plantado en lineas rectisimas. Monte y mas monte al fondo. Requena tambien era esto.",
    "y": "1911",
    "a": "Biblioteca Valenciana Digital, dominio",
@@ -5075,26 +4717,6 @@ const F={
   [
    "anaM+javier",
    "pablo",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_elisa",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_jose",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_fco",
-   1
-  ],
-  [
-   "q_nicolasa",
-   "q_carmen",
    1
   ],
   [
@@ -5394,26 +5016,6 @@ const F={
    3506,
    1780
   ],
-  "q_nicolasa": [
-   675,
-   2670
-  ],
-  "q_elisa": [
-   306,
-   3050
-  ],
-  "q_jose": [
-   552,
-   3050
-  ],
-  "q_fco": [
-   798,
-   3050
-  ],
-  "q_carmen": [
-   1044,
-   3050
-  ],
   "q_tomas": [
    1386,
    2670
@@ -5425,22 +5027,6 @@ const F={
   "q_ocho": [
    1567,
    3050
-  ],
-  "q_atanasio": [
-   2090,
-   2670
-  ],
-  "q_emilio": [
-   2336,
-   2670
-  ],
-  "q_atanasio2": [
-   2582,
-   2670
-  ],
-  "q_juan": [
-   2828,
-   2670
   ],
   "u_simeon": [
    3170,
@@ -5722,7 +5308,7 @@ const F={
   ],
   [
    2430,
-   "En 1857"
+   "Vecinos de Requena y su comarca, de 1837 a 1960"
   ]
  ],
  "grupos": [
@@ -5741,7 +5327,7 @@ const F={
   [
    3100,
    2450,
-   "Las casas de Requena en 1857",
+   "Otras casas con nuestros apellidos",
    "#7d7169"
   ]
  ],
@@ -5795,33 +5381,12 @@ const F={
   ],
   [
    [
-    "q_nicolasa",
-    "q_elisa",
-    "q_jose",
-    "q_fco",
-    "q_carmen"
-   ],
-   "#7d7169",
-   "La casa de la viuda Nicolasa, 1896"
-  ],
-  [
-   [
     "q_tomas",
     "q_salva",
     "q_ocho"
    ],
    "#7d7169",
    "Ocho hermanos en Utiel, 1893"
-  ],
-  [
-   [
-    "q_atanasio",
-    "q_emilio",
-    "q_atanasio2",
-    "q_juan"
-   ],
-   "#7d7169",
-   "Otros vecinos de la comarca"
   ],
   [
    [
@@ -6004,18 +5569,9 @@ const F={
   "carla": "#a35c16",
   "pablo": "#a35c16",
   "javier": "#6d2a45",
-  "q_nicolasa": "#7d7169",
-  "q_elisa": "#7d7169",
-  "q_jose": "#7d7169",
-  "q_fco": "#7d7169",
-  "q_carmen": "#7d7169",
   "q_tomas": "#7d7169",
   "q_salva": "#7d7169",
   "q_ocho": "#7d7169",
-  "q_atanasio": "#7d7169",
-  "q_emilio": "#7d7169",
-  "q_atanasio2": "#7d7169",
-  "q_juan": "#7d7169",
   "u_simeon": "#7d7169",
   "u_vicente": "#7d7169",
   "u_francisco": "#7d7169",
@@ -6112,7 +5668,7 @@ const F={
    1940
   ],
   [
-   "Las casas de Requena",
+   "Las otras casas",
    894,
    2900
   ]

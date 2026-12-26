@@ -6,7 +6,7 @@ const P={
   "rel": "cabeza de casa",
   "cer": "prob",
   "y": "",
-  "mote": "",
+  "mote": "La Pobla de Vallbona, 1646",
   "d": [
    [
     "Trabajo",
@@ -14,7 +14,7 @@ const P={
    ]
   ],
   "p": [
-   "Gomes es como se escribía Gómez en valenciano."
+   "Vecino de La Pobla de Vallbona en el vecindario de 1646, escrito en valenciano. Es la gente más antigua de toda la búsqueda con nombre y apellido."
   ],
   "s": [
    "benag1646"
@@ -27,7 +27,7 @@ const P={
   "rel": "cabeza de casa",
   "cer": "prob",
   "y": "",
-  "mote": "",
+  "mote": "La Pobla de Vallbona, 1646",
   "d": [
    [
     "Trabajo",
@@ -35,7 +35,7 @@ const P={
    ]
   ],
   "p": [
-   ""
+   "Vecino de La Pobla de Vallbona en el vecindario de 1646, escrito en valenciano. Es la gente más antigua de toda la búsqueda con nombre y apellido."
   ],
   "s": [
    "benag1646"
@@ -48,7 +48,7 @@ const P={
   "rel": "cabeza de casa",
   "cer": "prob",
   "y": "",
-  "mote": "",
+  "mote": "La Pobla de Vallbona, 1646",
   "d": [
    [
     "Trabajo",
@@ -56,7 +56,7 @@ const P={
    ]
   ],
   "p": [
-   "Llevaba la casa ella sola. En aquellas listas las viudas salen con el nombre del marido."
+   "Vecino de La Pobla de Vallbona en el vecindario de 1646, escrito en valenciano. Es la gente más antigua de toda la búsqueda con nombre y apellido."
   ],
   "s": [
    "benag1646"
@@ -69,7 +69,7 @@ const P={
   "rel": "cabeza de casa",
   "cer": "prob",
   "y": "",
-  "mote": "",
+  "mote": "La Pobla de Vallbona, 1646",
   "d": [
    [
     "Trabajo",
@@ -77,7 +77,7 @@ const P={
    ]
   ],
   "p": [
-   "Sale en el vecindario de 1646, escrito a la valenciana: «Jh.» delante quiere decir «Jaume», o sea casa."
+   "Vecino de La Pobla de Vallbona en el vecindario de 1646, escrito en valenciano. Es la gente más antigua de toda la búsqueda con nombre y apellido."
   ],
   "s": [
    "benag1646"
@@ -89,11 +89,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1888",
+  "y": "Por el papel, de hacia 1888",
   "mote": "Llíria",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1888"
    ],
    [
@@ -114,11 +114,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1888",
+  "y": "Por el papel, de hacia 1888",
   "mote": "Llíria",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1888"
    ],
    [
@@ -139,11 +139,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1857",
+  "y": "Por el papel, de hacia 1857",
   "mote": "Llíria",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1857"
    ],
    [
@@ -164,11 +164,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1857",
+  "y": "Por el papel, de hacia 1857",
   "mote": "Llíria",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1857"
    ],
    [
@@ -189,11 +189,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1857",
+  "y": "Por el papel, de hacia 1857",
   "mote": "Llíria",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1857"
    ],
    [
@@ -214,11 +214,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1857",
+  "y": "Por el papel, de hacia 1857",
   "mote": "Llíria",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1857"
    ],
    [
@@ -240,11 +240,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1880",
+  "y": "Por el papel, de hacia 1880",
   "mote": "Vilamarxant",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1880"
    ],
    [
@@ -265,11 +265,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1850",
+  "y": "Por el papel, de hacia 1850",
   "mote": "Llíria",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1850"
    ],
    [
@@ -291,11 +291,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1857",
+  "y": "Por el papel, de hacia 1857",
   "mote": "Llíria",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1857"
    ],
    [
@@ -329,11 +329,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1852",
+  "y": "Por el papel, de hacia 1852",
   "mote": "Llíria",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1852"
    ],
    [
@@ -367,11 +367,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1850",
+  "y": "Por el papel, de hacia 1850",
   "mote": "Llíria",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1850"
    ],
    [
@@ -405,11 +405,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1857",
+  "y": "Por el papel, de hacia 1857",
   "mote": "Llíria",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1857"
    ],
    [
@@ -443,11 +443,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1880",
+  "y": "Por el papel, de hacia 1880",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1880"
    ],
    [
@@ -469,11 +469,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1853",
+  "y": "Por el papel, de hacia 1853",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1853"
    ],
    [
@@ -499,11 +499,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1850",
+  "y": "Por el papel, de hacia 1850",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1850"
    ],
    [
@@ -529,11 +529,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1856",
+  "y": "Por el papel, de hacia 1856",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1856"
    ],
    [
@@ -575,11 +575,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1854",
+  "y": "Por el papel, de hacia 1854",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1854"
    ],
    [
@@ -621,11 +621,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1852",
+  "y": "Por el papel, de hacia 1852",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1852"
    ],
    [
@@ -667,11 +667,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1850",
+  "y": "Por el papel, de hacia 1850",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1850"
    ],
    [
@@ -785,11 +785,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1893",
+  "y": "Por el papel, de hacia 1893",
   "mote": "Sabadell",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1893"
    ],
    [
@@ -823,11 +823,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1890",
+  "y": "Por el papel, de hacia 1890",
   "mote": "Sabadell",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1890"
    ],
    [
@@ -889,11 +889,11 @@ const P={
   "fem": 0,
   "rel": "fabricante de tejidos",
   "cer": "prob",
-  "y": "Nacido hacia 1860",
+  "y": "Por el papel, de hacia 1860",
   "mote": "Sabadell",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1860"
    ],
    [
@@ -931,11 +931,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1880",
+  "y": "Por el papel, de hacia 1880",
   "mote": "Terrassa",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1880"
    ],
    [
@@ -961,11 +961,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1878",
+  "y": "Por el papel, de hacia 1878",
   "mote": "Terrassa",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1878"
    ],
    [
@@ -991,11 +991,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1846",
+  "y": "Por el papel, de hacia 1846",
   "mote": "Terrassa, calle Quemada, 4",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1846"
    ],
    [
@@ -1016,11 +1016,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1819",
+  "y": "Por el papel, de hacia 1819",
   "mote": "Terrassa, calle Quemada, 4",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1819"
    ],
    [
@@ -1042,11 +1042,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1900",
+  "y": "Por el papel, de hacia 1900",
   "mote": "Llíria",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1900"
    ],
    [
@@ -1067,11 +1067,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1895",
+  "y": "Por el papel, de hacia 1895",
   "mote": "Llíria",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1895"
    ],
    [
@@ -1092,11 +1092,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1886",
+  "y": "Por el papel, de hacia 1886",
   "mote": "Llíria",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1886"
    ],
    [
@@ -1117,11 +1117,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1886",
+  "y": "Por el papel, de hacia 1886",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1886"
    ],
    [
@@ -1151,11 +1151,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1875",
+  "y": "Por el papel, de hacia 1875",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1875"
    ],
    [
@@ -1185,11 +1185,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1870",
+  "y": "Por el papel, de hacia 1870",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1870"
    ],
    [
@@ -1219,11 +1219,11 @@ const P={
   "fem": 0,
   "rel": "cabeza de familia",
   "cer": "prob",
-  "y": "Nacido hacia 1885",
+  "y": "Por el papel, de hacia 1885",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1885"
    ],
    [
@@ -1257,11 +1257,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1880",
+  "y": "Por el papel, de hacia 1880",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1880"
    ],
    [
@@ -1291,11 +1291,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1875",
+  "y": "Por el papel, de hacia 1875",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1875"
    ],
    [
@@ -1325,11 +1325,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1890",
+  "y": "Por el papel, de hacia 1890",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1890"
    ],
    [
@@ -1359,11 +1359,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1888",
+  "y": "Por el papel, de hacia 1888",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1888"
    ],
    [
@@ -1393,11 +1393,11 @@ const P={
   "fem": 0,
   "rel": "cabeza de familia",
   "cer": "prob",
-  "y": "Nacido hacia 1885",
+  "y": "Por el papel, de hacia 1885",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1885"
    ],
    [
@@ -1431,11 +1431,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1900",
+  "y": "Por el papel, de hacia 1900",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1900"
    ],
    [
@@ -1461,11 +1461,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1875",
+  "y": "Por el papel, de hacia 1875",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1875"
    ],
    [
@@ -1492,11 +1492,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1847",
+  "y": "Por el papel, de hacia 1847",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1847"
    ],
    [
@@ -1534,11 +1534,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1845",
+  "y": "Por el papel, de hacia 1845",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1845"
    ],
    [
@@ -1576,11 +1576,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1843",
+  "y": "Por el papel, de hacia 1843",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1843"
    ],
    [
@@ -1682,11 +1682,11 @@ const P={
   "fem": 0,
   "rel": "propietario",
   "cer": "prob",
-  "y": "Nacido hacia 1852",
+  "y": "Por el papel, de hacia 1852",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1852"
    ],
    [
@@ -1724,11 +1724,11 @@ const P={
   "fem": 0,
   "rel": "propietario",
   "cer": "prob",
-  "y": "Nacido hacia 1850",
+  "y": "Por el papel, de hacia 1850",
   "mote": "Benaguasil",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1850"
    ],
    [
@@ -1822,11 +1822,11 @@ const P={
   "fem": 0,
   "rel": "alcalde de Benaguasil",
   "cer": "prob",
-  "y": "Nacido hacia 1865",
+  "y": "Por el papel, de hacia 1865",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1865"
    ],
    [
@@ -1848,11 +1848,11 @@ const P={
   "fem": 0,
   "rel": "concejal de Benaguasil",
   "cer": "prob",
-  "y": "Nacido hacia 1860",
+  "y": "Por el papel, de hacia 1860",
   "mote": "",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1860"
    ],
    [
@@ -1874,11 +1874,11 @@ const P={
   "fem": 0,
   "rel": "labrador",
   "cer": "prob",
-  "y": "Nacido hacia 1860",
+  "y": "Por el papel, de hacia 1860",
   "mote": "Casilla 24, en el campo",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1860"
    ],
    [
@@ -1912,11 +1912,11 @@ const P={
   "fem": 0,
   "rel": "labrador",
   "cer": "prob",
-  "y": "Nacido hacia 1860",
+  "y": "Por el papel, de hacia 1860",
   "mote": "Casilla 23, en el campo",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1860"
    ],
    [
@@ -1950,11 +1950,11 @@ const P={
   "fem": 0,
   "rel": "labrador",
   "cer": "prob",
-  "y": "Nacido hacia 1860",
+  "y": "Por el papel, de hacia 1860",
   "mote": "Casilla 22, en el campo",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1860"
    ],
    [
@@ -1983,70 +1983,16 @@ const P={
    ]
   ]
  },
- "a_isidoro": {
-  "n": "Isidoro Arús Jube",
-  "fem": 0,
-  "rel": "maestro",
-  "cer": "prob",
-  "y": "Nacido hacia 1884",
-  "mote": "provincia de Barcelona",
-  "d": [
-   [
-    "Nació",
-    "hacia 1884"
-   ],
-   [
-    "Trabajo",
-    "maestro"
-   ],
-   [
-    "Vivía en",
-    "provincia de Barcelona"
-   ]
-  ],
-  "p": [
-   "Maestro de escuela. Se jubiló en 1948."
-  ],
-  "s": [
-   "cornella58"
-  ],
-  "r": []
- },
- "a_miguel": {
-  "n": "Miguel Arús Galobardes",
-  "fem": 0,
-  "rel": "Vecino",
-  "cer": "prob",
-  "y": "Nacido hacia 1915",
-  "mote": "Santa Coloma de Gramenet",
-  "d": [
-   [
-    "Nació",
-    "hacia 1915"
-   ],
-   [
-    "Vivía en",
-    "Santa Coloma de Gramenet"
-   ]
-  ],
-  "p": [
-   "Mozo del reemplazo de 1936, así que nació hacia 1915: la misma generación que los padres del abuelo Francisco."
-  ],
-  "s": [
-   "cornella58"
-  ],
-  "r": []
- },
  "a_juan": {
   "n": "Juan Arús Borrás",
   "fem": 0,
   "rel": "propietario",
   "cer": "prob",
-  "y": "Nacido hacia 1915",
+  "y": "Por el papel, de hacia 1915",
   "mote": "Cornellà de Llobregat",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1915"
    ],
    [
@@ -2071,11 +2017,11 @@ const P={
   "fem": 0,
   "rel": "hostelería",
   "cer": "prob",
-  "y": "Nacido hacia 1913",
+  "y": "Por el papel, de hacia 1913",
   "mote": "camarero, de Barcelona a Alcira",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1913"
    ],
    [
@@ -2103,11 +2049,11 @@ const P={
   "fem": 0,
   "rel": "médico",
   "cer": "prob",
-  "y": "Nacido hacia 1860",
+  "y": "Por el papel, de hacia 1860",
   "mote": "Barcelona",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1860"
    ],
    [
@@ -2137,11 +2083,11 @@ const P={
   "fem": 0,
   "rel": "notario",
   "cer": "prob",
-  "y": "Nacido hacia 1850",
+  "y": "Por el papel, de hacia 1850",
   "mote": "Vilassar de Mar",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1850"
    ],
    [
@@ -2171,11 +2117,11 @@ const P={
   "fem": 0,
   "rel": "poeta",
   "cer": "prob",
-  "y": "Nacido hacia 1891",
+  "y": "Por el papel, de hacia 1891",
   "mote": "Castellar del Vallès",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1891"
    ],
    [
@@ -2210,11 +2156,11 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Nacida hacia 1865",
+  "y": "Por el papel, de hacia 1865",
   "mote": "Castellar del Vallès",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1865"
    ],
    [
@@ -2244,11 +2190,11 @@ const P={
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Nacido hacia 1862",
+  "y": "Por el papel, de hacia 1862",
   "mote": "Castellar del Vallès",
   "d": [
    [
-    "Nació",
+    "Debió de nacer",
     "hacia 1862"
    ],
    [
@@ -3477,7 +3423,7 @@ const F={
  "album": [
   {
    "f": "benaguasil",
-   "t": "Benaguasil, desde la Pobla de",
+   "t": "Benaguasil, desde la Pobla",
    "c": "El pueblo al atardecer. No es una foto antigua, pero es el sitio donde todo apunta que vivieron los Castillo y los Cervera.",
    "y": "2016",
    "a": "Enrique Íñiguez Rodríguez (Qoan), CC BY-SA 3.0",
@@ -3630,7 +3576,7 @@ const F={
   },
   {
    "f": "e13",
-   "t": "Mercado en la Plaza Mayor de",
+   "t": "Mercado en la Plaza Mayor",
    "c": "Día de mercado en la Plaza Mayor de Plasencia (Cáceres): los cántaros y las cazuelas de barro puestos en el suelo, y la gente regateando.",
    "y": "entre 1950 y 1960",
    "a": "No consta. Archivo de la Diputación Provincial",
@@ -3642,7 +3588,7 @@ const F={
    "t": "Feria de ganado en Trujillo",
    "c": "La feria de ganado de Trujillo (Cáceres) a principios del siglo XX: bueyes echados a la sombra y carros hasta donde alcanza la vista.",
    "y": "hacia 1900-1920",
-   "a": "Colección de la Diputación Provincial de",
+   "a": "Colección de la Diputación Provincial",
    "u": "https://www.europeana.eu/es/item/1041/https___hispana_mcu_es_lod_oai_archivos_dip_caceres_es_00113932_ent0",
    "k": "La España de entonces"
   },
@@ -3684,7 +3630,7 @@ const F={
   },
   {
    "f": "e19",
-   "t": "Mujeres con cántaros cerca de un",
+   "t": "Mujeres con cántaros cerca",
    "c": "Una mujer y una niña descansan con los cántaros sobre el pretil, cerca del pozo. Provincia de Cáceres, primer tercio del siglo XX.",
    "y": "entre 1900 y 1930",
    "a": "Antonio González Martín-Gamero (1880-1949)",
@@ -3698,15 +3644,6 @@ const F={
    "y": "entre 1900 y 1930",
    "a": "Antonio González Martín-Gamero (1880-1949)",
    "u": "https://www.europeana.eu/es/item/1041/https___hispana_mcu_es_lod_oai_archivos_dip_caceres_es_00113455_ent0",
-   "k": "La España de entonces"
-  },
-  {
-   "f": "e21",
-   "t": "Sant Mateu. Bodega Cooperativa en",
-   "c": "Carros tirados por mulas esperan su turno, cargados de uva, a la puerta de la bodega cooperativa de Sant Mateu (Castellón) en tiempo de vendimia.",
-   "y": "Sin fecha",
-   "a": "No consta. Archivo de la Diputación Provincial",
-   "u": "https://www.europeana.eu/es/item/544/https___hispana_mcu_es_lod_oai_archivo_dipcas_odilo_es_00170758_ent0",
    "k": "La España de entonces"
   },
   {
@@ -3823,7 +3760,7 @@ const F={
    "c": "Benaguasil en 1956, visto desde arriba. Se distinguen muy bien las manzanas apretadas del pueblo viejo, el paseo ancho con su jardín que lo cruza de lado a lado, la plaza grande junto a la iglesia y, abajo a la izquierda, un redondel que aún hoy la gente mayor sabría nombrar. Alrededor, el secano con sus garroferas antes de que el pueblo creciera.",
    "y": "1956 (fotogramas del 5 de mayo de 1956)",
    "a": "Army Map Service de Estados Unidos. Publicada por el Instituto Geográfico Nacional, CC BY 4.0",
-   "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "u": "",
    "k": "Benaguasil"
   },
   {
@@ -3832,7 +3769,7 @@ const F={
    "c": "El filo del pueblo de Benaguasil en 1956, por donde salían los caminos y la vía del tren hacia la Pobla de Vallbona y Llíria. A la izquierda, el secano claro con los árboles plantados a tresbolillo; a la derecha, la huerta hecha un damero de bancales pequeñísimos, cada uno de una familia. En una sola foto se ve de qué vivía el pueblo.",
    "y": "1956 (fotogramas del 5 de mayo de 1956)",
    "a": "Army Map Service de Estados Unidos. Publicada por el Instituto Geográfico Nacional, CC BY 4.0",
-   "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "u": "",
    "k": "Benaguasil"
   },
   {
@@ -3841,7 +3778,7 @@ const F={
    "c": "El campo de secano al oeste de Benaguasil en 1956, por la parte de Montiel. Son laderas enteras escalonadas a mano, bancal sobre bancal, con algarrobos y almendros plantados en hilera, y una cantera blanca abierta en la loma. Es el paisaje de los que iban a pie o en carro desde el pueblo a trabajar el monte.",
    "y": "1956 (fotogramas del 5 de mayo de 1956)",
    "a": "Army Map Service de Estados Unidos. Publicada por el Instituto Geográfico Nacional, CC BY 4.0",
-   "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "u": "",
    "k": "Benaguasil"
   },
   {
@@ -3850,7 +3787,7 @@ const F={
    "c": "Los dos pueblos vecinos en 1956: Benaguasil a la izquierda y la Pobla de Vallbona a la derecha, y entre los dos, cosida de caminos y acequias, la huerta hecha un mosaico de cientos de bancales. Si alguien quiere entender de un vistazo cómo era vivir aquí antes del cemento, es esta foto.",
    "y": "1956 (fotogramas del 5 de mayo de 1956)",
    "a": "Army Map Service de Estados Unidos. Publicada por el Instituto Geográfico Nacional, CC BY 4.0",
-   "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "u": "",
    "k": "Benaguasil"
   },
   {
@@ -3859,7 +3796,7 @@ const F={
    "c": "El Turia en 1956, a su paso entre Benaguasil y Vilamarxant: un cauce ancho de grava clara que serpentea y, pegada a él, la huerta que vive de su agua. Abajo a la izquierda se ve el pueblo de Vilamarxant. De este río salía, por los azudes y las acequias, el agua que regaba los naranjos de toda la comarca.",
    "y": "1956 (fotogramas del 5 de mayo de 1956)",
    "a": "Army Map Service de Estados Unidos. Publicada por el Instituto Geográfico Nacional, CC BY 4.0",
-   "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "u": "",
    "k": "Benaguasil"
   },
   {
@@ -3868,7 +3805,7 @@ const F={
    "c": "Vilamarxant en 1956, el pueblo vecino de Benaguasil al otro lado del Turia. Se ven las calles largas y rectas del ensanche, el núcleo viejo apretado a la derecha y, detrás, la huerta en bancales. Abajo, el río y el secano con sus olivos.",
    "y": "1956 (fotogramas del 5 de mayo de 1956)",
    "a": "Army Map Service de Estados Unidos. Publicada por el Instituto Geográfico Nacional, CC BY 4.0",
-   "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "u": "",
    "k": "Benaguasil"
   },
   {
@@ -3877,7 +3814,7 @@ const F={
    "c": "Llíria en 1956, la capital del Camp de Túria y el pueblo grande al que se iba al mercado y al médico desde Benaguasil. Se ve el casco antiguo subiendo por la ladera, muy denso, el barranco por abajo, la huerta a la derecha y la vía del tren cruzando el campo. Es la ciudad de las dos bandas de música.",
    "y": "1956 (fotogramas del 5 de mayo de 1956)",
    "a": "Army Map Service de Estados Unidos. Publicada por el Instituto Geográfico Nacional, CC BY 4.0",
-   "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "u": "",
    "k": "Benaguasil"
   },
   {
@@ -3891,7 +3828,7 @@ const F={
   },
   {
    "f": "dc02",
-   "t": "Las 'Notas' del plano de 1905: los nombres de las casas del campo de",
+   "t": "Las 'Notas' del plano de 1905: los nombres de las casas del campo",
    "c": "Este es el trocito que hay que mirar despacio. Es el cuadro de notas del plano de 1905, escrito con una letra inglesa finísima, y es la lista de quién vivía en cada casa de campo de Benaguasil: la casilla de Segarra, la de Soriano, la de la viuda de Barrina, la de Faus, la de Belloc, la de Mauricio Ibáñez... y cuatro del apellido CERVERA, tres de ellas con nombre y todo: Vicente Cervera, Miguel Cervera y Bautista Cervera, con las casas seguidas una detrás de otra. No está probado que sean familia de la abuela Concepción Castillo Cervera, pero son los Cervera que labraban el campo de Benaguasil en 1905.",
    "y": "1905",
    "a": "Universitat de València, CC BY-NC 3.0",
@@ -3918,7 +3855,7 @@ const F={
   },
   {
    "f": "dc12",
-   "t": "Cavanilles, 1795: Benaguasil visto por un botánico a",
+   "t": "Cavanilles, 1795: Benaguasil visto por un botánico",
    "c": "Antonio José Cavanilles recorrió el reino de Valencia pueblo por pueblo a finales del siglo XVIII y lo fue anotando todo. En el párrafo 72 de esta página llega a Benaguasil: dice que en 1769 tenía solo 400 vecinos y que ahora tiene 700, y describe el montecito de la Ermita y la huerta. Es papel de 1795, de imprenta buena, con márgenes anchos; da gusto mirarlo.",
    "y": "1795",
    "a": "Dominio público",
@@ -3927,7 +3864,7 @@ const F={
   },
   {
    "f": "dc13",
-   "t": "Cavanilles, 1795: las moreras y el agua del",
+   "t": "Cavanilles, 1795: las moreras y el agua",
    "c": "La continuación: los campos de riego plantados de moreras, el agua que se toma del Turia hora y media más arriba de Vilamarxant, y la cosecha del pueblo contada fruto por fruto: seda, trigo, maíz, judías, vino y algarrobas. Así era Benaguasil cuando todavía se criaban gusanos de seda en las casas.",
    "y": "1795",
    "a": "Dominio público",
@@ -3945,7 +3882,7 @@ const F={
   },
   {
    "f": "hu16",
-   "t": "Barracas en la Huerta, Ruzafa :",
+   "t": "Barracas en la Huerta, Ruzafa",
    "c": "Postal coloreada de una barraca de la huerta de Ruzafa, en Valencia, bajo un árbol grande. De las que se mandaban por correo a los parientes.",
    "y": "[entre 1900 y 1950?]",
    "a": "sin autor en la ficha (postal editada en Valencia), dominio",
@@ -3954,7 +3891,7 @@ const F={
   },
   {
    "f": "hu17",
-   "t": "Recolección de la naranja :",
+   "t": "Recolección de la naranja",
    "c": "La recolección de la naranja en la huerta de Valencia: los hombres y los chiquillos se llevan al hombro los capazos llenos por el camino del naranjal. Es la postal número 123 del fotógrafo Durá.",
    "y": "1936",
    "a": "Durá (editor de la postal), dominio",
@@ -3963,7 +3900,7 @@ const F={
   },
   {
    "f": "hu18",
-   "t": "Cooperativa naranjera \"La Paz\" :",
+   "t": "Cooperativa naranjera \"La Paz\"",
    "c": "Etiqueta de caja de naranjas de la Cooperativa Naranjera \"La Paz\" de Guadasuar: una valenciana con el ramo de azahar y naranjas y, detrás, una barraca y el campo. Con etiquetas así viajaban las naranjas valencianas a media Europa.",
    "y": "entre 1919 y 1928",
    "a": "Litografía A. Ruiz, Valencia, dominio",
@@ -3990,7 +3927,7 @@ const F={
   },
   {
    "f": "vl02",
-   "t": "Algunes persones participants d'una processó davant d'un porxo guarnit a",
+   "t": "Algunes persones participants d'una processó davant d'un porxo guarnit",
    "c": "Fiesta mayor en Sant Bartomeu de la Quadra, el barrio de montaña de Molins de Rei, en 1908. La calle está adornada con guirnaldas y palmas, y la gente ha salido con la ropa de los domingos; una niña con abrigo largo mira a la cámara.",
    "y": "1908",
    "a": "Bordas i Altarriba, Frederic",
@@ -4017,7 +3954,7 @@ const F={
   },
   {
    "f": "vl05",
-   "t": "Un home estampant teles a la fàbrica d'estampació tèxtil de",
+   "t": "Un home estampant teles a la fàbrica d'estampació tèxtil",
    "c": "Dentro de la fábrica de estampados de Ripollet, en 1922: las mesas largas donde se estampaban las telas a mano, la luz entrando por las ventanas y la viguería de madera. Una nave de trabajo de las de antes.",
    "y": "1922",
    "a": "Flaquer i Barrera, Rossend, 1873-1947",
@@ -4026,7 +3963,7 @@ const F={
   },
   {
    "f": "vl06",
-   "t": "Pati de la fàbrica d'estampació tèxtil de",
+   "t": "Pati de la fàbrica d'estampació tèxtil",
    "c": "El patio de la fábrica de estampados de Ripollet en 1922, con las telas recién teñidas puestas a secar en hileras al sol.",
    "y": "1922",
    "a": "Flaquer i Barrera, Rossend, 1873-1947",
@@ -4044,7 +3981,7 @@ const F={
   },
   {
    "f": "vl08",
-   "t": "Visita a la nau de la fàbrica Uralita a Cerdanyola del",
+   "t": "Visita a la nau de la fàbrica Uralita a Cerdanyola",
    "c": "La nave de la fábrica Uralita de Cerdanyola del Vallès el 2 de marzo de 1919, llena de máquinas y de hombres trabajando bajo los ventanales. Era la gran fábrica del pueblo.",
    "y": "1919-03-02",
    "a": "Izard i Llonch, Arnau, 1897-1993",
@@ -4053,7 +3990,7 @@ const F={
   },
   {
    "f": "vl09",
-   "t": "Dona portant galledes entrant a un",
+   "t": "Dona portant galledes entrant",
    "c": "Una mujer entrando por el portal de una masía de Cerdanyola con un cubo en cada mano. La foto está hecha desde dentro, a contraluz, y se ven la silla y la escoba del zaguán.",
    "y": "[entre 1914 y 1936]",
    "a": "Ricart i Baguer, Narcís",
@@ -4089,7 +4026,7 @@ const F={
   },
   {
    "f": "vl13",
-   "t": "Infants amb càntirs a la mina de",
+   "t": "Infants amb càntirs a la mina",
    "c": "Niños y niñas con sus cántaros en la mina de agua de Martorell, en 1911, esperando turno sentados en el suelo. Una de las imágenes más bonitas del fondo Salvany.",
    "y": "1911",
    "a": "Salvany i Blanch, Josep, 1866-1929",
@@ -4107,7 +4044,7 @@ const F={
   },
   {
    "f": "vl15",
-   "t": "Ball de bastons i públic davant de la rectoria de",
+   "t": "Ball de bastons i públic davant de la rectoria",
    "c": "El ball de bastons de Martorell delante de la rectoría, con los bailadores de camisa blanca, faja y enaguas, los palos en alto y el pueblo mirando.",
    "y": "[entre 1922 y 1934]",
    "a": "Domènech i Sàbat, Josep, 1892-1943",
@@ -4116,7 +4053,7 @@ const F={
   },
   {
    "f": "vl16",
-   "t": "Arribada d'una cursa de bicicletes a",
+   "t": "Arribada d'una cursa de bicicletes",
    "c": "Llegada de una carrera de bicicletas a Martorell: el primero entra levantando polvo por la calle de tierra y los vecinos se echan encima para verlo pasar.",
    "y": "[entre 1922 y 1934]",
    "a": "Domènech i Sàbat, Josep, 1892-1943",
@@ -4125,7 +4062,7 @@ const F={
   },
   {
    "f": "vl17",
-   "t": "Nova vista dels Tres Tombs a la plaça de l'església de",
+   "t": "Nova vista dels Tres Tombs a la plaça de l'església",
    "c": "Los Tres Tombs en la plaza de la iglesia de Martorell, en 1921. La gente apretada delante del portal adornado y los caballos en medio.",
    "y": "1921",
    "a": "Salvany i Blanch, Josep, 1866-1929",
@@ -4161,7 +4098,7 @@ const F={
   },
   {
    "f": "vl21",
-   "t": "Retrat familiar a la carretera de Castellar del",
+   "t": "Retrat familiar a la carretera de Castellar",
    "c": "Retrato de una familia en la carretera de Castellar del Vallès, el 17 de julio de 1916, con el perro delante y los plátanos recién plantados detrás. No son familia nuestra: es una foto de cómo se retrataba la gente de estos pueblos.",
    "y": "1916-07-17",
    "a": "Izard i Llonch, Arnau, 1897-1993",
@@ -4179,7 +4116,7 @@ const F={
   },
   {
    "f": "vl23",
-   "t": "Dos nens davant l'església de Sant Pau de Sant Quirze del",
+   "t": "Dos nens davant l'església de Sant Pau de Sant Quirze",
    "c": "Dos niños delante de la iglesia románica de Sant Pau de Riu-sec, en Sant Quirze del Vallès, en 1901.",
    "y": "1901",
    "a": "Armengol i Bas, Josep Maria",
@@ -4193,15 +4130,6 @@ const F={
    "y": "1901",
    "a": "Armengol i Bas, Josep Maria",
    "u": "https://mdc.csuc.cat/digital/collection/afcecemc/id/2682",
-   "k": "El Vallès y el Llobregat"
-  },
-  {
-   "f": "vl25",
-   "t": "Homes carregant un cistell durant la",
-   "c": "La vendimia en Sant Quirze del Vallès, en 1901: dos hombres levantan a pulso un cesto lleno de uva, con los cubos ya cargados entre las cepas.",
-   "y": "1901",
-   "a": "Armengol i Bas, Josep Maria",
-   "u": "https://mdc.csuc.cat/digital/collection/afcecemc/id/2656",
    "k": "El Vallès y el Llobregat"
   },
   {
@@ -4250,39 +4178,12 @@ const F={
    "k": "El Vallès y el Llobregat"
   },
   {
-   "f": "mp01",
-   "t": "Planimetria del termino de Requena, Instituto Geografico y",
-   "c": "El plano a mano de Requena, acabado el 1 de febrero de 1903. Un topografo recorrio el termino con una libreta y fue poniendo el nombre de cada cosa: la Fuente de Flores, El Regajo, las Ollerias, la Casa del Trillero, la Casa de Pichel, los Hondos del Pino, el Capote, el Gollizno. Si una familia vivia en el campo, su casa esta aqui dibujada y escrita.",
-   "y": "1903 (1 de febrero)",
-   "a": "Instituto Geográfico Nacional",
-   "u": "https://www.ign.es/wms/minutas-cartograficas?request=GetCapabilities&service=WMS",
-   "k": "Mapas antiguos"
-  },
-  {
    "f": "mp02",
-   "t": "Planimetria del termino de Benaguasil, Instituto Geografico y",
+   "t": "Planimetria del termino de Benaguasil, Instituto Geografico",
    "c": "El mismo trabajo, en Benaguasil, acabado el 22 de noviembre de 1905. Aqui los nombres estan en valenciano: Topairet, Picador, Els Yesares, Cremals, el Marjal, el Fondo, la Senda de Beniaro. En medio del plano, el cerro de Montiel con su ermita, y cruzandolo todo la acequia de Benaguacil, que es la que da de beber a la huerta desde hace siglos.",
    "y": "1905 (22 de noviembre)",
    "a": "Instituto Geográfico Nacional",
-   "u": "https://www.ign.es/wms/minutas-cartograficas?request=GetCapabilities&service=WMS",
-   "k": "Mapas antiguos"
-  },
-  {
-   "f": "mp03",
-   "t": "Requena, Benaguacil y la raya de Castilla, en el mapa de Tomas Lopez",
-   "c": "Una franja del gran mapa del Reyno de Valencia que grabo Tomas Lopez en 1788. A la izquierda, fuera del reino, Utiel y Requena; a la derecha, dentro, Benaguacil y la Puebla de Benaguacil, Liria y Valencia con su Albufera. Y en medio, escrito con letra fina sobre el camino de Madrid, el detalle que lo explica todo: 'Mojon divisorio de Castilla y Valencia'.",
-   "y": "1788",
-   "a": "«Public domain» (plantillas PD-old-100-expired y CC-PD-Mark en la",
-   "u": "https://commons.wikimedia.org/wiki/File:(Composite_map)_Mapa_geografico_del_reyno_de_Valencia_-_dividido_en_sus_trece_Gobernaciones_o_Partidos_..._Por_Don_Thomas_(IA_dr_composite-map-mapa-geografico-del-reyno-de-valencia-dividido-en-sus-tre-11510110).jpg",
-   "k": "Mapas antiguos"
-  },
-  {
-   "f": "mp04",
-   "t": "El Reyno de Valencia dividido en sus dos goviernos, 1752 (segun el",
-   "c": "Un mapa de 1752 que mira al oeste en vez de al norte, asi que la costa queda abajo y el mar a los pies. En la cartela hay dos galeones, una serpiente marina y un triton con tridente. Si se busca despacio aparecen los dos pueblos: 'Requena' bajo la palabra CASTILLA, y 'Benaguacil' en la huerta, al lado de Benisanos y de Liria.",
-   "y": "1752",
-   "a": "«Public domain» (PD-old-100-expired y PD-scan en la ficha de",
-   "u": "https://commons.wikimedia.org/wiki/File:El_reyno_de_Valencia_dividido_en_sus_dos_goviernos_(1752).jpg",
+   "u": "",
    "k": "Mapas antiguos"
   },
   {
@@ -4291,21 +4192,21 @@ const F={
    "c": "Benaguasil a mitad del siglo XX, con su casco apretado en rojo, la estacion del trenet al lado, el cerro de Montiel a poniente y toda la huerta cruzada de acequias azules. Alrededor, los nombres de siempre: Picador, BenialI, El Campes, El Fondo, Els Cremants, la Nahora.",
    "y": "1951 (hoja 695 'Liria'; hay ta",
    "a": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN')",
-   "u": "https://www.ign.es/wms/primera-edicion-mtn?request=GetCapabilities&service=WMS",
+   "u": "",
    "k": "Mapas antiguos"
   },
   {
    "f": "mp08",
-   "t": "Minuta cartografica de la hoja 695 (Liria):",
+   "t": "Minuta cartografica de la hoja 695 (Liria)",
    "c": "La minuta: el borrador dibujado a mano del que luego salio el mapa impreso. Esta en tinta sepia y verde, sin colores chillones, y se lee todavia mejor: 'Acequia de Benaguacil', 'Marjal', 'Montiel', 'Villamarchante', 'Els Cremants'. Tiene el aire de un cuaderno de campo.",
    "y": "1950 (ano de edicion de la min",
    "a": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN'",
-   "u": "https://www.ign.es/wms/primera-edicion-mtn?request=GetCapabilities&service=WMS",
+   "u": "",
    "k": "Mapas antiguos"
   },
   {
    "f": "mp10",
-   "t": "Ntra. Sra. de Montiel, venerada en la Villa de",
+   "t": "Ntra. Sra. de Montiel, venerada en la Villa",
    "c": "La Virgen de Montiel, la patrona del cerro que se ve desde toda la huerta de Benaguasil. Un grabado del siglo XVIII, firmado 'Romero', con la Virgen en su altar, corona de doce estrellas y el Nino en el brazo derecho, y a sus pies dos religiosas de rodillas. Es la estampa que la gente del pueblo tenia en casa.",
    "y": "siglo XVIII (la Biblioteca Val",
    "a": "Dominio público",
@@ -4750,14 +4651,6 @@ const F={
    1844,
    2670
   ],
-  "a_miguel": [
-   2090,
-   2670
-  ],
-  "a_isidoro": [
-   2336,
-   2670
-  ],
   "c_vicenteC": [
    2678,
    2670
@@ -5026,7 +4919,7 @@ const F={
   ],
   [
    2430,
-   "Entre 1646 y 1911"
+   "Vecinos de Benaguasil, Llíria y Cataluña, de 1646 a 1935"
   ]
  ],
  "grupos": [
@@ -5045,7 +4938,7 @@ const F={
   [
    3100,
    2450,
-   "Castillo y Cervera por el Camp de Túria",
+   "Otras casas con nuestros apellidos",
    "#7d7169"
   ]
  ],
@@ -5120,9 +5013,7 @@ const F={
   [
    [
     "a_ramon",
-    "a_juan",
-    "a_miguel",
-    "a_isidoro"
+    "a_juan"
    ],
    "#7d7169",
    "Y uno en Valencia"
@@ -5334,8 +5225,6 @@ const F={
   "a_francisco": "#7d7169",
   "a_ramon": "#7d7169",
   "a_juan": "#7d7169",
-  "a_miguel": "#7d7169",
-  "a_isidoro": "#7d7169",
   "c_vicenteC": "#7d7169",
   "c_miguelC": "#7d7169",
   "c_bautistaC": "#7d7169",
@@ -5429,7 +5318,7 @@ const F={
    1940
   ],
   [
-   "Las casas del pueblo",
+   "Las otras casas",
    999.5,
    2900
   ]
