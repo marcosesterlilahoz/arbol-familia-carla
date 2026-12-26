@@ -1,0 +1,635 @@
+{
+ "question": "Fotografias antiguas (anteriores a ~1975) de la vendimia, el vino y la vida de campo de Requena y de la comarca Utiel-Requena, para la pagina de la familia.",
+ "answer": "Se han encontrado y MIRADO UNA A UNA 36 fotografias e imagenes historicas de Requena y su comarca. 24 tienen licencia libre (Public Domain Mark 1.0 de la Biblioteca Valenciana Digital, y una CC BY-SA 4.0 del Archivo Municipal de Requena en Wikimedia Commons) y se pueden publicar. 12 NO son libres y estan apartadas en photos/n34/no_libres/ con un aviso. Lo mejor del lote: la serie completa de postales de 1909 de las BODEGAS DE ORIA DE RUEDA de la Casa Nueva de Requena (fachada, las dos naves de elaboracion, la boveda de los toneles y la vista general), que es justo una de las cosas que se pedian y es de dominio publico; la rondalla de mayos de hacia 1925 bajo el arco del callejon de Paniagua, en La Villa; y, aunque NO es libre, la serie de la vendimia de UTIEL de 1936 de la coleccion CNT que guarda el IISH de Amsterdam, con las mujeres cortando la uva, la cuadrilla descansando entre los capazos y la mujer que se echa al hombro la caja de racimos. NO se ha encontrado ninguna fotografia digitalizada de la Fiesta de la Vendimia de Requena (desde 1948) ni de sus reinas y carrozas, ni fotos de la pisa, del trullo, de la matanza, del horno de pan ni de la era: esas estan en el Archivo Municipal de Requena, en el Museo de la Fiesta de la Vendimia y en FOCAM, y hay que pedirlas en persona o por correo. La Biblioteca Valenciana Digital (bivaldi.gva.es) estuvo caida todo el rato, asi que las imagenes se han bajado por Europeana y miden solo unos 400 px: cuando Bivaldi vuelva, hay que rebajarlas en grande desde las paginas que se citan.",
+ "people": [],
+ "places": [
+  {
+   "place": "Requena",
+   "province": "Valencia",
+   "branch": "Gomez Martinez / Navarro Cangas (segun la ACTUALIZACION 2 del encargo)",
+   "label": "FAMILIA",
+   "evidence": "No es un hallazgo de esta tarea; se toma del encargo. Aqui solo se han buscado fotografias.",
+   "against": "Ninguna de las fotografias encontradas nombra a ningun antepasado de la familia."
+  },
+  {
+   "place": "Utiel",
+   "province": "Valencia",
+   "branch": "comarca de Requena",
+   "label": "PROBADO",
+   "evidence": "Fotografias de la vendimia de Utiel de 1936 en el International Institute of Social History (coleccion CNT) y postales de Utiel en la Biblioteca Valenciana Digital.",
+   "against": ""
+  },
+  {
+   "place": "Siete Aguas",
+   "province": "Valencia",
+   "branch": "pueblo vecino de Requena",
+   "label": "PROBADO",
+   "evidence": "Serie de postales de Siete Aguas en la Biblioteca Valenciana Digital (vista general con bancales, plaza Mayor, tres fuentes, iglesia).",
+   "against": ""
+  },
+  {
+   "place": "Hortunas (partida de Requena)",
+   "province": "Valencia",
+   "branch": "comarca",
+   "label": "PROBADO",
+   "evidence": "Fermin Pardo Pardo, \"Las bodegas familiares en la partida de Hortunas\", OLEANA 26 (2011), con fotografias y documentos de los siglos XVIII-XX.",
+   "against": ""
+  }
+ ],
+ "facts": [
+  {
+   "year": 1909,
+   "text_es": "En 1909 ya se editaba una serie numerada de postales de las Bodegas de Oria de Rueda, en la Casa Nueva de Requena, con la fachada, las naves de elaboracion, la bodega de conservacion y la vista general. Era la bodega mas senorial de la comarca.",
+   "quote": "\"1. CASA NUEVA - Bodegas de Oria de Rueda - Fachada principal - REQUENA (Valencia)\"",
+   "url": "https://bivaldi.gva.es/es/consulta/registro.do?id=10700",
+   "page": "Registro 10700, Biblioteca Valenciana Digital",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1936,
+   "text_es": "En 1936 se fotografio la vendimia de Utiel y las fotos acabaron en la coleccion de la CNT que hoy guarda el Institute of Social History de Amsterdam, catalogadas en aleman como \"Utiel: weinlese\" en tres series de 7, 5 y 9 fotos.",
+   "quote": "\"Utiel: weinlese\" Series of 7 photos Copied from CNT collection",
+   "url": "http://hdl.handle.net/10622/E4500486-CBDF-4071-866A-5EF22210C22A",
+   "page": "IISH 788486; dctermsTemporal \"1936-1936\"",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1925,
+   "text_es": "Hacia 1925 se retrato en Requena a una rondalla de mayos bajo el arco medieval del callejon de Paniagua, en La Villa. La foto la conserva el Archivo Municipal de Requena.",
+   "quote": "\"Rondalla de Mayos (circa 1925) - La Villa De Requena (Casc antic), Arc medieval del carrero de Paniagua.\"",
+   "url": "https://commons.wikimedia.org/wiki/File:Rondalla_de_Mayos_hacia_1925_La_Villa_Arco_de_Paniagua.jpg",
+   "page": "Wikimedia Commons",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1911,
+   "text_es": "El vino de Requena salia en bocoyes por la estacion del ferrocarril, y la prensa local de principios del siglo XX se quejaba de que la compania no ponia vagones suficientes para llevarlo a Valencia.",
+   "quote": "\"Muchas veces no hay suficientes vagones para trasladar el vino a Valencia o simplemente otra empresa dedicada a otro producto copa el espacio que normalmente estaba estimado para el transporte de las pipas.\"",
+   "url": "https://www.requena.es/sites/www.requena.es/files/Departamentos/cultura/publicaciones/oleana/Oleana26/26_14lavidyelvinoatravesdelaprensalocalxx_ssalinas.pdf",
+   "page": "OLEANA 26 (2011), p. 208",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1963,
+   "text_es": "En Hortunas, partida de Requena, el vino se hizo en casa en jaraices y luego en trullos hasta que en 1963 se inauguro la Bodega Cooperativa dedicada a San Isidro Labrador.",
+   "quote": "\"1963 en que fue inaugurada la Bodega Cooperativa, dedicada a San Isidro Labrador\"",
+   "url": "https://www.requena.es/sites/www.requena.es/files/Departamentos/cultura/publicaciones/oleana/Oleana26/26_21bodegasfamiliaresenlapartidadehortunas_fpardo.pdf",
+   "page": "OLEANA 26 (2011), articulo de Fermin Pardo Pardo",
+   "confidence": "PROBADO"
+  }
+ ],
+ "photos": [
+  {
+   "file": "photos/n34/libres/01_rondalla_mayos_la_villa_requena_1925.jpg",
+   "title": "Rondalla de Mayos hacia 1925 - La Villa de Requena, arco del callejon de Paniagua",
+   "caption_es": "Una rondalla de mayos hacia 1925, apretada bajo el arco medieval del callejon de Paniagua, en La Villa, el casco viejo de Requena. Son unos treinta mozos con gorra: guitarras, una bandurria, un violin, un clarinete y una flauta. Los mayos se cantaban la noche del 30 de abril, de puerta en puerta, y esta es la foto mas viva que hemos encontrado de la Requena de aquellos anos.",
+   "year": "hacia 1925",
+   "place": "La Villa, Requena (Valencia)",
+   "author": "Archivo Municipal de Requena",
+   "license": "\"Creative Commons Attribution-Share Alike 4.0\" (LicenseShortName: \"CC BY-SA 4.0\"); Artist: \"Archivo Municipal de Requena\"; Credit: \"Archivo Audiovisual Etnografico de la Meseta de Requena-Utiel Fermin Pardo Pardo\"",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Rondalla_de_Mayos_hacia_1925_La_Villa_Arco_de_Paniagua.jpg",
+   "quote": "\"Rondalla de Mayos (circa 1925) - La Villa De Requena (Casc antic), Arc medieval del carrero de Paniagua.\"",
+   "note": "Vista a 1280x1582 px. Fotografia historica ya publicada por el archivo municipal; los retratados nacieron hacia 1900-1910.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/02_bodegas_oria_de_rueda_casa_nueva_fachada_1909.jpg",
+   "title": "Bodegas de Oria de Rueda: fachada principal. Casa Nueva, Requena (Valencia)",
+   "caption_es": "La postal numero 1 de la serie: la fachada de la Casa Nueva de las Bodegas de Oria de Rueda, en Requena, con su torreon de ladrillo y azulejo. Delante, dos hombres pequenitos dan la medida del edificio. Era, en 1909, la bodega mas senorial de la comarca.",
+   "year": "1909",
+   "place": "Casa Nueva, Requena (Valencia)",
+   "author": "No consta en el registro (postal editada; fotografo sin identificar)",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=10700",
+   "quote": "\"1. CASA NUEVA - Bodegas de Oria de Rueda - Fachada principal - REQUENA (Valencia)\" (rotulo impreso en la postal)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/03_bodegas_oria_de_rueda_bodegas_elaboracion_1909.jpg",
+   "title": "Bodegas de Oria de Rueda: bodegas de elaboracion. Casa Nueva, Requena (Valencia)",
+   "caption_es": "Dentro de la nave de elaboracion: una galeria larguisima de cubas de madera bajo una techumbre de hierro y cerchas, con pasarela alta. Asi se hacia el vino en Requena en 1909, en cuanto dejo de hacerse solo en los trullos de casa.",
+   "year": "1909",
+   "place": "Casa Nueva, Requena (Valencia)",
+   "author": "No consta en el registro (postal editada; fotografo sin identificar)",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=10699",
+   "quote": "\"Bodegas de Oria de Rueda [Material grafico]: Bodegas de elaboracion : Casa Nueva : Requena (Valencia).\" (titulo del catalogo de Bivaldi)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/04_bodegas_oria_de_rueda_bodega_elaboracion_1909.jpg",
+   "title": "Bodegas de Oria de Rueda: bodega de elaboracion. Casa Nueva, Requena (Valencia)",
+   "caption_es": "Otra vista de la nave de elaboracion, tomada a lo largo, con las filas de cubas perdiendose al fondo y la estructura metalica del techo. Se ve lo grande que era la casa.",
+   "year": "1909",
+   "place": "Casa Nueva, Requena (Valencia)",
+   "author": "No consta en el registro (postal editada; fotografo sin identificar)",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=11072",
+   "quote": "\"Bodegas de Oria de Rueda [Material grafico]: Bodega de elaboracion : Casa Nueva : Requena (Valencia).\" (titulo del catalogo de Bivaldi)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/05_bodegas_oria_de_rueda_bodega_conservacion_1909.jpg",
+   "title": "Bodegas de Oria de Rueda: bodega de conservacion. Casa Nueva, Requena (Valencia)",
+   "caption_es": "La bodega de conservacion: una boveda larga y oscura con los toneles alineados a los dos lados y una lamparita al fondo. Es la imagen que todo el mundo tiene en la cabeza cuando piensa en una bodega de Requena.",
+   "year": "1909",
+   "place": "Casa Nueva, Requena (Valencia)",
+   "author": "No consta en el registro (postal editada; fotografo sin identificar)",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=11327",
+   "quote": "\"4. CASA-NUEVA - Bodegas de Oria de Rueda - Bodega de conservacion - REQUENA (Valencia)\" (rotulo impreso en la postal)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/06_bodegas_oria_de_rueda_casa_nueva_vista_general_1909.jpg",
+   "title": "Bodegas de Oria de Rueda: vista general. Casa Nueva, Requena (Valencia)",
+   "caption_es": "La Casa Nueva entera vista desde el campo, con su chimenea de ladrillo y las naves alargadas, y alrededor la tierra desnuda y los cerros de Requena. Una fabrica de vino en medio del secano.",
+   "year": "1909",
+   "place": "Casa Nueva, Requena (Valencia)",
+   "author": "No consta en el registro (postal editada; fotografo sin identificar)",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=10241",
+   "quote": "\"2. CASA NUEVA - Bodegas de Oria de Rueda - Vista General - REQUENA (Valencia)\" (rotulo impreso en la postal)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/07_la_vendimia_coleccion_canovas_1902.jpg",
+   "title": "La Vendimia. Coleccion Canovas, serie N num. 7",
+   "caption_es": "Una postal de 1902 titulada LA VENDIMIA: bajo una parra, dos mujeres con panuelo y delantal llenan un cesto de uvas, posando para el fotografo. No es Requena, es una escena de estudio valenciana de la epoca, pero es la imagen que la gente de entonces tenia de la vendimia. Lleva escrita una carta a mano por detras.",
+   "year": "1902",
+   "place": "Valencia (escena generica, sin localidad)",
+   "author": "Coleccion Canovas",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=9040",
+   "quote": "\"COLECCION «CANOVAS». - Serie N - num. 7\" y \"LA VENDIMIA\" (rotulos impresos en la postal)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita. Ojo: no esta probado que sea de Requena ni de la comarca. Sirve como imagen de epoca de la vendimia valenciana.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/08_requena_plaza_portal_de_madrid_mercado.jpg",
+   "title": "Requena. - 17. - Plaza portal de Madrid",
+   "caption_es": "El dia de mercado en la plaza del Portal de Madrid, en Requena: toldos de lona, puestos en el suelo, serones, una caballeria cargada en primer termino y muchisima gente. La plaza esta cerrada por casas de tres alturas y por el caseron grande del fondo. Es la Requena de trabajo, no la de postal bonita.",
+   "year": "sin fecha en el registro (postal, probablemente de las dos primeras decadas del siglo XX)",
+   "place": "Requena (Valencia)",
+   "author": "No consta en el registro",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=10982",
+   "quote": "\"REQUENA. - 17. - Plaza portal de Madrid\" (rotulo impreso en la postal)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita. La fecha es estimacion nuestra por el tipo de postal y la ropa; el registro no la da.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/09_requena_vista_general_parte_antigua.jpg",
+   "title": "Requena. - 8. - Vista General (parte antigua)",
+   "caption_es": "Requena vista desde los campos de abajo: la silueta de La Villa, el barrio antiguo, con sus torres recortadas sobre el cielo y, delante, los bancales y el terraplen. Asi se llegaba al pueblo andando.",
+   "year": "sin fecha en el registro",
+   "place": "Requena (Valencia)",
+   "author": "No consta en el registro",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=11081",
+   "quote": "\"REQUENA. - 8. - Vista General (parte antigua)\" (rotulo impreso en la postal)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/10_requena_vista_general_barrio_obrero.jpg",
+   "title": "N.o 15. Requena - Vista general del barrio obrero",
+   "caption_es": "El barrio obrero de Requena: una calle anchisima de tierra, los platanos jovenes en fila y las casas bajas de los trabajadores a un lado. Casi no hay nadie. Es el Requena que crecio con el vino y el ferrocarril.",
+   "year": "sin fecha en el registro",
+   "place": "Requena (Valencia)",
+   "author": "No consta en el registro",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=10701",
+   "quote": "\"N.º 15. REQUENA - Vista general del barrio obrero\" (rotulo impreso en la postal)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/11_requena_plaza_de_toros.jpg",
+   "title": "Requena (Valencia). - Plaza de Toros",
+   "caption_es": "La plaza de toros de Requena, de ladrillo y arqueria, vista desde fuera y rodeada de campo sembrado. Las fiestas de agosto de toda la vida.",
+   "year": "sin fecha en el registro",
+   "place": "Requena (Valencia)",
+   "author": "No consta en el registro",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=11319",
+   "quote": "\"REQUENA (Valencia). - Plaza de Toros\" (rotulo impreso en la postal)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/12_requena_rio_magro.jpg",
+   "title": "Rio Magro. Requena",
+   "caption_es": "El rio Magro a su paso por Requena, entre paredones de roca y matorral. Este es el rio que riega la vega de Hortunas y de las huertas de Requena, el agua de la que vivia la gente cuando la vina no daba.",
+   "year": "sin fecha en el registro",
+   "place": "Requena (Valencia)",
+   "author": "No consta en el registro",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=8906",
+   "quote": "\"Rio Magro. Requena [Material grafico]\" (titulo del catalogo de Bivaldi)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/13_requena_vista_general.jpg",
+   "title": "Vista general. Requena (Valencia)",
+   "caption_es": "Una panoramica muy alargada de Requena, de las que se hacian uniendo dos fotos, con el pueblo tendido al fondo y los campos delante.",
+   "year": "sin fecha en el registro",
+   "place": "Requena (Valencia)",
+   "author": "No consta en el registro",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=9920",
+   "quote": "\"Vista general [Material grafico]: Requena (Valencia).\" (titulo del catalogo de Bivaldi)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita. La reproduccion que hemos podido ver es muy pequena y la panoramica queda como una franja estrecha.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/14_utiel_la_noria_granja_agricola.jpg",
+   "title": "Utiel. - «La Noria» hermosa granja agricola, inmediata a la poblacion",
+   "caption_es": "La granja de La Noria, a las afueras de Utiel: una casa de recreo con galeria y tejados de pizarra, un camino recto entre setos y, a los lados, las vinas y el arbolado. La cara amable del negocio del vino.",
+   "year": "sin fecha en el registro",
+   "place": "Utiel (Valencia)",
+   "author": "No consta en el registro",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=11385",
+   "quote": "\"Utiel - «La Noria» hermosa granja agricola, inmediata a la poblacion\" (rotulo impreso en la postal)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/15_utiel_vista_general.jpg",
+   "title": "Vista general. Utiel",
+   "caption_es": "Utiel entero visto de lejos, con la torre de la iglesia marcando el centro y la llanura de vinas alrededor.",
+   "year": "sin fecha en el registro",
+   "place": "Utiel (Valencia)",
+   "author": "No consta en el registro",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=9922",
+   "quote": "\"Vista general [Material grafico]: Utiel.\" (titulo del catalogo de Bivaldi)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita. Reproduccion pequena.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/16_siete_aguas_vista_general_bancales.jpg",
+   "title": "Siete Aguas. - 1. - Vista general",
+   "caption_es": "Siete Aguas desde los bancales: en primer termino las terrazas de piedra seca plantadas de vina y almendro, y al fondo el pueblo con el cerro detras. Un hombre solo, de negro, mira el pueblo. Es la foto que mejor explica como era trabajar esta tierra.",
+   "year": "sin fecha en el registro",
+   "place": "Siete Aguas (Valencia)",
+   "author": "No consta en el registro",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=10623",
+   "quote": "\"SIETE AGUAS. - 1. - Vista general\" (rotulo impreso en la postal)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/17_siete_aguas_plaza_mayor.jpg",
+   "title": "Siete Aguas. - 3. - Plaza Mayor",
+   "caption_es": "La plaza Mayor de Siete Aguas, de tierra, con las casas encaladas y un grupo de vecinas y ninos posando en medio. Un pueblo de la comarca un dia cualquiera.",
+   "year": "sin fecha en el registro",
+   "place": "Siete Aguas (Valencia)",
+   "author": "No consta en el registro",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=10915",
+   "quote": "\"SIETE AGUAS. - 3. - Plaza Mayor\" (rotulo impreso en la postal)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/18_siete_aguas_fuente_del_garbanzo.jpg",
+   "title": "Siete Aguas. - 4. - Fuente del Garbanzo",
+   "caption_es": "El camino de la fuente del Garbanzo, con su muro de piedra, y dos hombres parados: uno sentado en el pretil y otro de pie, saludando. Detras, la ladera con los bancales.",
+   "year": "sin fecha en el registro",
+   "place": "Siete Aguas (Valencia)",
+   "author": "No consta en el registro",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=11709",
+   "quote": "\"SIETE AGUAS. - 4. - Fuente del Garbanzo\" (rotulo impreso en la postal)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/19_siete_aguas_fuente_de_los_siete_canos.jpg",
+   "title": "Siete Aguas. - 9. - Fuente de los siete Canos",
+   "caption_es": "La fuente de los siete Canos: el pilon largo con los canos en fila, un hombre dando de beber a su mula y el lavadero cubierto detras. Aqui paraba todo el que iba o venia del campo.",
+   "year": "sin fecha en el registro",
+   "place": "Siete Aguas (Valencia)",
+   "author": "No consta en el registro",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=10304",
+   "quote": "\"SIETE AGUAS. - 9. - Fuente de los siete Canos\" (rotulo impreso en la postal)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/20_siete_aguas_fuente_de_la_tejeria.jpg",
+   "title": "Siete Aguas. - 7. - Fuente de la Tejeria",
+   "caption_es": "El barranco de la fuente de la Tejeria, con el camino subiendo entre penas y arboles y, abajo a la derecha, un grupo de mujeres con faldas largas junto al agua: el lavadero.",
+   "year": "sin fecha en el registro",
+   "place": "Siete Aguas (Valencia)",
+   "author": "No consta en el registro",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=11575",
+   "quote": "\"SIETE AGUAS. - 7. - Fuente de la Tejeria\" (rotulo impreso en la postal)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/21_siete_aguas_iglesia_parroquial_caballerias.jpg",
+   "title": "Siete Aguas. - 2. - Iglesia Parroquial",
+   "caption_es": "La iglesia de Siete Aguas con su espadana y su reloj, y delante, en la plaza de tierra, una recua de mulas y burros parados con sus aparejos. Era el aparcamiento del pueblo.",
+   "year": "sin fecha en el registro",
+   "place": "Siete Aguas (Valencia)",
+   "author": "No consta en el registro",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=11320",
+   "quote": "\"SIETE AGUAS. - 2. - Iglesia Parroquial\" (rotulo impreso en la postal)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/22_siete_aguas_los_novios_coleccion_valenciana_1914.jpg",
+   "title": "«Los Novios» (Siete Aguas). Coleccion Valenciana",
+   "caption_es": "Una escena de pueblo titulada Los Novios: el mozo con sombrero y faja a un lado, la moza con delantal al otro, y alrededor media vecindad -abuelas, madres con ninos- mirando desde la pared de piedra. Esta escrita y fechada a mano el 6 de julio de 1914.",
+   "year": "1914",
+   "place": "Siete Aguas (Valencia)",
+   "author": "Coleccion Valenciana",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=11054",
+   "quote": "\"COLECCION VALENCIANA\" y \"«Los Novios» ( Siete Aguas)\" (rotulos impresos en la postal); fecha manuscrita \"6/7/1914\"",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita. Es una escena preparada para el fotografo, no una foto robada, pero la gente y la ropa son de verdad.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/23_fuente_podrida_requena_llegada_del_automovil.jpg",
+   "title": "Fuente Podrida (Requena). - 3. - Llegada del Automovil",
+   "caption_es": "La llegada del automovil al balneario de Fuente Podrida, en el termino de Requena: un coche descapotado de los primeros, y todo el mundo -senoras de blanco, ninos, el personal de la casa- saliendo al patio a verlo. El dia que el siglo XX entro en el campo de Requena.",
+   "year": "sin fecha en el registro (serie del balneario, 1911-1921)",
+   "place": "Fuente Podrida, Requena (Valencia)",
+   "author": "No consta en el registro",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=10141",
+   "quote": "\"FUENTE-PODRIDA (Requena). 3 - Llegada del Automovil\" (rotulo impreso en la postal)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/libres/24_fuente_podrida_requena_balneario_y_huerta.jpg",
+   "title": "Fuente Podrida (Requena). - Vista posterior del Balneario",
+   "caption_es": "El balneario de Fuente Podrida por detras, con sus edificios blancos, y delante un bancal entero plantado en lineas rectisimas. Monte y mas monte al fondo. Requena tambien era esto.",
+   "year": "1911",
+   "place": "Fuente Podrida, Requena (Valencia)",
+   "author": "No consta en el registro",
+   "license": "\"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark 1.0), segun el campo de derechos del registro de la Biblioteca Valenciana Digital en Europeana",
+   "page_url": "https://bivaldi.gva.es/es/consulta/registro.do?id=10972",
+   "quote": "\"FUENTE-PODRIDA. (Requena). - Vista posterior del Balneario\" (rotulo impreso en la postal)",
+   "note": "Biblioteca Valenciana Digital (Bivaldi). Las imagenes de Bivaldi se descargaron por el servicio de miniaturas de Europeana (api.europeana.eu/thumbnail/v2), porque bivaldi.gva.es no respondia (503 / conexion cortada). Por eso miden unos 400 px de ancho. El original en alta resolucion esta en la pagina de Bivaldi que se cita.",
+   "free_license": true
+  },
+  {
+   "file": "photos/n34/no_libres/28_utiel_vendimia_1936_cortando_la_uva_CNT_IISH.jpg",
+   "title": "\"Utiel: weinlese\". Serie de 7 fotos. Copiada de la coleccion CNT",
+   "caption_es": "La vendimia en Utiel en 1936. Una cuadrilla de mujeres, agachadas entre las cepas, corta la uva y la echa en cestos y espuertas. Van con delantal y panuelo o con el pelo recogido. Es la foto mas cercana que hemos encontrado a lo que hacia la familia en septiembre.",
+   "year": "1936",
+   "place": "Utiel (Valencia)",
+   "author": "No consta el fotografo. Coleccion CNT, International Institute of Social History (Amsterdam)",
+   "license": "\"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "page_url": "http://hdl.handle.net/10622/E4500486-CBDF-4071-866A-5EF22210C22A",
+   "quote": "\"\\\"Utiel: weinlese\\\" Series of N photos Copied from CNT collection\"; dctermsSpatial \"Utiel (Spain)\"; dctermsTemporal \"1936-1936\"; dcSubject \"Market-gardening\", \"Gardeners\"",
+   "note": "NO ES LIBRE: no publicar sin permiso del IISH. El registro cubre una serie, pero solo hay una imagen digitalizada por registro. Vista a 400x340 px, por el servicio de miniaturas de Europeana; el visor del IISH (access.iisg.amsterdam) no respondio y search.iisg.amsterdam contesta con un filtro anti-robots que no se ha rodeado. 'Weinlese' es 'vendimia' en aleman.",
+   "free_license": false
+  },
+  {
+   "file": "photos/n34/no_libres/29_utiel_vendimia_1936_cuadrilla_descanso_CNT_IISH.jpg",
+   "title": "\"Utiel: weinlese\". Serie de 5 fotos. Copiada de la coleccion CNT",
+   "caption_es": "El descanso de la cuadrilla en la vina de Utiel, 1936: sentadas en el suelo entre los capazos llenos de uva, comiendo y charlando, con los ninos alrededor. La vendimia era trabajo de todo el mundo, tambien de las criaturas.",
+   "year": "1936",
+   "place": "Utiel (Valencia)",
+   "author": "No consta el fotografo. Coleccion CNT, International Institute of Social History (Amsterdam)",
+   "license": "\"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "page_url": "http://hdl.handle.net/10622/EB8DCC1C-335A-4652-9659-5E5B53F31D6F",
+   "quote": "\"\\\"Utiel: weinlese\\\" Series of N photos Copied from CNT collection\"; dctermsSpatial \"Utiel (Spain)\"; dctermsTemporal \"1936-1936\"; dcSubject \"Market-gardening\", \"Gardeners\"",
+   "note": "NO ES LIBRE: no publicar sin permiso del IISH. El registro cubre una serie, pero solo hay una imagen digitalizada por registro. Vista a 400x340 px, por el servicio de miniaturas de Europeana; el visor del IISH (access.iisg.amsterdam) no respondio y search.iisg.amsterdam contesta con un filtro anti-robots que no se ha rodeado. 'Weinlese' es 'vendimia' en aleman.",
+   "free_license": false
+  },
+  {
+   "file": "photos/n34/no_libres/30_utiel_vendimia_1936_mujer_con_caja_de_uva_CNT_IISH.jpg",
+   "title": "\"Utiel: weinlese\". Serie de 9 fotos. Copiada de la coleccion CNT",
+   "caption_es": "Una mujer de Utiel, en 1936, se echa al hombro una caja rebosante de racimos y mira a la camara. Detras, la ladera llena de vinas y el pueblo. Es, de todas, la fotografia que mas dice.",
+   "year": "1936",
+   "place": "Utiel (Valencia)",
+   "author": "No consta el fotografo. Coleccion CNT, International Institute of Social History (Amsterdam)",
+   "license": "\"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "page_url": "http://hdl.handle.net/10622/91C7385A-09D4-4801-AC3A-4E31D1112D59",
+   "quote": "\"\\\"Utiel: weinlese\\\" Series of N photos Copied from CNT collection\"; dctermsSpatial \"Utiel (Spain)\"; dctermsTemporal \"1936-1936\"; dcSubject \"Market-gardening\", \"Gardeners\"",
+   "note": "NO ES LIBRE: no publicar sin permiso del IISH. El registro cubre una serie, pero solo hay una imagen digitalizada por registro. Vista a 400x340 px, por el servicio de miniaturas de Europeana; el visor del IISH (access.iisg.amsterdam) no respondio y search.iisg.amsterdam contesta con un filtro anti-robots que no se ha rodeado. 'Weinlese' es 'vendimia' en aleman.",
+   "free_license": false
+  },
+  {
+   "file": "photos/n34/no_libres/31_requena_castillo_grupo_1955_ICGC.jpg",
+   "title": "Grup de gent davant del castell de Requena",
+   "caption_es": "Un grupo de gente delante del castillo de Requena en 1955. Viene del archivo del geografo Pau Vila, que recorrio estas tierras con la camara.",
+   "year": "1955",
+   "place": "Requena (Valencia)",
+   "author": "Fons Pau Vila, Institut Cartografic i Geologic de Catalunya",
+   "license": "\"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "page_url": "http://cdm21055.contentdm.oclc.org/cdm/ref/collection/pauvila/id/703",
+   "quote": "\"Grup de gent davant del castell de Requena\"",
+   "note": "NO ES LIBRE. Reproduccion muy pequena (miniatura de Europeana). Hay personas identificables; en 1955 serian jovenes, asi que alguna podria vivir. Usar solo si se recorta o si el archivo lo autoriza.",
+   "free_license": false
+  },
+  {
+   "file": "photos/n34/no_libres/32_requena_portada_gotica_grupo_1955-12-31_ICGC.jpg",
+   "title": "Grup de gent al portal de l'esglesia gotica de Requena, 31.12.1955",
+   "caption_es": "El 31 de diciembre de 1955, un grupo posa bajo la portada gotica de la iglesia de Santa Maria de Requena, una de las mas bonitas del Reino de Valencia.",
+   "year": "1955-12-31",
+   "place": "Requena (Valencia)",
+   "author": "Fons Pau Vila, Institut Cartografic i Geologic de Catalunya",
+   "license": "\"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "page_url": "http://cdm21055.contentdm.oclc.org/cdm/ref/collection/pauvila/id/176",
+   "quote": "\"Grup de gent al portal de l'esglesia gotica de Requena, 31.12.1955\"",
+   "note": "NO ES LIBRE. Mismo aviso que la anterior sobre personas que podrian vivir.",
+   "free_license": false
+  },
+  {
+   "file": "photos/n34/no_libres/33_felipe_pardo_rodriguez_blusa_y_panuelo_hortunas_OLEANA26.png",
+   "title": "Retrato de Felipe Pardo Rodriguez con blusa y panuelo",
+   "caption_es": "Felipe Pardo Rodriguez, labrador de Hortunas (Requena), retratado de cuerpo entero con la blusa negra y el panuelo al cuello que llevaban los hombres del campo de esta tierra. Entre 1896 y 1920 fue comprando vina tras vina a sus vecinos y cunados. Asi vestia un labrador de Requena.",
+   "year": "hacia 1900-1920 (estimacion nuestra: compra tierras entre 1896 y 1920)",
+   "place": "Hortunas, Requena (Valencia)",
+   "author": "No consta. Coleccion de Fermin Pardo Pardo, reproducida en OLEANA 26",
+   "license": "No se declara ninguna licencia en la revista. Creditos: \"Edita: M.I. Ayuntamiento de Requena ... Centro de Estudios Requenenses\"; \"I.S.S.N. 1139-4943\"; \"Deposito Legal V-4228-1998\". El PDF se descarga gratis de requena.es, pero eso no es una licencia libre.",
+   "page_url": "https://www.requena.es/sites/www.requena.es/files/Departamentos/cultura/publicaciones/oleana/Oleana26/26_21bodegasfamiliaresenlapartidadehortunas_fpardo.pdf",
+   "quote": "\"Retrato de Felipe Pardo Rodriguez con blusa y panuelo\" (pie de foto, OLEANA 26, p. 381)",
+   "note": "NO ES LIBRE. Imagen extraida del PDF de OLEANA 26 (2011), p. 381. Reproduccion en gris a 150 ppp. Pedir permiso al Centro de Estudios Requenenses antes de publicarla.",
+   "free_license": false
+  },
+  {
+   "file": "photos/n34/no_libres/34_boda_carrasco_novella_pardo_gonzalez_hortunas_OLEANA26.png",
+   "title": "Fotografia de boda de Resurreccion Carrasco Novella y Benjamin Pardo Gonzalez",
+   "caption_es": "La foto de boda de Resurreccion Carrasco Novella y Benjamin Pardo Gonzalez, de Hortunas: ella de negro riguroso con los guantes en la mano, el de traje oscuro, los dos de pie junto a un velador. Las bodas del campo se retrataban asi, muy serios.",
+   "year": "antes de 1940 (en 1940 se reparten ya sus herencias)",
+   "place": "Hortunas, Requena (Valencia)",
+   "author": "No consta. Coleccion de Fermin Pardo Pardo, reproducida en OLEANA 26",
+   "license": "No se declara ninguna licencia en la revista. Creditos: \"Edita: M.I. Ayuntamiento de Requena ... Centro de Estudios Requenenses\"; \"I.S.S.N. 1139-4943\"; \"Deposito Legal V-4228-1998\". El PDF se descarga gratis de requena.es, pero eso no es una licencia libre.",
+   "page_url": "https://www.requena.es/sites/www.requena.es/files/Departamentos/cultura/publicaciones/oleana/Oleana26/26_21bodegasfamiliaresenlapartidadehortunas_fpardo.pdf",
+   "quote": "\"Fotografia de boda de Resurreccion Carrasco Novella y Benjamin Pardo Gonzalez.\" (pie de foto, OLEANA 26, p. 383)",
+   "note": "NO ES LIBRE. Imagen extraida del PDF de OLEANA 26 (2011), p. 383. Reproduccion en gris a 150 ppp. Pedir permiso al Centro de Estudios Requenenses antes de publicarla.",
+   "free_license": false
+  },
+  {
+   "file": "photos/n34/no_libres/35_anastasia_pardo_montes_y_manuel_pardo_garcia_OLEANA26.png",
+   "title": "Fotografia de Anastasia Pardo Montes y Manuel Pardo Garcia",
+   "caption_es": "Anastasia Pardo Montes y Manuel Pardo Garcia, matrimonio de labradores de Hortunas, retratados ya mayores: el con boina y chaqueton, ella con el pelo recogido y el pano al cuello. Manuel fue quien convirtio en huerta, en los anos veinte, un bancal de 1.820 cepas.",
+   "year": "primera mitad del siglo XX",
+   "place": "Hortunas, Requena (Valencia)",
+   "author": "No consta. Coleccion de Fermin Pardo Pardo, reproducida en OLEANA 26",
+   "license": "No se declara ninguna licencia en la revista. Creditos: \"Edita: M.I. Ayuntamiento de Requena ... Centro de Estudios Requenenses\"; \"I.S.S.N. 1139-4943\"; \"Deposito Legal V-4228-1998\". El PDF se descarga gratis de requena.es, pero eso no es una licencia libre.",
+   "page_url": "https://www.requena.es/sites/www.requena.es/files/Departamentos/cultura/publicaciones/oleana/Oleana26/26_21bodegasfamiliaresenlapartidadehortunas_fpardo.pdf",
+   "quote": "\"Fotografia de Anastasia Pardo Montes y Manuel Pardo Garcia\" (pie de foto, OLEANA 26, p. 387)",
+   "note": "NO ES LIBRE. Imagen extraida del PDF de OLEANA 26 (2011), p. 387. Reproduccion en gris a 150 ppp. Pedir permiso al Centro de Estudios Requenenses antes de publicarla.",
+   "free_license": false
+  },
+  {
+   "file": "photos/n34/no_libres/36_bocoyes_de_vino_estacion_ferrocarril_requena_OLEANA26.png",
+   "title": "Bocoyes de vino embarcando en la estacion de ferrocarril de Requena",
+   "caption_es": "Bocoyes de vino cargandose en la estacion de Requena: los vagones en fila, la via, el muelle y el edificio de la estacion al fondo. Por aqui salia hacia Valencia y hacia Madrid el vino que se hacia en la comarca, y por aqui se quejaban los viticultores de que nunca habia vagones suficientes.",
+   "year": "principios del siglo XX",
+   "place": "Requena (Valencia)",
+   "author": "No consta. Archivo del Centro de Estudios Requenenses, reproducida en OLEANA 26",
+   "license": "No se declara ninguna licencia en la revista. Creditos: \"Edita: M.I. Ayuntamiento de Requena ... Centro de Estudios Requenenses\"; \"I.S.S.N. 1139-4943\"; \"Deposito Legal V-4228-1998\". El PDF se descarga gratis de requena.es, pero eso no es una licencia libre.",
+   "page_url": "https://www.requena.es/sites/www.requena.es/files/Departamentos/cultura/publicaciones/oleana/Oleana26/26_14lavidyelvinoatravesdelaprensalocalxx_ssalinas.pdf",
+   "quote": "\"Imagen 3. Bocoyes de vino embarcando en la estacion de ferrocarril de Requena. Archivo del Centro de Estudios Requenenses.\" (pie de foto, OLEANA 26, p. 208)",
+   "note": "NO ES LIBRE. Imagen extraida del PDF de OLEANA 26 (2011), p. 208. Reproduccion en gris a 150 ppp. Pedir permiso al Centro de Estudios Requenenses antes de publicarla.",
+   "free_license": false
+  },
+  {
+   "file": "photos/n34/no_libres/cer_25_ferrocarril_cuenca_utiel_carretera_a_camporrobles.jpg",
+   "title": "Ferrocarril de Cuenca a Utiel. Paso de la carretera de Utiel a Camporrobles",
+   "caption_es": "Las obras del ferrocarril de Cuenca a Utiel al cruzar la carretera de Utiel a Camporrobles: el terraplen recien abierto y el ojo del paso inferior. La linea que iba a sacar el vino de la comarca.",
+   "year": "sin fecha en el registro (obras del ferrocarril Cuenca-Utiel, primer tercio del siglo XX)",
+   "place": "Utiel y Camporrobles (Valencia)",
+   "author": "Postal de la \"6.a Jefatura de Estudios y Construcciones de F.C. Contratista: Construcciones Cesaraugusta\". Museo de Artes y Costumbres Populares de Sevilla (CERES)",
+   "license": "\"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "page_url": "http://ceres.mcu.es/pages/Main?idt=139190&inventary=DJ10241&table=FMUS&museum=MACSE",
+   "quote": "\"FERROCARRIL DE CUENCA A UTIEL. - 6.a JEFATURA DE ESTUDIOS Y CONSTRUCCIONES DE F. C. CONTRATISTA: CONSTRUCCIONES CESARAUGUSTA\" (rotulo impreso en la postal)",
+   "note": "NO ES LIBRE. El registro de CERES las marca In Copyright aunque sean antiguas.",
+   "free_license": false
+  },
+  {
+   "file": "photos/n34/no_libres/cer_26_ferrocarril_cuenca_utiel_materiales_y_via_en_utiel.jpg",
+   "title": "Ferrocarril de Cuenca a Utiel. Materiales y via en Utiel",
+   "caption_es": "El acopio de material en Utiel: carriles y traviesas apilados a lo largo de la via, con los vagones de obra al fondo.",
+   "year": "sin fecha en el registro (obras del ferrocarril Cuenca-Utiel, primer tercio del siglo XX)",
+   "place": "Utiel y Camporrobles (Valencia)",
+   "author": "Postal de la \"6.a Jefatura de Estudios y Construcciones de F.C. Contratista: Construcciones Cesaraugusta\". Museo de Artes y Costumbres Populares de Sevilla (CERES)",
+   "license": "\"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "page_url": "http://ceres.mcu.es/pages/Main?idt=139191&inventary=DJ10242&table=FMUS&museum=MACSE",
+   "quote": "\"FERROCARRIL DE CUENCA A UTIEL. - 6.a JEFATURA DE ESTUDIOS Y CONSTRUCCIONES DE F. C. CONTRATISTA: CONSTRUCCIONES CESARAUGUSTA\" (rotulo impreso en la postal)",
+   "note": "NO ES LIBRE. El registro de CERES las marca In Copyright aunque sean antiguas.",
+   "free_license": false
+  },
+  {
+   "file": "photos/n34/no_libres/cer_27_ferrocarril_cuenca_utiel_creosotacion_de_traviesas.jpg",
+   "title": "Ferrocarril de Cuenca a Utiel. Creosotacion de traviesas",
+   "caption_es": "El taller de creosotado de traviesas de la obra del ferrocarril: una cuadrilla de hombres y chavales posa delante del cobertizo, con las herramientas al hombro. Trabajo de jornal en la comarca.",
+   "year": "sin fecha en el registro (obras del ferrocarril Cuenca-Utiel, primer tercio del siglo XX)",
+   "place": "Utiel y Camporrobles (Valencia)",
+   "author": "Postal de la \"6.a Jefatura de Estudios y Construcciones de F.C. Contratista: Construcciones Cesaraugusta\". Museo de Artes y Costumbres Populares de Sevilla (CERES)",
+   "license": "\"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "page_url": "http://ceres.mcu.es/pages/Main?idt=139188&inventary=DJ10239&table=FMUS&museum=MACSE",
+   "quote": "\"FERROCARRIL DE CUENCA A UTIEL. - 6.a JEFATURA DE ESTUDIOS Y CONSTRUCCIONES DE F. C. CONTRATISTA: CONSTRUCCIONES CESARAUGUSTA\" (rotulo impreso en la postal)",
+   "note": "NO ES LIBRE. El registro de CERES las marca In Copyright aunque sean antiguas.",
+   "free_license": false
+  }
+ ],
+ "sensitive": [
+  "Las fotos 31 y 32 (Requena, 1955, fondo Pau Vila) muestran grupos de personas identificables que en 1955 eran jovenes: alguna podria vivir. No son libres. Si se usan, recortar o pedir permiso.",
+  "Las fotos 33, 34 y 35 son retratos de personas con nombre y apellidos (familia Pardo de Hortunas). Son fotografias historicas ya publicadas por el Ayuntamiento de Requena en OLEANA 26, y las personas retratadas constan como fallecidas en el propio articulo (reparto de herencias). Aun asi no son libres y no son parientes conocidos de la familia."
+ ],
+ "dead_ends": [
+  {
+   "que": "bivaldi.gva.es",
+   "detalle": "Caido durante toda la sesion: 503 por WebFetch y conexion cortada por curl, muchas veces seguidas. No se han podido bajar los originales en alta resolucion ni buscar en su catalogo directamente. Se ha entrado a su fondo por Europeana."
+  },
+  {
+   "que": "search.iisg.amsterdam",
+   "detalle": "Responde con un filtro anti-robots (\"Making sure you're not a bot!\"). No se ha rodeado. Los datos se han sacado de la API de Europeana."
+  },
+  {
+   "que": "access.iisg.amsterdam",
+   "detalle": "El visor de imagenes del IISH no respondio; las tres fotos de la vendimia de Utiel solo se han podido ver a 400x340 px por las miniaturas de Europeana."
+  },
+  {
+   "que": "contenidos.requena.es",
+   "detalle": "Es el servidor al que apunta el indice de la revista OLEANA para los numeros 1 a 25 completos, pero no responde. Solo se han podido bajar los articulos sueltos servidos desde www.requena.es."
+  },
+  {
+   "que": "cervantesvirtual.com (materia 'Requena-Tarjetas postales', 16 resultados)",
+   "detalle": "403 Forbidden. No se ha insistido."
+  },
+  {
+   "que": "commons.wikimedia.org (API)",
+   "detalle": "Devolvio \"Too many requests\" repetidamente. Se trabajo por las paginas web en vez de por la API. Resultado: en Commons apenas hay fotografia anterior a 1975 de Requena; solo se ha encontrado una (la rondalla de 1925)."
+  },
+  {
+   "que": "Fundacion Joaquin Diaz",
+   "detalle": "Su fototeca esta organizada por colecciones (Kindel, Margarita Ruiz, Alejandro Hernandez, Vicente Munoz...) y es sobre todo de Castilla y Leon. No se ha encontrado nada de Requena ni de Utiel. No encontrado."
+  },
+  {
+   "que": "Fiesta de la Vendimia de Requena (desde 1948): fotos de reinas, carrozas y desfiles",
+   "detalle": "NO ENCONTRADO en linea con licencia ni sin ella. Lo unico publicado que se ha localizado es un estudio de los CARTELES (no fotos) en OLEANA 32. Hay un NO-DO de 1957 sobre la Fiesta de la Vendimia de Requena, que es de la Filmoteca Espanola y no es libre."
+  },
+  {
+   "que": "Pisa de la uva, trullos, matanza, horno de pan, era y trilla, pastores, almendro en flor",
+   "detalle": "NO ENCONTRADO ninguna fotografia historica digitalizada y accesible de estas faenas en Requena o su comarca. Existen articulos que las describen (OLEANA 15 'Elaboracion de vinos en las antiguas bodegas con trullos', OLEANA 17 sobre el embutido, OLEANA 16 sobre la ganaderia de Fuenterrobles) pero los numeros completos estan en el servidor caido."
+  },
+  {
+   "que": "Bodegas de la Villa (las cuevas bajo el casco antiguo de Requena)",
+   "detalle": "NO ENCONTRADO en fotografia anterior a 1975 con licencia conocida. Lo que hay en linea es fotografia moderna o de agencia (Alamy)."
+  },
+  {
+   "que": "Cooperativa Vinicola Requenense",
+   "detalle": "En Wikimedia Commons solo hay fotografias actuales (2026). NO ENCONTRADA ninguna historica."
+  }
+ ],
+ "manual_visits": [
+  {
+   "url": "https://bivaldi.gva.es/es/consulta/registro.do?id=10700",
+   "why": "Cuando Bivaldi vuelva a funcionar, bajar en alta resolucion las 20 postales de Requena, Utiel y Siete Aguas que aqui estan a solo 400 px. Son de dominio publico. Los numeros de registro estan en cada ficha de photos."
+  },
+  {
+   "url": "https://www.focam.es/",
+   "why": "FOCAM, Foto-Casa Museo de Requena, calle Pinuelo 9, en La Villa. Es un museo de fotografia local con fondo propio desde los origenes de la fotografia. Abre el primer sabado de mes. Es el sitio mas probable para encontrar fotos de la vendimia, la pisa y las bodegas de la Villa."
+  },
+  {
+   "url": "https://www.requena.es/",
+   "why": "Archivo Municipal de Requena y Centro de Estudios Requenenses (C/ Santa Maria 24). De alli salen la foto de la rondalla de 1925 y la de los bocoyes en la estacion. Pedirles el fondo de la Fiesta de la Vendimia 1948-1975 y permiso para las imagenes de OLEANA."
+  },
+  {
+   "url": "mailto:info@fiestavendimiarequena.com",
+   "why": "Museo de la Fiesta de la Vendimia, calle Santa Maria 41, Requena. Para las reinas, las carrozas y los desfiles desde 1948."
+  },
+  {
+   "url": "https://letno.dival.es/en/pagina/photograph-archive",
+   "why": "Archivo fotografico de L'ETNO, Museu Valencia d'Etnologia (Diputacio de Valencia). Tiene colecciones de la sociedad tradicional valenciana (Doctor Carsi, Toni Mestre, Jose Soler Carnicer, Casa Insa, Tortajada) todavia sin catalogo en linea. Contacto: pau.monteagudo@dival.es, 963 883 559."
+  },
+  {
+   "url": "https://search.iisg.amsterdam/Record/788486",
+   "why": "IISH Amsterdam. Cada uno de los tres registros de \"Utiel: weinlese\" cubre una serie de 7, 5 y 9 fotos de la vendimia de Utiel de 1936, pero solo hay una digitalizada por registro. Pedirles las series completas y el permiso de uso."
+  },
+  {
+   "url": "https://www.requena.es/pagina/revista-oleana-cuadernos-cultura-comarcal",
+   "why": "Los numeros 1 a 25 de OLEANA (1985-2010) estan enlazados a contenidos.requena.es, que no responde. Pedir al Ayuntamiento los PDF: OLEANA 10 'Del majuelo al trullo', 13 'Utensilios de esparto usados en la vitivinicultura', 15 'Elaboracion de vinos en las antiguas bodegas con trullos', 16 'La ganaderia tradicional fuenterrobleña', 17 sobre la matanza y 30 sobre el archivo del fotografo requenense Marcial Garcia Canabate 'Fotos Garcia'."
+  },
+  {
+   "url": "https://www.rtve.es/filmoteca/no-do/",
+   "why": "NO-DO del 7 de octubre de 1957 con la Fiesta de la Vendimia de Requena. No es libre, pero de ahi pueden salir imagenes de las reinas y las carrozas de los anos cincuenta."
+  }
+ ]
+}
