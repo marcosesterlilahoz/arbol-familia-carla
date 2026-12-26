@@ -2987,6 +2987,56 @@ const F={
    1
   ],
   [
+   "q_nicolasa",
+   "q_elisa",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_jose",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_fco",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_carmen",
+   1
+  ],
+  [
+   "q_tomas+q_salva",
+   "q_ocho",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_elisa",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_jose",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_fco",
+   1
+  ],
+  [
+   "q_nicolasa",
+   "q_carmen",
+   1
+  ],
+  [
+   "q_tomas+q_salva",
+   "q_ocho",
+   1
+  ],
+  [
    "r_isidro+r_agustina",
    "r_h1",
    1
@@ -3036,6 +3086,16 @@ const F={
   [
    "anaM",
    "javier",
+   1
+  ],
+  [
+   "q_tomas",
+   "q_salva",
+   1
+  ],
+  [
+   "q_tomas",
+   "q_salva",
    1
   ],
   [
@@ -3235,128 +3295,128 @@ const F={
   ],
   "q_nicolasa": [
    675,
-   5370
+   9860
   ],
   "q_elisa": [
    306,
-   5750
+   10240
   ],
   "q_jose": [
    552,
-   5750
+   10240
   ],
   "q_fco": [
    798,
-   5750
+   10240
   ],
   "q_carmen": [
    1044,
-   5750
+   10240
   ],
   "q_tomas": [
-   306,
-   6280
+   1386,
+   9860
   ],
   "q_salva": [
-   668,
-   6280
+   1748,
+   9860
   ],
   "q_ocho": [
-   487,
-   6660
+   1567,
+   10240
   ],
   "q_atanasio": [
    306,
-   7190
+   10770
   ],
   "q_emilio": [
    552,
-   7190
+   10770
   ],
   "q_atanasio2": [
    798,
-   7190
+   10770
   ],
   "q_juan": [
    1044,
-   7190
+   10770
   ],
   "r_isidro": [
    740,
-   7720
+   11300
   ],
   "r_agustina": [
    1102,
-   7720
+   11300
   ],
   "r_h1": [
    306,
-   8100
+   11680
   ],
   "r_h2": [
    552,
-   8100
+   11680
   ],
   "r_h3": [
    798,
-   8100
+   11680
   ],
   "r_h4": [
    1044,
-   8100
+   11680
   ],
   "r_h5": [
    1290,
-   8100
+   11680
   ],
   "r_h6": [
    1536,
-   8100
+   11680
   ],
   "r_antonio": [
    306,
-   8630
+   12210
   ],
   "r_maria": [
    668,
-   8630
+   12210
   ],
   "r_gines": [
    1010,
-   8630
+   12210
   ],
   "r_mariag": [
    1372,
-   8630
+   12210
   ],
   "r_aniceto": [
    306,
-   9160
+   12740
   ],
   "r_herme": [
    552,
-   9160
+   12740
   ],
   "r_tomas": [
    798,
-   9160
+   12740
   ],
   "r_nicolas": [
    1140,
-   9160
+   12740
   ],
   "r_juan": [
    1386,
-   9160
+   12740
   ],
   "r_genaro": [
    1632,
-   9160
+   12740
   ]
  },
  "mundo": [
-  2188,
-  9710
+  2588,
+  13290
  ],
  "eras": [
   [
@@ -3381,6 +3441,14 @@ const F={
   ],
   [
    5130,
+   "Vecinos con nuestros apellidos"
+  ],
+  [
+   7830,
+   "Vecinos con nuestros apellidos"
+  ],
+  [
+   9620,
    "En 1857"
   ]
  ],
@@ -3406,6 +3474,18 @@ const F={
   [
    994,
    5150,
+   "Las otras casas del pueblo",
+   "#7d7169"
+  ],
+  [
+   1094,
+   7850,
+   "Las otras casas del pueblo",
+   "#7d7169"
+  ],
+  [
+   1194,
+   9640,
    "Las casas de Requena en 1857",
    "#7d7169"
   ]
@@ -3457,6 +3537,66 @@ const F={
    ],
    "#a35c16",
    ""
+  ],
+  [
+   [
+    "q_nicolasa",
+    "q_elisa",
+    "q_jose",
+    "q_fco",
+    "q_carmen"
+   ],
+   "#7d7169",
+   "La casa de la viuda Nicolasa, 1896"
+  ],
+  [
+   [
+    "q_tomas",
+    "q_salva",
+    "q_ocho"
+   ],
+   "#7d7169",
+   "Ocho hermanos en Utiel, 1893"
+  ],
+  [
+   [
+    "q_atanasio",
+    "q_emilio",
+    "q_atanasio2",
+    "q_juan"
+   ],
+   "#7d7169",
+   "Otros vecinos de la comarca"
+  ],
+  [
+   [
+    "q_nicolasa",
+    "q_elisa",
+    "q_jose",
+    "q_fco",
+    "q_carmen"
+   ],
+   "#7d7169",
+   "La casa de la viuda Nicolasa, 1896"
+  ],
+  [
+   [
+    "q_tomas",
+    "q_salva",
+    "q_ocho"
+   ],
+   "#7d7169",
+   "Ocho hermanos en Utiel, 1893"
+  ],
+  [
+   [
+    "q_atanasio",
+    "q_emilio",
+    "q_atanasio2",
+    "q_juan"
+   ],
+   "#7d7169",
+   "Otros vecinos de la comarca"
   ],
   [
    [
@@ -3647,12 +3787,22 @@ const F={
    2900
   ],
   [
-   "Las casas de Requena",
+   "Las otras casas",
    994,
    5600
+  ],
+  [
+   "Las otras casas",
+   1094,
+   8300
+  ],
+  [
+   "Las casas de Requena",
+   1194,
+   10090
   ]
  ],
- "frente": 5040,
+ "frente": 9530,
  "tcasas": "Las casas de Requena en 1857",
  "ecasas": "En 1857",
  "icasas": "Las casas de Requena",
