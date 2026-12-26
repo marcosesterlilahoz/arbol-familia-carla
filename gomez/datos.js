@@ -693,6 +693,106 @@ const P={
    ]
   ]
  },
+ "al_dionisio": {
+  "n": "Dionisio Gómez Carrasco",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1850",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1850"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "En los papeles de Requena el nombre Dionisio sale una y otra vez entre los Gómez, generación tras generación. El hermano del abuelo Felipe se llamaba así."
+  ],
+  "s": [
+   "req1877"
+  ],
+  "r": []
+ },
+ "al_higinio": {
+  "n": "Higinio Gómez Navarro",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1848",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1848"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "El otro. Probablemente hermano del anterior."
+  ],
+  "s": [
+   "req1877"
+  ],
+  "r": []
+ },
+ "al_fco": {
+  "n": "Francisco Gómez Navarro",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1845",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1845"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Gómez Navarro, como la madre de Carla. En la misma lista de 1877 hay dos."
+  ],
+  "s": [
+   "req1877"
+  ],
+  "r": []
+ },
+ "al_agustin": {
+  "n": "Agustín Gómez Martínez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1845",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1845"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Sale en la lista de electores de Requena de 1877. Lleva los dos apellidos del abuelo Felipe, en el mismo orden, ochenta años antes."
+  ],
+  "s": [
+   "req1877"
+  ],
+  "r": []
+ },
  "an_modesto": {
   "n": "Modesto Gómez",
   "fem": 0,
@@ -3194,6 +3294,20 @@ const SRC={
   "q": "Bonifacio Gómez Navarro, cosechero de vinos, Requena",
   "u": "https://bipadi.ub.edu/digital/collection/anuariocomerc/id/7176/rec/1"
  },
+ "madoz": {
+  "t": "Las aldeas de Requena, contadas una a una en 1849",
+  "c": "el diccionario de Madoz",
+  "d": "Pascual Madoz, Diccionario geográfico-estadístico-histórico de España, tomo XIII, páginas 420 a 424",
+  "q": "San Antonio 192 vecinos, Derramador 111, Albosa 82, Campo Arcís 81, Casa de Lázaro 70, Pedrones 61, Villar de Olmos 46, Hortunas 41, Rebollar 40, La Portera 35",
+  "u": "https://archive.org/stream/diccionariogeogr13mado/diccionariogeogr13mado_djvu.txt"
+ },
+ "req1877": {
+  "t": "La lista de electores de Requena de 1877",
+  "c": "la lista de 1877",
+  "d": "Boletín Oficial de la Provincia de Valencia, 8 de noviembre de 1877, página 73",
+  "q": "Agustín Gómez Martínez · Francisco Gómez Navarro · Higinio Gómez Navarro",
+  "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=14671&view=general&lang=es&page=73"
+ },
  "padron1857": {
   "t": "El padrón de Requena de 1857",
   "c": "el padrón de 1857",
@@ -3340,6 +3454,19 @@ const F={
    ],
    "s": [
     "anuario"
+   ]
+  },
+  {
+   "h": "Requena no es un pueblo, son diez",
+   "p": [
+    "Requena tiene el término municipal más grande de todo el País Valenciano, y la gente no vivía solo en el casco: vivía repartida en aldeas, a horas de camino unas de otras.",
+    "En 1849, el diccionario de Madoz las contó una por una. San Antonio tenía 192 vecinos; el Derramador, 111; la Albosa, 82; Campo Arcís, 81; la Casa de Lázaro, 70; los Pedrones, 61; Villar de Olmos, 46; Hortunas, 41; el Rebollar, 40; la Portera, 35. Entre todas, setecientos cincuenta y nueve de los dos mil seiscientos dieciséis vecinos del término.",
+    "Eso importa para buscar: si la familia era de una aldea, sus bautismos no están en la parroquia del casco, sino en la que le tocara a su aldea. Y el abuelo Dionisio figuraba en Batadejos, que es otro de esos pagos.",
+    "Y en la lista de electores de 1877 ya hay un Agustín Gómez Martínez, con los dos apellidos del abuelo Felipe, y dos Gómez Navarro, con los dos de su hija."
+   ],
+   "s": [
+    "madoz",
+    "req1877"
    ]
   },
   {
@@ -3539,6 +3666,13 @@ const F={
    "t": "La gente de Requena, censo a censo",
    "d": "Los censos cuentan bien la historia: 10.404 vecinos en 1842, 16.271 en 1900, el máximo de 20.477 en 1950 y luego la bajada de los años del éxodo, 17.940 en 1970.",
    "u": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=46&codigoMunicipio=213&btnBuscarCod=Consultar+selecci%C3%B3n",
+   "n": 0
+  },
+  {
+   "y": "1849",
+   "t": "Requena, diez aldeas y dos mil seiscientos vecinos",
+   "d": "Madoz cuenta el término casa por casa: setecientos cincuenta y nueve vecinos viven fuera del casco, repartidos en diez aldeas.",
+   "u": "https://archive.org/stream/diccionariogeogr13mado/diccionariogeogr13mado_djvu.txt",
    "n": 0
   }
  ],
@@ -4634,6 +4768,8 @@ const F={
   "rc1837",
   "rcGN",
   "anuario",
+  "madoz",
+  "req1877",
   "padron1857",
   "requena1859",
   "bop1992",
@@ -4655,7 +4791,8 @@ const F={
   "¿Hay motes de casa, de esos que en los pueblos valen más que el apellido?",
   "¿Quién guarda las fotos antiguas? Aunque estén sueltas y sin nombres detrás.",
   "¿Hay alguien mayor a quien se pueda preguntar esta misma semana? Es la fuente más valiosa y la que más corre prisa.",
-  "En el Registro Civil de Requena, ¿aparece la boda de los padres de Felipe y Dionisio? Los libros de 1837 a 1870 están escaneados y gratis; los siguientes hay que pedirlos."
+  "En el Registro Civil de Requena, ¿aparece la boda de los padres de Felipe y Dionisio? Los libros de 1837 a 1870 están escaneados y gratis; los siguientes hay que pedirlos.",
+  "¿De qué aldea de Requena era la familia? Batadejos, San Antonio, Campo Arcís, el Derramador… De eso depende en qué parroquia están sus bautismos."
  ],
  "lin": [
   [
@@ -4938,51 +5075,51 @@ const F={
  "th": "La historia de los Gómez",
  "pos": {
   "bis5": [
-   306,
+   2551,
    480
   ],
   "bis6": [
-   668,
+   2913,
    480
   ],
   "bis7": [
-   1120,
+   3365,
    480
   ],
   "bis8": [
-   1482,
+   3727,
    480
   ],
   "dionisio": [
-   527,
+   2772,
    900
   ],
   "abuelo2": [
-   733,
+   2978,
    900
   ],
   "abuela2": [
-   1055,
+   3300,
    900
   ],
   "mangeles": [
-   791,
+   3036,
    1340
   ],
   "anaM": [
-   997,
+   3242,
    1340
   ],
   "javier": [
-   1319,
+   3564,
    1340
   ],
   "carla": [
-   1055,
+   3300,
    1780
   ],
   "pablo": [
-   1261,
+   3506,
    1780
   ],
   "q_nicolasa": [
@@ -5177,82 +5314,98 @@ const F={
    1044,
    4490
   ],
+  "al_agustin": [
+   1386,
+   4490
+  ],
+  "al_fco": [
+   1632,
+   4490
+  ],
+  "al_higinio": [
+   1878,
+   4490
+  ],
+  "al_dionisio": [
+   2124,
+   4490
+  ],
   "r_isidro": [
-   1820,
+   2900,
    4490
   ],
   "r_agustina": [
-   2182,
+   3262,
    4490
   ],
   "r_h1": [
-   1386,
+   2466,
    4870
   ],
   "r_h2": [
-   1632,
+   2712,
    4870
   ],
   "r_h3": [
-   1878,
+   2958,
    4870
   ],
   "r_h4": [
-   2124,
+   3204,
    4870
   ],
   "r_h5": [
-   2370,
+   3450,
    4870
   ],
   "r_h6": [
-   2616,
+   3696,
    4870
   ],
   "r_antonio": [
-   2958,
+   4038,
    4490
   ],
   "r_maria": [
-   3320,
+   4400,
    4490
   ],
   "r_gines": [
-   3662,
+   4742,
    4490
   ],
   "r_mariag": [
-   4024,
+   5104,
    4490
   ],
   "r_aniceto": [
-   4366,
-   4490
+   306,
+   5400
   ],
   "r_herme": [
-   4612,
-   4490
+   552,
+   5400
   ],
   "r_tomas": [
-   4858,
-   4490
+   798,
+   5400
   ],
   "r_nicolas": [
-   5200,
-   4490
+   1140,
+   5400
   ],
   "r_juan": [
-   5446,
-   4490
+   1386,
+   5400
   ],
   "r_genaro": [
-   5692,
-   4490
+   1632,
+   5400
   ]
  },
  "mundo": [
   6278,
-  5420
+  5950
  ],
  "eras": [
   [
@@ -5278,13 +5431,13 @@ const F={
  ],
  "grupos": [
   [
-   487,
+   2732,
    384,
    "Los Gómez",
    "#a35c16"
   ],
   [
-   1301,
+   3546,
    384,
    "Los Navarro",
    "#4c7638"
@@ -5466,6 +5619,16 @@ const F={
   ],
   [
    [
+    "al_agustin",
+    "al_fco",
+    "al_higinio",
+    "al_dionisio"
+   ],
+   "#7d7169",
+   "Los Gómez de Requena en 1877"
+  ],
+  [
+   [
     "r_isidro",
     "r_agustina",
     "r_h1",
@@ -5574,6 +5737,10 @@ const F={
   "an_justiniano": "#7d7169",
   "an_mariano": "#7d7169",
   "an_modesto": "#7d7169",
+  "al_agustin": "#7d7169",
+  "al_fco": "#7d7169",
+  "al_higinio": "#7d7169",
+  "al_dionisio": "#7d7169",
   "r_isidro": "#7d7169",
   "r_agustina": "#7d7169",
   "r_h1": "#7d7169",
@@ -5600,27 +5767,27 @@ const F={
  "ir": [
   [
    "Los padres",
-   1158,
+   3403,
    1520
   ],
   [
    "Los abuelos",
-   894,
+   3139,
    1080
   ],
   [
    "Los Gómez",
-   487,
+   2732,
    640
   ],
   [
    "Los Navarro",
-   1301,
+   3546,
    640
   ],
   [
    "Carla y Pablo",
-   1158,
+   3403,
    1940
   ],
   [
