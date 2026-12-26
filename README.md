@@ -6,6 +6,23 @@ línea del tiempo, álbum de fotos, la historia de los pueblos y las fuentes de 
 - **Los Arús y los Castillo** — la familia del padre de Carla.
 - **Los Gómez y los Navarro** — la familia de la madre.
 
+**Ya están publicadas y se abren desde cualquier móvil, sin cuenta ni nada:**
+
+- https://marcosesterlilahoz.github.io/arbol-familia-carla/arus/
+- https://marcosesterlilahoz.github.io/arbol-familia-carla/gomez/
+
+Y un índice con las dos: https://marcosesterlilahoz.github.io/arbol-familia-carla/
+
+Salen de la rama `gh-pages`, que lleva solo las páginas ya generadas. Para actualizarlas:
+
+```bash
+node web/build.js
+git worktree add /tmp/gh gh-pages
+rm -rf /tmp/gh/arus /tmp/gh/gomez && cp -r web/publicado/arus web/publicado/gomez /tmp/gh/
+cd /tmp/gh && git add -A && git commit -m "..." && git push origin gh-pages
+cd - && git worktree remove /tmp/gh
+```
+
 Está hecho con el mismo motor que un árbol anterior de otra familia, ya rodado y probado,
 pero **sin ningún dato de aquella**: todo lo que hay aquí es de esta familia o de archivos públicos.
 
