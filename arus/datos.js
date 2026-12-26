@@ -3229,10 +3229,24 @@ const F={
    "n": 0
   },
   {
+   "y": "1611 y 1613",
+   "t": "Benaguasil se vuelve a llenar",
+   "d": "Tras la expulsión de los moriscos el pueblo queda vacío. Llegan 132 pobladores nuevos; año y medio después quedan 76. De ahí arrancan casi todos los apellidos del pueblo.",
+   "u": "",
+   "n": 1
+  },
+  {
    "y": "13 de abril de 1613",
    "t": "La carta puebla de la que venimos casi todos",
    "d": "El 13 de abril de 1613 se firmó la carta puebla definitiva, que anulaba expresamente la de 1611 y hacía «de nuevo» el documento de población. Muchos se habían ido al conocer las cargas de 1611: de los 132 pobladores de la primera escritura quedaban 76 en la de 1613, un 42% menos. Tres de cada cuatro eran labradores y el 87% venían de pueblos valencianos cercanos, sobre todo de la huerta de Valencia y de Llíria.",
    "u": "https://pdfs.semanticscholar.org/48ca/7dee9c8ddb9b94bc29c8afd929c09f07775f.pdf",
+   "n": 0
+  },
+  {
+   "y": "1617 / 1846",
+   "t": "El azud del Turia y la Acequia Mayor",
+   "d": "La huerta vive del azud que desvía el agua del Turia a dos horas al noroeste del pueblo. Madoz dice que la acequia regaba unas 1.100 cahizadas de Benaguasil y 1.500 de La Puebla de Vallbona, y movía once molinos harineros que solían llamarse por el nombre de sus dueños. En junio de 1617, por un pleito con Bugarra, el perito Gerónimo Negret midió el agua junto al puente de la Torre de Fleix: 51 filas arriba y 46 abajo.",
+   "u": "https://archive.org/details/diccionariogeogr04mado",
    "n": 0
   },
   {
@@ -3271,6 +3285,21 @@ const F={
    "n": 0
   },
   {
+   "y": "1819",
+   "t": "Nace Antonia Arús Lluís",
+   "d": "En Terrassa. Murió en 1912 con noventa y tres años, en la calle Quemada, número 4. Es la Arús más antigua de la que tenemos fecha.",
+   "u": "",
+   "n": 1,
+   "k": "t_antonia"
+  },
+  {
+   "y": "1842-2021",
+   "t": "El pueblo, siglo a siglo",
+   "d": "Los censos oficiales dibujan un pueblo de huerta que no se vacía ni estalla: 3.577 habitantes en 1842, 4.239 en 1857, 4.654 en 1877, 5.816 en 1900, 6.658 en 1920, un salto grande hasta 8.024 en 1940, y luego medio siglo casi plano: 8.037 en 1960, 8.525 en 1970, 8.668 en 1981, 8.718 en 1991. El crecimiento vuelve ya en el siglo XXI: 9.116 en 2001 y 11.437 en 2021. Antes de 1842 los números van por casas: unas 250 casas moriscas en el siglo XVI, 76 pobladores en 1613 y 872 vecinos en 1846.",
+   "u": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=46&codigoMunicipio=051&btnBuscarCod=Consultar+selecci%C3%B3n",
+   "n": 0
+  },
+  {
    "y": "hacia 1846",
    "t": "Benaguasil visto por Madoz",
    "d": "Madoz describe un pueblo de 800 casas de dos y tres pisos, con 23 calles, dos plazas y tres plazuelas, y la cárcel pública dentro del viejo castillo. Había escuela de 120 niños y otra de unas 200 niñas, y la huerta empezaba en las mismas paredes del pueblo, llena de moreras. Contaba 872 vecinos y 3.577 almas, y el señorío era todavía del duque de Medinaceli.",
@@ -3278,11 +3307,27 @@ const F={
    "n": 0
   },
   {
-   "y": "1617 / 1846",
-   "t": "El azud del Turia y la Acequia Mayor",
-   "d": "La huerta vive del azud que desvía el agua del Turia a dos horas al noroeste del pueblo. Madoz dice que la acequia regaba unas 1.100 cahizadas de Benaguasil y 1.500 de La Puebla de Vallbona, y movía once molinos harineros que solían llamarse por el nombre de sus dueños. En junio de 1617, por un pleito con Bugarra, el perito Gerónimo Negret midió el agua junto al puente de la Torre de Fleix: 51 filas arriba y 46 abajo.",
-   "u": "https://archive.org/details/diccionariogeogr04mado",
-   "n": 0
+   "y": "1868",
+   "t": "El primer Castillo de Benaguasil",
+   "d": "Antonio Castillo Inglés vota ya en el censo del pueblo, así que había nacido antes de 1843.",
+   "u": "",
+   "n": 1,
+   "k": "bn_inges"
+  },
+  {
+   "y": "1882",
+   "t": "Ciento dos de setecientos sesenta y tres",
+   "d": "En la lista de electores de Benaguasil, uno de cada siete hombres del pueblo se apellida Castillo o Cervera.",
+   "u": "",
+   "n": 1
+  },
+  {
+   "y": "1882",
+   "t": "El primer Castillo Cervera",
+   "d": "Manuel, contribuyente de Llíria. Es la primera vez que vemos juntos los dos apellidos de la abuela.",
+   "u": "",
+   "n": 1,
+   "k": "l_manuelcc"
   },
   {
    "y": "1887-1890",
@@ -3292,11 +3337,28 @@ const F={
    "n": 0
   },
   {
-   "y": "1963",
-   "t": "Una luna, un castillo y una cebolla",
-   "d": "El escudo del pueblo lo aprobó el Decreto 214/1963, de 31 de enero, con informe favorable de la Real Academia de la Historia. Lleva, partido, el creciente de plata sobre rojo —la luna de los Luna, los señores desde 1299— y el castillo de oro sobre azul; y abajo, sobre verde, la cebolla de oro.",
-   "u": "https://www.boe.es/boe/dias/1963/02/09/pdfs/A02244-02244.pdf",
-   "n": 0
+   "y": "1905",
+   "t": "Un Cervera, alcalde de Benaguasil",
+   "d": "Juan Bautista Cervera Arrué firma como alcalde constitucional del pueblo, y seguía siéndolo en 1908.",
+   "u": "",
+   "n": 1,
+   "k": "c_juanb"
+  },
+  {
+   "y": "1923",
+   "t": "Valentín Castillo Cervera, en Vilamarxant",
+   "d": "Los dos apellidos de la abuela, en su orden, en el pueblo de al lado.",
+   "u": "",
+   "n": 1,
+   "k": "v_valentin"
+  },
+  {
+   "y": "1933",
+   "t": "Un Arús baja a Valencia",
+   "d": "Ramón Arús Net, camarero, natural de Barcelona y vecino de Alcira. La prueba de que el camino que esta familia necesita existía.",
+   "u": "",
+   "n": 1,
+   "k": "a_ramon"
   },
   {
    "y": "1936",
@@ -3306,10 +3368,10 @@ const F={
    "n": 0
   },
   {
-   "y": "1842-2021",
-   "t": "El pueblo, siglo a siglo",
-   "d": "Los censos oficiales dibujan un pueblo de huerta que no se vacía ni estalla: 3.577 habitantes en 1842, 4.239 en 1857, 4.654 en 1877, 5.816 en 1900, 6.658 en 1920, un salto grande hasta 8.024 en 1940, y luego medio siglo casi plano: 8.037 en 1960, 8.525 en 1970, 8.668 en 1981, 8.718 en 1991. El crecimiento vuelve ya en el siglo XXI: 9.116 en 2001 y 11.437 en 2021. Antes de 1842 los números van por casas: unas 250 casas moriscas en el siglo XVI, 76 pobladores en 1613 y 872 vecinos en 1846.",
-   "u": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=46&codigoMunicipio=051&btnBuscarCod=Consultar+selecci%C3%B3n",
+   "y": "1963",
+   "t": "Una luna, un castillo y una cebolla",
+   "d": "El escudo del pueblo lo aprobó el Decreto 214/1963, de 31 de enero, con informe favorable de la Real Academia de la Historia. Lleva, partido, el creciente de plata sobre rojo —la luna de los Luna, los señores desde 1299— y el castillo de oro sobre azul; y abajo, sobre verde, la cebolla de oro.",
+   "u": "https://www.boe.es/boe/dias/1963/02/09/pdfs/A02244-02244.pdf",
    "n": 0
   },
   {

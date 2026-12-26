@@ -3706,6 +3706,22 @@ const F={
    "n": 0
   },
   {
+   "y": "hacia 1750",
+   "t": "Tomás Gómez, el más antiguo con nombre",
+   "d": "La partida de una boda de Requena de 1841 nombra, como bisabuelo del novio, a un Tomás Gómez. Es la persona más antigua que hemos podido poner en este árbol.",
+   "u": "",
+   "n": 1,
+   "k": "rc_tomas"
+  },
+  {
+   "y": "hacia 1825",
+   "t": "Un Gómez se casa con una Navarro",
+   "d": "Pedro Gómez y Victoriana Navarro, en Requena. Los dos apellidos de la madre de Carla, juntos por primera vez que sepamos.",
+   "u": "",
+   "n": 1,
+   "k": "g_pedro"
+  },
+  {
    "y": "1833 y junio de 1851",
    "t": "De Cuenca a Valencia",
    "d": "Requena fue de la provincia de Cuenca desde la división de 1833. En junio de 1851 pasó a la de Valencia: pesaron el río Cabriel, que separaba de verdad, y el vino, que tenía que salir por el puerto de Valencia camino de Francia.",
@@ -3713,32 +3729,12 @@ const F={
    "n": 0
   },
   {
-   "y": "1 de octubre de 1885",
-   "t": "Llega el tren",
-   "d": "Se abrió el tramo de ferrocarril de Sieteaguas a Utiel, que pasa por Requena. El vino podía bajar en vagón hasta el puerto de Valencia. Hasta 1947 Utiel fue punta de línea, esperando la conexión con Cuenca.",
-   "u": "https://www.fcmaf.es/Rutometros/RT-310_02.pdf",
-   "n": 0
-  },
-  {
-   "y": "1912",
-   "t": "La filoxera llega tarde, y el viñedo gana",
-   "d": "La plaga que arrasó Francia desde 1868 y España desde 1878 no llegó a Requena hasta 1912. Ese retraso fue su suerte: mientras otros perdían las cepas, aquí se plantaba viña, y la viña ya no se fue.",
-   "u": "https://www.uv.es/cuadernosgeo/CG77_101_136.pdf",
-   "n": 0
-  },
-  {
-   "y": "1948",
-   "t": "La primera Fiesta de la Vendimia",
-   "d": "A la antigua feria medieval se le sumó en 1948 la Fiesta de la Vendimia: la más antigua de España. En 1967 fue declarada de Interés Turístico. Desde entonces, cada agosto, la reina vendimial, el pisado de la uva y la bendición del mosto.",
-   "u": "https://www.valenciabonita.es/2017/08/05/sabias-que-la-fiesta-de-la-vendimia-mas-antigua-de-espana-se-celebra-en-agosto-en-requena/",
-   "n": 0
-  },
-  {
-   "y": "1966",
-   "t": "La Villa, protegida",
-   "d": "El barrio de La Villa, el casco antiguo amurallado, fue declarado conjunto histórico-artístico nacional. Sus murallas, sus torres y sus cuevas quedaron a salvo.",
-   "u": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
-   "n": 0
+   "y": "24 de abril de 1841",
+   "t": "La boda que nombra a cinco generaciones",
+   "d": "Se casan Bonifacio Gómez, de treinta y cuatro años y viudo, y Eusebia Juana Martínez, de veinticuatro. La partida nombra a sus padres y a sus cuatro abuelos.",
+   "u": "",
+   "n": 1,
+   "k": "rc_bonifacio"
   },
   {
    "y": "1842-1970",
@@ -3753,6 +3749,72 @@ const F={
    "d": "Madoz cuenta el término casa por casa: setecientos cincuenta y nueve vecinos viven fuera del casco, repartidos en diez aldeas.",
    "u": "https://archive.org/stream/diccionariogeogr13mado/diccionariogeogr13mado_djvu.txt",
    "n": 0
+  },
+  {
+   "y": "1877",
+   "t": "Un Agustín Gómez Martínez vota en Requena",
+   "d": "Los dos apellidos del abuelo Felipe, en el mismo orden, en la lista de electores del pueblo.",
+   "u": "",
+   "n": 1,
+   "k": "al_agustin"
+  },
+  {
+   "y": "1 de octubre de 1885",
+   "t": "Llega el tren",
+   "d": "Se abrió el tramo de ferrocarril de Sieteaguas a Utiel, que pasa por Requena. El vino podía bajar en vagón hasta el puerto de Valencia. Hasta 1947 Utiel fue punta de línea, esperando la conexión con Cuenca.",
+   "u": "https://www.fcmaf.es/Rutometros/RT-310_02.pdf",
+   "n": 0
+  },
+  {
+   "y": "1903 a 1911",
+   "t": "Bonifacio Gómez Navarro, cosechero de vinos",
+   "d": "Los anuarios del comercio lo listan tres años entre los que tenían viña y hacían vino en Requena.",
+   "u": "",
+   "n": 1,
+   "k": "an_bonifacio"
+  },
+  {
+   "y": "1912",
+   "t": "La filoxera llega tarde, y el viñedo gana",
+   "d": "La plaga que arrasó Francia desde 1868 y España desde 1878 no llegó a Requena hasta 1912. Ese retraso fue su suerte: mientras otros perdían las cepas, aquí se plantaba viña, y la viña ya no se fue.",
+   "u": "https://www.uv.es/cuadernosgeo/CG77_101_136.pdf",
+   "n": 0
+  },
+  {
+   "y": "septiembre de 1934",
+   "t": "Ángeles Cangas, maestra en dos aldeas de Requena",
+   "d": "La Gaceta de Madrid la destina al Rebollar y al Villar. Se llama como la abuela, y el apellido Cangas casi no existe.",
+   "u": "",
+   "n": 1,
+   "k": "ca_angeles"
+  },
+  {
+   "y": "1948",
+   "t": "La primera Fiesta de la Vendimia",
+   "d": "A la antigua feria medieval se le sumó en 1948 la Fiesta de la Vendimia: la más antigua de España. En 1967 fue declarada de Interés Turístico. Desde entonces, cada agosto, la reina vendimial, el pisado de la uva y la bendición del mosto.",
+   "u": "https://www.valenciabonita.es/2017/08/05/sabias-que-la-fiesta-de-la-vendimia-mas-antigua-de-espana-se-celebra-en-agosto-en-requena/",
+   "n": 0
+  },
+  {
+   "y": "1959",
+   "t": "Un Dionisio Gómez Martínez en Batadejos",
+   "d": "Un anuncio del Boletín lo sitúa en esa aldea del término de Requena.",
+   "u": "",
+   "n": 1
+  },
+  {
+   "y": "1966",
+   "t": "La Villa, protegida",
+   "d": "El barrio de La Villa, el casco antiguo amurallado, fue declarado conjunto histórico-artístico nacional. Sus murallas, sus torres y sus cuevas quedaron a salvo.",
+   "u": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "n": 0
+  },
+  {
+   "y": "1992",
+   "t": "Felipe y Dionisio, nombrados juntos",
+   "d": "El Ayuntamiento de Requena publica los lindes del camino de los Molinos y nombra a «Dionisio i Felipe Gómez Martínez». Los dos hermanos, en el pueblo.",
+   "u": "",
+   "n": 1
   }
  ],
  "recuerdos": [
