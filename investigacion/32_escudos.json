@@ -1,0 +1,496 @@
+{
+  "question": "¿Cuál es la heráldica municipal REAL y OFICIAL de los pueblos de donde viene la familia (Benaguasil, Requena, Molins de Rei, Ripollet, Cerdanyola del Vallès, Rubí y Arroyo de San Serván), con su blasón oficial, el decreto que lo aprobó, el significado de cada pieza, los escudos antiguos en piedra y los señores de cada villa?",
+  "answer": "AVISO IMPORTANTE, Y HAY QUE DECIRLO EN LA WEB: el \"escudo del apellido Arús\" o el \"escudo del apellido Castillo\" que venden las tiendas de heráldica por internet ES INVENTADO Y NO VALE NADA. En España los apellidos corrientes no tienen escudo: los escudos son de personas y de linajes concretos, probados uno a uno, no de todo el que lleva un apellido. Esas láminas se fabrican en serie desde el siglo XIX copiando armoriales dudosos y hoy se imprimen a demanda; no hay ninguna autoridad detrás. NO se ha recogido ninguna. Lo que SÍ es real, oficial y gratuito es la HERÁLDICA MUNICIPAL: cada pueblo de España tiene un escudo aprobado por decreto o resolución, publicado en un boletín oficial con su blasón escrito. Eso es lo que se ha buscado aquí, y se ha encontrado para 6 de los 7 pueblos. RESUMEN: (1) BENAGUASIL tiene escudo oficial desde el Decreto 214/1963, de 31 de enero (BOE núm. 35, 9-II-1963, p. 2244): media luna de los LUNA, castillo del castillo del pueblo, cebolla de la huerta y corona de barón de la antigua baronía. Es el más bonito de contar y el más documentado. (2) REQUENA es el caso raro: NO se ha encontrado ningún decreto ni resolución que apruebe su escudo; usa un escudo tradicional e histórico, descrito por el propio Ayuntamiento (estrella del Obispado de Cuenca, llave de la frontera entre Castilla y Aragón, yugo partido y la fecha 1468 de la victoria contra el Conde de Castrojeriz). Entre 1836 y 1939 el Ayuntamiento usó además un escudo liberal con un Hércules libre de cadenas y el lema «Libertad, Victoria». (3) MOLINS DE REI estrenó escudo oficial nuevo en 2025 (Resolució PRE/3686/2025, DOGC 9519). (4) RIPOLLET (Resolució GAP/676/2004, DOGC 4100), (5) CERDANYOLA DEL VALLÈS (Decret 252/1987) y (6) RUBÍ (aprobado 2-IV-1990, DOGC 1279) tienen blasón oficial catalán. (7) ARROYO DE SAN SERVÁN tiene escudo por Orden de 23-X-1998 (DOE núm. 126, 3-XI-1998, p. 8013) y bandera por Orden de 26-XI-1999 (DOE núm. 147, 16-XII-1999, pp. 9384-9385). PROBLEMA PENDIENTE: Wikimedia Commons devolvió 429 (demasiadas peticiones) durante toda la sesión y no se pudo descargar ni un solo archivo. Los SVG existen, son libres y están identificados uno a uno con su licencia y su URL exacta de descarga en el apartado \"photos\": hay que bajarlos más tarde, cuando el límite se levante.",
+  "people": [
+    {
+      "name": "Rodrigo Díaz",
+      "birth": "",
+      "place": "Benaguasil (Valencia)",
+      "trade": "señor de Benaguasil",
+      "relation_to": "",
+      "relation": "ninguna (señor de la villa, no de la familia)",
+      "label": "PROBADO",
+      "evidence": "Wikipedia en español, artículo Benaguacil, sección Edad Media: aparece documentalmente como señor de Benaguacil en 1261.",
+      "against": "No hay ninguna relación con la familia Arús Gómez; es solo el señor del pueblo. No se ha visto el documento original, solo la enciclopedia.",
+      "quote": "En 1261 ya aparece documentalmente Rodrigo Díaz como señor de Benaguacil.",
+      "url": "https://es.wikipedia.org/wiki/Benaguacil",
+      "page": "sección Historia / Edad Media",
+      "crop": ""
+    },
+    {
+      "name": "Familia de LUNA (señores de Benaguasil)",
+      "birth": "desde 1299",
+      "place": "Benaguasil (Valencia)",
+      "trade": "señores de Benaguasil, Segorbe y Paterna",
+      "relation_to": "",
+      "relation": "ninguna (casa señorial del pueblo)",
+      "label": "PROBADO",
+      "evidence": "Wikipedia en español (Benaguacil): «En 1299 pasó el señorío a manos de los Luna». Wikipedia en catalán (Benaguasil): «passà a la poderosa família dels Luna, senyors de les veïnes viles de Sogorb i Paterna». De ellos viene la MEDIA LUNA del escudo oficial de 1963: es un escudo parlante del apellido Luna.",
+      "against": "Nada en contra, pero conviene contrastarlo con un libro de historia de la villa; las enciclopedias no citan el documento.",
+      "quote": "En 1299 pasó el señorío a manos de los Luna.",
+      "url": "https://es.wikipedia.org/wiki/Benaguacil",
+      "page": "sección Historia / Edad Media",
+      "crop": ""
+    },
+    {
+      "name": "Casa de CARDONA (duques de Cardona), señores de Benaguasil",
+      "birth": "desde 1516",
+      "place": "Benaguasil (Valencia)",
+      "trade": "señores / barones de Benaguasil",
+      "relation_to": "",
+      "relation": "ninguna (casa señorial del pueblo)",
+      "label": "PROBADO",
+      "evidence": "Wikipedia en español (Benaguacil): el señorío pasó por matrimonio a la casa de Cardona en 1516. Wikipedia en catalán: «Al principi del segle xv passa a la família reial d'Aragó i més tard als ducs de Cardona». La CORONA DE BARÓN del escudo oficial recuerda la antigua Baronía de Benaguasil.",
+      "against": "Las dos enciclopedias no coinciden del todo en la fecha del paso a los Cardona (1516 frente a 'más tarde' del siglo XV). Hay que mirar una historia local.",
+      "quote": "En 1516 pasó el señorío, por matrimonio, a pertenecer a la casa de Cardona.",
+      "url": "https://es.wikipedia.org/wiki/Benaguacil",
+      "page": "sección Historia / Edad Media",
+      "crop": ""
+    },
+    {
+      "name": "Conde de Castrojeriz (Castrogeriz), señor de Requena 1465-1468",
+      "birth": "señorío 1465",
+      "place": "Requena (Valencia)",
+      "trade": "señor de Requena por merced de Enrique IV",
+      "relation_to": "",
+      "relation": "ninguna (señor de la villa)",
+      "label": "PROBADO",
+      "evidence": "Página oficial del Ayuntamiento de Requena sobre el escudo tradicional e histórico: el Conde tenía el señorío desde 1465 por merced de Enrique IV, y el pueblo lo expulsó; la noche del 7 de enero de 1468 una estrella anunció la victoria, y el YUGO PARTIDO y la fecha 1468 del escudo recuerdan esa liberación.",
+      "against": "La propia página municipal da dos lecturas distintas de la estrella y de la llave (una histórica y otra eclesiástica), así que la versión del Conde es la del historiador Herrero y Moral, no un dato cerrado.",
+      "quote": "yugo partido por mitad ... símbolo de la liberación del dominio del Conde",
+      "url": "https://www.requena.es/pagina/sabias-que-escudo-tradicional-e-historico-requena",
+      "page": "¿Sabías que...?: Escudo tradicional e histórico de Requena",
+      "crop": ""
+    },
+    {
+      "name": "Galceran de Requesens i de Santacoloma",
+      "birth": "siglo XV",
+      "place": "Molins de Rei (Barcelona)",
+      "trade": "barón de Molins de Rei por merced de Alfons el Magnànim",
+      "relation_to": "",
+      "relation": "ninguna (señor de la villa)",
+      "label": "PROBADO",
+      "evidence": "Viquipèdia, Escut de Molins de Rei: la corona de barón del escudo oficial de 2025 representa la baronía concedida por Alfons el Magnànim a Galceran de Requesens i de Santacoloma.",
+      "against": "La enciclopedia no da la fecha exacta de la concesión ni cita el documento.",
+      "quote": "Representa la baronia concedida per Alfons el Magnànim a Galceran de Requesens i de Santacoloma.",
+      "url": "https://ca.wikipedia.org/wiki/Escut_de_Molins_de_Rei",
+      "page": "apartado del blasonament i significat",
+      "crop": ""
+    },
+    {
+      "name": "Familia MARIMON, marqueses de Cerdanyola",
+      "birth": "",
+      "place": "Cerdanyola del Vallès (Barcelona)",
+      "trade": "marqueses de Cerdanyola",
+      "relation_to": "",
+      "relation": "ninguna (casa señorial del pueblo)",
+      "label": "PROBADO",
+      "evidence": "Viquipèdia, Escut de Cerdanyola del Vallès: el león azul coronado y la bordura dentada del primer cuartel «prové dels Marimon, marquesos de Cerdanyola», y el timbre es una corona de marqués.",
+      "against": "No se ha localizado el expediente del marquesado; solo la enciclopedia y el blasón oficial.",
+      "quote": "i la bordura dentada d'atzur, que prové dels Marimon, marquesos de Cerdanyola;",
+      "url": "https://ca.wikipedia.org/wiki/Escut_de_Cerdanyola_del_Vall%C3%A8s",
+      "page": "blasonament",
+      "crop": ""
+    },
+    {
+      "name": "Lorenzo Suárez de Figueroa, maestre de la Orden de Santiago",
+      "birth": "actúa en 1385",
+      "place": "Arroyo de San Serván (Badajoz)",
+      "trade": "maestre de la Orden de Santiago; reagrupó en 1385 las aldeas de Perales, Cubillana y Arroyo",
+      "relation_to": "",
+      "relation": "ninguna (señor jurisdiccional de la villa)",
+      "label": "PROBADO",
+      "evidence": "Wikipedia en español, Arroyo de San Serván: la villa formaba parte de la Encomienda de Mérida («Casas Buenas de Mérida»), de la provincia de León de la Orden de Santiago; don Lorenzo Suárez de Figueroa reagrupó en 1385 las aldeas de Perales, Cubillana y Arroyo en esta última.",
+      "against": "El señor de Arroyo no era una casa nobiliaria con escudo propio sino una orden militar, así que su emblema (la cruz-espada de Santiago) no aparece en el escudo municipal actual, que es de los dos santos.",
+      "quote": "Esta villa formaba parte de la Encomienda de Mérida, también llamada Casas Buenas de Mérida",
+      "url": "https://es.wikipedia.org/wiki/Arroyo_de_San_Serv%C3%A1n",
+      "page": "sección Historia",
+      "crop": ""
+    }
+  ],
+  "places": [
+    {
+      "place": "Benaguasil",
+      "province": "Valencia (Camp de Túria)",
+      "branch": "CASTILLO + CERVERA",
+      "label": "PROBADO (la heráldica, no la rama familiar)",
+      "evidence": "Escudo oficial aprobado por el Decreto 214/1963, de 31 de enero (Ministerio de la Gobernación), BOE núm. 35 de 9 de febrero de 1963, p. 2244, referencia BOE-A-1963-3073, previo dictamen favorable de la Real Academia de la Historia. BLASÓN OFICIAL (leído en el escaneo del BOE, con OCR, y coincidente con la Viquipèdia): «Escudo partido. Primero, de gules, el creciente de plata; segundo, de azur, el castillo de oro. En punta, de sinople, la cebolla de oro. Al timbre, corona de Barón.» En catalán: «Escut partit. Primer, de gules, el creixent d'argent; segon, d'atzur, el castell d'or. En punta, de sinople, la ceba d'or. Per timbre, corona de baró.» SIGNIFICADO, pieza por pieza: la MEDIA LUNA de plata son las armas de los LUNA, los señores principales del pueblo en época foral (escudo parlante: Luna = luna); el CASTILLO de oro es el castillo de Benaguasil, que estaba en la parte más antigua del pueblo; la CEBOLLA de oro sobre campo verde es el cultivo principal de la huerta hasta mediados del siglo XX; y la CORONA DE BARÓN recuerda la antigua Baronía de Benaguasil.",
+      "against": "El Ayuntamiento usa en la práctica una corona de barón de doce puntas (siete vistas), que es un tipo de corona más propio de Bélgica y los Países Bajos que de España, así que el dibujo que circula no es del todo fiel al blasón. Además el nombre oficial del municipio cambió de «Benaguacil» a «Benaguasil» (BOE de 28-VII-1990), por eso el decreto de 1963 dice Benaguacil. NO se ha encontrado bandera municipal oficial de Benaguasil en ningún boletín: el pueblo usa pendones (penons) amarillo y negro con el símbolo del ayuntamiento, que no son una bandera aprobada.",
+      "label_bandera": "NO ENCONTRADO"
+    },
+    {
+      "place": "Requena",
+      "province": "Valencia (Plana de Utiel-Requena)",
+      "branch": "GÓMEZ + MARTÍNEZ y NAVARRO + CANGAS",
+      "label": "PROBABLE / SIN DECRETO",
+      "evidence": "ESTE ES EL CASO EXCEPCIONAL: no se ha encontrado NINGÚN decreto ni resolución (ni BOE, ni DOGV) que apruebe oficialmente el escudo de Requena. Lo que hay es un ESCUDO TRADICIONAL E HISTÓRICO que el propio Ayuntamiento describe y explica en su web, pieza por pieza: ESTRELLA de ocho puntas, «como símbolo del Obispado de Cuenca» (Requena perteneció a Cuenca hasta 1851); el historiador Herrero y Moral la lee además como la estrella que la noche del 7 de enero de 1468 anunció al pueblo su victoria sobre el Conde de Castrogeriz. LLAVE: Requena como «puerta y frontera entre Castilla y Aragón»; Herrero y Moral añade que pueden ser las llaves del castillo entregadas a Enrique IV tras expulsar al Conde. YUGO PARTIDO por mitad y la fecha 1468: la liberación del dominio del Conde. DOS CORNUCOPIAS (cuernos de la abundancia) flanqueando el escudo y CORONA REAL encima, porque Requena estuvo siempre ligada directamente a la corona. Títulos: en 1707 Felipe V le dio los de «Muy Noble, Muy Leal y Fidelísima Villa» con un primer escudo de ciudad; el 21 de septiembre de 1836 Isabel II le dio el de «Muy Noble y Muy Leal Ciudad» por su defensa borbónica en las guerras carlistas.",
+      "against": "No hay blasón oficial escrito en ningún boletín: lo que se cita es la explicación divulgativa del Ayuntamiento, no un texto jurídico. La propia web municipal ofrece DOS lecturas distintas de la estrella y de la llave, sin decidirse. Y entre 1836 y 1939 el escudo tradicional estuvo desplazado por un ESCUDO LIBERAL con un Hércules libre de cadenas y el lema «Libertad, Victoria», coronado de espigas y emblemas mercantiles, de modo que la continuidad del escudo 'de siempre' es más frágil de lo que parece. La bandera sí existe en Commons, pero tampoco se ha localizado la norma que la aprueba; la frase que se repite en Requena, «La Bandera de Requena no se agacha ante nada ni ante nadie», es tradición oral recogida en Wikipedia, no un texto oficial.",
+      "label_bandera": "SIN NORMA LOCALIZADA"
+    },
+    {
+      "place": "Molins de Rei",
+      "province": "Barcelona (Baix Llobregat)",
+      "branch": "ARÚS (por densidad del apellido)",
+      "label": "PROBADO",
+      "evidence": "Escudo oficial NUEVO: aprobado por unanimidad del pleno municipal el 26 de junio de 2025, aprobado por la Generalitat de Catalunya el 8 de octubre de 2025 (Resolució PRE/3686/2025, de 8 d'octubre) y publicado en el DOGC núm. 9519 de 14 de octubre de 2025. BLASÓN OFICIAL: «Escut caironat: d'or, 4 pals de gules, ressaltant sobre el tot una mola de molí d'argent nadillada de sable. Per timbre, una corona de baró.» (En castellano: escudo en losange, de oro, cuatro palos de gules, resaltando sobre el todo una muela de molino de plata, con el ojo de sable; al timbre, corona de barón.) SIGNIFICADO: la MUELA DE MOLINO es una señal parlante, un juego con el nombre del pueblo (molins = molinos), y el pueblo la usa al menos desde mediados del siglo XVIII; los CUATRO PALOS son la señal real, por la jurisdicción real que tuvo hasta 1430 y por la fundación real de sus molinos; la CORONA DE BARÓN, por la baronía concedida por Alfons el Magnànim a Galceran de Requesens i de Santacoloma.",
+      "against": "El archivo SVG que está en Commons («Escut de Molins de Rei.svg», de 2011) muestra el escudo ANTERIOR, con corona real abierta y no corona de barón. Para la web hay que usar «Escut oficial de Molins de Rei.svg», que es el de 2025. Cuidado con confundirlos."
+    },
+    {
+      "place": "Ripollet",
+      "province": "Barcelona (Vallès Occidental)",
+      "branch": "ARÚS (por densidad del apellido)",
+      "label": "PROBADO",
+      "evidence": "Resolució GAP/676/2004, de 25 de febrer, sobre l'adopció de l'escut heràldic de Ripollet; aprobado el 25 de febrero de 2004 y publicado en el DOGC núm. 4100 de 26 de marzo de 2004. BLASÓN OFICIAL: «Escut caironat: de porpra, un pollet d'or acostat a la destra d'una roda dentada d'argent i a la sinistra d'una mola de molí d'argent; el peu ondat d'or amb 4 pals de gules, sostenint un riu en forma de faixa ondada d'atzur. Per timbre, una corona de vila.» SIGNIFICADO: el POLLITO (pollet) es señal parlante del nombre del pueblo y ya salía en un sello municipal de 1700; la RUEDA DENTADA es la industria textil, la más reciente; la MUELA DE MOLINO, los antiguos molinos harineros, traperos y sobre todo papeleros; la FAJA ONDADA es el río Ripoll, al lado del cual se levanta la población; los CUATRO PALOS, la jurisdicción real (fue bailía real, y desde el siglo XIV la villa también se conocía como «carrer de Barcelona»); el timbre es una CORONA DE VILLA.",
+      "against": "Nada en contra. El archivo de Commons se llama «COA of Ripollet.svg» (no «Escut de Ripollet.svg», que no existe)."
+    },
+    {
+      "place": "Cerdanyola del Vallès",
+      "province": "Barcelona (Vallès Occidental)",
+      "branch": "ARÚS (por densidad del apellido)",
+      "label": "PROBADO",
+      "evidence": "Escudo aprobado por el Decret 252/1987, de 7 de julio, por el que se autoriza al Ayuntamiento de Cerdanyola del Vallès a adoptarlo; publicado en el DOGC el 21 de agosto de 1987. BLASÓN OFICIAL: «És un escut caironat partit: al 1r d'argent, un lleó d'atzur coronat d'or armat i lampassat de gules i la bordura dentada d'atzur, que prové dels Marimon, marquesos de Cerdanyola; al 2n d'or, quatre pals de gules, en record de l'antic palau de Valldaura; i sobre la partició, un pal de sinople carregat d'una espasa d'argent guarnida d'or, atribut de Sant Martí, patró de la vila. Per timbre, una corona de marquès.» SIGNIFICADO (va dentro del propio blasón, cosa poco habitual y muy útil): el LEÓN AZUL coronado y la BORDURA DENTADA vienen de los MARIMON, marqueses de Cerdanyola; los CUATRO PALOS recuerdan el antiguo palacio de Valldaura; la ESPADA DE PLATA sobre palo verde es el atributo de SAN MARTÍN, patrón de la villa; y el timbre es CORONA DE MARQUÉS.",
+      "against": "No se ha podido confirmar el número del DOGC del 21 de agosto de 1987 (la enciclopedia no lo da). Habría que buscarlo en el portal del DOGC."
+    },
+    {
+      "place": "Rubí",
+      "province": "Barcelona (Vallès Occidental)",
+      "branch": "ARÚS (por densidad del apellido)",
+      "label": "PROBADO",
+      "evidence": "Escudo aprobado el 2 de abril de 1990 y publicado en el DOGC núm. 1279 del 11 de abril de 1990. BLASÓN OFICIAL: «Escut caironat truncat: 1r. de gules, 2 claus passades en sautor amb les dents a dalt i mirant cap enfora, la d'or en banda per damunt de la d'argent en barra; 2n. d'or, 4 pals de gules. Per timbre una corona mural de ciutat.» SIGNIFICADO: las DOS LLAVES cruzadas en aspa son las llaves de SAN PEDRO, atributo del patrón de la ciudad; los CUATRO PALOS recuerdan que el municipio estuvo bajo jurisdicción real; el timbre es CORONA MURAL DE CIUDAD.",
+      "against": "La Viquipèdia solo explica las llaves y los palos; no explica el porqué de la partición ni de los esmaltes. No se ha localizado el número de resolución concreto, solo la fecha y el número del DOGC."
+    },
+    {
+      "place": "Arroyo de San Serván",
+      "province": "Badajoz (Tierra de Mérida - Vegas Bajas)",
+      "branch": "CANGAS",
+      "label": "PROBADO",
+      "evidence": "ESCUDO: acordado por el pleno municipal el 29 de enero de 1998, informado favorablemente el 5 de octubre de 1998 por el Consejo Asesor de Honores y Distinciones de la Junta de Extremadura, y prescrito por Orden de 23 de octubre de 1998 de la Junta de Extremadura, publicada en el DOE núm. 126 de 3 de noviembre de 1998, p. 8013. BLASÓN OFICIAL (en castellano, recogido en la ficha de Wikimedia Commons del SVG): «Escudo de plata, dos santos de pie vestidos de túnica de gules, terrasado de sinople. Al timbre, corona real cerrada.» SIGNIFICADO: los DOS SANTOS son San Servando (Serván) y San Germán, posiblemente dos soldados romanos que se retiraron como ermitaños y fueron degollados en Cádiz; el ROJO de las túnicas es el color de los mártires; el campo de PLATA simboliza la pureza. BANDERA: acordada también el 29 de enero de 1998, informada el 5 de octubre de 1998 y el 16 de octubre de 1999, y prescrita por Orden de 26 de noviembre de 1999, publicada en el DOE núm. 147 de 16 de diciembre de 1999, pp. 9384-9385: rectangular 2:3, tres franjas horizontales iguales verde, blanca y roja, y en el uso real lleva el escudo municipal encima. La memoria justificativa la presentó Tomás Rodríguez Peñas el 20 de diciembre de 1997.",
+      "against": "No se ha podido abrir el PDF del DOE de 1998 (el enlace probado dio 404), así que la cita del blasón viene de la ficha de Commons y la del trámite de Flags of the World, no del boletín en mano. Flags of the World señala además que el pueblo usó antes unas armas que necesitarían 'rehabilitación', o sea que el escudo de 1998 es moderno, no medieval. El significado de los colores de la bandera no lo explica ninguna fuente encontrada."
+    }
+  ],
+  "facts": [
+    {
+      "year": 1963,
+      "text_es": "El escudo de Benaguasil es oficial desde el 31 de enero de 1963. Lo aprobó el Decreto 214/1963, con el informe favorable de la Real Academia de la Historia, y se publicó en el BOE el 9 de febrero de 1963. En el papel pone «Benaguacil», porque el nombre oficial del pueblo no cambió a «Benaguasil» hasta 1990.",
+      "quote": "Decreto 214/1963, de 31 de enero, por el que se autoriza al Ayuntamiento de Benaguacil, de la provincia de Valencia, para adoptar su escudo heráldico municipal.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1963-3073",
+      "page": "«BOE» núm. 35, de 9 de febrero de 1963, página 2244 (BOE-A-1963-3073)",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 1963,
+      "text_es": "El blasón de Benaguasil, tal y como lo escribió el decreto: escudo partido; en el primer cuartel, de rojo, la media luna de plata; en el segundo, de azul, el castillo de oro; en la punta, sobre verde, la cebolla de oro; y por timbre, corona de barón. La media luna son los LUNA, señores del pueblo; el castillo, el castillo de Benaguasil; la cebolla, la huerta; la corona, la antigua baronía.",
+      "quote": "Escudo partido. Primero, de gules, el creciente de plata; segundo, de azur, el castillo de oro. En punta, de sinople, la cebolla de oro. Al timbre, corona de Barón.",
+      "url": "https://www.boe.es/boe/dias/1963/02/09/pdfs/A02244-02244.pdf",
+      "page": "p. 2244, columna izquierda",
+      "confidence": "PROBADO (texto leído con OCR sobre el escaneo del BOE; el OCR del BOE de 1963 es malo, pero la lectura coincide palabra por palabra con la que da la Viquipèdia en catalán, así que la reconstrucción es segura; conviene que una persona lo lea una vez en el PDF antes de imprimirlo)"
+    },
+    {
+      "year": 1990,
+      "text_es": "El nombre del pueblo pasó oficialmente de «Benaguacil» a «Benaguasil» en 1990, por eso los papeles antiguos (y el decreto del escudo) lo escriben con c.",
+      "quote": "aprobación del nuevo nombre del municipio, escrito «Benaguacil»",
+      "url": "https://www.boe.es/boe/dias/1990/07/28/pdfs/A22255-22255.pdf",
+      "page": "BOE de 28 de julio de 1990, p. 22255",
+      "confidence": "PROBABLE (el PDF no se ha podido leer entero; la referencia viene de una búsqueda, hay que comprobarla)"
+    },
+    {
+      "year": 1468,
+      "text_es": "En el escudo de Requena está escrita la fecha 1468 y hay un yugo partido por la mitad: es el año en que los requenenses echaron al Conde de Castrojeriz, que tenía el señorío desde 1465 por merced del rey Enrique IV. Cuenta la tradición que la noche del 7 de enero de 1468 una estrella anunció la victoria al pueblo; por eso algunos leen así la estrella del escudo.",
+      "quote": "la estrella de la noche del 7 de enero de 1468, que anunció la victoria del pueblo sobre el Conde de Castrogeriz",
+      "url": "https://www.requena.es/pagina/sabias-que-escudo-tradicional-e-historico-requena",
+      "page": "¿Sabías que...?: Escudo tradicional e histórico de Requena",
+      "confidence": "PROBADO que lo dice el Ayuntamiento; la lectura es de Herrero y Moral y la propia web ofrece otra alternativa"
+    },
+    {
+      "year": 1851,
+      "text_es": "La estrella de ocho puntas del escudo de Requena es, según el Ayuntamiento, el símbolo del Obispado de Cuenca: Requena perteneció durante siglos a Cuenca, en lo civil hasta 1851 y en lo eclesiástico más tiempo todavía. Por eso hay que buscar sus papeles antiguos en Cuenca y no en Valencia.",
+      "quote": "emblema del Obispado de Cuenca, al que perteneció Requena durante siete siglos",
+      "url": "https://iv.revistalocal.es/lugares/escudo-requena/",
+      "page": "artículo El escudo de Requena",
+      "confidence": "PROBABLE"
+    },
+    {
+      "year": 1836,
+      "text_es": "Entre 1836 y 1939 el Ayuntamiento de Requena no usó el escudo tradicional sino un ESCUDO LIBERAL: un Hércules libre de cadenas con el lema «Libertad, Victoria», coronado de espigas y emblemas de comercio. El 21 de septiembre de 1836 Isabel II le había dado el título de «Muy Noble y Muy Leal Ciudad» por su defensa borbónica en las guerras carlistas.",
+      "quote": "un hércules libre de cadenas y la divisa «Libertad, Victoria» coronada de espigas y emblemas mercantiles",
+      "url": "https://iv.revistalocal.es/lugares/escudo-requena/",
+      "page": "artículo El escudo de Requena",
+      "confidence": "PROBABLE (es una revista local, no un boletín oficial; pero en Wikimedia Commons existe el archivo «Escut liberal de Requena.svg», que respalda que ese escudo se usó de verdad)"
+    },
+    {
+      "year": 1707,
+      "text_es": "En 1707 Felipe V dio a Requena los títulos de «Muy Noble, Muy Leal y Fidelísima Villa», y con ellos un primer escudo de ciudad.",
+      "quote": "concedió a Requena los títulos de Muy Noble, Muy Leal y Fidelísima Villa, obteniendo un primer escudo de ciudad",
+      "url": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+      "page": "sección Historia, año 1707",
+      "confidence": "PROBABLE"
+    },
+    {
+      "year": 2025,
+      "text_es": "Molins de Rei estrenó escudo oficial el 14 de octubre de 2025: el pleno lo aprobó por unanimidad el 26 de junio de 2025 y la Generalitat el 8 de octubre. Es tan nuevo que la imagen que circula por internet todavía es la antigua.",
+      "quote": "Resolució PRE/3686/2025, de 8 d'octubre",
+      "url": "https://ca.wikipedia.org/wiki/Escut_de_Molins_de_Rei",
+      "page": "DOGC núm. 9519, de 14 d'octubre de 2025",
+      "confidence": "PROBABLE (no se ha abierto el DOGC; la fecha y el número vienen de la Viquipèdia)"
+    },
+    {
+      "year": 2004,
+      "text_es": "El pollito del escudo de Ripollet no es un dibujo moderno: ya aparecía en un sello municipal de 1700. El escudo actual se aprobó el 25 de febrero de 2004.",
+      "quote": "Ja apareixia en un segell municipal de 1700.",
+      "url": "https://ca.wikipedia.org/wiki/Escut_de_Ripollet",
+      "page": "Resolució GAP/676/2004, DOGC núm. 4100, de 26 de març de 2004",
+      "confidence": "PROBABLE"
+    },
+    {
+      "year": 1998,
+      "text_es": "Los dos santos del escudo de Arroyo de San Serván son San Servando y San Germán, de quienes el pueblo toma el nombre: la tradición dice que fueron dos soldados romanos que se hicieron ermitaños y los degollaron en Cádiz. Van de rojo porque el rojo es el color de los mártires, sobre campo de plata, que es la pureza.",
+      "quote": "Escudo de plata, dos santos de pie vestidos de túnica de gules, terrasado de sinople. Al timbre, corona real cerrada.",
+      "url": "https://commons.wikimedia.org/wiki/File:Escudo_de_Arroyo_de_San_Serv%C3%A1n_(Badajoz).svg",
+      "page": "Orden de 23 de octubre de 1998, DOE núm. 126 de 3 de noviembre de 1998, p. 8013",
+      "confidence": "PROBADO el blasón; PROBABLE la referencia exacta del DOE (no se ha abierto el boletín)"
+    },
+    {
+      "year": 1860,
+      "text_es": "El escudo de Benaguasil ya estaba dibujado y publicado en 1860, en el «Trofeo heroico» de Francesc Piferrer: la estampa es de dominio público y se puede usar en la web sin pedir permiso a nadie. También hay una lámina de Espinalt de 1784 asociada al pueblo.",
+      "quote": "Escudo de Benaguasil («99. Benaguacil»), extraído de «Trofeo heroico» (Piferrer, 1860)",
+      "url": "https://commons.wikimedia.org/wiki/File:Escudo_de_Benaguacil_(Piferrer,_1860).jpg",
+      "page": "ficha del archivo en Wikimedia Commons",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 2026,
+      "text_es": "AVISO para quien monte la web: los «escudos de apellido» que se venden por internet (escudo del apellido Arús, del apellido Castillo, del apellido Gómez...) son inventados y no tienen ningún valor. En España el escudo es de una persona o de un linaje concreto, probado documento a documento, nunca de todo el que lleva un apellido. Lo auténtico y gratuito es el escudo del PUEBLO, aprobado por decreto y publicado en un boletín oficial con su descripción escrita. En este trabajo no se ha recogido ni un solo escudo de apellido.",
+      "quote": "",
+      "url": "",
+      "page": "",
+      "confidence": "CRITERIO DE TRABAJO (no es un dato, es la regla que se ha seguido)"
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/n32/escut_benaguasil.svg (PENDIENTE DE DESCARGA)",
+      "title": "Escudo oficial de Benaguasil",
+      "caption_es": "El escudo de Benaguasil, el que aprobó el decreto de 1963: la media luna de plata de los señores de Luna, el castillo de oro del castillo del pueblo, la cebolla de la huerta y la corona de barón de la antigua baronía.",
+      "year": "2017 (dibujo); blasón de 1963",
+      "place": "Benaguasil (Valencia)",
+      "author": "Macondo (usuario de Wikimedia Commons)",
+      "license": "«This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.» (CC BY-SA 4.0). Además lleva la plantilla {{Insignia Valencian Community}}: el uso del escudo municipal está regulado por el Decreto 72/2015, aparte del derecho de autor.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Escut_de_Benaguasil.svg",
+      "quote": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.",
+      "note": "LIBRE. SVG, 500 × 802 px nominales. URL directa de descarga: https://upload.wikimedia.org/wikipedia/commons/a/ab/Escut_de_Benaguasil.svg — NO SE PUDO DESCARGAR: Wikimedia devolvió 429 (demasiadas peticiones) durante toda la sesión. Hay que reintentarlo. Atribución obligatoria: «Macondo, CC BY-SA 4.0, vía Wikimedia Commons»."
+    },
+    {
+      "file": "photos/n32/escudo_benaguacil_piferrer_1860.jpg (PENDIENTE DE DESCARGA)",
+      "title": "Escudo de Benaguasil grabado en 1860",
+      "caption_es": "Así se dibujaba el escudo de Benaguasil en 1860, en el «Trofeo heroico» de Francesc Piferrer. Es la estampa antigua: la que vieron los bisabuelos, no una versión de ordenador.",
+      "year": "1860",
+      "place": "Benaguasil (Valencia)",
+      "author": "Francesc Piferrer Montells (1813-1863)",
+      "license": "«This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original.» DOMINIO PÚBLICO; además, dominio público en EE. UU. por publicación anterior al 1 de enero de 1931.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Escudo_de_Benaguacil_(Piferrer,_1860).jpg",
+      "quote": "Escudo de Benaguasil («99. Benaguacil»), extraído de «Trofeo heroico» (Piferrer, 1860)",
+      "note": "LIBRE, dominio público, sin condiciones. 350 × 480 px (pequeño: para la web vale, para imprimir grande no). Fuente original: Biblioteca Digital de la Comunidad de Madrid. URL directa: https://upload.wikimedia.org/wikipedia/commons/6/62/Escudo_de_Benaguacil_%28Piferrer%2C_1860%29.jpg — no descargado (429)."
+    },
+    {
+      "file": "photos/n32/escut_requena.svg (PENDIENTE DE DESCARGA)",
+      "title": "Escudo tradicional de Requena",
+      "caption_es": "El escudo de Requena: la estrella del obispado de Cuenca, la llave de la puerta entre Castilla y Aragón, el yugo partido y la fecha 1468, cuando el pueblo echó al Conde de Castrojeriz. Lo abrazan dos cuernos de la abundancia y lo corona la corona real.",
+      "year": "2017 (dibujo)",
+      "place": "Requena (Valencia)",
+      "author": "Macondo (usuario de Wikimedia Commons)",
+      "license": "«This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.» (CC BY-SA 4.0), declarada por el autor con {{self|cc-by-sa-4.0}}. Lleva también {{Sources-PD-SpanishGov}} y {{Insignia Valencian Community}}.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Escut_de_Requena.svg",
+      "quote": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.",
+      "note": "LIBRE. SVG, 879 × 1383 px nominales (el más grande y el mejor para imprimir). URL directa: https://upload.wikimedia.org/wikipedia/commons/9/96/Escut_de_Requena.svg — no descargado (429). OJO: este dibujo no responde a ningún blasón oficial publicado, porque no se ha encontrado ninguno; es la versión tradicional."
+    },
+    {
+      "file": "photos/n32/bandera_requena.svg (PENDIENTE DE DESCARGA)",
+      "title": "Bandera de Requena",
+      "caption_es": "La bandera de Requena. En el pueblo se dice de ella que «no se agacha ante nada ni ante nadie».",
+      "year": "2022 (dibujo)",
+      "place": "Requena (Valencia)",
+      "author": "Macondo (usuario de Wikimedia Commons)",
+      "license": "«This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.» (CC BY-SA 4.0), obra propia del autor.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Bandera_de_Requena.svg",
+      "quote": "Bandera de Requena (Valencia, España).",
+      "note": "LIBRE. SVG, 750 × 500 px nominales. URL directa: https://upload.wikimedia.org/wikipedia/commons/a/a5/Bandera_de_Requena.svg — no descargado (429). No se ha localizado la norma que aprueba esta bandera: la frase sobre que no se agacha es tradición recogida en Wikipedia, no un texto oficial."
+    },
+    {
+      "file": "photos/n32/escut_molins_de_rei_oficial.svg (PENDIENTE DE DESCARGA)",
+      "title": "Escudo oficial de Molins de Rei (2025)",
+      "caption_es": "El escudo nuevo de Molins de Rei, aprobado en 2025: la muela de molino que da nombre al pueblo sobre los cuatro palos del rey, y encima la corona de barón.",
+      "year": "2025",
+      "place": "Molins de Rei (Barcelona)",
+      "author": "MrPotato1010 (usuario de Wikimedia Commons)",
+      "license": "«This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.» (CC BY-SA 4.0), declarada por el propio autor.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Escut_oficial_de_Molins_de_Rei.svg",
+      "quote": "Escut caironat: d'or, 4 pals de gules, ressaltant sobre el tot una mola de molí d'argent nadillada de sable.",
+      "note": "LIBRE, licencia verificada. SVG, 602 × 754 px nominales. Su ficha dice literalmente que es el «Escut heràldic oficial del municipi de Molins de Rei (Baix Llobregat)», adoptado por resolución de 2025 de la Generalitat, y trae el blasón oficial escrito. URL directa: https://upload.wikimedia.org/wikipedia/commons/9/93/Escut_oficial_de_Molins_de_Rei.svg — no descargado (429). Este es el escudo CORRECTO y vigente; el archivo «Escut de Molins de Rei.svg» es el antiguo."
+    },
+    {
+      "file": "photos/n32/escut_molins_de_rei_antic.svg (NO DESCARGADO, y OJO)",
+      "title": "Escudo antiguo de Molins de Rei (anterior a 2025)",
+      "caption_es": "El escudo que Molins de Rei usó hasta 2025, con corona real abierta.",
+      "year": "2011 (dibujo)",
+      "place": "Molins de Rei (Barcelona)",
+      "author": "Xavi Garcia (usuario Xavigivax)",
+      "license": "«This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license.» (CC BY-SA 3.0). La ficha añade una advertencia aparte del derecho de autor: «The image cannot be used in a composition of images» y «cannot represent something other than the local entity».",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Escut_de_Molins_de_Rei.svg",
+      "quote": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license.",
+      "note": "LIBRE pero DESFASADO: es el escudo anterior al de 2025. Lo anoto para que nadie lo ponga por error pensando que es el oficial. SVG 550 × 860 px. Además, la propia ficha avisa de que la normativa catalana prohíbe usar el escudo municipal dentro de una composición de imágenes o para representar algo que no sea el ayuntamiento: en una web familiar, ponerlo como simple ilustración del pueblo con su pie de foto es lo correcto, pero no se debe mezclar dentro de un logotipo ni de un collage."
+    },
+    {
+      "file": "photos/n32/escut_ripollet.svg (PENDIENTE DE DESCARGA)",
+      "title": "Escudo oficial de Ripollet",
+      "caption_es": "El escudo de Ripollet: un pollito de oro sobre campo de púrpura, que juega con el nombre del pueblo y ya salía en un sello de 1700, entre la rueda dentada de las fábricas y la muela de los molinos, con el río Ripoll a los pies.",
+      "year": "2007 (dibujo); blasón de 2004",
+      "place": "Ripollet (Barcelona)",
+      "author": "Javitomad (usuario de Wikimedia Commons), obra propia",
+      "license": "Doble licencia: «This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International» (y también 3.0, 2.5, 2.0 y 1.0 Generic) y «Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License» (versión 1.2 o posterior).",
+      "page_url": "https://commons.wikimedia.org/wiki/File:COA_of_Ripollet.svg",
+      "quote": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International",
+      "note": "LIBRE. SVG, 605 × 831 px nominales. URL directa: https://upload.wikimedia.org/wikipedia/commons/7/79/COA_of_Ripollet.svg — no descargado (429). Atribución: «Javitomad, CC BY-SA 4.0, vía Wikimedia Commons»."
+    },
+    {
+      "file": "photos/n32/escut_cerdanyola.svg (PENDIENTE DE DESCARGA)",
+      "title": "Escudo oficial de Cerdanyola del Vallès",
+      "caption_es": "El escudo de Cerdanyola del Vallès: el león azul coronado de los Marimon, marqueses del pueblo, los cuatro palos del palacio de Valldaura y la espada de plata de San Martín, el patrón.",
+      "year": "2008 (dibujo); blasón de 1987",
+      "place": "Cerdanyola del Vallès (Barcelona)",
+      "author": "Xavi Garcia (usuario Xavigivax)",
+      "license": "«This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license.» (CC BY-SA 3.0).",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Escut_de_Cerdanyola_del_Vall%C3%A8s.svg",
+      "quote": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license.",
+      "note": "LIBRE. SVG, 602 × 831 px nominales. URL directa: https://upload.wikimedia.org/wikipedia/commons/e/e7/Escut_de_Cerdanyola_del_Vall%C3%A8s.svg — no descargado (429)."
+    },
+    {
+      "file": "photos/n32/escut_rubi.svg (PENDIENTE DE DESCARGA)",
+      "title": "Escudo oficial de Rubí",
+      "caption_es": "El escudo de Rubí: las dos llaves cruzadas de San Pedro, el patrón, y los cuatro palos de cuando la villa era del rey. Lo remata una corona mural de ciudad.",
+      "year": "2008 (dibujo); blasón de 1990",
+      "place": "Rubí (Barcelona)",
+      "author": "Xavigivax (usuario de Wikimedia Commons), obra propia",
+      "license": "Doble licencia: «Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.2 or any later version published by the Free Software Foundation» y «Creative Commons Attribution-Share Alike 4.0 International».",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Escut_de_Rub%C3%AD.svg",
+      "quote": "Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License,",
+      "note": "LIBRE. SVG, 605 × 975 px nominales. URL directa: https://upload.wikimedia.org/wikipedia/commons/f/fc/Escut_de_Rub%C3%AD.svg — no descargado (429)."
+    },
+    {
+      "file": "photos/n32/escudo_arroyo_san_servan.svg (PENDIENTE DE DESCARGA)",
+      "title": "Escudo oficial de Arroyo de San Serván",
+      "caption_es": "El escudo de Arroyo de San Serván: San Servando y San Germán de pie, con túnica roja de mártir sobre campo de plata, y la corona real encima. Del primero toma el pueblo su nombre.",
+      "year": "2026 (dibujo); blasón de 1998",
+      "place": "Arroyo de San Serván (Badajoz)",
+      "author": "Erlenmeyer (usuario de Wikimedia Commons)",
+      "license": "«This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International, 3.0 Unported, 2.5 Generic, 2.0 Generic and 1.0 Generic license.»",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Escudo_de_Arroyo_de_San_Serv%C3%A1n_(Badajoz).svg",
+      "quote": "Escudo de plata, dos santos de pie vestidos de túnica de gules, terrasado de sinople. Al timbre, corona real cerrada.",
+      "note": "LIBRE. SVG, 512 × 894 px nominales. Su ficha es la única que trae el BLASÓN OFICIAL EN CASTELLANO escrito: muy útil. URL directa: https://upload.wikimedia.org/wikipedia/commons/d/d4/Escudo_de_Arroyo_de_San_Serv%C3%A1n_%28Badajoz%29.svg — no descargado (429)."
+    },
+    {
+      "file": "photos/n32/bandera_arroyo_san_servan.svg (PENDIENTE DE DESCARGA)",
+      "title": "Bandera de Arroyo de San Serván",
+      "caption_es": "La bandera de Arroyo de San Serván: tres franjas iguales, verde, blanca y roja, con el escudo del pueblo en medio.",
+      "year": "blasón de 1999",
+      "place": "Arroyo de San Serván (Badajoz)",
+      "author": "pendiente de comprobar en la ficha del archivo",
+      "license": "PENDIENTE DE COMPROBAR en la ficha de Commons (no abierta por el 429).",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Arroyo_de_San_Serv%C3%A1n_Spain.svg",
+      "quote": "Rectangular, in proportions 2:3. Composed of three equal horizontal stripes",
+      "note": "NO VERIFICADA LA LICENCIA todavía. URL directa: https://upload.wikimedia.org/wikipedia/commons/c/c7/Arroyo_de_San_Serv%C3%A1n_Spain.svg"
+    },
+    {
+      "file": "photos/n32/escut_liberal_requena.svg (PENDIENTE DE DESCARGA)",
+      "title": "El escudo liberal de Requena (1836-1939)",
+      "caption_es": "Durante cien años, de 1836 a 1939, Requena no usó su escudo de siempre sino éste: un Hércules libre de cadenas y el lema «Libertad, Victoria».",
+      "year": "2022 (dibujo); escudo usado de 1836 a 1939",
+      "place": "Requena (Valencia)",
+      "author": "Macondo (usuario de Wikimedia Commons), obra propia",
+      "license": "«This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.» (CC BY-SA 4.0), declarada por el propio autor.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Escut_liberal_de_Requena.svg",
+      "quote": "",
+      "note": "LIBRE, licencia verificada. SVG, 925 × 1224 px nominales: el más grande de todos, perfecto para imprimir. La ficha no trae blasón. Es la pieza más llamativa de la parte de Requena: durante cien años el ayuntamiento usó este escudo en vez del tradicional. URL directa: https://upload.wikimedia.org/wikipedia/commons/8/8a/Escut_liberal_de_Requena.svg (hash sin confirmar: bajar mejor por https://commons.wikimedia.org/wiki/Special:FilePath/Escut%20liberal%20de%20Requena.svg)"
+    },
+    {
+      "file": "(sin descargar) Segell de Requena (AHN, 1876).svg",
+      "title": "Sello de Requena del Archivo Histórico Nacional, 1876",
+      "caption_es": "El sello con que el Ayuntamiento de Requena firmaba sus papeles en 1876, guardado en el Archivo Histórico Nacional.",
+      "year": "1876",
+      "place": "Requena (Valencia)",
+      "author": "pendiente de comprobar",
+      "license": "PENDIENTE DE COMPROBAR en la ficha de Commons.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Segell_de_Requena_(AHN,_1876).svg",
+      "quote": "",
+      "note": "También hay «Membrete-escudo Requena (1876).jpg» (el membrete del papel de carta municipal de 1876) y «EscudoRequena.jpg». Los tres están en la Category:Coats of arms of Requena. Son los documentos de época: justo lo que pedía el encargo. NO verificados por el 429."
+    },
+    {
+      "file": "(sin descargar) Quatre Sagnants Barres (Espinalt, 1784).jpg",
+      "title": "Lámina de Espinalt, 1784, asociada a Benaguasil",
+      "caption_es": "Una lámina de 1784, del «Atlante Español» de Espinalt, con las cuatro barras, guardada junto a los escudos de Benaguasil.",
+      "year": "1784",
+      "place": "Benaguasil (Valencia)",
+      "author": "Bernardo Espinalt y García",
+      "license": "PENDIENTE DE COMPROBAR, pero por la fecha (1784) casi con total seguridad es dominio público.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Quatre_Sagnants_Barres_(Espinalt,_1784).jpg",
+      "quote": "",
+      "note": "Está en la Category:Coats of arms of Benaguasil. También «Estampa 2-Tomo VIII-Reino de Valencia.jpg» y «Escut Benaguasil.jpg». NO verificados por el 429."
+    }
+  ],
+  "sensitive": [],
+  "dead_ends": [
+    {
+      "que": "Descargar los archivos de imagen",
+      "detalle": "Wikimedia Commons y upload.wikimedia.org devolvieron HTTP 429 («You are making too many requests to the API») en TODOS los intentos, tanto por Special:FilePath como por la URL directa con el hash MD5, y tanto en el primer intento como en dos rondas de reintentos con esperas de 8 y 45 segundos. La carpeta photos/n32/ ha quedado VACÍA. No es un problema de licencia ni de que los archivos no existan: están identificados uno a uno, con su licencia leída y su URL exacta. Dejé corriendo en segundo plano un script de reintentos (n32_dl.sh, log en n32_dl.log) por si el límite se levanta. Lo más probable es que el límite venga de que muchos subagentes están pegando a Wikimedia a la vez desde la misma IP: conviene que UN solo proceso baje todas las imágenes de todos los subagentes, despacio."
+    },
+    {
+      "que": "Blasón oficial de Requena",
+      "detalle": "NO ENCONTRADO, y creo que es porque no existe. Se buscó en el BOE (buscador y por años), en el DOGV, en la web municipal (requena.es) y en buscadores generales. No hay decreto del Ministerio de la Gobernación ni resolución de la Generalitat Valenciana que apruebe el escudo de Requena. Lo que hay es un escudo de uso tradicional, descrito (no blasonado) por el propio Ayuntamiento. Esto es un resultado válido y hay que decirlo así en la web: «Requena usa un escudo histórico que nunca llegó a aprobarse por decreto»."
+    },
+    {
+      "que": "Bandera oficial de Benaguasil",
+      "detalle": "NO ENCONTRADA. En Wikimedia Commons solo hay fotos de penones (pendones) amarillo y negro con el símbolo del ayuntamiento («Benaguasil. Penó groc amb símbol de l'ajuntament.jpg» y «Penó negre...»), que no son una bandera aprobada. Puede que Benaguasil simplemente no tenga bandera municipal oficial; muchos pueblos valencianos no la tienen."
+    },
+    {
+      "que": "heraldry-wiki.com / ngw.nl (Heraldry of the World)",
+      "detalle": "heraldry-wiki.com devolvió HTTP 403 y ngw.nl/wiki/Requena devolvió 404. No se insistió. Sería la fuente natural para blasones municipales comparados."
+    },
+    {
+      "que": "PDF del DOE de Extremadura con el escudo de Arroyo de San Serván",
+      "detalle": "El patrón de URL probado (doe.juntaex.es/pdfs/doe/1998/1260o/1260o.pdf) dio 404. No se encontró el PDF del DOE núm. 126 de 3-XI-1998. Los datos del trámite vienen de Flags of the World y el blasón en castellano de la ficha del SVG en Commons."
+    },
+    {
+      "que": "Escudos antiguos en piedra (ayuntamientos, iglesias, puertas de La Villa de Requena, torre islámica de Benaguasil)",
+      "detalle": "NO ENCONTRADO NINGUNO con licencia libre. En Commons, la Category:Benaguasil no tiene ni una foto de la torre, el castillo o la iglesia, ni ningún escudo tallado en piedra; la Category:Requena no lista nada de La Villa, las puertas, las murallas ni el ayuntamiento en su nivel superior (habría que mirar dentro de 'Symbols of Requena', 'History of Requena', 'Art in Requena' y 'Streets in Requena', que no se pudieron abrir por falta de tiempo y por el 429). Hay un waymark con una foto del «Escudo de armas de la ciudad de Requena» en waymarking.com, pero esas fotos NO son libres: no se pueden usar. En resumen: para escudos en piedra hay que ir al pueblo con una cámara, o pedirlas al Archivo Municipal de Requena y al Ayuntamiento de Benaguasil."
+    },
+    {
+      "que": "«Escudos de apellido» (Arús, Castillo, Gómez, Navarro...)",
+      "detalle": "NO BUSCADOS A PROPÓSITO. Aparecieron solos en los resultados (heraldicadeapellidos.com, heraldicapellido.com, significadodeapellidos.com) y se descartaron todos. Son invenciones comerciales. Dato que lo demuestra de paso: uno de esos sitios atribuye al apellido Requena un escudo con castillo y dos leones del valle de Requena en Burgos, y otro uno mantelado con león de oro del valle de Requena en Valencia; dos escudos distintos para el mismo apellido, ninguno con documento. Eso es exactamente lo que son."
+    }
+  ],
+  "manual_visits": [
+    {
+      "url": "https://www.boe.es/boe/dias/1963/02/09/pdfs/A02244-02244.pdf",
+      "why": "Es el PDF original del decreto del escudo de Benaguasil. El OCR del BOE de 1963 es malísimo (confunde letras y mezcla columnas), así que la transcripción del blasón que doy está reconstruida. Vale la pena que una persona lo mire una vez con los ojos y confirme la puntuación exacta antes de imprimirla en la web: es la joya documental del trabajo y conviene que esté perfecta."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Category:Symbols_of_Requena",
+      "why": "No se pudo abrir. Aquí deberían estar el sello de 1876 del Archivo Histórico Nacional, el membrete municipal de 1876 y el escudo liberal: lo más bonito para la parte de Requena."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Category:Buildings_in_Benaguasil",
+      "why": "7 subcategorías y 17 archivos sin revisar. Es donde podría haber una foto de la torre islámica, del castillo o de la iglesia con el escudo en piedra."
+    },
+    {
+      "url": "https://www.requena.es/pagina/archivo-municipal-0",
+      "why": "El Archivo Municipal de Requena. Para pedir por correo fotos de los escudos tallados en las puertas de La Villa y en la casa consistorial, con permiso de uso. Es el camino honrado para conseguir lo que no hay en Commons."
+    },
+    {
+      "url": "https://dogc.gencat.cat",
+      "why": "Para confirmar con el boletín en mano tres cosas que solo tengo por enciclopedia: el número del DOGC del Decret 252/1987 de Cerdanyola (21-VIII-1987), la Resolució PRE/3686/2025 de Molins de Rei (DOGC 9519, 14-X-2025) y el escudo de Rubí (DOGC 1279, 11-IV-1990)."
+    },
+    {
+      "url": "https://doe.juntaex.es",
+      "why": "Buscar el DOE núm. 126 de 3-XI-1998 (escudo de Arroyo de San Serván, p. 8013) y el DOE núm. 147 de 16-XII-1999 (bandera, pp. 9384-9385), que no se han podido abrir."
+    }
+  ]
+}

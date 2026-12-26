@@ -1,0 +1,481 @@
+{
+ "question": "¿Están digitalizados y se pueden leer los censos electorales de 1945-1955 de la provincia de VALENCIA, en especial de BENAGUASIL y REQUENA, como pasa en Aragón con DARA? Y si no, ¿qué hay en papel, dónde, y cómo se pide copia por correo?",
+ "answer": "NO. Para la provincia de Valencia no existe nada equivalente a los censos electorales de Aragón en DARA/opacaraimagenes: ningún censo electoral de 1945-1955 de Valencia está digitalizado ni en línea, ni en el Archivo del Reino de València (que hace de Archivo Histórico Provincial), ni en PARES, ni en la Biblioteca Valenciana, ni en la web de la Diputació. Ni Benaguasil ni Requena tienen padrones ni censos de esos años en internet. PERO sí existen en PAPEL y están perfectamente localizados: (1) el Arxiu General i Fotogràfic de la Diputació de València guarda la serie 'Listas electorales' de la Junta Provincial del Censo (DV:C.1.1.1), 'relación nominal de los residentes mayores de edad y vecinos cabeza de familia para la formación del censo electoral de TODOS los municipios de la provincia', 1883-1974, 266 cajas: ahí están Benaguasil y Requena de 1945 a 1955; (2) el Archivo Municipal de Requena conserva su propio 'Censo electoral' de 1945 y 1956 y, mejor aún, sus 'Libros padrones' de 1940, 1945, 1946-1949, 1950, 1951-1954 y 1954-1960; (3) el Archivo Municipal de Benaguasil tiene fondo desde 1617 pero sin describir públicamente. Se piden por correo: archivo.general@dival.es (Diputació) y archivo@requena.es (Requena). Y hay un premio de consolación muy bueno y GRATIS: la Diputació sí ha digitalizado, imagen a imagen, los CENSOS ELECTORALES DEL SIGLO XIX (1883) de 47 pueblos de la provincia, entre ellos UTIEL (64 páginas, el pueblo pegado a Requena y de su mismo partido judicial) y VILLAR DEL ARZOBISPO, además del censo de población de 1857 pueblo por pueblo y el Boletín Oficial de la Provincia de 1833 a 2002. De Utiel 1883 ya he leído y copiado nombres reales con calle: hay Gómez, Martínez y Navarro. De Benaguasil y de Requena no hay libro en esa colección: no encontrado.",
+ "people": [
+  {
+   "name": "Ángel GÓMEZ Escamilla",
+   "birth": "antes de 1858 (era elector contribuyente mayor de edad en 1883; la columna 'Años de edad' está en blanco en este libro)",
+   "place": "Utiel (Valencia), partido judicial de Requena",
+   "address": "calle Jesús",
+   "trade": "contribuyente por inmuebles (la cuota en pesetas figura en el libro)",
+   "label": "PROBADO (existe la persona y la casa; NO probado parentesco con la familia)",
+   "evidence": "Fila leída como imagen, contando filas, en el Libro del Censo Electoral de Utiel de 1883 (Junta Municipal del Censo; ley de 23 de junio de 1870), digitalizado por el Arxiu General i Fotogràfic de la Diputació de València.",
+   "against": "Utiel NO es Requena ni Benaguasil, aunque está a 10 km de Requena y en su mismo partido judicial. Gómez, Martínez y Navarro son apellidos muy corrientes: coincidir no es parentesco. No hay edades ni nombres de padres en este libro.",
+   "quote": "Ángel Gómez Escamilla | Jesús | 2 | ” | 2",
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "page": "orden núm. 42; imagen 6 de 64",
+   "crop": "photos/n27/utiel1883_p6-000.jpg"
+  },
+  {
+   "name": "Antolín GÓMEZ García",
+   "birth": "antes de 1858 (era elector contribuyente mayor de edad en 1883; la columna 'Años de edad' está en blanco en este libro)",
+   "place": "Utiel (Valencia), partido judicial de Requena",
+   "address": "calle Remedio",
+   "trade": "contribuyente por inmuebles (la cuota en pesetas figura en el libro)",
+   "label": "PROBADO (existe la persona y la casa; NO probado parentesco con la familia)",
+   "evidence": "Fila leída como imagen, contando filas, en el Libro del Censo Electoral de Utiel de 1883 (Junta Municipal del Censo; ley de 23 de junio de 1870), digitalizado por el Arxiu General i Fotogràfic de la Diputació de València.",
+   "against": "Utiel NO es Requena ni Benaguasil, aunque está a 10 km de Requena y en su mismo partido judicial. Gómez, Martínez y Navarro son apellidos muy corrientes: coincidir no es parentesco. No hay edades ni nombres de padres en este libro.",
+   "quote": "Antolín Gómez García | Remedio | 13 | ” | 13",
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "page": "orden núm. 43; imagen 6 de 64",
+   "crop": "photos/n27/utiel1883_p6-000.jpg"
+  },
+  {
+   "name": "Antonio GRANERO MARTÍNEZ",
+   "birth": "antes de 1858 (era elector contribuyente mayor de edad en 1883; la columna 'Años de edad' está en blanco en este libro)",
+   "place": "Utiel (Valencia), partido judicial de Requena",
+   "address": "calle Casas",
+   "trade": "contribuyente por inmuebles (la cuota en pesetas figura en el libro)",
+   "label": "PROBADO (existe la persona y la casa; NO probado parentesco con la familia)",
+   "evidence": "Fila leída como imagen, contando filas, en el Libro del Censo Electoral de Utiel de 1883 (Junta Municipal del Censo; ley de 23 de junio de 1870), digitalizado por el Arxiu General i Fotogràfic de la Diputació de València.",
+   "against": "Utiel NO es Requena ni Benaguasil, aunque está a 10 km de Requena y en su mismo partido judicial. Gómez, Martínez y Navarro son apellidos muy corrientes: coincidir no es parentesco. No hay edades ni nombres de padres en este libro.",
+   "quote": "Ant.º Granero Martínez | Casas | 3 | ” | 3",
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "page": "orden núm. 58; imagen 7 de 64",
+   "crop": "photos/n27/utiel1883_p7-000.jpg"
+  },
+  {
+   "name": "Antonio LATORRE NAVARRO",
+   "birth": "antes de 1858 (era elector contribuyente mayor de edad en 1883; la columna 'Años de edad' está en blanco en este libro)",
+   "place": "Utiel (Valencia), partido judicial de Requena",
+   "address": "calle Cuevas",
+   "trade": "contribuyente por inmuebles (la cuota en pesetas figura en el libro)",
+   "label": "PROBADO (existe la persona y la casa; NO probado parentesco con la familia)",
+   "evidence": "Fila leída como imagen, contando filas, en el Libro del Censo Electoral de Utiel de 1883 (Junta Municipal del Censo; ley de 23 de junio de 1870), digitalizado por el Arxiu General i Fotogràfic de la Diputació de València.",
+   "against": "Utiel NO es Requena ni Benaguasil, aunque está a 10 km de Requena y en su mismo partido judicial. Gómez, Martínez y Navarro son apellidos muy corrientes: coincidir no es parentesco. No hay edades ni nombres de padres en este libro.",
+   "quote": "Ant.º Latorre Navarro | Cuevas | 49 | ” | 49",
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "page": "orden núm. 60; imagen 7 de 64",
+   "crop": "photos/n27/utiel1883_p7-000.jpg"
+  },
+  {
+   "name": "Agustín MARTÍNEZ Carbó",
+   "birth": "antes de 1858 (era elector contribuyente mayor de edad en 1883; la columna 'Años de edad' está en blanco en este libro)",
+   "place": "Utiel (Valencia), partido judicial de Requena",
+   "address": "calle Estenas",
+   "trade": "contribuyente por inmuebles (la cuota en pesetas figura en el libro)",
+   "label": "PROBADO (existe la persona y la casa; NO probado parentesco con la familia)",
+   "evidence": "Fila leída como imagen, contando filas, en el Libro del Censo Electoral de Utiel de 1883 (Junta Municipal del Censo; ley de 23 de junio de 1870), digitalizado por el Arxiu General i Fotogràfic de la Diputació de València.",
+   "against": "Utiel NO es Requena ni Benaguasil, aunque está a 10 km de Requena y en su mismo partido judicial. Gómez, Martínez y Navarro son apellidos muy corrientes: coincidir no es parentesco. No hay edades ni nombres de padres en este libro.",
+   "quote": "Agustín Martínez Carbó | Estenas | 6 | ” | 6",
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "page": "orden núm. 64; imagen 7 de 64",
+   "crop": "photos/n27/utiel1883_p7-000.jpg"
+  },
+  {
+   "name": "Agustín Marzo MARTÍNEZ",
+   "birth": "antes de 1858 (era elector contribuyente mayor de edad en 1883; la columna 'Años de edad' está en blanco en este libro)",
+   "place": "Utiel (Valencia), partido judicial de Requena",
+   "address": "calle Nueva",
+   "trade": "contribuyente por inmuebles (la cuota en pesetas figura en el libro)",
+   "label": "PROBADO (existe la persona y la casa; NO probado parentesco con la familia)",
+   "evidence": "Fila leída como imagen, contando filas, en el Libro del Censo Electoral de Utiel de 1883 (Junta Municipal del Censo; ley de 23 de junio de 1870), digitalizado por el Arxiu General i Fotogràfic de la Diputació de València.",
+   "against": "Utiel NO es Requena ni Benaguasil, aunque está a 10 km de Requena y en su mismo partido judicial. Gómez, Martínez y Navarro son apellidos muy corrientes: coincidir no es parentesco. No hay edades ni nombres de padres en este libro.",
+   "quote": "Agustín Marzo Martínez | Nueva | 2 | ” | 2",
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "page": "orden núm. 67; imagen 7 de 64",
+   "crop": "photos/n27/utiel1883_p7-000.jpg"
+  },
+  {
+   "name": "Antonio MERCÉ NAVARRO",
+   "birth": "antes de 1858 (era elector contribuyente mayor de edad en 1883; la columna 'Años de edad' está en blanco en este libro)",
+   "place": "Utiel (Valencia), partido judicial de Requena",
+   "address": "calle Progreso",
+   "trade": "empleado municipal",
+   "label": "PROBADO (existe la persona y la casa; NO probado parentesco con la familia)",
+   "evidence": "Fila leída como imagen, contando filas, en el Libro del Censo Electoral de Utiel de 1883 (Junta Municipal del Censo; ley de 23 de junio de 1870), digitalizado por el Arxiu General i Fotogràfic de la Diputació de València.",
+   "against": "Utiel NO es Requena ni Benaguasil, aunque está a 10 km de Requena y en su mismo partido judicial. Gómez, Martínez y Navarro son apellidos muy corrientes: coincidir no es parentesco. No hay edades ni nombres de padres en este libro.",
+   "quote": "Ant.º Mercé Navarro | Progreso | Empleado municipal",
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "page": "orden núm. 69; imagen 7 de 64",
+   "crop": "photos/n27/utiel1883_p7-000.jpg"
+  },
+  {
+   "name": "Antonio MARTÍNEZ MARTÍNEZ",
+   "birth": "antes de 1858 (era elector contribuyente mayor de edad en 1883; la columna 'Años de edad' está en blanco en este libro)",
+   "place": "Utiel (Valencia), partido judicial de Requena",
+   "address": "calle Corrales",
+   "trade": "contribuyente por inmuebles (la cuota en pesetas figura en el libro)",
+   "label": "PROBADO (existe la persona y la casa; NO probado parentesco con la familia)",
+   "evidence": "Fila leída como imagen, contando filas, en el Libro del Censo Electoral de Utiel de 1883 (Junta Municipal del Censo; ley de 23 de junio de 1870), digitalizado por el Arxiu General i Fotogràfic de la Diputació de València.",
+   "against": "Utiel NO es Requena ni Benaguasil, aunque está a 10 km de Requena y en su mismo partido judicial. Gómez, Martínez y Navarro son apellidos muy corrientes: coincidir no es parentesco. No hay edades ni nombres de padres en este libro.",
+   "quote": "Ant.º Martínez Martínez | Corrales | 7 | ” | 7",
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "page": "orden núm. 71; imagen 7 de 64",
+   "crop": "photos/n27/utiel1883_p7-000.jpg"
+  },
+  {
+   "name": "Antonio MARTÍNEZ Montero",
+   "birth": "antes de 1858 (era elector contribuyente mayor de edad en 1883; la columna 'Años de edad' está en blanco en este libro)",
+   "place": "Utiel (Valencia), partido judicial de Requena",
+   "address": "calle Utielana",
+   "trade": "contribuyente por inmuebles (la cuota en pesetas figura en el libro)",
+   "label": "PROBADO (existe la persona y la casa; NO probado parentesco con la familia)",
+   "evidence": "Fila leída como imagen, contando filas, en el Libro del Censo Electoral de Utiel de 1883 (Junta Municipal del Censo; ley de 23 de junio de 1870), digitalizado por el Arxiu General i Fotogràfic de la Diputació de València.",
+   "against": "Utiel NO es Requena ni Benaguasil, aunque está a 10 km de Requena y en su mismo partido judicial. Gómez, Martínez y Navarro son apellidos muy corrientes: coincidir no es parentesco. No hay edades ni nombres de padres en este libro.",
+   "quote": "Antonio Martínez Montero | Utielana | 2 | ” | 2",
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "page": "orden núm. 72; imagen 7 de 64",
+   "crop": "photos/n27/utiel1883_p7-000.jpg"
+  },
+  {
+   "name": "Antonio Montes NAVARRO",
+   "birth": "antes de 1858 (era elector contribuyente mayor de edad en 1883; la columna 'Años de edad' está en blanco en este libro)",
+   "place": "Utiel (Valencia), partido judicial de Requena",
+   "address": "calle Corrales",
+   "trade": "contribuyente por inmuebles (la cuota en pesetas figura en el libro)",
+   "label": "PROBADO (existe la persona y la casa; NO probado parentesco con la familia)",
+   "evidence": "Fila leída como imagen, contando filas, en el Libro del Censo Electoral de Utiel de 1883 (Junta Municipal del Censo; ley de 23 de junio de 1870), digitalizado por el Arxiu General i Fotogràfic de la Diputació de València.",
+   "against": "Utiel NO es Requena ni Benaguasil, aunque está a 10 km de Requena y en su mismo partido judicial. Gómez, Martínez y Navarro son apellidos muy corrientes: coincidir no es parentesco. No hay edades ni nombres de padres en este libro.",
+   "quote": "Ant.º Montes Navarro | Corrales | 27 | ” | 27",
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "page": "orden núm. 74; imagen 7 de 64",
+   "crop": "photos/n27/utiel1883_p7-000.jpg"
+  },
+  {
+   "name": "Agapito NAVARRO Muñoz",
+   "birth": "antes de 1858 (era elector contribuyente mayor de edad en 1883; la columna 'Años de edad' está en blanco en este libro)",
+   "place": "Utiel (Valencia), partido judicial de Requena",
+   "address": "calle Cuevas",
+   "trade": "contribuyente por inmuebles (la cuota en pesetas figura en el libro)",
+   "label": "PROBADO (existe la persona y la casa; NO probado parentesco con la familia)",
+   "evidence": "Fila leída como imagen, contando filas, en el Libro del Censo Electoral de Utiel de 1883 (Junta Municipal del Censo; ley de 23 de junio de 1870), digitalizado por el Arxiu General i Fotogràfic de la Diputació de València.",
+   "against": "Utiel NO es Requena ni Benaguasil, aunque está a 10 km de Requena y en su mismo partido judicial. Gómez, Martínez y Navarro son apellidos muy corrientes: coincidir no es parentesco. No hay edades ni nombres de padres en este libro.",
+   "quote": "Agapito Navarro Muñoz | Cuevas | 27 | ” | 27",
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "page": "orden núm. 77; imagen 7 de 64",
+   "crop": "photos/n27/utiel1883_p7-000.jpg"
+  },
+  {
+   "name": "Aniceto NAVARRO Ramírez",
+   "birth": "antes de 1858 (era elector contribuyente mayor de edad en 1883; la columna 'Años de edad' está en blanco en este libro)",
+   "place": "Utiel (Valencia), partido judicial de Requena",
+   "address": "calle Cuevas",
+   "trade": "contribuyente por inmuebles (la cuota en pesetas figura en el libro)",
+   "label": "PROBADO (existe la persona y la casa; NO probado parentesco con la familia)",
+   "evidence": "Fila leída como imagen, contando filas, en el Libro del Censo Electoral de Utiel de 1883 (Junta Municipal del Censo; ley de 23 de junio de 1870), digitalizado por el Arxiu General i Fotogràfic de la Diputació de València.",
+   "against": "Utiel NO es Requena ni Benaguasil, aunque está a 10 km de Requena y en su mismo partido judicial. Gómez, Martínez y Navarro son apellidos muy corrientes: coincidir no es parentesco. No hay edades ni nombres de padres en este libro.",
+   "quote": "Aniceto Navarro Ramírez | Cuevas | 15 | ” | 15",
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "page": "orden núm. 78; imagen 7 de 64",
+   "crop": "photos/n27/utiel1883_p7-000.jpg"
+  },
+  {
+   "name": "Agustín Pérez MARTÍNEZ",
+   "birth": "antes de 1858 (era elector contribuyente mayor de edad en 1883; la columna 'Años de edad' está en blanco en este libro)",
+   "place": "Utiel (Valencia), partido judicial de Requena",
+   "address": "calle San Francisco",
+   "trade": "contribuyente por inmuebles (la cuota en pesetas figura en el libro)",
+   "label": "PROBADO (existe la persona y la casa; NO probado parentesco con la familia)",
+   "evidence": "Fila leída como imagen, contando filas, en el Libro del Censo Electoral de Utiel de 1883 (Junta Municipal del Censo; ley de 23 de junio de 1870), digitalizado por el Arxiu General i Fotogràfic de la Diputació de València.",
+   "against": "Utiel NO es Requena ni Benaguasil, aunque está a 10 km de Requena y en su mismo partido judicial. Gómez, Martínez y Navarro son apellidos muy corrientes: coincidir no es parentesco. No hay edades ni nombres de padres en este libro.",
+   "quote": "Agustín Pérez Martínez | S. Franc.º | 40 | ” | 40",
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "page": "orden núm. 79; imagen 7 de 64",
+   "crop": "photos/n27/utiel1883_p7-000.jpg"
+  },
+  {
+   "name": "Antonio Sáez MARTÍNEZ",
+   "birth": "antes de 1858 (era elector contribuyente mayor de edad en 1883; la columna 'Años de edad' está en blanco en este libro)",
+   "place": "Utiel (Valencia), partido judicial de Requena",
+   "address": "calle Remedio",
+   "trade": "contribuyente por inmuebles (la cuota en pesetas figura en el libro)",
+   "label": "PROBADO (existe la persona y la casa; NO probado parentesco con la familia)",
+   "evidence": "Fila leída como imagen, contando filas, en el Libro del Censo Electoral de Utiel de 1883 (Junta Municipal del Censo; ley de 23 de junio de 1870), digitalizado por el Arxiu General i Fotogràfic de la Diputació de València.",
+   "against": "Utiel NO es Requena ni Benaguasil, aunque está a 10 km de Requena y en su mismo partido judicial. Gómez, Martínez y Navarro son apellidos muy corrientes: coincidir no es parentesco. No hay edades ni nombres de padres en este libro.",
+   "quote": "Ant.º Sáez Martínez | Remedio | 37 | ” | 37",
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "page": "orden núm. 106; imagen 8 de 64",
+   "crop": "photos/n27/utiel1883_p8-000.jpg"
+  }
+ ],
+ "places": [
+  {
+   "place": "Utiel",
+   "province": "Valencia",
+   "branch": "GÓMEZ-MARTÍNEZ / NAVARRO-CANGAS (rama de Requena)",
+   "label": "PROBADO que hay censo electoral de 1883 digitalizado y legible, con Gómez, Martínez y Navarro",
+   "evidence": "Libro del Censo Electoral de Utiel, 1883, 64 páginas, en la colección 'Censos electorales XIX' del Arxiu General i Fotogràfic de la Diputació de València: https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "against": "Utiel no es Requena. Es el pueblo vecino (10 km) y comparte partido judicial, pero ninguno de los nombres leídos está probado como antepasado."
+  },
+  {
+   "place": "Villar del Arzobispo",
+   "province": "Valencia",
+   "branch": "vecinos de Benaguasil (Camp de Túria / Serranos)",
+   "label": "PROBADO que hay censo electoral de 1883 digitalizado (20 páginas), aún sin leer",
+   "evidence": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76320&view=censos&lang=es",
+   "against": "No es Benaguasil. Aún no leído por falta de tiempo."
+  },
+  {
+   "place": "Requena",
+   "province": "Valencia",
+   "branch": "GÓMEZ-MARTÍNEZ / NAVARRO-CANGAS",
+   "label": "NO DIGITALIZADO, pero el papel existe y está inventariado",
+   "evidence": "Cuadro de Clasificación Unificado del Archivo Municipal de Requena, p. 39: '3.12.1.1 Censo electoral ... 1932-1933/1945/1956/1972...'; y p. 37: '3.10.2.1 Libros padrones ... 1940/1945/1946-1949/1950/1951-1954/1954-1960'. https://www.requena.es/sites/www.requena.es/files/Cuadro%20clasificaci%C3%B3n%20unificado%20Requena%202006%20septiembre.pdf",
+   "against": "Solo se consulta en sala, en Requena. El archivo orienta por correo pero no investiga por ti."
+  },
+  {
+   "place": "Benaguasil (Benaguacil)",
+   "province": "Valencia",
+   "branch": "CASTILLO-CERVERA",
+   "label": "NO DIGITALIZADO y, además, SIN INVENTARIO PÚBLICO",
+   "evidence": "Censo-Guía de Archivos: 'ARCHIVO MUNICIPAL DE BENAGUACIL|BENAGUASIL (VALENCIA)', código ES.46051./1, fechas 1617 a la actualidad, ficha rellenada en 2003 y con todos los campos de contenido vacíos, sin correo ni web. https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?id=69125",
+   "against": "La web del Ayuntamiento de Benaguasil no tiene ninguna página de archivo. No se puede saber desde fuera qué padrones conserva."
+  }
+ ],
+ "facts": [
+  {
+   "year": 1883,
+   "text_es": "La Diputació de València ha digitalizado y puesto en abierto los libros del censo electoral de 1883 de 47 pueblos de la provincia. Se ven página a página, con nombre y apellidos, calle y lo que pagaba cada uno. Entre esos 47 pueblos están Utiel y Villar del Arzobispo; Requena y Benaguasil NO están.",
+   "quote": "Censos electorales XIX. 1883. Utiel (64 páginas).",
+   "url": "https://fondosdigitales.dival.es/pandora/results.vm?q=parent:0000076276&t=%2Balpha&lang=es&view=censos",
+   "page": "serie 'Censos electorales XIX'",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1883,
+   "text_es": "Portada del libro de Utiel: 'PROVINCIA DE Valencia. PARTIDO JUDICIAL DE Requena. Distrito municipal de Utiel. LIBRO DEL CENSO ELECTORAL estendido para los efectos prevenidos en el art. 21 de la Ley de 23 de Junio de 1870'. Imprenta de la Viuda de Ayoldi, Valencia.",
+   "quote": "LIBRO DEL CENSO ELECTORAL estendido para los efectos prevenidos en el art. 21 de la Ley de 23 de Junio de 1870, promulgada en 20 de Agosto siguiente.",
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "page": "imagen 1 de 64",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1974,
+   "text_es": "El Arxiu General i Fotogràfic de la Diputació de València guarda, en papel, las listas nominales que servían para hacer el censo electoral de todos los pueblos de la provincia desde 1883 hasta 1974: 266 cajas. Ahí es donde están Benaguasil y Requena de 1945 a 1955.",
+   "quote": "DV:C.1.1.1 Listas electorales [Serie] Relación nominal de los residentes mayores de edad y vecinos cabeza de familia para la formación del censo electoral de todos los municipios de la provincia. Fechas: 1883 a 1974. Volumen: 266 - cajas",
+   "url": "https://archivo.dival.es/es/fondo-documental/fondo-diputacion",
+   "page": "Cuadro de clasificación, sección DV:C 'CENSO Y ESTADÍSTICA', subsección DV:C.1.1 'Junta Provincial del Censo'",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1946,
+   "text_es": "En el mismo archivo hay también 150 cajas de 'Rectificación del censo' (1907-1946): reclamaciones mandadas por las Juntas Municipales cuando alguien aparecía mal en las listas. Son papeles con nombres y motivos.",
+   "quote": "DV:C.1.1.2 Rectificación del censo [Serie] ... Fechas: 1907 a 1946. Volumen: 150 - cajas",
+   "url": "https://archivo.dival.es/es/fondo-documental/fondo-diputacion",
+   "page": "DV:C.1.1.2",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1979,
+   "text_es": "Y 268 cajas de documentación mandada por los ayuntamientos sobre elecciones, con 'listas de votantes' entre otras cosas, de 1835 a 1979.",
+   "quote": "DV:C.1.2.4.1 Expedientes generales [Serie] Documentación enviada por los Ayuntamientos de la provincia relacionada con las elecciones: actas de la constitución de la Junta Municipal, elección de los concejales, ... escrutinios, listas de votantes ... Fechas: 1835 a 1979. Volumen: 268 - cajas",
+   "url": "https://archivo.dival.es/es/fondo-documental/fondo-diputacion",
+   "page": "DV:C.1.2.4.1",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1956,
+   "text_es": "El Archivo Municipal de Requena conserva su propio censo electoral de 1945 y de 1956 (entre otros años), en fichas.",
+   "quote": "3.12.1.1 Censo electoral  1886/1887/1893/1903/1924/1930/1932-1933/1945/1956/1972/1975/1976/1877/1979/1981-1982/1982/1983/1984/1985/1986/1987/1988/1989/1991-2000   FichAS",
+   "url": "https://www.requena.es/sites/www.requena.es/files/Cuadro%20clasificaci%C3%B3n%20unificado%20Requena%202006%20septiembre.pdf",
+   "page": "p. 39",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1960,
+   "text_es": "Mejor todavía para buscar familias: Requena guarda sus LIBROS PADRONES de habitantes de 1930-1940, 1935, 1940, 1945, 1946-1949, 1950, 1951-1954, 1954-1960, 1955 y 1960. Un padrón pone la casa entera: padres, hijos, edades y calle. Es la fuente ideal para los abuelos nacidos entre 1920 y 1945.",
+   "quote": "3.10.2.1 Libros padrones  1846-1851/1848(Utiel)/1854-1857 (Utiel y Venta del Moro) 1871/1978/1889-1890/1914/1920/1924/1930-1940/1935/1940/1945/1946-1949/1950/1951-1954/1954-1960/1955/1960/1961-1964/1965/1966-1969/1972/1973-1976/1978-1979/1981-1982/1991-1996",
+   "url": "https://www.requena.es/sites/www.requena.es/files/Cuadro%20clasificaci%C3%B3n%20unificado%20Requena%202006%20septiembre.pdf",
+   "page": "p. 37",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1950,
+   "text_es": "Requena guarda además los censos de población de 1940, 1950 y 1960 y las rectificaciones del padrón de 1939-1990.",
+   "quote": "3.10.1.1 Censos y expedientes del censo. 1857/1933/[¿1924-1930?]1940/1950/1960?/1970",
+   "url": "https://www.requena.es/sites/www.requena.es/files/Cuadro%20clasificaci%C3%B3n%20unificado%20Requena%202006%20septiembre.pdf",
+   "page": "p. 36",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2026,
+   "text_es": "Cómo se pide en Requena: se avisa por correo a archivo@requena.es (opción preferente) o al 96 230 42 28; se consulta gratis en la sala, de 9 a 15 h de lunes a viernes, en la Casa de Santa Teresa, calle Santa María 24. Puedes fotografiar tú los documentos con tu cámara. El archivero orienta por correo, pero no hace la investigación por ti.",
+   "quote": "El personal del archivo tiene entre sus tareas la orientación a los investigadores tanto presencialmente como por correo electrónico: archivo@requena.es. Obviamente, la labor de orientación no incluye la tarea de investigación que deberá realizarse por el propio interesado.",
+   "url": "https://www.requena.es/sites/www.requena.es/files/FAQ%20Preguntas%20frecuentes%20archivo.pdf",
+   "page": "preguntas 1, 6, 7 y 8",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2026,
+   "text_es": "Cómo se pide en la Diputació: Arxiu General i Fotogràfic, calle Beato Nicolás Factor 1, València; correo archivo.general@dival.es; y hay un formulario web específico para 'consulta y reproducción de documentos'. Hacen fotocopias y reproducción fotográfica; las tasas están publicadas en el BOP de 15 de septiembre de 2006.",
+   "quote": "El archivo facilita fotocopias de sus documentos, siempre que lo permita su estado de conservación. ... También se pueden consultar y reproducir los documentos microfilmados: BOE, BOP y fondos del Hospital General.",
+   "url": "https://archivo.dival.es/es/actividad/servicios-de-acceso-y-consulta-a-los-fondos-de-la-diputacion-de-valencia",
+   "page": "Servicios de acceso y consulta",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2026,
+   "text_es": "Dato que explica por qué no hay un 'DARA valenciano': en la provincia de Valencia no existe un Archivo Histórico Provincial aparte. Esa función la hace el Archivo del Reino de València, y sus 22 fondos no incluyen ninguno de censo electoral.",
+   "quote": "como el Archivo del Reino de Valencia cumple también el cometido de Archivo Histórico Provincial en él se han depositado los fondos propios de dichas instituciones: Protocolos Notariales, ... Delegaciones ministeriales, Sindicatos, Magistraturas de Trabajo, Juzgados de Primera Instancia e Instrucción, Catastro",
+   "url": "https://arv.gva.es/es/contingut-i-organitzacio-dels-fons",
+   "page": "Contenido y organización de los fondos",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2002,
+   "text_es": "Hay otra fuente digitalizada y gratis con nombres de esos años: el Boletín Oficial de la Provincia de Valencia, escaneado entero de 1833 al 30 de septiembre de 2002. En él se publicaban subastas, expropiaciones, fincas, nombramientos y edictos municipales con nombres y apellidos de vecinos de Requena y Benaguasil.",
+   "quote": "Boletines digitalizados desde el año 1833 hasta el 30 de septiembre de 2002",
+   "url": "https://archivo.dival.es/es/fondo-documental/boletines-oficiales-de-la-provincia-de-valencia",
+   "page": "ficha del fondo; buscador en https://fondosdigitales.dival.es/pandora/advanced.vm?view=bop&lang=es",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1857,
+   "text_es": "En la misma biblioteca digital de la Diputació está la serie 'Censos de población' de 1857, pueblo por pueblo (Ademuz, Ador, Agullent...). Conviene que alguien compruebe si están Requena y Benaguasil: yo solo he visto el principio de la lista alfabética.",
+   "quote": "Censos de población. 1857. Ademuz (73 páginas).",
+   "url": "https://fondosdigitales.dival.es/pandora/results.vm?q=parent:0000057489&t=%2Balpha&lang=es&view=censos",
+   "page": "serie 'Censos de población'",
+   "confidence": "PROBABLE (serie confirmada; falta comprobar los dos pueblos)"
+  }
+ ],
+ "photos": [
+  {
+   "file": "photos/n27/utiel1883_p1_portada.jpg",
+   "title": "Portada del Libro del Censo Electoral de Utiel, 1883",
+   "caption_es": "La portada del libro del censo electoral de Utiel, en el partido judicial de Requena, impreso en Valencia en casa de la Viuda de Ayoldi. Así eran los libros donde se apuntaba, uno a uno, a todos los vecinos con derecho a voto.",
+   "year": "1883",
+   "place": "Utiel (Valencia)",
+   "author": "Junta Municipal del Censo de Utiel; imprenta de la Viuda de Ayoldi",
+   "license": "Arxiu General i Fotogràfic de la Diputació de València (fondosdigitales.dival.es). Consultar condiciones de uso con el archivo antes de publicar.",
+   "page_url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "quote": "LIBRO DEL CENSO ELECTORAL ... Distrito municipal de Utiel",
+   "note": "Imagen 1 de 64."
+  },
+  {
+   "file": "photos/n27/utiel1883_p6-000.jpg",
+   "title": "Censo electoral de Utiel 1883, letra A (órdenes 28-54)",
+   "caption_es": "Una página del censo de Utiel de 1883. En la fila 42 y en la 43 aparecen dos Gómez: Ángel Gómez Escamilla, de la calle Jesús, y Antolín Gómez García, de la calle Remedio.",
+   "year": "1883",
+   "place": "Utiel (Valencia)",
+   "author": "Junta Municipal del Censo de Utiel",
+   "license": "Arxiu General i Fotogràfic de la Diputació de València. Consultar condiciones de uso.",
+   "page_url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "quote": "42 Ángel Gómez Escamilla | Jesús | 2",
+   "note": "Imagen 6 de 64. Leída como imagen contando filas."
+  },
+  {
+   "file": "photos/n27/utiel1883_p7-000.jpg",
+   "title": "Censo electoral de Utiel 1883, letra A (órdenes 55-81)",
+   "caption_es": "Otra página del mismo libro. Aquí hay cuatro Martínez y tres Navarro, con la calle de cada uno: Corrales, Cuevas, Estenas, Progreso.",
+   "year": "1883",
+   "place": "Utiel (Valencia)",
+   "author": "Junta Municipal del Censo de Utiel",
+   "license": "Arxiu General i Fotogràfic de la Diputació de València. Consultar condiciones de uso.",
+   "page_url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "quote": "71 Ant.º Martínez Martínez | Corrales | 7",
+   "note": "Imagen 7 de 64."
+  },
+  {
+   "file": "photos/n27/utiel1883_p8-000.jpg",
+   "title": "Censo electoral de Utiel 1883, letra A (órdenes 82-108)",
+   "caption_es": "Final de la letra A. Fila 106: Antonio Sáez Martínez, de la calle Remedio.",
+   "year": "1883",
+   "place": "Utiel (Valencia)",
+   "author": "Junta Municipal del Censo de Utiel",
+   "license": "Arxiu General i Fotogràfic de la Diputació de València. Consultar condiciones de uso.",
+   "page_url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "quote": "106 Ant.º Sáez Martínez | Remedio | 37",
+   "note": "Imagen 8 de 64."
+  }
+ ],
+ "casas": [
+  {
+   "titulo": "Los Navarro de la calle Cuevas (Utiel, 1883)",
+   "miembros": [
+    "Agapito Navarro Muñoz (orden 77, calle Cuevas, 27 pts)",
+    "Aniceto Navarro Ramírez (orden 78, calle Cuevas, 15 pts)",
+    "Antonio Latorre Navarro (orden 60, calle Cuevas, 49 pts)"
+   ],
+   "parentesco_propuesto": "HIPÓTESIS: tres contribuyentes Navarro (dos por apellido primero y uno por el segundo) en la misma calle de Utiel el mismo año. Lo normal en un pueblo es que fueran parientes, pero el libro no lo dice.",
+   "evidence": "Filas 60, 77 y 78 de la imagen 7 de 64 del Libro del Censo Electoral de Utiel 1883. https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "against": "Solo he leído tres de las 64 páginas con nombres: puede haber muchos más Navarro en otras calles, y 'Cuevas' era una calle larga. Navarro es el 2.º apellido más común del País Valenciano. Y Utiel no es Requena."
+  },
+  {
+   "titulo": "Los Martínez de la calle Corrales (Utiel, 1883)",
+   "miembros": [
+    "Antonio Martínez Martínez (orden 71, calle Corrales, 7 pts)",
+    "Antonio Montes Navarro (orden 74, calle Corrales, 27 pts)",
+    "Aquilino Martí Don (orden 73, calle Corrales, 12 pts)"
+   ],
+   "parentesco_propuesto": "HIPÓTESIS muy floja: vecinos de la misma calle. 'Antonio Martínez Martínez' con los dos apellidos iguales sugiere padres primos o dos ramas Martínez casadas entre sí en Utiel.",
+   "evidence": "Filas 71, 73 y 74 de la imagen 7 de 64. https://fondosdigitales.dival.es/pandora/viewer.vm?id=76318&view=censos&lang=es",
+   "against": "Vivir en la misma calle no es ser familia. No hay edades ni estado civil en este libro."
+  }
+ ],
+ "sensitive": [],
+ "dead_ends": [
+  {
+   "url": "https://savex.gva.es/flora/jsp/index.jsp",
+   "why": "El catálogo SAVEX (el OPAC del Archivo del Reino de València y de más de 100 archivos valencianos) corta la conexión una y otra vez desde aquí ('Connection reset by peer'). No he podido buscar en él. Es el sitio donde habría que mirar si el Arxiu Municipal de Benaguasil está descrito."
+  },
+  {
+   "url": "https://pares.cultura.gob.es/inicio.html",
+   "why": "PARES devuelve 403. Respetado, no rodeado."
+  },
+  {
+   "url": "https://www.bdfutbol.com/foro/printthread.php?tid=9126",
+   "why": "Hilo de foro con una lista de censos electorales digitalizados por provincias; devuelve 403. Respetado. Por los extractos del buscador, en esa lista Valencia solo figura con 1890 y no con 1945-1955."
+  },
+  {
+   "url": "https://censoarchivos.mcu.es/",
+   "why": "Certificado caducado/mal nombre. El mismo Censo-Guía funciona en https://censoarchivos.cultura.gob.es/CensoGuia/portada.htm — usar esta."
+  },
+  {
+   "url": "https://www.familysearch.org/search/catalog/2136965",
+   "why": "FamilySearch pide cuenta. Existe una ficha de catálogo 'Spain, Valencia, Requena, Requena, censo electoral' y otra 'Padrones municipales', digitalizadas por FamilySearch en 2013 en el propio Archivo Municipal de Requena, pero sin entrar no se puede ver qué años cubren ni si las imágenes están en línea."
+  },
+  {
+   "url": "https://fondosdigitales.dival.es/pandora/text.vm?id=0000076318",
+   "why": "Los censos de la Diputació NO tienen OCR: text.vm devuelve páginas en blanco. Hay que leerlos a ojo, imagen a imagen."
+  },
+  {
+   "url": "Censo-Guía, fondos",
+   "why": "Buscando series 'electoral' en archivos con 'Valencia' o 'Reino de Valencia' en el nombre: 'No se ha encontrado ningún resultado'. Confirma que no hay fondo de censo electoral descrito en el Archivo del Reino de València."
+  }
+ ],
+ "manual_visits": [
+  {
+   "url": "https://www.familysearch.org/search/catalog/2136965",
+   "why": "Entrar con cuenta de FamilySearch y mirar qué años cubre el 'censo electoral' de Requena que digitalizaron en 2013 y si las imágenes se ven en línea. Si se ven, sería el atajo de todo este encargo."
+  },
+  {
+   "url": "https://www.familysearch.org/search/catalog/2136967",
+   "why": "Igual con los 'Padrones municipales' de Requena. Un padrón de 1940 o 1950 daría casas enteras con edades."
+  },
+  {
+   "url": "mailto:archivo.general@dival.es",
+   "why": "Pedir a la Diputació una copia de las 'Listas electorales' (DV:C.1.1.1) de Benaguasil y de Requena de los años 1945, 1948, 1951 y 1955. Decir el código de la serie y los años; no hace falta dar ningún nombre de persona viva."
+  },
+  {
+   "url": "https://archivo.dival.es/es/webform/consultar-documentos",
+   "why": "Formulario oficial de la Diputació para consulta y reproducción de documentos: es la vía formal para lo anterior."
+  },
+  {
+   "url": "mailto:archivo@requena.es",
+   "why": "Preguntar al Archivo Municipal de Requena si se puede encargar copia (o visita) de los Libros padrones de 1945 y 1950 (serie 3.10.2.1) y del censo electoral de 1945 y 1956 (serie 3.12.1.1), buscando los apellidos Gómez, Martínez, Navarro y Cangas."
+  },
+  {
+   "url": "https://www.benaguasil.es/va  (Ajuntament de Benaguasil, Plaza Mayor 6, 46180; aytovirtual@ajuntamentbenaguasil.es)",
+   "why": "Benaguasil no tiene página de archivo ni correo de archivo. Hay que escribir al ayuntamiento preguntando por el archivo municipal y por sus padrones de habitantes y censos electorales de 1940-1960, apellidos Castillo y Cervera."
+  },
+  {
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=76320&view=censos&lang=es",
+   "why": "Leer las 20 páginas del censo electoral de 1883 de Villar del Arzobispo, el vecino de Benaguasil que sí está digitalizado, buscando Castillo y Cervera."
+  },
+  {
+   "url": "https://fondosdigitales.dival.es/pandora/results.vm?q=parent:0000076276&t=%2Balpha&lang=es&view=censos",
+   "why": "Leer el resto de las 64 páginas de Utiel 1883 (yo solo he leído las imágenes 6, 7 y 8, la letra A) y también Buñol, Casinos, Marines y Olocau, que son de la zona."
+  }
+ ]
+}

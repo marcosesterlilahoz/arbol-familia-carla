@@ -1,0 +1,297 @@
+{
+ "question": "Buscar fotografías antiguas (anteriores a ~1975) de BENAGUASIL y de su comarca, el Camp de Túria, mirando en sitios distintos a los que ya se probaron: Memòria Digital de Catalunya, Biblioteca Valenciana Digital, L'ETNO, Diputació de València, Arxiu Municipal de Benaguasil, web del pueblo y programas de fiestas, blogs locales, Wikimedia Commons, Europeana, postales en subastas públicas y la Fototeca del IGN.",
+ "answer": "He vuelto a peinar el terreno y confirmo, con más pruebas que antes, lo que ya se temía: de Benaguasil NO hay ni una sola fotografía antigua a pie de calle publicada en abierto. Lo he comprobado uno por uno en Memòria Digital de Catalunya (9 resultados, ninguno es una foto: discos, pergaminos y prensa), en la categoría de Wikimedia Commons del pueblo (42 archivos, todos modernos, nada anterior a 1975), en la web del Ayuntamiento (la página de historia no lleva ni una imagen antigua) y en benaguasil.eu (redirige a la municipal). Bivaldi, Europeana, Hispana, la Prensa Histórica, la Hemeroteca de la BNE, la Fototeca del IPCE y Geneanet no me han dejado entrar desde aquí (quedan anotados). Lo que SÍ traigo nuevo y gratis son siete vistas aéreas del vuelo americano de 1956 recortadas a propósito sobre sitios con nombre: el casco viejo con su plaza y su paseo, el borde norte por donde sale el tren, el secano y los bancales de Montiel, Benaguasil y la Pobla de Vallbona con toda la huerta en medio, el Turia entre Benaguasil y Vilamarxant, Vilamarxant y Llíria. Son licencia libre (CC BY 4.0) y no sale nadie identificable. Y traigo dos pistas nuevas de verdad: 1) existen fotogramas del vuelo AMERICANO SERIE A del 24 de febrero de 1946 sobre Benaguasil, diez años más antiguos, con su código exacto, que hay que pedir al CNIG; 2) el Archivo General y Fotográfico de la Diputació de València (archivo.dival.es) SÍ tiene web y formulario de consulta, con colecciones que llegan a pueblos del Camp de Túria (Llíria, Benisanó) entre 1917 y 1950. Ahí es donde están, casi seguro, las fotos de calle que la familia querría.",
+ "people": [],
+ "places": [
+  {
+   "place": "Benaguasil",
+   "province": "Valencia",
+   "branch": "rama CASTILLO + CERVERA (según la ronda anterior, muy probable)",
+   "label": "FAMILIA",
+   "evidence": "La familia dice que creen ser de Benaguasil; la ronda anterior situó ahí a los Castillo y Cervera.",
+   "against": "Para esta tarea solo he buscado fotografías. Ninguna de estas imágenes prueba nada sobre la familia: son del pueblo, no de ellos."
+  },
+  {
+   "place": "Camp de Túria (Llíria, la Pobla de Vallbona, Vilamarxant, Benisanó)",
+   "province": "Valencia",
+   "branch": "comarca de Benaguasil",
+   "label": "PROBADO",
+   "evidence": "Las aéreas de 1956 del IGN cubren toda la comarca; el Archivo de la Diputació declara fotos de Llíria y Benisanó entre 1917 y 1950.",
+   "against": "Ninguna foto de comarca es foto de Benaguasil: en cada pie se dice de qué pueblo es."
+  }
+ ],
+ "facts": [
+  {
+   "year": "1946",
+   "text_es": "El 24 de febrero de 1946 un avión del Army Map Service norteamericano pasó por encima de Benaguasil y disparó tres fotogramas seguidos. Son, por lo que he podido ver, las fotografías más antiguas del pueblo que se conservan en un archivo público español y se pueden pedir al CNIG.",
+   "quote": "Código: A-0002_0695_096_0039 | Pasada a la que pertenece: 096 | Nombre del vuelo: Americano Serie A | Fecha: 24/02/1946",
+   "url": "https://wms-fototeca.idee.es/fototeca?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=americano_serie_a&QUERY_LAYERS=americano_serie_a&CRS=EPSG:4326&BBOX=39.57,-0.61,39.61,-0.57&WIDTH=400&HEIGHT=400&I=200&J=200&INFO_FORMAT=text/html&FEATURE_COUNT=10",
+   "page": "GetFeatureInfo de la capa americano_serie_a sobre el centro de Benaguasil (39,591 N / -0,589 E)",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": "1945-1946",
+   "text_es": "El vuelo Americano Serie A se hizo en blanco y negro a escala aproximada 1:43.000, con aviones del Army Map Service de los Estados Unidos, y los negativos los cedió después el Ministerio de Defensa.",
+   "quote": "Vuelo fotogramétrico realizado en los años 1945-46 por el Army Map Service de EEUU. Información cedida por el Ministerio de Defensa (CECAF). Con la colaboración del Ejército del Aire. Fotogramas en blanco y negro escala de vuelo aproximada 1:43.000.",
+   "url": "https://wms-fototeca.idee.es/fototeca?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=americano_serie_a&QUERY_LAYERS=americano_serie_a&CRS=EPSG:4326&BBOX=39.57,-0.61,39.61,-0.57&WIDTH=400&HEIGHT=400&I=200&J=200&INFO_FORMAT=text/html&FEATURE_COUNT=10",
+   "page": "bloque 'Información del vuelo'",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": "1956",
+   "text_es": "Las vistas aéreas que traigo son del vuelo Americano Serie B, hecho entre enero de 1956 y noviembre de 1957; sobre Benaguasil los fotogramas están fechados el 5 de mayo de 1956.",
+   "quote": "Código: A-0003_0695_-_03505 | Nombre del vuelo: Americano Serie B | Fecha: 05/05/1956",
+   "url": "https://wms-fototeca.idee.es/fototeca?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&LAYERS=americano_1956_57&QUERY_LAYERS=americano_1956_57&CRS=EPSG:4326&BBOX=39.57,-0.61,39.61,-0.57&WIDTH=400&HEIGHT=400&I=200&J=200&INFO_FORMAT=text/html&FEATURE_COUNT=10",
+   "page": "GetFeatureInfo de la capa americano_1956_57 sobre Benaguasil",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": "1942",
+   "text_es": "En 1942 la Diputació de València creó dentro de su archivo el 'Inventario Iconográfico de Monumentos del Reino de Valencia' para retratar lo que quedaba del patrimonio después de la guerra, y empezó comprando 678 negativos de vidrio del cronista de Xàtiva Carlos Sarthou Carreres, con vistas de pueblos de las tres provincias.",
+   "quote": "Por acuerdo plenario de 25 de junio de 1942, se constituyó dentro del Archivo de la Corporación, la Sección denominada \"Inventario Iconográfico de Monumentos del Reino de Valencia\"",
+   "url": "https://archivo.dival.es/es/actividad/sobre-el-fondo-y-las-colecciones-fotograficas",
+   "page": "Sobre el fondo y las colecciones fotográficas",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": "1917-1950",
+   "text_es": "La Colección Ferran Belda del Archivo de la Diputació son 430 negativos de vidrio y celuloide, de autor desconocido, de entre 1917 y 1950, y entre los pueblos que retrata están Llíria y Benisanó, los dos del Camp de Túria.",
+   "quote": "El conjunto recoge imágenes de celebraciones (Fallas, Semana Santa) dentro de la ciudad de Valencia y vistas de algunos pueblos de su provincia (Llíria, Burjassot, Xàtiva, Benisanó).",
+   "url": "https://archivo.dival.es/es/fondo-documental/coleccion-ferran-belda",
+   "page": "ficha del fondo",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": "1737-1740",
+   "text_es": "El campanario de la iglesia de la Asunción de Benaguasil se levantó entre 1737 y 1740; las dos campanas del reloj, que siguen arriba, las fundió Ysidro Pallés en 1858, y la campana grande es de los Hermanos Roses de Silla, de 1940.",
+   "quote": "© Campaners de la Catedral de València (2026)",
+   "url": "https://campaners.com/php/campanar.php?numer=99",
+   "page": "ficha del campanar de Benaguasil",
+   "confidence": "PROBADO"
+  }
+ ],
+ "photos": [
+  {
+   "file": "photos/n28/28_01_benaguasil_nucli_1956.jpg",
+   "title": "Benaguasil, el casco viejo desde el aire (vuelo Americano Serie B, 5 de mayo de 1956)",
+   "caption_es": "Benaguasil en 1956, visto desde arriba. Se distinguen muy bien las manzanas apretadas del pueblo viejo, el paseo ancho con su jardín que lo cruza de lado a lado, la plaza grande junto a la iglesia y, abajo a la izquierda, un redondel que aún hoy la gente mayor sabría nombrar. Alrededor, el secano con sus garroferas antes de que el pueblo creciera.",
+   "year": "1956 (fotogramas del 5 de mayo de 1956)",
+   "place": "Benaguasil, Camp de Túria, Valencia",
+   "author": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geográfico Nacional (IGN-CNIG)",
+   "license": "LIBRE. Cita literal de las Capabilities del servicio: <Fees>no conditions apply</Fees> y <AccessConstraints>CC BY 4.0 scne.es</AccessConstraints>; <Attribution><Title>Instituto Geográfico Nacional</Title>",
+   "page_url": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "quote": "Ortoimágenes del vuelo realizado por el Army Map Service de EEUU entre enero de 1956 y noviembre de 1957 sobre parte del territorio español, conocido como Vuelo Americano, serie B.",
+   "note": "Recorte propio del WMS, capa AMS_1956-1957, BBOX 39.5913,-0.5927,39.5973,-0.5849 (EPSG:4326), 1600x1600 px. Atribuir: «Instituto Geográfico Nacional, CC BY 4.0 scne.es». Mirada una por una: no hay ninguna persona reconocible."
+  },
+  {
+   "file": "photos/n28/28_02_benaguasil_estacio_tren_1956.jpg",
+   "title": "El borde norte de Benaguasil y la huerta, 1956",
+   "caption_es": "El filo del pueblo de Benaguasil en 1956, por donde salían los caminos y la vía del tren hacia la Pobla de Vallbona y Llíria. A la izquierda, el secano claro con los árboles plantados a tresbolillo; a la derecha, la huerta hecha un damero de bancales pequeñísimos, cada uno de una familia. En una sola foto se ve de qué vivía el pueblo.",
+   "year": "1956 (fotogramas del 5 de mayo de 1956)",
+   "place": "Benaguasil (extremo norte del casco y su huerta), Camp de Túria, Valencia",
+   "author": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geográfico Nacional (IGN-CNIG)",
+   "license": "LIBRE. \"<Fees>no conditions apply</Fees>\" y \"<AccessConstraints>CC BY 4.0 scne.es</AccessConstraints>\"",
+   "page_url": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "quote": "CC BY 4.0 scne.es",
+   "note": "Recorte propio, capa AMS_1956-1957, BBOX 39.5930,-0.5916,39.6040,-0.5774. He mirado la imagen: se ve una línea recta que cruza la huerta, compatible con la vía Valencia-Llíria, pero desde el aire y a esta escala NO puedo asegurar cuál de las líneas es la vía y cuál la carretera; el pie evita afirmarlo. Sin personas."
+  },
+  {
+   "file": "photos/n28/28_03_benaguasil_montiel_1956.jpg",
+   "title": "El secano y los bancales de Montiel, al oeste de Benaguasil, 1956",
+   "caption_es": "El campo de secano al oeste de Benaguasil en 1956, por la parte de Montiel. Son laderas enteras escalonadas a mano, bancal sobre bancal, con algarrobos y almendros plantados en hilera, y una cantera blanca abierta en la loma. Es el paisaje de los que iban a pie o en carro desde el pueblo a trabajar el monte.",
+   "year": "1956 (fotogramas del 5 de mayo de 1956)",
+   "place": "Benaguasil, partida de Montiel (oeste del término), Camp de Túria, Valencia",
+   "author": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geográfico Nacional (IGN-CNIG)",
+   "license": "LIBRE. \"<Fees>no conditions apply</Fees>\" y \"<AccessConstraints>CC BY 4.0 scne.es</AccessConstraints>\"",
+   "page_url": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "quote": "CC BY 4.0 scne.es",
+   "note": "Recorte propio, capa AMS_1956-1957, BBOX 39.5883,-0.6186,39.6023,-0.6004. Centrado por el topónimo Montiel (geocodificado en Nominatim: 39.5953, -0.6095). Mirada: NO se distingue con seguridad el monasterio de la Virgen de Montiel, así que el pie habla de la partida, no del edificio. Sin personas."
+  },
+  {
+   "file": "photos/n28/28_04_benaguasil_pobla_vallbona_1956.jpg",
+   "title": "Benaguasil y la Pobla de Vallbona con la huerta en medio, 1956",
+   "caption_es": "Los dos pueblos vecinos en 1956: Benaguasil a la izquierda y la Pobla de Vallbona a la derecha, y entre los dos, cosida de caminos y acequias, la huerta hecha un mosaico de cientos de bancales. Si alguien quiere entender de un vistazo cómo era vivir aquí antes del cemento, es esta foto.",
+   "year": "1956 (fotogramas del 5 de mayo de 1956)",
+   "place": "Benaguasil y la Pobla de Vallbona, Camp de Túria, Valencia",
+   "author": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geográfico Nacional (IGN-CNIG)",
+   "license": "LIBRE. \"<Fees>no conditions apply</Fees>\" y \"<AccessConstraints>CC BY 4.0 scne.es</AccessConstraints>\"",
+   "page_url": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "quote": "CC BY 4.0 scne.es",
+   "note": "Recorte propio, capa AMS_1956-1957, BBOX 39.5775,-0.5905,39.6075,-0.5515. La mejor de las siete para cabecera de página. Sin personas."
+  },
+  {
+   "file": "photos/n28/28_05_turia_assut_benaguasil_vilamarxant_1956.jpg",
+   "title": "El río Turia entre Benaguasil y Vilamarxant, 1956",
+   "caption_es": "El Turia en 1956, a su paso entre Benaguasil y Vilamarxant: un cauce ancho de grava clara que serpentea y, pegada a él, la huerta que vive de su agua. Abajo a la izquierda se ve el pueblo de Vilamarxant. De este río salía, por los azudes y las acequias, el agua que regaba los naranjos de toda la comarca.",
+   "year": "1956 (fotogramas del 5 de mayo de 1956)",
+   "place": "Río Turia, entre Benaguasil y Vilamarxant, Camp de Túria, Valencia",
+   "author": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geográfico Nacional (IGN-CNIG)",
+   "license": "LIBRE. \"<Fees>no conditions apply</Fees>\" y \"<AccessConstraints>CC BY 4.0 scne.es</AccessConstraints>\"",
+   "page_url": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "quote": "CC BY 4.0 scne.es",
+   "note": "Recorte propio, capa AMS_1956-1957, BBOX 39.5655,-0.6310,39.5855,-0.6050. He mirado la imagen: se ve el cauce y la toma de agua, pero NO puedo señalar con el dedo cuál es el assut; el pie no lo afirma. Sin personas."
+  },
+  {
+   "file": "photos/n28/28_06_vilamarxant_1956.jpg",
+   "title": "Vilamarxant desde el aire, 1956",
+   "caption_es": "Vilamarxant en 1956, el pueblo vecino de Benaguasil al otro lado del Turia. Se ven las calles largas y rectas del ensanche, el núcleo viejo apretado a la derecha y, detrás, la huerta en bancales. Abajo, el río y el secano con sus olivos.",
+   "year": "1956 (fotogramas del 5 de mayo de 1956)",
+   "place": "Vilamarxant, Camp de Túria, Valencia",
+   "author": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geográfico Nacional (IGN-CNIG)",
+   "license": "LIBRE. \"<Fees>no conditions apply</Fees>\" y \"<AccessConstraints>CC BY 4.0 scne.es</AccessConstraints>\"",
+   "page_url": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "quote": "CC BY 4.0 scne.es",
+   "note": "Recorte propio, capa AMS_1956-1957, BBOX 39.5601,-0.6332,39.5761,-0.6124. Sin personas."
+  },
+  {
+   "file": "photos/n28/28_07_lliria_1956.jpg",
+   "title": "Llíria desde el aire, 1956",
+   "caption_es": "Llíria en 1956, la capital del Camp de Túria y el pueblo grande al que se iba al mercado y al médico desde Benaguasil. Se ve el casco antiguo subiendo por la ladera, muy denso, el barranco por abajo, la huerta a la derecha y la vía del tren cruzando el campo. Es la ciudad de las dos bandas de música.",
+   "year": "1956 (fotogramas del 5 de mayo de 1956)",
+   "place": "Llíria, Camp de Túria, Valencia",
+   "author": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geográfico Nacional (IGN-CNIG)",
+   "license": "LIBRE. \"<Fees>no conditions apply</Fees>\" y \"<AccessConstraints>CC BY 4.0 scne.es</AccessConstraints>\"",
+   "page_url": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
+   "quote": "CC BY 4.0 scne.es",
+   "note": "Recorte propio, capa AMS_1956-1957, BBOX 39.6166,-0.6063,39.6336,-0.5843. Sin personas."
+  }
+ ],
+ "photos_localizadas_no_libres": [
+  {
+   "title": "Postal de los años 30: iglesia parroquial de Benaguacil / Benaguasil, Nuestra Señora de la Asunción",
+   "caption_es": "Existe de verdad una postal de los años treinta con la iglesia parroquial de Benaguasil. Está a la venta en una página pública de subastas; no se puede copiar, pero sí comprar.",
+   "year": "años 30 (según el vendedor)",
+   "place": "Benaguasil, Camp de Túria, Valencia",
+   "author": "no consta",
+   "license": "NO LIBRE. Es un lote comercial en venta; no hay ninguna licencia de reutilización.",
+   "page_url": "https://www.todocoleccion.net/postales-comunidad-valenciana/",
+   "quote": "POSTAL AÑOS 30 - IGLESIA PARROQUIAL DE BENAGUACIL / BENAGUASIL - N.S.",
+   "note": "ATENCIÓN AL RIGOR: el título entrecomillado me lo devolvió el buscador web, no he podido abrir la ficha del lote (Cloudflare contesta 403 a cualquier petición desde aquí, ver dead_ends). Hay que confirmarlo a mano antes de darlo por bueno. Es, con diferencia, la foto de calle de Benaguasil más antigua que he visto citada en ningún sitio."
+  },
+  {
+   "title": "\"foto beneguacil\" (lote de fotografía antigua)",
+   "year": "sin fechar",
+   "place": "Benaguasil, Valencia",
+   "author": "no consta",
+   "license": "NO LIBRE. Lote comercial.",
+   "page_url": "https://www.todocoleccion.net/postales-comunidad-valenciana/foto-beneguacil~x299059543",
+   "quote": "foto beneguacil",
+   "note": "No he podido abrirlo (403 de Cloudflare). Queda para mirar a mano."
+  },
+  {
+   "title": "Galería de 76 fotografías de la torre campanario de Benaguasil",
+   "year": "modernas (no sirven: posteriores a 1975)",
+   "place": "Benaguasil, Camp de Túria, Valencia",
+   "author": "Campaners de la Catedral de València",
+   "license": "NO LIBRE. Cita literal del pie de página: \"© Campaners de la Catedral de València (2026)\"",
+   "page_url": "https://campaners.com/php/campanar.php?numer=99",
+   "quote": "© Campaners de la Catedral de València (2026)",
+   "note": "Las miré: son fotos actuales del campanario y las campanas. Las anoto porque la ficha sí da datos históricos buenos (torre de 1737-1740, campanas de 1858, 1940, 1951, 1962 y 1975)."
+  }
+ ],
+ "sensitive": [],
+ "dead_ends": [
+  {
+   "source": "Memòria Digital de Catalunya (mdc.csuc.cat), API de búsqueda",
+   "what": "Buscado 'Benaguacil' (7 resultados), 'Benaguasil' (2), 'Lliria' (15) y 'Vilamarxant' (2). Los he leído todos: catálogos de discos microsurco de los años 50, programas del Palau de la Música, prensa clandestina, un pergamino de venta de 1538 de la Pobla de Benaguasil y un índice de estaciones de ferrocarril. NINGUNA fotografía. Cerrado."
+  },
+  {
+   "source": "Biblioteca Valenciana Digital (bivaldi.gva.es)",
+   "what": "No responde desde aquí ni con reintentos: 'Recv failure: Connection reset by peer' en todos los intentos. El proxy lo registra como ws_closed_mid_exchange. Confirmo el mismo diagnóstico de la tarea 15."
+  },
+  {
+   "source": "Europeana (www.europeana.eu)",
+   "what": "HTTP 403 a toda petición, también desde el lector de páginas. No se puede usar como espejo de Bivaldi esta vez."
+  },
+  {
+   "source": "Hispana (hispana.mcu.es)",
+   "what": "HTTP 429 'Too Many Requests' de forma persistente, con esperas de hasta un minuto. Era la mejor vía alternativa para llegar a los registros de la Biblioteca Valenciana. Queda pendiente."
+  },
+  {
+   "source": "Biblioteca Virtual de Prensa Histórica (prensahistorica.mcu.es)",
+   "what": "HTTP 403. Era donde estarían los programas de fiestas y la prensa ilustrada valenciana."
+  },
+  {
+   "source": "Hemeroteca Digital de la BNE (hemerotecadigital.bne.es) y Biblioteca Digital Hispánica (bdh.bne.es)",
+   "what": "HTTP 403 (página de bloqueo). No he podido buscar 'Benaguacil' en La Esfera, Nuevo Mundo ni Blanco y Negro."
+  },
+  {
+   "source": "Fototeca del IPCE / Patrimonio Histórico (fototeca.cultura.gob.es)",
+   "what": "El servidor no levanta: 502 Bad Gateway, y el proxy informa 'connect_unreachable'. Era una apuesta buena (colecciones Loty, Wunderlich, Ruiz Vernacci, Moreno)."
+  },
+  {
+   "source": "Geneanet, colección de tarjetas postales (es.geneanet.org/tarjetas-postales)",
+   "what": "HTTP 403. No he podido comprobar si tienen postales de Benaguasil."
+  },
+  {
+   "source": "todocoleccion.net (postales en subasta pública)",
+   "what": "Su robots.txt prohíbe /buscador* y /s/*?*, así que no he usado su buscador. Las fichas de lote sí están permitidas, pero Cloudflare devuelve 403 ('Just a moment...') a todas mis peticiones. NO lo he rodeado. Lo que sé de los dos lotes viene de resultados de buscador, sin confirmar."
+  },
+  {
+   "source": "Wikimedia Commons",
+   "what": "La API devuelve 429 ('You are making too many requests') de forma continuada y el buscador contesta 'Search is currently too busy'. He podido leer las categorías por web: Category:Benaguasil tiene 42 archivos y 9 subcategorías, TODO moderno (fallas de 2023, escudos, mapas, señales, estelas romanas fotografiadas hoy); Category:Llíria y Category:Archaeology in Llíria, igual. Nada anterior a 1975 en toda la comarca."
+  },
+  {
+   "source": "Ayuntamiento de Benaguasil (www.benaguasil.es) y benaguasil.eu",
+   "what": "He leído entera la página 'Historia del municipio' y el listado de enlaces del sitio: no hay archivo fotográfico, ni galería, ni programas de fiestas en PDF, ni una sola imagen antigua (solo logotipos). benaguasil.eu redirige (302) a la web municipal."
+  },
+  {
+   "source": "Fundación Joaquín Díaz (funjdiaz.net), base de fotografías y postales",
+   "what": "Buscado 'Benaguacil', 'Benaguasil', 'Liria', 'Villamarchante' y 'Valencia huerta': 'No hay resultados con el término utilizado'. Su colección es solo de Castilla y León."
+  },
+  {
+   "source": "Biblioteca Digital de Madrid (bibliotecavirtualmadrid.comunidad.madrid)",
+   "what": "Sí responde. 'Benaguacil' y 'Villamarchante': 0 resultados. 'Liria': 39 resultados, pero son el Palacio de Liria, el Duque de Berwick y Liria, y apellidos Horno Liria. Nada del pueblo valenciano."
+  },
+  {
+   "source": "Internet Archive (archive.org)",
+   "what": "Buscado 'Benaguacil': 1 solo resultado en todo el archivo, un alegato jurídico impreso de 1721. Sin fotografías."
+  },
+  {
+   "source": "Archivo General y Fotográfico de la Diputació de València: buscador del sitio",
+   "what": "El buscador Drupal (/es/search/node?keys=...) devuelve 0 fichas para Benaguasil, Benaguacil, Llíria y Benisanó: NO hay catálogo de imágenes en línea, solo las páginas descriptivas de los fondos. La consulta se pide por formulario (ver manual_visits)."
+  },
+  {
+   "source": "Vuelo Ruiz de Alda (1929-30) y vuelos de los años 30 y 40 del IGN",
+   "what": "Consultado el WMS de la Fototeca sobre Benaguasil: las capas ruizDeAlda_1929_30, anos30 y anos40 no devuelven NINGÚN fotograma ahí. No hay cobertura del pueblo anterior a 1946."
+  },
+  {
+   "source": "Ortofotos históricas del Institut Cartogràfic Valencià (terramapas.icv.gva.es)",
+   "what": "El servidor contesta, pero no he dado con el nombre del servicio del vuelo de 1945 (todas las rutas probadas, 404) y terrasit.gva.es no responde. Por eso no he podido componer una imagen de 1945-46; solo tengo los códigos de los fotogramas."
+  },
+  {
+   "source": "Capa Interministerial 1973-1986 del IGN sobre Benaguasil",
+   "what": "Devuelve una imagen en blanco: no hay cobertura servida de esa zona en esa capa."
+  }
+ ],
+ "manual_visits": [
+  {
+   "url": "https://archivo.dival.es/es/webform/consultar-documentos",
+   "why": "LO MÁS IMPORTANTE DE ESTA TAREA. El Archivo General y Fotográfico de la Diputació de València sí existe en línea y tiene formulario de consulta (y sala de investigación abierta; Calle Beato Nicolás Factor 1, 46007 València; 96 388 25 87; archivo.general@dival.es; de lunes a viernes de 9 a 14). Reúne más de 6.000 fotografías. Hay que preguntar por Benaguasil en: la Colección Ferran Belda (430 negativos, 1917-1950, con pueblos del Camp de Túria), el archivo fotográfico de Carlos Sarthou Carreres (678 negativos de vidrio de pueblos de las tres provincias, comprado en 1942), la colección Enrique Cardona, y las colecciones Juan Cháfer, Boldún, Gamón y FOAT (fotografía aérea y terrestre)."
+  },
+  {
+   "url": "https://fototeca.cnig.es/",
+   "why": "Pedir al CNIG los fotogramas del vuelo AMERICANO SERIE A de Benaguasil, del 24 de febrero de 1946: códigos A-0002_0695_096_0039, A-0002_0695_096_0040 y A-0002_0695_096_0041 (pasada 096). Son diez años más antiguos que todo lo que tenemos. El visor no da enlace directo de descarga: se bajan desde el Centro de Descargas del CNIG."
+  },
+  {
+   "url": "https://www.benaguasil.es/",
+   "why": "Archivo Histórico Municipal de Benaguasil (Plaza Mayor 6) y los tres museos del pueblo, entre ellos el Museu Etnològic (uno de los primeros de la provincia) y el Museo Fallero, que exhibe material del Archivo Histórico Municipal. Hay que llamar o ir: nada de esto está en internet."
+  },
+  {
+   "url": "https://www.todocoleccion.net/postales-comunidad-valenciana/foto-beneguacil~x299059543",
+   "why": "Postal/foto antigua de Benaguasil en venta. Desde aquí Cloudflare bloquea; desde un navegador normal se abre. Y buscar también la 'POSTAL AÑOS 30 - IGLESIA PARROQUIAL DE BENAGUACIL'. Comprarlas sería la forma más rápida y barata de tener una foto de calle del pueblo para la página."
+  },
+  {
+   "url": "https://letno.dival.es/en/pagina/photograph-archive",
+   "why": "L'ETNO (Museu Valencià d'Etnologia): su archivo de imagen sigue sin catálogo en línea. Contacto pau.monteagudo@dival.es / 963 883 559. Ojo: en Wikimedia Commons hay tres grabaciones sonoras de Fermín Pardo hechas en Benaguasil (Cinta 17-B, 26-B y 27-A) con licencia libre; si el archivo sonoro de Benaguasil está digitalizado, puede que el fotográfico también."
+  },
+  {
+   "url": "https://hispana.mcu.es/",
+   "why": "Reintentar cuando no esté saturado: es el agregador que indexa la Biblioteca Valenciana Digital, que desde aquí no abre. Buscar 'Benaguacil' y 'Benaguasil'."
+  },
+  {
+   "url": "https://fototeca.cultura.gob.es/",
+   "why": "Fototeca del Patrimonio Histórico (IPCE). Hoy está caída (502). Colecciones Loty, Wunderlich, Ruiz Vernacci y Moreno: es donde con más probabilidad hay una vista de calle de un pueblo valenciano de los años 20-30."
+  }
+ ]
+}

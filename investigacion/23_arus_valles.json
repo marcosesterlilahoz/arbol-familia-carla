@@ -1,0 +1,752 @@
+{
+ "question": "¿Qué personas de apellido ARÚS, nacidas antes de 1920, se pueden documentar con nombre y apellidos en los pueblos donde el apellido es más denso (Molins de Rei, Ripollet, Cerdanyola, Rubí, Martorell, Castellar del Vallès, Sant Quirze del Vallès, Barberà, Sabadell, Terrassa, Cornellà, l'Hospitalet, el Papiol, Mataró) y en el resto de España? ¿Hay algún Arús casado con una Rodríguez, o algún Arús que bajara a Valencia?",
+ "answer": "He encontrado 23 personas reales de apellido ARÚS con nombre y apellidos en documentos oficiales, y 3 casas o fincas que llevan el nombre. El hallazgo más importante para la historia de la familia es RAMÓN ARÚS NET, que en 1933 era vocal obrero del Jurado Mixto de la Industria Hotelera DE VALENCIA: es un Arús con apellidos catalanes viviendo y trabajando en Valencia, justo lo que haría falta si los Arús de Carla bajaron de Cataluña. En los pueblos del encargo he documentado a JUAN ARÚS BORRÁS, propietario de una tierra de labor en CORNELLÀ DE LLOBREGAT (1958); a MIGUEL ARÚS GALOBARDES, mozo del reemplazo de 1936 por el cupo de Santa Coloma de Gramenet (nacido hacia 1915); a ISIDORO ARÚS JUBE, maestro jubilado en la provincia de Barcelona (1948); a la casa de los ARÚS FONT (Jaime, notario de Vilassar de Mar en 1878, y Francisco, médico por la Universidad de Barcelona en 1886); y la firma SUCESORES DE DURÁN Y ARÚS, fabricante de gabanes de lana en 1946, en la misma lista que las grandes casas de Sabadell y Terrassa. NO he encontrado ni un solo ARÚS casado con una RODRÍGUEZ, ni ningún Aurelio ni Ana María Arús, en toda la Gaceta de Madrid y el BOE de 1661 a 1959.",
+ "people": [
+  {
+   "name": "Jaime (Jaume) ARÚS y FONT",
+   "birth": "desconocida; era notario en 1878, así que nació antes de 1855 aproximadamente",
+   "place": "nombrado Notario de Vilassar de Mar (Maresme, Barcelona), muy cerca de Mataró",
+   "address": "",
+   "trade": "Notario",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO que existió. HIPÓTESIS, sin ninguna prueba, que tenga algo que ver con los Arús de Carla",
+   "evidence": "Nombramiento oficial publicado en la Gaceta de Madrid, leído en la imagen de la página.",
+   "against": "Nada lo relaciona con Valencia ni con ninguna Rodríguez. Vilassar de Mar no es uno de los pueblos donde el apellido es más denso.",
+   "quote": "En id. A D. Jaime Arus y Font, por id., Notario de Vilasar de Mar.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1878/179/A00830-00830.pdf",
+   "page": "Gaceta de Madrid núm. 179, 28 de junio de 1878, pág. 830 (ref. BOE-A-1878-4351)",
+   "crop": "photos/n23/n23_1878_jaime_arus_font_notari_vilassar.png"
+  },
+  {
+   "name": "Francisco ARÚS FONT",
+   "birth": "desconocida; doctor o licenciado en Medicina en 1886, así que nació antes de 1865 aproximadamente",
+   "place": "distrito universitario de Barcelona",
+   "address": "",
+   "trade": "Medicina (Universidad de Barcelona)",
+   "relation_to": "Jaime Arús y Font",
+   "relation": "probable hermano",
+   "label": "PROBADO que existió. PROBABLE que fuera hermano de Jaime (mismos dos apellidos, misma época, misma zona). HIPÓTESIS cualquier parentesco con Carla",
+   "evidence": "Aparece en la lista oficial de catedráticos y doctores matriculados del distrito universitario de Barcelona, Facultad de Medicina, leída en la imagen.",
+   "against": "La lista no dice de qué pueblo era ni quiénes eran sus padres. Que dos personas compartan los dos apellidos no prueba que sean hermanos.",
+   "quote": "D. Francisco Arus Font.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1886/094/A00039-00045.pdf",
+   "page": "Gaceta de Madrid núm. 94, 4 de abril de 1886, pág. 40 (ref. BOE-A-1886-2713)",
+   "crop": "photos/n23/n23_1886_francisco_arus_font_medicina_barcelona.png"
+  },
+  {
+   "name": "Ramón ARÚS NET",
+   "birth": "desconocida; era vocal de un jurado mixto en 1933, así que nació antes de 1913 aproximadamente",
+   "place": "VALENCIA",
+   "address": "",
+   "trade": "Trabajador de la hostelería (representación obrera de la Sección de Patronos y Camareros)",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO que existió y que estaba en Valencia en 1933. HIPÓTESIS cualquier parentesco con Carla",
+   "evidence": "Orden del Ministerio de Trabajo de 12 de abril de 1933 que constituye la representación obrera del Jurado mixto de la Industria Hotelera de Valencia. El encabezamiento y la lista se han leído en la imagen de la página.",
+   "against": "No consta ni su pueblo de nacimiento ni su familia. Arús es apellido catalán y Net también, así que pudo llegar a Valencia él mismo y no tener descendencia allí. No se le conoce ninguna esposa Rodríguez.",
+   "quote": "Vocales efectivos: D. Eduardo García Capilla, D. Ramón Arus Net, don Vicente Rueda Casino, D. Francisco Marín Sanchiz...",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1933/106/A00423-00424.pdf",
+   "page": "Gaceta de Madrid núm. 106, 16 de abril de 1933, págs. 423-424 (ref. BOE-A-1933-3391)",
+   "crop": "photos/n23/n23_1933_ramon_arus_net_valencia.png"
+  },
+  {
+   "name": "Juan ARÚS BORRÁS",
+   "birth": "desconocida; propietario de tierras en 1958, así que casi seguro nació antes de 1930 y probablemente antes de 1920",
+   "place": "CORNELLÀ DE LLOBREGAT (Baix Llobregat, Barcelona)",
+   "address": "finca rústica, 'tierra de labor', afectada por una expropiación",
+   "trade": "Propietario de tierra de labor",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO que existió y dónde tenía la tierra. HIPÓTESIS cualquier parentesco con Carla",
+   "evidence": "Relación nominal de propietarios a expropiar; la columna del término municipal se ha leído contando filas en la imagen: la fila 20 dice 'Cornellá de Llobregat' y las filas 21 a 41, entre ellas la 26 de Juan Arús Borrás, dicen 'Idem'.",
+   "against": "La columna del municipio va por 'Idem', así que hay que fiarse del recuento de filas. No consta edad, familia ni domicilio.",
+   "quote": "26 D. Juan Arus Borrás ............ Idem ............ Idem.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1958/100/B03630-03633.pdf",
+   "page": "BOE núm. 100, 26 de abril de 1958, pág. 3631",
+   "crop": "photos/n23/n23_1958_juan_arus_borras_cornella.png"
+  },
+  {
+   "name": "Miguel ARÚS GALOBARDES",
+   "birth": "hacia 1915 (deducido: mozo del reemplazo de 1936)",
+   "place": "cupo de SANTA COLOMA DE GRAMENET (Barcelonès)",
+   "address": "",
+   "trade": "",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO que existió, su quinta y su cupo. HIPÓTESIS cualquier parentesco con Carla",
+   "evidence": "Orden de devolución de las cantidades ingresadas para reducir el tiempo de servicio en filas; pagó 500 pesetas en la Delegación de Hacienda de Barcelona el 7 de julio de 1936. Leído en la imagen.",
+   "against": "Santa Coloma de Gramenet no está entre los pueblos de más densidad del apellido. No consta nombre de padres ni esposa.",
+   "quote": "Miguel Arus Galobardes, mozo del reemplazo de 1936 y cupo de Santa Coloma de Gramanet; carta de pago número 1.464, expedida por la Delegación de Hacienda de Barcelona el 7 de julio de 1936",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1941/157/A04076-04078.pdf",
+   "page": "BOE núm. 157, 6 de junio de 1941, pág. 4077 (ref. BOE-A-1941-5322)",
+   "crop": "photos/n23/n23_1941_miguel_arus_galobardes_quinta1936.png"
+  },
+  {
+   "name": "Isidoro ARÚS JUBE",
+   "birth": "desconocida; se jubiló como maestro en 1948, así que probablemente nació hacia 1880-1888",
+   "place": "provincia de BARCELONA",
+   "address": "",
+   "trade": "Maestro de escuela",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO que existió, su oficio y su provincia. PROBABLE que sea el mismo 'Isidoro Arús' maestro que ya salió en Sant Quintí de Mediona hacia 1920-1930",
+   "evidence": "Relación de declaraciones de haberes pasivos: la fila dice 'Maestro' y, en la última columna, la provincia 'Barcelona', con fecha 15 de marzo de 1948. Leído contando filas en la imagen.",
+   "against": "No consta pueblo concreto ni familia. La identificación con el maestro de Sant Quintí de Mediona es sólo probable, no está escrita en ningún papel.",
+   "quote": "D. Isidoro Arus Jube ......... Idem [Maestro] ......... 15 3 1948 Barcelona.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1948/270/A04558-04559.pdf",
+   "page": "BOE núm. 270, 26 de septiembre de 1948, pág. 4558 (ref. BOE-A-1948-9806)",
+   "crop": "photos/n23/n23_1948_isidoro_arus_jube_mestre.png"
+  },
+  {
+   "name": "Francisco ARÚS BARBIER",
+   "birth": "desconocida; adulto casado en 1903",
+   "place": "natural de la zona de Fraga (Huesca); vivía en BARCELONA",
+   "address": "Barcelona, calle de Tallers, 64, cuarto segundo",
+   "trade": "Industria de ambulancia en pequeña escala (venta ambulante)",
+   "relation_to": "Joaquina Estraus Morall",
+   "relation": "marido",
+   "label": "PROBADO que existió, su oficio, su domicilio y con quién estaba casado",
+   "evidence": "Requisitoria de un juzgado militar de Madrid publicada en la Gaceta; leída en la imagen.",
+   "against": "La requisitoria es un llamamiento judicial: no prueba nada sobre su familia anterior. Nada lo une a Valencia ni a ninguna Rodríguez.",
+   "quote": "Por la presente llamo, cito y emplazo á Francisco Arus Barbier y á su esposa Joaquina Estraus Morall... habitantes en Barcelona, calle de Tallers, 64, cuarto segundo",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1903/093/A00037-00041.pdf",
+   "page": "Gaceta de Madrid núm. 93, 3 de abril de 1903, pág. 38 (ref. BOE-A-1903-2067)",
+   "crop": "photos/n23/n23_1903_francisco_arus_barbier_barcelona.png"
+  },
+  {
+   "name": "Joaquina ESTRAUS MORALL",
+   "birth": "desconocida; adulta casada en 1903",
+   "place": "BARCELONA (de familia de la zona de Fraga, Huesca)",
+   "address": "Barcelona, calle de Tallers, 64, cuarto segundo",
+   "trade": "Industria de ambulancia en pequeña escala",
+   "relation_to": "Francisco Arús Barbier",
+   "relation": "esposa",
+   "label": "PROBADO",
+   "evidence": "La misma requisitoria de 1903. Dice además que era hermana de Manuel Estraus.",
+   "against": "No es Arús de nacimiento, sólo por matrimonio.",
+   "quote": "y á su esposa Joaquina Estraus Morall, esta última hermana de Manuel Estraus, natural de la provincia de Fraga (Huesca)",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1903/093/A00037-00041.pdf",
+   "page": "Gaceta de Madrid núm. 93, 3 de abril de 1903, pág. 38",
+   "crop": "photos/n23/n23_1903_francisco_arus_barbier_barcelona.png"
+  },
+  {
+   "name": "Esteban ARÚS LOUBET",
+   "birth": "desconocida; opositor en 1938, así que nació antes de 1920 aproximadamente",
+   "place": "no consta",
+   "address": "",
+   "trade": "Aspirante a Agente Auxiliar Interino del Cuerpo de Investigación y Vigilancia",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO que existió",
+   "evidence": "Segunda relación nominal de aspirantes admitidos, número 213 de la lista. Leído en la imagen.",
+   "against": "La lista no da ni pueblo ni edad. 'Loubet' es apellido de origen francés u occitano, frecuente en el Rosellón y el Pirineo.",
+   "quote": "213. Arus Loubet, Esteban",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1938/154/B01177-01181.pdf",
+   "page": "BOE núm. 154, 16 de noviembre de 1938, pág. 1178 (ref. BOE-A-1938-13345)",
+   "crop": "photos/n23/n23_1938_esteban_arus_loubet.png"
+  },
+  {
+   "name": "Fernando ARÚS DURÁN",
+   "birth": "desconocida; empresario en 1955",
+   "place": "MADRID",
+   "address": "",
+   "trade": "Industrial: pidió instalar una fábrica de productos químicos (emulsión asfáltica, asfaltos oxidados, alquitrán de brea)",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO que existió y qué pidió",
+   "evidence": "Anuncio de nueva industria de la Delegación de Industria de Madrid. Leído en la imagen.",
+   "against": "Madrid, no Cataluña ni Valencia. El apellido Durán junto a Arús recuerda a la firma 'Sucesores de Durán y Arús' de 1946, pero no hay ningún papel que los una.",
+   "quote": "Peticionario: Don Fernando Arus Durán. Localidad de emplazamiento: Madrid.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1955/187/C02341-02354.pdf",
+   "page": "BOE núm. 187, 6 de julio de 1955, pág. 2347 (ref. BOE-C-1955-53558)",
+   "crop": ""
+  },
+  {
+   "name": "Sucesores de DURÁN Y ARÚS (firma, no persona)",
+   "birth": "la empresa ya existía en 1946 y era 'sucesores de', así que los fundadores Durán y Arús son del siglo XIX o de principios del XX",
+   "place": "muy probablemente SABADELL o TERRASSA (Vallès Occidental)",
+   "address": "",
+   "trade": "Fabricante de tejidos de lana (gabán caballero extra)",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO que la firma existía en 1946. PROBABLE que fuera del Vallès llanero: en la misma lista están Llonch S.A., Pont Aurell y Armengol, Textil Guasch, Hijo de Joaquín Colomer, todas casas laneras de Sabadell y Terrassa",
+   "evidence": "Lista oficial de precios máximos de tejidos de lana por fabricante, número de registro 64.598. Leída en la imagen.",
+   "against": "La lista NO dice el pueblo de cada fabricante. La atribución al Vallès es por el vecindario de la lista, no por un dato escrito.",
+   "quote": "64.598 Sucesores de Durán y Arus ............ Gabán caballero extra",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1946/319/A08252-08256.pdf",
+   "page": "BOE núm. 319, 15 de noviembre de 1946, pág. 8254 (ref. BOE-A-1946-11457)",
+   "crop": "photos/n23/n23_1946_sucesores_duran_y_arus_llana.png"
+  },
+  {
+   "name": "Joan ARÚS i COLOMER",
+   "birth": "Castellar del Vallès, 1 de enero de 1891; murió allí mismo el 17 de mayo de 1982",
+   "place": "CASTELLAR DEL VALLÈS (Vallès Occidental); vivió y trabajó en SABADELL",
+   "address": "",
+   "trade": "Poeta y ensayista; trabajó en el Diari de Sabadell, que llegó a dirigir",
+   "relation_to": "Vicenç Arús i Rovira",
+   "relation": "hijo",
+   "label": "PROBADO que existió y sus fechas (Gran Enciclopèdia Catalana). HIPÓTESIS cualquier parentesco con Carla",
+   "evidence": "Ficha de la Gran Enciclopèdia Catalana.",
+   "against": "Es un personaje público muy conocido y no hay nada que lo una a la familia de Carla. Ya lo habían encontrado otras tandas de esta investigación.",
+   "quote": "Joan Arús i Colomer. Castellar del Vallès (Vallès Occidental), 1-I-1891 — Castellar del Vallès, 17-V-1982. Poeta i assagista.",
+   "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/joan-arus-i-colomer",
+   "page": "Gran Enciclopèdia Catalana, ficha 'Joan Arús i Colomer'",
+   "crop": ""
+  },
+  {
+   "name": "Vicenç ARÚS i ROVIRA",
+   "birth": "desconocida; su hijo nació en 1891, así que él nació hacia 1855-1870",
+   "place": "CASTELLAR DEL VALLÈS (Vallès Occidental)",
+   "address": "",
+   "trade": "no consta",
+   "relation_to": "Joan Arús i Colomer",
+   "relation": "padre",
+   "label": "PROBABLE: lo dice una publicación local de Castellar recogida por el buscador, pero NO he podido abrir el documento original para citarlo y verlo",
+   "evidence": "Resultado de búsqueda que cita una publicación de Castellar del Vallès (revista Plaça Vella / Arxiu d'Història de Castellar) diciendo que el poeta era hijo de Vicenç Arús i Rovira y Maria Colomer i Umbert.",
+   "against": "NO VERIFICADO EN EL ORIGINAL: raco.cat devolvió 403 y dialnet.unirioja.es no respondió. Hay que comprobarlo a mano antes de ponerlo en la web.",
+   "quote": "fill de Vicenç Arús i Rovira i Maria Colomer i Umbert",
+   "url": "https://raco.cat/index.php/placavella/",
+   "page": "revista Plaça Vella (Arxiu d'Història de Castellar), número por determinar",
+   "crop": ""
+  },
+  {
+   "name": "Maria COLOMER i UMBERT",
+   "birth": "desconocida; hacia 1860-1870",
+   "place": "CASTELLAR DEL VALLÈS",
+   "address": "",
+   "trade": "",
+   "relation_to": "Vicenç Arús i Rovira",
+   "relation": "esposa",
+   "label": "PROBABLE, con la misma pega: no he podido ver el original",
+   "evidence": "Igual que la anterior.",
+   "against": "No verificado en el original.",
+   "quote": "fill de Vicenç Arús i Rovira i Maria Colomer i Umbert",
+   "url": "https://raco.cat/index.php/placavella/",
+   "page": "revista Plaça Vella, número por determinar",
+   "crop": ""
+  },
+  {
+   "name": "Vicenç CALDÉS i ARÚS",
+   "birth": "Sant Cugat del Vallès, 1886; murió en Barcelona en 1969",
+   "place": "SANT CUGAT DEL VALLÈS; dirigió la revista Enllà en MOLINS DE REI",
+   "address": "",
+   "trade": "Escritor y técnico en artes gráficas",
+   "relation_to": "",
+   "relation": "su madre era una Arús",
+   "label": "PROBADO que existió y sus fechas. Es Arús de segundo apellido, o sea por línea de madre",
+   "evidence": "Ficha de la Gran Enciclopèdia Catalana. Era el padre del escritor Pere Calders.",
+   "against": "No consta el nombre de su madre Arús. Nada lo une a la familia de Carla.",
+   "quote": "Vicenç Caldés i Arús. Sant Cugat del Vallès 1886 — Barcelona 1969. Escriptor i tècnic en arts gràfiques.",
+   "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/vicenc-caldes-i-arus",
+   "page": "Gran Enciclopèdia Catalana, ficha 'Vicenç Caldés i Arús'",
+   "crop": ""
+  },
+  {
+   "name": "Jaume ARÚS i CUIXART",
+   "birth": "desconocida; mandó construir su casa en 1851, así que nació antes de 1830 aproximadamente",
+   "place": "L'HOSPITALET DE LLOBREGAT (Barcelonès)",
+   "address": "Can Arús, casa señorial con jardín",
+   "trade": "",
+   "relation_to": "",
+   "relation": "",
+   "label": "HIPÓTESIS mientras no se vea la ficha original: la cita viene del extracto del buscador del Mapa de Patrimoni Cultural de la Diputació de Barcelona, que NO he podido abrir",
+   "evidence": "Extracto del buscador de la ficha de Can Arús en patrimonicultural.diba.cat.",
+   "against": "La página devolvió 503 y después nada en todos los intentos. La propia ficha dice que 'es coneixen poques dades sobre la casa senyorial de Can Arús'. Ya lo había encontrado otra tanda de esta investigación.",
+   "quote": "Can Arús... construïda el 1851 per a Jaume Arús i Cuixart",
+   "url": "https://patrimonicultural.diba.cat/print/pdf/node/99114",
+   "page": "Mapa de Patrimoni Cultural de la Diputació de Barcelona, ficha de Can Arús (l'Hospitalet de Llobregat)",
+   "crop": ""
+  },
+  {
+   "name": "Asunción ARÚS MISSIEGO",
+   "birth": "antes de 1924 aproximadamente (funcionaria en escalafón en 1943 y 1949)",
+   "place": "no consta",
+   "address": "",
+   "trade": "Auxiliar del Cuerpo Administrativo de los Tribunales",
+   "relation_to": "Francisco, Julio, César, Aurelio, Amparo y Laura Arús Missiego",
+   "relation": "probable hermana",
+   "label": "PROBADO que existió. Es una hermana NUEVA que no estaba en la lista anterior de los Arús Missiego",
+   "evidence": "Aparece en el escalafón del Cuerpo Administrativo de los Tribunales (1943 y 1949).",
+   "against": "El escalafón no dice el pueblo ni los padres. Los Arús Missiego parecen de Madrid y no hay nada que los una a Cataluña ni a Valencia.",
+   "quote": "611 Arus Misiego (Asunción)",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1943/003/A00090-00098.pdf",
+   "page": "BOE núm. 3, 3 de enero de 1943, pág. 94; y BOE núm. 204, 23 de julio de 1949, pág. 3285 (ref. BOE-A-1949-7530)",
+   "crop": ""
+  },
+  {
+   "name": "Antonio VALLÉS ARÚS",
+   "birth": "desconocida; adulto en 1942-1943",
+   "place": "no consta",
+   "address": "",
+   "trade": "",
+   "relation_to": "",
+   "relation": "su madre era una Arús",
+   "label": "PROBADO que existió (sale dos veces, en 1942 y en 1943)",
+   "evidence": "Aparece en relaciones de la Administración de Justicia del BOE.",
+   "against": "No consta pueblo ni edad. Es Arús de segundo apellido. El contexto es judicial, así que no va al material de la web.",
+   "quote": "VALLES ARUS, Antonio",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1943/172/C02282-02284.pdf",
+   "page": "BOE núm. 172, 21 de junio de 1943, pág. 2283; y BOE núm. 304, 31 de octubre de 1942, pág. 4098",
+   "crop": ""
+  },
+  {
+   "name": "Ramón SUNYER ARÚS",
+   "birth": "desconocida; opositor en 1946",
+   "place": "no consta",
+   "address": "",
+   "trade": "Opositor a un cuerpo de la Administración",
+   "relation_to": "",
+   "relation": "su madre era una Arús",
+   "label": "PROBADO que existió",
+   "evidence": "Sale dos veces en 1946 en listas de opositores admitidos y en el sorteo.",
+   "against": "No consta pueblo ni edad. Sunyer es apellido catalán, lo que encaja con un origen barcelonés.",
+   "quote": "Sunyer Arus, Ramón.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1946/050/A01352-01359.pdf",
+   "page": "BOE núm. 50, 19 de febrero de 1946, pág. 1357; y BOE núm. 197, 16 de julio de 1946, pág. 5611",
+   "crop": ""
+  },
+  {
+   "name": "Concepción ARÚS OLIVERAS",
+   "birth": "desconocida; adulta en 1947",
+   "place": "no consta",
+   "address": "",
+   "trade": "",
+   "relation_to": "",
+   "relation": "",
+   "label": "PROBADO que existió",
+   "evidence": "Aparece por orden alfabético en una relación de la Dirección General de Seguros y Ahorro publicada en 1947. Leído en la imagen.",
+   "against": "La relación no da ni pueblo ni edad. El contexto es de seguros de vida de titulares desaparecidos, así que esto no se cuenta en la web (va en 'sensitive').",
+   "quote": "Arus Oliveras, Concepción.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1947/278/A05483-05501.pdf",
+   "page": "BOE núm. 278, 5 de octubre de 1947, pág. 5485 (ref. BOE-A-1947-9565)",
+   "crop": ""
+  },
+  {
+   "name": "María del Mar ARÚS",
+   "birth": "desconocida; adulta con hijos en 1947",
+   "place": "no consta",
+   "address": "",
+   "trade": "",
+   "relation_to": "",
+   "relation": "madre de varios hijos",
+   "label": "PROBADO que existió",
+   "evidence": "Misma relación de 1947, leída en la imagen: 'Arus, María del Mar y sus hijos.'",
+   "against": "Sin pueblo ni edad ni nombre de los hijos. Mismo contexto sensible que la anterior. CUIDADO: el texto automático juntaba por error 'Luis y Antonio' de la columna de al lado (eran de Azpiazu Olaizola); al leer la imagen se ve que NO son hijos suyos.",
+   "quote": "Arus, María del Mar y sus hijos.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1947/278/A05483-05501.pdf",
+   "page": "BOE núm. 278, 5 de octubre de 1947, pág. 5485",
+   "crop": ""
+  },
+  {
+   "name": "Juan ARÚS BORRÁS, Jaime Colominas Borrás y los demás propietarios de la lista de Cornellà",
+   "birth": "",
+   "place": "Cornellà de Llobregat",
+   "address": "",
+   "trade": "Propietarios de tierra",
+   "relation_to": "Juan Arús Borrás",
+   "relation": "vecinos de finca",
+   "label": "PROBADO que la lista existe (es la misma de 1958)",
+   "evidence": "La fila 31 de la misma lista es 'D. Jaime Colominas Borrás', con el mismo segundo apellido BORRÁS: en una lista de propietarios vecinos eso suele indicar parentesco por línea de madre.",
+   "against": "Borrás es un apellido muy corriente en Cataluña. Coincidir en el apellido NO es parentesco. No hay ningún papel que los una.",
+   "quote": "26 D. Juan Arus Borrás ... 31 D. Jaime Colominas Borrás",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1958/100/B03630-03633.pdf",
+   "page": "BOE núm. 100, 26 de abril de 1958, pág. 3631",
+   "crop": "photos/n23/n23_1958_juan_arus_borras_cornella.png"
+  }
+ ],
+ "casas": [
+  {
+   "titulo": "Casa ARÚS FONT (Barcelona / Maresme, segunda mitad del siglo XIX)",
+   "miembros": [
+    "Jaime (Jaume) Arús y Font, notario de Vilassar de Mar en 1878",
+    "Francisco Arús Font, de la Facultad de Medicina de la Universidad de Barcelona en 1886"
+   ],
+   "parentesco_propuesto": "Hermanos, hijos de un Arús y de una Font. Los dos son hombres de carrera (notario y médico), de la misma generación y del mismo distrito universitario de Barcelona.",
+   "evidence": "Los dos apellidos coinciden exactamente y las fechas (1878 y 1886) son compatibles con dos hermanos nacidos hacia 1845-1860.",
+   "against": "Ningún documento dice que sean hermanos. Font es un apellido catalán muy corriente. No consta el pueblo de origen de ninguno de los dos."
+  },
+  {
+   "titulo": "Casa ARÚS BARBIER - ESTRAUS (Barcelona, calle de Tallers 64, 1903)",
+   "miembros": [
+    "Francisco Arús Barbier",
+    "Joaquina Estraus Morall, su esposa",
+    "Manuel Estraus, hermano de ella",
+    "María Ivan Jover, madre de Manuel Estraus"
+   ],
+   "parentesco_propuesto": "Matrimonio Arús-Estraus que vivía en el mismo piso de Barcelona y trabajaba en la venta ambulante; ella era de familia de la zona de Fraga (Huesca).",
+   "evidence": "La requisitoria de 1903 los nombra a los cuatro de una vez y da la casa y el piso.",
+   "against": "Es un documento judicial y la familia estaba en paradero desconocido. No hay ninguna Rodríguez. La rama es aragonesa por parte de ella, no valenciana."
+  },
+  {
+   "titulo": "Casa ARÚS de CASTELLAR DEL VALLÈS",
+   "miembros": [
+    "Vicenç Arús i Rovira",
+    "Maria Colomer i Umbert, su esposa",
+    "Joan Arús i Colomer (1891-1982), hijo",
+    "Teresa Ventura i Avellaneda, nuera",
+    "Maria Teresa, Montserrat y Vicenç Arús i Ventura, nietos"
+   ],
+   "parentesco_propuesto": "Tres generaciones seguidas de Arús en Castellar del Vallès, uno de los pueblos de más densidad del apellido.",
+   "evidence": "Las fechas del poeta están en la Gran Enciclopèdia Catalana. Los nombres de los padres y de la mujer e hijos vienen de publicaciones locales de Castellar recogidas por el buscador.",
+   "against": "Sólo he podido ver con mis ojos la ficha de la enciclopedia. Los nombres de los padres y de los hijos NO están verificados en el documento original (raco.cat da 403 y dialnet no respondió). Hay que comprobarlos antes de ponerlos en la web."
+  },
+  {
+   "titulo": "Arús propietarios del Baix Llobregat (Cornellà, el Prat, l'Hospitalet)",
+   "miembros": [
+    "Juan Arús Borrás, propietario de tierra de labor en Cornellà de Llobregat (1958)",
+    "Jaume Arús i Cuixart, que hizo construir Can Arús en l'Hospitalet de Llobregat en 1851",
+    "la hacienda llamada Casa Arús, junto al canal de la derecha del Llobregat, en el término del Prat de Llobregat (citada en 1941)"
+   ],
+   "parentesco_propuesto": "No se propone ningún parentesco. Lo que sí se ve es que el apellido Arús está pegado a la tierra del Baix Llobregat desde mediados del siglo XIX: da nombre a dos casas y a una hacienda, y en 1958 todavía hay un Arús con tierra en Cornellà.",
+   "evidence": "Tres documentos distintos de tres sitios distintos del mismo valle.",
+   "against": "No hay ningún papel que una a las tres. La ficha de Can Arús no se ha podido abrir. En 1941 la hacienda Casa Arús ya era de Jaime Puigarnáu, antes del Barón de Maldá, o sea que los Arús ya no la tenían."
+  }
+ ],
+ "places": [
+  {
+   "place": "Cornellà de Llobregat",
+   "province": "Barcelona",
+   "branch": "ARÚS",
+   "label": "PROBADO que había un Arús con tierra allí en 1958",
+   "evidence": "BOE núm. 100, 26-IV-1958, pág. 3631: Juan Arús Borrás, tierra de labor.",
+   "against": "Un solo propietario; no se sabe desde cuándo estaba la familia allí."
+  },
+  {
+   "place": "el Prat de Llobregat / Baix Llobregat",
+   "province": "Barcelona",
+   "branch": "ARÚS (topónimo)",
+   "label": "PROBADO que existe una hacienda llamada Casa Arús",
+   "evidence": "BOE 5-VI-1941, pág. 2326: 'la hacienda denominada Casa Arús, mediante una hijuela del canal de la derecha del Llobregat'.",
+   "against": "En 1941 la hacienda ya era de otros dueños. El nombre puede ser muy anterior."
+  },
+  {
+   "place": "l'Hospitalet de Llobregat",
+   "province": "Barcelona",
+   "branch": "ARÚS",
+   "label": "HIPÓTESIS mientras no se vea la ficha original",
+   "evidence": "Can Arús, casa señorial de 1851 de Jaume Arús i Cuixart (extracto del Mapa de Patrimoni de la Diputació).",
+   "against": "La ficha no se ha podido abrir: 503 en todos los intentos."
+  },
+  {
+   "place": "Sant Quirze del Vallès",
+   "province": "Barcelona",
+   "branch": "ARÚS (topónimo)",
+   "label": "HIPÓTESIS mientras no se vea la ficha original",
+   "evidence": "Ca n'Arús, masía documentada desde 1483; 'a partir de 1876 s'anomena Casa Vallhonrat o Arús' (extracto del Mapa de Patrimoni de la Diputació).",
+   "against": "No se ha podido abrir la ficha. El nombre puede venir de un apodo de casa y no de una familia Arús."
+  },
+  {
+   "place": "Castellar del Vallès",
+   "province": "Barcelona",
+   "branch": "ARÚS",
+   "label": "PROBADO que había Arús allí en 1891",
+   "evidence": "Joan Arús i Colomer nació allí el 1 de enero de 1891 (Gran Enciclopèdia Catalana).",
+   "against": "Una sola casa documentada."
+  },
+  {
+   "place": "Vilassar de Mar",
+   "province": "Barcelona (Maresme, al lado de Mataró)",
+   "branch": "ARÚS",
+   "label": "PROBADO que un Arús fue notario allí en 1878",
+   "evidence": "Gaceta de Madrid núm. 179, 28-VI-1878, pág. 830.",
+   "against": "Un notario se destina a un pueblo, no tiene por qué ser de allí."
+  },
+  {
+   "place": "Santa Coloma de Gramenet",
+   "province": "Barcelona",
+   "branch": "ARÚS",
+   "label": "PROBADO que un Arús entró en quintas por ese cupo en 1936",
+   "evidence": "BOE núm. 157, 6-VI-1941, pág. 4077.",
+   "against": "Una sola persona."
+  },
+  {
+   "place": "Valencia (ciudad)",
+   "province": "Valencia",
+   "branch": "ARÚS",
+   "label": "PROBADO que había un Arús en Valencia en 1933",
+   "evidence": "Gaceta de Madrid núm. 106, 16-IV-1933, págs. 423-424: Ramón Arús Net, vocal obrero del Jurado mixto de la Industria Hotelera de Valencia.",
+   "against": "Es un solo hombre y no consta que tuviera familia allí. Es la única presencia de Arús en Valencia que he podido documentar."
+  },
+  {
+   "place": "Sabadell y Terrassa",
+   "province": "Barcelona",
+   "branch": "ARÚS (firma)",
+   "label": "PROBABLE",
+   "evidence": "La firma 'Sucesores de Durán y Arús' figura en 1946 en la lista de precios de tejidos de lana, entre las grandes casas laneras del Vallès.",
+   "against": "La lista no dice el pueblo de ningún fabricante."
+  }
+ ],
+ "facts": [
+  {
+   "year": 1878,
+   "text_es": "En febrero de 1878 nombraron a Jaime Arús y Font notario de Vilassar de Mar, al lado de Mataró.",
+   "quote": "En id. A D. Jaime Arus y Font, por id., Notario de Vilasar de Mar.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1878/179/A00830-00830.pdf",
+   "page": "Gaceta de Madrid núm. 179, 28-VI-1878, pág. 830",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1886,
+   "text_es": "Francisco Arús Font figuraba en 1886 en la lista oficial de doctores de la Facultad de Medicina del distrito universitario de Barcelona.",
+   "quote": "D. Francisco Arus Font.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1886/094/A00039-00045.pdf",
+   "page": "Gaceta de Madrid núm. 94, 4-IV-1886, pág. 40",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1933,
+   "text_es": "En abril de 1933 Ramón Arús Net fue nombrado vocal obrero de la Sección de Patronos y Camareros del Jurado Mixto de la Industria Hotelera de Valencia. Es el único Arús que he podido documentar viviendo y trabajando en Valencia.",
+   "quote": "la representación obrera de la expresada Sección quede constituida de la manera siguiente: Vocales efectivos: D. Eduardo García Capilla, D. Ramón Arus Net...",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1933/106/A00423-00424.pdf",
+   "page": "Gaceta de Madrid núm. 106, 16-IV-1933, págs. 423-424",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1941,
+   "text_es": "Al lado del canal de la derecha del Llobregat, en el término del Prat de Llobregat, había una hacienda que se llamaba Casa Arús. En 1941 ya era de otros dueños.",
+   "quote": "correspondientes a la hacienda denominada Casa Arús, mediante una hijuela del canal de la derecha del Llobregat",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1941/156/C02321-02330.pdf",
+   "page": "BOE núm. 156, 5-VI-1941, pág. 2326",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1946,
+   "text_es": "En 1946 había una fábrica de tejidos de lana que se llamaba 'Sucesores de Durán y Arús'. Vendía gabanes de caballero y estaba en la misma lista de precios que las casas grandes de Sabadell y Terrassa.",
+   "quote": "64.598 Sucesores de Durán y Arus ... Gabán caballero extra",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1946/319/A08252-08256.pdf",
+   "page": "BOE núm. 319, 15-XI-1946, pág. 8254",
+   "confidence": "PROBADO (la firma) / PROBABLE (que fuera del Vallès)"
+  },
+  {
+   "year": 1958,
+   "text_es": "En 1958 Juan Arús Borrás tenía una tierra de labor en Cornellà de Llobregat.",
+   "quote": "26 D. Juan Arus Borrás ... Idem ... Idem [Cornellá de Llobregat]",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1958/100/B03630-03633.pdf",
+   "page": "BOE núm. 100, 26-IV-1958, pág. 3631",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1959,
+   "text_es": "Buscando la palabra 'Arús' en toda la Gaceta de Madrid y el BOE entre 1661 y 1959 salen 204 documentos. Los he bajado todos y los he mirado uno a uno. En ninguno aparece un Arús casado con una Rodríguez, ni ningún Aurelio Arús ni ninguna Ana María Arús.",
+   "quote": "Resultados 1 a 200 de 220",
+   "url": "https://www.boe.es/buscar/gazeta.php",
+   "page": "buscador de la Gazeta, campo 'texto del documento' = Arús, sin filtro de fechas",
+   "confidence": "PROBADO (que no salen)"
+  }
+ ],
+ "photos": [
+  {
+   "file": "photos/n23/n23_1933_ramon_arus_net_valencia.png",
+   "title": "Ramón Arús Net, Jurado Mixto de la Industria Hotelera de Valencia, 1933",
+   "caption_es": "La página de la Gaceta de Madrid donde sale el nombre de Ramón Arús Net entre los representantes de los trabajadores de la hostelería de Valencia.",
+   "year": 1933,
+   "place": "Valencia",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público (publicación oficial española anterior a 1960)",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1933/106/A00423-00424.pdf",
+   "quote": "D. Ramón Arus Net",
+   "note": "Recorte hecho por mí a 300 ppp de la página 424."
+  },
+  {
+   "file": "photos/n23/n23_1878_jaime_arus_font_notari_vilassar.png",
+   "title": "Jaime Arús y Font, notario de Vilassar de Mar, 1878",
+   "caption_es": "El nombramiento de Jaime Arús y Font como notario de Vilassar de Mar, publicado en la Gaceta.",
+   "year": 1878,
+   "place": "Vilassar de Mar (Barcelona)",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1878/179/A00830-00830.pdf",
+   "quote": "Notario de Vilasar de Mar",
+   "note": "Recorte a 300 ppp."
+  },
+  {
+   "file": "photos/n23/n23_1958_juan_arus_borras_cornella.png",
+   "title": "Juan Arús Borrás, propietario en Cornellà de Llobregat, 1958",
+   "caption_es": "La lista de propietarios de tierras de Cornellà donde aparece Juan Arús Borrás.",
+   "year": 1958,
+   "place": "Cornellà de Llobregat",
+   "author": "Boletín Oficial del Estado",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1958/100/B03630-03633.pdf",
+   "quote": "D. Juan Arus Borrás",
+   "note": "Recorte a 300 ppp. La columna del municipio va con 'Idem': hay que contar filas desde 'Cornellá de Llobregat'."
+  },
+  {
+   "file": "photos/n23/n23_1946_sucesores_duran_y_arus_llana.png",
+   "title": "Sucesores de Durán y Arús, fabricantes de lana, 1946",
+   "caption_es": "La firma Sucesores de Durán y Arús en la lista oficial de precios de los tejidos de lana, junto a las casas grandes de Sabadell y Terrassa.",
+   "year": 1946,
+   "place": "Vallès Occidental (probable)",
+   "author": "Boletín Oficial del Estado",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1946/319/A08252-08256.pdf",
+   "quote": "Sucesores de Durán y Arus",
+   "note": "Recorte a 300 ppp."
+  },
+  {
+   "file": "photos/n23/n23_1886_francisco_arus_font_medicina_barcelona.png",
+   "title": "Francisco Arús Font, Facultad de Medicina de Barcelona, 1886",
+   "caption_es": "La columna de la Gaceta con los doctores de la Facultad de Medicina del distrito de Barcelona, donde sale Francisco Arús Font.",
+   "year": 1886,
+   "place": "Barcelona",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1886/094/A00039-00045.pdf",
+   "quote": "D. Francisco Arus Font.",
+   "note": "Recorte a 300 ppp de la página 40."
+  },
+  {
+   "file": "photos/n23/n23_1941_miguel_arus_galobardes_quinta1936.png",
+   "title": "Miguel Arús Galobardes, quinta de 1936, cupo de Santa Coloma de Gramenet",
+   "caption_es": "La página del BOE donde consta que Miguel Arús Galobardes era mozo del reemplazo de 1936 por Santa Coloma de Gramenet.",
+   "year": 1941,
+   "place": "Santa Coloma de Gramenet (Barcelona)",
+   "author": "Boletín Oficial del Estado",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1941/157/A04076-04078.pdf",
+   "quote": "mozo del reemplazo de 1936 y cupo de Santa Coloma de Gramanet",
+   "note": "Recorte a 300 ppp."
+  },
+  {
+   "file": "photos/n23/n23_1948_isidoro_arus_jube_mestre.png",
+   "title": "Isidoro Arús Jube, maestro, provincia de Barcelona, 1948",
+   "caption_es": "La tabla del BOE donde aparece Isidoro Arús Jube como maestro, con la provincia de Barcelona.",
+   "year": 1948,
+   "place": "provincia de Barcelona",
+   "author": "Boletín Oficial del Estado",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1948/270/A04558-04559.pdf",
+   "quote": "D. Isidoro Arus Jube",
+   "note": "Recorte a 300 ppp. Tabla leída contando filas."
+  },
+  {
+   "file": "photos/n23/n23_1903_francisco_arus_barbier_barcelona.png",
+   "title": "Francisco Arús Barbier y Joaquina Estraus Morall, Barcelona, 1903",
+   "caption_es": "El aviso de 1903 que da el nombre del matrimonio y la casa donde vivían, en la calle Tallers de Barcelona.",
+   "year": 1903,
+   "place": "Barcelona",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1903/093/A00037-00041.pdf",
+   "quote": "habitantes en Barcelona, calle de Tallers, 64, cuarto segundo",
+   "note": "Recorte a 300 ppp. OJO: es un aviso judicial, no se cuenta en la web."
+  },
+  {
+   "file": "photos/n23/n23_1941_casa_arus_baix_llobregat.png",
+   "title": "La hacienda Casa Arús, el Prat de Llobregat, citada en 1941",
+   "caption_es": "La página del BOE que nombra la hacienda Casa Arús, al lado del canal de la derecha del Llobregat.",
+   "year": 1941,
+   "place": "el Prat de Llobregat",
+   "author": "Boletín Oficial del Estado",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1941/156/C02321-02330.pdf",
+   "quote": "la hacienda denominada Casa Arús",
+   "note": "Recorte a 300 ppp."
+  },
+  {
+   "file": "photos/n23/n23_1938_esteban_arus_loubet.png",
+   "title": "Esteban Arús Loubet en una lista de aspirantes, 1938",
+   "caption_es": "El nombre de Esteban Arús Loubet, número 213 de una lista de aspirantes publicada en 1938.",
+   "year": 1938,
+   "place": "no consta",
+   "author": "Boletín Oficial del Estado",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1938/154/B01177-01181.pdf",
+   "quote": "213. Arus Loubet, Esteban",
+   "note": "Recorte a 300 ppp."
+  }
+ ],
+ "sensitive": "(retirado de la copia pública: podía nombrar a personas vivas)",
+ "dead_ends": [
+  {
+   "que": "ARÚS casado con RODRÍGUEZ",
+   "detalle": "CERO resultados. He bajado y mirado los 204 documentos de la Gaceta y el BOE (1661-1959) que contienen la palabra 'Arús'. En ninguno hay un Arús casado con una Rodríguez, ni la pareja de apellidos 'Arús Rodríguez'. Es un resultado bueno: confirma lo que ya había encontrado otra tanda.",
+   "url": "https://www.boe.es/buscar/gazeta.php"
+  },
+  {
+   "que": "Aurelio Arús y Ana María Arús",
+   "detalle": "CERO resultados en los 204 documentos, salvo el Aurelio Arús Missiego que ya se conocía (opositor en 1940, familia aparentemente de Madrid).",
+   "url": "https://www.boe.es/buscar/gazeta.php"
+  },
+  {
+   "que": "Trencadís, Diputació de Barcelona (premsa digitalitzada)",
+   "detalle": "trencadis.diba.cat devuelve 403 y premsadigitalitzada.diba.cat no resuelve (502 del proxy). No se ha rodeado. Es la mejor fuente de prensa local de estos pueblos y hay que mirarla a mano.",
+   "url": "https://trencadis.diba.cat"
+  },
+  {
+   "que": "Mapa de Patrimoni Cultural de la Diputació de Barcelona",
+   "detalle": "patrimonicultural.diba.cat devolvió 503 y después nada en once intentos, con y sin navegador simulado. Las fichas de Can Arús (l'Hospitalet) y de Ca n'Arús (Sant Quirze del Vallès) sólo las he visto por el extracto del buscador: hay que abrirlas a mano para citarlas bien.",
+   "url": "https://patrimonicultural.diba.cat/print/pdf/node/99114"
+  },
+  {
+   "que": "FamilySearch, catálogo de libros parroquiales",
+   "detalle": "familysearch.org devuelve 403 desde aquí, tanto la web como la API del catálogo. No he podido decir qué libros parroquiales existen para Molins de Rei, Rubí, Ripollet, Cerdanyola, Martorell, Castellar, Sant Quirze, Barberà, el Papiol, Cornellà ni Mataró. Queda pendiente.",
+   "url": "https://www.familysearch.org/search/catalog"
+  },
+  {
+   "que": "raco.cat y dialnet (revistas de historia local: Plaça Vella de Castellar, Arraona de Sabadell, Terme de Terrassa)",
+   "detalle": "raco.cat devuelve 403 y dialnet.unirioja.es no respondió. Son justo las revistas que publican vaciados de padrones y de libros parroquiales de estos pueblos. Por eso los padres del poeta Joan Arús (Vicenç Arús i Rovira y Maria Colomer i Umbert) se quedan en PROBABLE y no en PROBADO.",
+   "url": "https://raco.cat/index.php/placavella/"
+  },
+  {
+   "que": "ARCA, Hemeroteca de la BNE, Prensa Histórica, hemeroteca de La Vanguardia, PARES, HathiTrust, Geneanet, ddd.uab.cat",
+   "detalle": "Todos 403 o sin respuesta desde aquí. Respetado, no se ha rodeado.",
+   "url": ""
+  },
+  {
+   "que": "Memòria Digital de Catalunya (mdc.csuc.cat)",
+   "detalle": "SÍ funciona su API de búsqueda (232 resultados para 'Arús'), pero todos son de la Biblioteca Pública Arús de Barcelona (manuscritos de teatro, aleluyas, epistolarios) y no hay ni una persona nueva. No es buena fuente para esto.",
+   "url": "https://mdc.csuc.cat/digital/api/search/searchterm/Ar%C3%BAs"
+  },
+  {
+   "que": "Anuarios de comercio Bailly-Baillière y Riera",
+   "detalle": "En archive.org sólo hay los almanaques generales (1895-1898), no los anuarios del comercio por pueblos, que son los que llevan los nombres. La colección buena está en la BNE, que da 403.",
+   "url": "https://archive.org/advancedsearch.php"
+  },
+  {
+   "que": "Censos electorales y padrones de Molins de Rei, Ripollet, Cerdanyola, Rubí, Martorell, Barberà, el Papiol y Mataró",
+   "detalle": "NO he encontrado ningún buscador abierto por nombre equivalente al de Aragón. El Arxiu Municipal de Terrassa conserva el censo electoral de 1844 a 1904 y el padrón de habitantes de 1829 a 1900, y el de Sabadell y el de Molins de Rei tienen fondos parecidos, pero sólo se consultan en la sala. Es la vía con más nombres y hay que hacerla a mano.",
+   "url": "https://molinsderei.cat/arxiu"
+  },
+  {
+   "que": "Fogatges catalanes de 1497 y 1553",
+   "detalle": "No he encontrado ninguna transcripción abierta y buscable por nombre dentro del tiempo de esta tanda. Pendiente.",
+   "url": ""
+  },
+  {
+   "que": "Trampas del OCR (muy importante para quien siga)",
+   "detalle": "El texto automático de la Gaceta confunde 'Artes' con 'ArUs' y 'Arias' con 'ArUs'. Por ejemplo, un 'Crispín Antonio ArUs, recluta del reemplazo de 1897' resultó ser, al mirar la imagen, 'Crispín Antonio ARIAS'. Y en la lista de 1947 el texto juntaba 'Arus, María del Mar y sus [hijos]' con 'Luis y Antonio' de la columna de al lado, que eran de otra familia. Cada nombre de este archivo se ha mirado en la imagen de la página."
+  }
+ ],
+ "manual_visits": [
+  {
+   "url": "https://trencadis.diba.cat",
+   "why": "Prensa local digitalizada de Molins de Rei, Rubí, Ripollet, Cerdanyola, Martorell, Castellar y Mataró. Buscar 'Arús' pueblo por pueblo. Es donde más nombres van a salir."
+  },
+  {
+   "url": "https://www.familysearch.org/search/catalog",
+   "why": "Catálogo de libros parroquiales. Buscar cada uno de los catorce pueblos y anotar qué bautismos y matrimonios existen y desde qué año."
+  },
+  {
+   "url": "https://raco.cat/index.php/placavella/",
+   "why": "Revista Plaça Vella del Arxiu d'Història de Castellar: ahí está, sin verificar, que el poeta Joan Arús era hijo de Vicenç Arús i Rovira y de Maria Colomer i Umbert. Hay que encontrar el número y la página."
+  },
+  {
+   "url": "https://patrimonicultural.diba.cat/print/pdf/node/99114",
+   "why": "Ficha de Can Arús en l'Hospitalet de Llobregat (casa de 1851 de Jaume Arús i Cuixart). Y buscar también Ca n'Arús de Sant Quirze del Vallès, masía de 1483 que desde 1876 se llama Casa Vallhonrat o Arús."
+  },
+  {
+   "url": "https://www.boe.es/buscar/gazeta.php",
+   "why": "Si se quiere seguir: el campo que funciona es 'texto del documento'. 'Arús' da 220 resultados en toda la colección. Se puede cruzar con el nombre de un pueblo en el segundo campo."
+  },
+  {
+   "url": "https://arxiu.sabadell.cat",
+   "why": "Arxiu Històric de Sabadell: buscar la firma 'Sucesores de Durán y Arús' en los registros de la contribución industrial, para saber de qué pueblo era y quién era el Arús fundador."
+  },
+  {
+   "url": "https://www.cornella.cat",
+   "why": "Arxiu Municipal de Cornellà de Llobregat: buscar a Juan Arús Borrás en el padrón de los años cuarenta y cincuenta, con su casa y su familia."
+  }
+ ]
+}
