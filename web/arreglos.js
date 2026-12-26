@@ -252,3 +252,20 @@ const fuera=(F,re)=>{F.album=F.album.filter(p=>!re.test((p.t||'')+' '+(p.c||'')+
 fuera(FAM.arus,/Requena|Utiel|vendimia|bobal|Siete Aguas/i);
 fuera(FAM.gomez,/Benaguasil|Camp de Túria|Llíria|Vilamarxant|Terrassa|Sabadell|Molins|Ripollet|Cerdanyola|Vallès/i);
 }
+{
+// El apellido Cangas, contado bien: no es viejo en Extremadura, se mueve en el XIX.
+const {SRC,FAM}=globalThis.X,G=FAM.gomez;
+SRC.arroyo={t:'Un solo Cangas en todo el archivo de Mérida-Badajoz',c:'el archivo de Mérida-Badajoz',
+ d:'Archivo Eclesiástico de Mérida-Badajoz. Se buscó «Cangas» en 255 inventarios de 162 pueblos, unas 180.000 líneas, y en el catálogo de la Orden de Santiago de 1528 a 1871',
+ q:'23 1889 Severino Cangas Cordero e Isabel García Machio',
+ u:'https://archivoeclesiastico.meridabadajoz.net/wp-content/uploads/2025/07/Arroyo-de-San-Servan.pdf'};
+G.fuentes.push('arroyo');
+const c=G.caps.find(x=>/Cangas está donde nadie/.test(x.h));
+if(c){c.h='El apellido Cangas, y por dónde se movió';
+ c.p=['Cangas es el apellido raro de esta familia: lo llevan cuatrocientas treinta personas en toda España. Y durante un tiempo creímos que venía de Extremadura, porque el pueblo donde más hay, con diferencia, es Arroyo de San Serván, al lado de Mérida: allí es de uno de cada treinta y seis nacidos.',
+  'Pero eso no se sostiene, y conviene decirlo. Se ha buscado «Cangas» en los inventarios de ciento sesenta y dos pueblos de la diócesis de Mérida-Badajoz, unas ciento ochenta mil líneas, y en el catálogo de la Orden de Santiago desde 1528. Aparece una sola vez: Severino Cangas Cordero, casado en Arroyo en 1889.',
+  'O sea que allí el apellido tampoco es antiguo: entra en el siglo XIX y luego se multiplica, como pasa cuando llega una familia y echa raíces.',
+  'Y en Valencia pasa lo mismo, y en las mismas fechas. Los Cangas que hemos encontrado aquí, Ángeles, Nunila y Juan, llevan todos el segundo apellido Larrinúa, y Nunila nació en Vizcaya.',
+  'Así que el apellido es del norte, de Asturias y del País Vasco, y en el siglo XIX baja por dos caminos distintos: uno hacia Extremadura y otro hacia Valencia. El de esta familia es el segundo.'];
+ c.s=['arroyo','maestra34'];}
+}
