@@ -1,0 +1,476 @@
+{
+  "question": "¿Hasta qué año llegan hacia atrás los censos valencianos transcritos en abierto para BENAGUASIL y REQUENA, y qué cabezas de casa apellidados CASTILLO, CERVERA, GÓMEZ, MARTÍNEZ o NAVARRO aparecen en ellos? ¿Existe la carta pobla de Benaguasil (1611/1613) con lista de nuevos pobladores? ¿Está el Catastro de Ensenada (1752) de Requena en PARES?",
+  "answer": "AVISO IMPRESCINDIBLE: todas las personas de esta ficha son GENTE CON LOS MISMOS APELLIDOS, siglos antes. NINGÚN documento las une a la familia de Carla. Van a la web solo como historia de los apellidos en cada pueblo, nunca como antepasados.\n\nLo que hay en abierto, resumido:\n1) BENAGUASIL. Los censos valencianos antiguos (1510, 1603, 1646, 1667) de la asociación Raíces Reino de Valencia SÍ se pueden descargar sin ser socio: las PDF están en /sala/censos/manuscritos/<año>/. En el desplegable de 1646 figura 'Benaguacil', pero el PDF que sirve es EL MISMO que el de 'Pobla de Benaguacil': el documento es el vecindario de LA POBLA DE VALLBONA, alias de Benaguacil, de 13 de noviembre de 1646. Comparé las dos descargas imagen a imagen y son idénticas. Es decir: del pueblo de Benaguasil en sí NO hay lista de vecinos en la parte abierta; lo que hay es la del pueblo de al lado, del mismo señorío y repoblado a la vez. Benaguasil tampoco sale en 1510, 1603 ni 1667.\n2) En ese vecindario de 1646 —37 años después de la expulsión de los moriscos y 33 después de la segunda carta pobla— hay cuatro casas con nuestros apellidos: Miguel Martines, la viuda de Batiste Martines, Vicent Martines y Miguel Gomes. Son los apellidos nuevos, de colonos cristianos llegados tras 1609: exactamente lo que se esperaba.\n3) REQUENA no puede salir en 1510, 1603, 1646 ni 1667, y no es un fallo de la web: hasta 1851 Requena fue de Castilla (provincia y obispado de Cuenca), así que nunca entró en los censos del Reino de Valencia. El primer censo valenciano que la incluye es el de 1857.\n4) EL HALLAZGO GRANDE: el censo de 1857 de Requena está digitalizado entero y en abierto en Fondos Digitales de la Diputación de Valencia: 'Padrón de los habitantes que en la noche del día 21 de Mayo pernoctaron en esta Ciudad de Requena', 352 páginas, con nombre, los dos apellidos, edad, estado civil y oficio de cada persona, casa por casa. Es una mina. He leído una muestra (páginas 5, 6, 40, 120, 200) y en solo esas páginas ya salen ocho casas con nuestros apellidos, entre ellas un GÓMEZ casado con una NAVARRO. Leerlo entero es trabajo de días, no de una tarde.\n5) CARTA POBLA DE BENAGUASIL: existe y está fechada. Hubo una primera el 9 de octubre de 1611 y una segunda el 13 de abril de 1613, y en 24 de abril de 1614 se dieron poderes para repoblar Benaguasil, Paterna y la Pobla. Están catalogadas en la colección 'Cartes de poblament' de Publicacions de la Universitat de València, que son PDF abiertos. NO he podido descargarlos: puv.uv.es devolvió 503 y cortó la conexión una y otra vez. Queda como visita a mano. La lista nominal de nuevos pobladores de Benaguasil NO la he visto en abierto en ninguna parte.\n6) CATASTRO DE ENSENADA (1752) DE REQUENA: no se ha podido comprobar. PARES devuelve 403 desde aquí. Y hay un aviso serio: la documentación de Ensenada de los pueblos que se quedaron en Cuenca se quemó en el incendio del archivo durante la tercera guerra carlista, así que puede que los tomos de Requena sencillamente no existan.",
+  "people": [
+    {
+      "name": "Miguel Martines (Miguel Martínez)",
+      "birth": "",
+      "place": "La Pobla de Vallbona, alias de Benaguacil (Camp de Túria, Valencia)",
+      "address": "casa propia; aparece seguido en la lista de vecinos",
+      "trade": "",
+      "label": "PROBADO que existió; SIN NINGUNA RELACIÓN PROBADA con la familia",
+      "evidence": "Vecindario de la Pobla de Vallbona de 13-11-1646, lista de 'los vehins y habitadors de dita Vila y terme de ella'. Lectura mía del manuscrito original escaneado.",
+      "against": "Apellido corrientísimo. No hay ningún papel que lo una a la familia Castillo-Cervera ni a nadie de esta investigación. Además el pueblo es la Pobla de Vallbona, no Benaguasil.",
+      "quote": "Jh. miguel martines. Jh. Viuda de Batiste martines",
+      "url": "https://www.raicesreinovalencia.com/sala/censos/manuscritos/1646/benaguacil_1646.pdf",
+      "page": "p. 1 del PDF (fol. 102, n.º 374 del libro), mitad inferior",
+      "crop": "photos/n24/n24_pobla_vallbona_1646_p1_mitad.jpg"
+    },
+    {
+      "name": "Viuda de Batiste Martines (viuda de Bautista Martínez)",
+      "birth": "",
+      "place": "La Pobla de Vallbona, alias de Benaguacil (Camp de Túria, Valencia)",
+      "address": "casa propia, justo detrás de la de Miguel Martines",
+      "trade": "cabeza de casa (viuda)",
+      "label": "PROBADO que existió; SIN NINGUNA RELACIÓN PROBADA con la familia",
+      "evidence": "Mismo vecindario de 1646. Que vaya pegada a la casa de Miguel Martines sugiere parentesco entre ellos, pero el documento no lo dice.",
+      "against": "El documento no da ni su nombre de pila ni edades. Apellido muy común.",
+      "quote": "Jh. miguel martines. Jh. Viuda de Batiste martines - Jh. Juan de Lorés",
+      "url": "https://www.raicesreinovalencia.com/sala/censos/manuscritos/1646/benaguacil_1646.pdf",
+      "page": "p. 1 del PDF, mitad inferior",
+      "crop": "photos/n24/n24_pobla_vallbona_1646_p1_mitad.jpg"
+    },
+    {
+      "name": "Vicent Martines (Vicente Martínez)",
+      "birth": "",
+      "place": "La Pobla de Vallbona, alias de Benaguacil (Camp de Túria, Valencia)",
+      "address": "casa propia, al final de la primera plana",
+      "trade": "",
+      "label": "PROBADO que existió; SIN NINGUNA RELACIÓN PROBADA con la familia",
+      "evidence": "Mismo vecindario de 1646, tercio final de la primera plana.",
+      "against": "Apellido muy común; nada lo liga a la familia.",
+      "quote": "Jh. Vicent martines. Jh. Pere Rripoll, Jh. Vicent Loçano, Jh. Nicolau Polo",
+      "url": "https://www.raicesreinovalencia.com/sala/censos/manuscritos/1646/benaguacil_1646.pdf",
+      "page": "p. 1 del PDF, tercio inferior",
+      "crop": "photos/n24/n24_pobla_vallbona_1646_p1_final.jpg"
+    },
+    {
+      "name": "Miguel Gomes (Miguel Gómez)",
+      "birth": "",
+      "place": "La Pobla de Vallbona, alias de Benaguacil (Camp de Túria, Valencia)",
+      "address": "casa propia, al principio de la segunda plana",
+      "trade": "",
+      "label": "PROBADO que existió; SIN NINGUNA RELACIÓN PROBADA con la familia",
+      "evidence": "Mismo vecindario de 1646, segunda plana, líneas 2-3.",
+      "against": "Gómez es de los apellidos más corrientes de España. Nada lo liga a la familia.",
+      "quote": "Jh. Viuda de Pau Oliver, Jh. Vicent Choca, Jh. Juan ... miguel gomes, Jh. Saluador ...",
+      "url": "https://www.raicesreinovalencia.com/sala/censos/manuscritos/1646/benaguacil_1646.pdf",
+      "page": "p. 2 del PDF, parte alta",
+      "crop": "photos/n24/n24_pobla_vallbona_1646_p2.jpg"
+    },
+    {
+      "name": "Ginés Martínez y García",
+      "birth": "hacia 1797 (60 años en 1857)",
+      "place": "Requena (Valencia)",
+      "address": "casa compartida con su mujer María García y Pardo (n.º 84); vecinos de casa los Camuñas-García y los Zafrilla-Cardete",
+      "trade": "Jornalero",
+      "label": "PROBADO que existió; SIN NINGUNA RELACIÓN PROBADA con la familia",
+      "evidence": "Padrón nominal de Requena de 21 de mayo de 1857, personas n.º 83 y 84, leído como imagen contando filas.",
+      "against": "Martínez es apellido corrientísimo en Requena. Ningún documento lo une a Felipe Gómez Martínez ni a su familia.",
+      "quote": "83. Ginés Martínez y García — 60 — Casado — Jornalero / 84. María García y Pardo — 60 — id.",
+      "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es",
+      "page": "página 5 del visor (mitad inferior)",
+      "crop": "photos/n24/n24_requena_1857_p5_martinez_navarro.jpg"
+    },
+    {
+      "name": "María Agustina Navarro y Herrero",
+      "birth": "hacia 1812 (45 años en 1857)",
+      "place": "Requena (Valencia)",
+      "address": "misma casa que su marido Isidro Pérez y Atienza (n.º 95, 44 años, labrador) y seis hijos Pérez Navarro",
+      "trade": "",
+      "label": "PROBADO que existió; SIN NINGUNA RELACIÓN PROBADA con la familia",
+      "evidence": "Padrón nominal de Requena de 21-5-1857, personas n.º 95 a 102: el matrimonio y los hijos Casimiro (20), Felicia (21), Pedro (18), Nicolás (13), Tomasa (11) y Cleta (4), todos 'Pérez y Navarro'. Es un grupo de casa completo, de los que pide el encargo.",
+      "against": "Navarro es apellido muy corriente en Requena. Ningún documento lo une a Ángeles Navarro Cangas ni a su familia.",
+      "quote": "95. Isidro Pérez y Atienza — 44 — Casado — Labrador / 96. María Agustina Navarro y Herrero — 45 — id. / 97. Casimiro Pérez y Navarro — 20 — Soltero / 98. Pedro Pérez y Navarro — 18 / 99. Nicolás Pérez y Navarro — 13 / 100. Felicia Pérez y Navarro — 21 / 101. Tomasa Pérez y Navarro — 11 — Soltera / 102. Cleta Pérez y Navarro — 4",
+      "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es",
+      "page": "páginas 5 y 6 del visor",
+      "crop": "photos/n24/n24_requena_1857_p5_martinez_navarro.jpg"
+    },
+    {
+      "name": "Concepción Navarro y Atienza",
+      "birth": "hacia 1845 (12 años en 1857)",
+      "place": "Requena (Valencia)",
+      "address": "",
+      "trade": "",
+      "label": "PROBADO que existió; SIN NINGUNA RELACIÓN PROBADA con la familia",
+      "evidence": "Padrón nominal de Requena de 21-5-1857, persona n.º 66. La anoto porque lleva el mismo nombre de pila que la abuela Concepción Castillo Cervera, pero eso no significa absolutamente nada: Concepción era un nombre muy común.",
+      "against": "Coincidir en nombre y apellido no es parentesco, y además nació en 1845: no puede ser la abuela.",
+      "quote": "66. Concepción Navarro y Atienza — 12 — Soltera",
+      "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es",
+      "page": "página 5 del visor (mitad superior)",
+      "crop": "photos/n24/n24_requena_1857_p5_martinez_navarro.jpg"
+    },
+    {
+      "name": "Josefa Navarro y González",
+      "birth": "hacia 1848 (9 años en 1857)",
+      "place": "Requena (Valencia)",
+      "address": "",
+      "trade": "",
+      "label": "PROBADO que existió; SIN NINGUNA RELACIÓN PROBADA con la familia",
+      "evidence": "Padrón nominal de Requena de 21-5-1857, persona n.º 67.",
+      "against": "Nada la liga a la familia.",
+      "quote": "67. Josefa Navarro y González — 9",
+      "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es",
+      "page": "página 5 del visor",
+      "crop": "photos/n24/n24_requena_1857_p5_martinez_navarro.jpg"
+    },
+    {
+      "name": "Antonio Gómez y García",
+      "birth": "hacia 1832 (25 años en 1857)",
+      "place": "Requena (Valencia)",
+      "address": "misma casa que su mujer María Navarro y López (n.º 1316)",
+      "trade": "Jornalero",
+      "label": "PROBADO que existió; SIN NINGUNA RELACIÓN PROBADA con la familia",
+      "evidence": "Padrón nominal de Requena de 21-5-1857, personas n.º 1315 y 1316. Es el caso más llamativo de todos: un GÓMEZ casado con una NAVARRO en Requena, dos de nuestros apellidos bajo el mismo techo.",
+      "against": "Aun así no prueba nada: la pareja de la familia es Gómez con Martínez, no Gómez con Navarro, y estamos tres generaciones antes. Los dos apellidos son de los más corrientes del pueblo.",
+      "quote": "1315. Antonio Gómez y García — 25 — Casado — Jornalero / 1316. María Navarro y López — 23 — id.",
+      "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es",
+      "page": "página 40 del visor (mitad superior)",
+      "crop": "photos/n24/n24_requena_1857_p40_gomez_navarro.jpg"
+    },
+    {
+      "name": "Aniceto Martínez y González",
+      "birth": "hacia 1835 (22 años en 1857)",
+      "place": "Requena (Valencia)",
+      "address": "misma casa que Hermenegildo Martínez y González (n.º 1306, 22 años): casi seguro hermanos gemelos o muy seguidos",
+      "trade": "Labrador",
+      "label": "PROBADO que existió; SIN NINGUNA RELACIÓN PROBADA con la familia",
+      "evidence": "Padrón nominal de Requena de 21-5-1857, personas n.º 1305 a 1307.",
+      "against": "Nada los liga a la familia.",
+      "quote": "1305. Aniceto Martínez y González — 22 — Soltero — Labrador / 1306. Hermenegildo Martínez y González — 22 — id. / 1307. Tomás Martínez y Tolo — 16 — Soltero — Pastor",
+      "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es",
+      "page": "página 40 del visor (mitad superior)",
+      "crop": "photos/n24/n24_requena_1857_p40_gomez_navarro.jpg"
+    },
+    {
+      "name": "Juan Molina y Navarro",
+      "birth": "hacia 1812 (45 años en 1857)",
+      "place": "Requena (Valencia)",
+      "address": "cabeza de casa; en el mismo grupo, Eugenia Marte y Martínez (47, viuda) y Joaquín Ferrer y Martínez (21, casado, jornalero)",
+      "trade": "Corredor",
+      "label": "PROBADO que existió; SIN NINGUNA RELACIÓN PROBADA con la familia",
+      "evidence": "Padrón nominal de Requena de 21-5-1857, personas n.º 6879 a 6882.",
+      "against": "Navarro aquí es apellido materno y es corrientísimo en el pueblo.",
+      "quote": "6879. Juan Molina y Navarro — 45 — Viudo — Corredor / 6880. Eugenia Marte y Martínez — 47 — Viuda / 6882. Joaquín Ferrer y Martínez — 21 — Casado — Jornalero",
+      "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es",
+      "page": "página 200 del visor (mitad superior)",
+      "crop": "photos/n24/n24_requena_1857_p200.jpg"
+    },
+    {
+      "name": "Nicolás Carrasco y Gómez",
+      "birth": "hacia 1779 (78 años en 1857)",
+      "place": "Requena (Valencia)",
+      "address": "misma casa que Tomasa Labara (70), y al lado la familia Ferrer-Carrasco",
+      "trade": "Tejedor",
+      "label": "PROBADO que existió; SIN NINGUNA RELACIÓN PROBADA con la familia",
+      "evidence": "Padrón nominal de Requena de 21-5-1857, persona n.º 6886. Es el más viejo de los que he encontrado: nacido hacia 1779, o sea que su madre Gómez era de Requena a mediados del siglo XVIII.",
+      "against": "Gómez aquí es apellido materno, y es corrientísimo. Nada lo liga a la familia.",
+      "quote": "6886. Nicolás Carrasco y Gómez — 78 — id. — Tejedor / 6887. Tomasa Labara — 70 — id.",
+      "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es",
+      "page": "página 200 del visor (mitad superior)",
+      "crop": "photos/n24/n24_requena_1857_p200.jpg"
+    },
+    {
+      "name": "Nicolás García Navarro",
+      "birth": "hacia 1814 (43 años en 1857)",
+      "place": "Requena (Valencia)",
+      "address": "cabeza de casa; con Estanislaa Ochando Larrey (38) y Marcelino García Ochando (6)",
+      "trade": "Jornalero",
+      "label": "PROBADO que existió; SIN NINGUNA RELACIÓN PROBADA con la familia",
+      "evidence": "Padrón nominal de Requena de 21-5-1857, personas n.º 6888 a 6890. Casa completa: padre, madre e hijo.",
+      "against": "Navarro es apellido materno aquí y muy corriente. Nada lo liga a la familia.",
+      "quote": "6888. Nicolás García Navarro — 43 — Casado — Jornalero / 6889. Estanislaa Ochando Larrey — 38 — id. / 6890. Marcelino García Ochando — 6",
+      "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es",
+      "page": "página 200 del visor (mitad superior)",
+      "crop": "photos/n24/n24_requena_1857_p200.jpg"
+    }
+  ],
+  "casas": [
+    {
+      "titulo": "La casa Pérez–Navarro de Requena, 1857",
+      "miembros": [
+        "Isidro Pérez y Atienza, 44, casado, labrador (n.º 95)",
+        "María Agustina Navarro y Herrero, 45, casada (n.º 96)",
+        "Felicia Pérez y Navarro, 21, soltera (n.º 100)",
+        "Casimiro Pérez y Navarro, 20, soltero (n.º 97)",
+        "Pedro Pérez y Navarro, 18 (n.º 98)",
+        "Nicolás Pérez y Navarro, 13 (n.º 99)",
+        "Tomasa Pérez y Navarro, 11, soltera (n.º 101)",
+        "Cleta Pérez y Navarro, 4 (n.º 102)"
+      ],
+      "parentesco_propuesto": "Matrimonio con seis hijos. Los seis llevan 'Pérez y Navarro', así que son hijos de los dos primeros: eso sí lo dice el propio documento al cruzar los apellidos.",
+      "evidence": "Padrón de Requena 21-5-1857, personas 95 a 102 seguidas, páginas 5-6 del visor.",
+      "against": "Ningún documento la relaciona con la familia de Carla. Solo comparte el apellido Navarro."
+    },
+    {
+      "titulo": "La casa Gómez–Navarro de Requena, 1857",
+      "miembros": [
+        "Antonio Gómez y García, 25, casado, jornalero (n.º 1315)",
+        "María Navarro y López, 23, casada (n.º 1316)"
+      ],
+      "parentesco_propuesto": "Matrimonio joven, sin hijos todavía en 1857.",
+      "evidence": "Padrón de Requena 21-5-1857, personas 1315 y 1316 seguidas, página 40 del visor.",
+      "against": "Dos de nuestros apellidos juntos, pero la pareja de la familia es Gómez con Martínez. No hay ningún papel que los una."
+    },
+    {
+      "titulo": "Los hermanos Martínez González de Requena, 1857",
+      "miembros": [
+        "Aniceto Martínez y González, 22, soltero, labrador (n.º 1305)",
+        "Hermenegildo Martínez y González, 22, soltero, labrador (n.º 1306)"
+      ],
+      "parentesco_propuesto": "Hermanos: mismos dos apellidos, misma edad, filas seguidas, misma casa.",
+      "evidence": "Padrón de Requena 21-5-1857, personas 1305 y 1306, página 40 del visor.",
+      "against": "El documento no dice la relación; se deduce de los apellidos y la edad."
+    },
+    {
+      "titulo": "Las casas Martínez de la Pobla de Vallbona (alias de Benaguacil), 1646",
+      "miembros": [
+        "Miguel Martines",
+        "Viuda de Batiste Martines",
+        "Vicent Martines"
+      ],
+      "parentesco_propuesto": "Las dos primeras van pegadas en la lista, lo que en estos vecindarios suele querer decir casas vecinas y parientes. HIPÓTESIS, nada más.",
+      "evidence": "Vecindario de la Pobla de Vallbona de 13-11-1646.",
+      "against": "El documento solo da nombres, sin edades ni parentescos, y la lista no va siempre por calles."
+    }
+  ],
+  "places": [
+    {
+      "place": "Benaguasil",
+      "province": "Valencia (Camp de Túria)",
+      "branch": "Castillo-Cervera (hipótesis de la ronda anterior)",
+      "label": "PROBADO (historia del pueblo)",
+      "evidence": "Pueblo morisco hasta la expulsión de 1609; repoblado con cristianos viejos por carta pobla de 9-10-1611 y una segunda de 13-4-1613, bajo el duque de Segorbe (Casa de Medinaceli). Por eso los apellidos cristianos de Benaguasil, Castillo y Cervera incluidos, empiezan prácticamente en 1611-1613 y no antes: lo de antes son nombres moriscos.",
+      "against": "No hay lista abierta de vecinos de Benaguasil en ninguno de los censos transcritos (1510, 1603, 1646, 1667). Lo que sirve la web como 'Benaguacil 1646' es en realidad el vecindario de la Pobla de Vallbona."
+    },
+    {
+      "place": "La Pobla de Vallbona (en 1646 'la Pobla de Benaguacil')",
+      "province": "Valencia (Camp de Túria)",
+      "branch": "vecino de Benaguasil, mismo señorío, repoblado a la vez",
+      "label": "PROBADO",
+      "evidence": "El propio documento de 1646 se titula 'la Vila de la Pobla de Vallbona, als. de Beniguacil'. Es el mejor retrato que hay en abierto de cómo eran los apellidos de la zona una generación después de la repoblación.",
+      "against": "No es Benaguasil. Son dos pueblos distintos, aunque pegados."
+    },
+    {
+      "place": "Requena",
+      "province": "Valencia desde 1851; antes Cuenca (Castilla)",
+      "branch": "Gómez-Martínez y Navarro-Cangas (hipótesis de la ronda anterior)",
+      "label": "PROBADO (historia administrativa)",
+      "evidence": "No aparece en los censos del Reino de Valencia de 1510, 1603, 1646 ni 1667 porque entonces no era valenciana. El primer censo valenciano que la recoge es el padrón de 1857, y está entero en abierto.",
+      "against": "Para ir más atrás de 1857 en Requena hay que buscar en archivos castellanos (Cuenca, Simancas), y la documentación de Ensenada de Cuenca se quemó en la tercera guerra carlista."
+    },
+    {
+      "place": "Cervera del Maestre",
+      "province": "Castellón",
+      "branch": "apellido CERVERA",
+      "label": "HIPÓTESIS (curiosidad para la página)",
+      "evidence": "En el censo de 1603 de Raíces Reino de Valencia hay un pueblo llamado simplemente 'Cervera'. Los apellidos de lugar como Cervera suelen venir del nombre del pueblo.",
+      "against": "También hay Cervera en Lleida y en otros sitios; no se puede afirmar de dónde viene el apellido de esta familia."
+    }
+  ],
+  "facts": [
+    {
+      "year": 1609,
+      "text_es": "Benaguasil era un pueblo morisco. En 1609 sus habitantes fueron expulsados y el pueblo se quedó casi vacío.",
+      "quote": "Benaguasil, del «Antiguo Patrimonio» del duque de Segorbe",
+      "url": "https://hispania.revistas.csic.es/index.php/hispania/article/download/634/628/630",
+      "page": "artículo de Hispania sobre los señoríos valencianos de la Casa de Medinaceli (extracto de buscador; no he podido abrir el PDF entero)",
+      "confidence": "PROBADO en lo del señorío; la expulsión de 1609 es historia general bien conocida"
+    },
+    {
+      "year": 1611,
+      "text_es": "La primera carta pobla de Benaguasil, el papel con el que el señor llamó a nuevos pobladores cristianos, se firmó el 9 de octubre de 1611. Hubo negociaciones en 1611-1612 para una segunda.",
+      "quote": "Primera de Benaguasil. ... Negociacions posteriors per una nova pobla de Benaguasil.",
+      "url": "https://puv.uv.es/documents/get/document/id/6528/62c._cartes_de_poblament_iii_cm.pdf",
+      "page": "catálogo del volumen III de 'Cartes de poblament' (Publicacions de la Universitat de València). Texto tomado del extracto del buscador: NO he podido descargar el PDF (503) y por tanto no he verificado la página.",
+      "confidence": "PROBABLE: la cita es literal del extracto, pero sin ver el PDF no puedo dar página"
+    },
+    {
+      "year": 1613,
+      "text_es": "La segunda carta pobla de Benaguasil es del 13 de abril de 1613. Esa es, de verdad, la fecha de nacimiento de los apellidos cristianos del pueblo.",
+      "quote": "1613, abril 13. Segona de Benaguasil.",
+      "url": "https://puv.uv.es/documents/get/document/id/6528/62c._cartes_de_poblament_iii_cm.pdf",
+      "page": "mismo catálogo; página sin verificar por la misma razón",
+      "confidence": "PROBABLE"
+    },
+    {
+      "year": 1614,
+      "text_es": "En 24 de abril de 1614 se dieron todavía poderes para repoblar Benaguasil, Paterna y la Pobla: la repoblación costó, y se alargó años.",
+      "quote": "1614, abril 24. Poders per a repoblar Benaguasil, Paterna, la Pobla de Be-",
+      "url": "https://puv.uv.es/documents/get/document/id/6528/62c._cartes_de_poblament_iii_cm.pdf",
+      "page": "mismo catálogo; página sin verificar",
+      "confidence": "PROBABLE"
+    },
+    {
+      "year": 1646,
+      "text_es": "El 13 de noviembre de 1646 el notario Roc Llocano levantó acta de todos los vecinos de la Pobla de Vallbona, el pueblo pegado a Benaguasil. Es la lista de casas más antigua que se puede leer hoy en abierto de esta zona: unos 120 hogares.",
+      "quote": "escriva del Justicia y Jurats de la Vila de la Pobla de Vallbona als. de Beniguacil, con huy que contam a tretse dies del mes de nohembre del any mil cissents quaranta cis",
+      "url": "https://www.raicesreinovalencia.com/sala/censos/manuscritos/1646/benaguacil_1646.pdf",
+      "page": "p. 1 del PDF (fol. 102, n.º 374). Lectura mía del manuscrito.",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 1646,
+      "text_es": "El acta se cierra diciendo que no hay más vecinos en el pueblo, y la firman como testigos dos labradores: Jusep Ameller y Francés Alcuente.",
+      "quote": "certifique yo sobredit nots. que en dita Vila de la Pobla de Vallbona ... no hi ha mes vehins ni habitadors ... essent entre testimonis ... Jusep Ameller y Frances Alcuente llauradors de dita Vila",
+      "url": "https://www.raicesreinovalencia.com/sala/censos/manuscritos/1646/benaguacil_1646.pdf",
+      "page": "p. 2 del PDF, parte baja. Lectura mía; la letra es difícil y algún apellido puede ir con otra grafía.",
+      "confidence": "PROBADO en lo esencial; la grafía de los nombres es lectura mía"
+    },
+    {
+      "year": 1857,
+      "text_es": "El 21 de mayo de 1857 se contó a todo el que durmió en Requena esa noche, casa por casa, con nombre, los dos apellidos, la edad, el estado y el oficio. Son 352 páginas y están escaneadas enteras y gratis.",
+      "quote": "Padrón de los habitantes que en la noche del día 21 de Mayo pernoctaron en esta Ciudad de Requena",
+      "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es",
+      "page": "página 1 del visor (portada, con el sello del 'Ayuntamiento Constitucional de la Ciudad de Requena')",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 1851,
+      "text_es": "Requena fue de la provincia de Cuenca, o sea de Castilla, hasta 1851. Por eso no está en ninguno de los censos antiguos del Reino de Valencia: en 1510, 1603, 1646 y 1667 sencillamente no era valenciana.",
+      "quote": "(comprobado: en los desplegables de los censos de 1510, 1603, 1646 y 1667 de Raíces Reino de Valencia no figura Requena, ni Utiel, ni Camporrobles, ni Venta del Moro; sí figura Siete Aguas en 1667, que sí era valenciana)",
+      "url": "https://www.raicesreinovalencia.com/index.php/censos-y-padrones",
+      "page": "listas de poblaciones de cada censo",
+      "confidence": "PROBADO"
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/n24/n24_requena_1857_portada.jpg",
+      "title": "Portada del padrón de Requena de 1857",
+      "caption_es": "La primera hoja del padrón de Requena: «Padrón de los habitantes que en la noche del día 21 de Mayo pernoctaron en esta Ciudad de Requena», con el sello del Ayuntamiento. De aquí salen todos los nombres de Requena de esta ficha.",
+      "year": "1857",
+      "place": "Requena (Valencia)",
+      "author": "Ayuntamiento de Requena",
+      "license": "Documento público digitalizado por la Diputación de Valencia; comprobar condiciones de reutilización antes de publicarlo",
+      "page_url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es",
+      "quote": "Padrón de los habitantes que en la noche del día 21 de Mayo pernoctaron en esta Ciudad de Requena",
+      "note": "Imagen descargada a resolución completa del visor de Fondos Digitales de la Diputación de Valencia."
+    },
+    {
+      "file": "photos/n24/n24_requena_1857_p5_martinez_navarro.jpg",
+      "title": "Requena 1857: la casa Pérez-Navarro y Ginés Martínez",
+      "caption_es": "Media página del padrón de 1857. Se ve a Ginés Martínez y García, jornalero de 60 años, y más abajo la casa entera de Isidro Pérez y María Agustina Navarro con sus seis hijos.",
+      "year": "1857",
+      "place": "Requena (Valencia)",
+      "author": "Ayuntamiento de Requena",
+      "license": "Documento público digitalizado por la Diputación de Valencia",
+      "page_url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es",
+      "quote": "83. Ginés Martínez y García — 60 — Casado — Jornalero",
+      "note": "Recorte de la mitad inferior de la página 5 del visor."
+    },
+    {
+      "file": "photos/n24/n24_requena_1857_p40_gomez_navarro.jpg",
+      "title": "Requena 1857: un Gómez casado con una Navarro",
+      "caption_es": "Antonio Gómez y García, jornalero de 25 años, y su mujer María Navarro y López, de 23. Dos de los apellidos de la familia bajo el mismo techo, en 1857. No hay nada que los una a Carla: es solo el apellido.",
+      "year": "1857",
+      "place": "Requena (Valencia)",
+      "author": "Ayuntamiento de Requena",
+      "license": "Documento público digitalizado por la Diputación de Valencia",
+      "page_url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es",
+      "quote": "1315. Antonio Gómez y García — 25 — Casado — Jornalero / 1316. María Navarro y López — 23 — id.",
+      "note": "Recorte de la mitad superior de la página 40 del visor."
+    },
+    {
+      "file": "photos/n24/n24_requena_1857_p200.jpg",
+      "title": "Requena 1857: Nicolás Carrasco y Gómez, tejedor de 78 años",
+      "caption_es": "El más viejo de todos los que hemos encontrado: Nicolás Carrasco y Gómez, tejedor, 78 años en 1857, o sea nacido hacia 1779. Su madre, una Gómez, ya vivía en Requena a mediados del siglo XVIII.",
+      "year": "1857",
+      "place": "Requena (Valencia)",
+      "author": "Ayuntamiento de Requena",
+      "license": "Documento público digitalizado por la Diputación de Valencia",
+      "page_url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es",
+      "quote": "6886. Nicolás Carrasco y Gómez — 78 — id. — Tejedor",
+      "note": "Recorte de la mitad superior de la página 200 del visor."
+    },
+    {
+      "file": "photos/n24/n24_pobla_vallbona_1646_p1_mitad.jpg",
+      "title": "1646: los Martínez de la Pobla de Vallbona, al lado de Benaguasil",
+      "caption_es": "Letra de 1646. En estas líneas, escritas a mano por el notario Roc Llocano, aparecen seguidas la casa de Miguel Martines y la de la viuda de Batiste Martines. Es lo más atrás que hoy se puede leer en abierto para esta comarca.",
+      "year": "1646",
+      "place": "La Pobla de Vallbona, alias de Benaguacil (Valencia)",
+      "author": "Roc Llocano, notario",
+      "license": "Transcripción/escaneo publicado por la asociación Raíces Reino de Valencia; pedirles permiso antes de publicar la imagen",
+      "page_url": "https://www.raicesreinovalencia.com/index.php/censos-y-padrones/censos-1646",
+      "quote": "Jh. miguel martines. Jh. Viuda de Batiste martines",
+      "note": "Recorte del centro de la primera plana del PDF. ATENCIÓN con los derechos: la imagen es de la asociación."
+    },
+    {
+      "file": "photos/n24/n24_pobla_vallbona_1646_p2.jpg",
+      "title": "1646: Miguel Gomes",
+      "caption_es": "Segunda plana del mismo vecindario de 1646. En la segunda línea se lee «miguel gomes»: un Gómez viviendo al lado de Benaguasil hace casi cuatrocientos años.",
+      "year": "1646",
+      "place": "La Pobla de Vallbona, alias de Benaguacil (Valencia)",
+      "author": "Roc Llocano, notario",
+      "license": "Raíces Reino de Valencia; pedir permiso",
+      "page_url": "https://www.raicesreinovalencia.com/index.php/censos-y-padrones/censos-1646",
+      "quote": "miguel gomes",
+      "note": "Recorte de la parte alta de la segunda plana."
+    }
+  ],
+  "sensitive": [],
+  "dead_ends": [
+    {
+      "source": "raicesreinovalencia.com, censo de 1646, opción 'Benaguacil'",
+      "detail": "Sirve exactamente el mismo PDF que la opción 'Pobla de Benaguacil', y el documento es el vecindario de la Pobla de Vallbona. Comparadas las dos descargas página a página (diferencia media de imagen entre 0,4 y 0,7 sobre 255): son el mismo escaneo. Conclusión: NO hay vecindario de Benaguasil pueblo en abierto. Conviene avisar a la asociación del error."
+    },
+    {
+      "source": "raicesreinovalencia.com, el enlace de descarga de la propia web",
+      "detail": "El formulario manda a /sala/ruta_censos.php, que redirige a /sala/censos/manuscritos//<archivo>.pdf y da 404 para TODOS los pueblos, no solo los nuestros: el enlace de la web está roto. Los PDF sí están, en /sala/censos/manuscritos/<año>/<archivo>.pdf. Por ahí se descargan sin ser socio."
+    },
+    {
+      "source": "raicesreinovalencia.com, Cartas Puebla",
+      "detail": "Tienen 18 cartas pueblas en abierto (Alcalalí 1614, Almoines 1611, Antella 1610, Aspe 1611, Bétera 1610, Mislata 1611, Valldigna 1609...). Benaguasil NO está. Bétera 1610 es la más cercana y sirve para enseñar cómo era uno de estos papeles."
+    },
+    {
+      "source": "raicesreinovalencia.com, censos de 1510, 1603 y 1667",
+      "detail": "Ni Benaguasil ni Requena. 1510 son 240 pueblos, 1603 son 74, 1667 son 129. En 1667 sí está Siete Aguas ('Setaigues'), vecina de Requena por el lado valenciano."
+    },
+    {
+      "source": "puv.uv.es (Publicacions de la Universitat de València), volúmenes 'Cartes de poblament' 62a, 62b y 62c",
+      "detail": "Son PDF abiertos y gratuitos y contienen el catálogo con las cartas pueblas de Benaguasil de 1611 y 1613, pero NO se han podido descargar desde aquí: HTTP 503 y la conexión cortada una y otra vez (ws_closed_mid_exchange), con curl y con el lector de páginas. Las citas que doy vienen de los extractos del buscador y NO he podido verificar la página. Hay que repetirlo."
+    },
+    {
+      "source": "pares.mcu.es (PARES) y pares.mcu.es/Catastro",
+      "detail": "HTTP 403 desde esta sesión. No se rodea. No se ha podido comprobar si hay tomos del Catastro de Ensenada (1752) de Requena. Aviso importante: según la bibliografía sobre el Catastro, la documentación de los pueblos que siguieron en Cuenca ardió en el incendio del archivo durante la tercera guerra carlista, así que puede que los tomos de Requena no existan."
+    },
+    {
+      "source": "Censo de 1860 de la Diputación de Valencia",
+      "detail": "Requena NO está en la lista de 1860 (sí en la de 1857). De Benaguasil tampoco hay nada ni en 1857 ni en 1860."
+    },
+    {
+      "source": "Apellidos CASTILLO y CERVERA en Requena 1857",
+      "detail": "NO ENCONTRADOS en la muestra que he leído (páginas 1, 5, 6, 40, 120, 200 y 280 de 352). Eso NO quiere decir que no estén: solo he leído una pequeña parte. Encaja, eso sí, con lo que ya se sabía: Castillo y Cervera son de Benaguasil y Chera, no de Requena."
+    },
+    {
+      "source": "Imágenes de alta resolución del padrón de Requena",
+      "detail": "El visor no da 'high.raw'. La vista normal ('medium.raw') es de 400 píxeles de ancho y no se puede leer. Sí funciona pdf.raw?query=id:\"0000069584\"&page=N&view=censos&lang=es&jpeg=true, que devuelve la página entera a 2.090 x 3.000 píxeles, perfectamente legible. El PDF completo pesa 209 MB."
+    }
+  ],
+  "manual_visits": [
+    {
+      "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es",
+      "why": "LO MÁS IMPORTANTE DE TODO. Padrón nominal de Requena de 1857, 352 páginas, abierto y gratis, con los dos apellidos de cada persona. Solo he leído 7 páginas. Leyéndolo entero salen con seguridad decenas de casas Gómez, Martínez y Navarro de Requena, y se pueden reconstruir familias completas. Es el trabajo que más nombres daría por hora invertida. Truco para descargar páginas legibles: https://fondosdigitales.dival.es/pandora/pdf.raw?query=id:%220000069584%22&page=N&view=censos&lang=es&jpeg=true"
+    },
+    {
+      "url": "https://puv.uv.es/documents/get/document/id/6528/62c._cartes_de_poblament_iii_cm.pdf",
+      "why": "Volumen III de 'Cartes de poblament' (Universitat de València), PDF abierto. Lleva el catálogo con la carta pobla de Benaguasil de 1611 y la de 1613. Hay que repetir la descarga: aquí devolvió 503. Ver también 62a (id/6523) y 62b (id/6525)."
+    },
+    {
+      "url": "https://pares.mcu.es/Catastro/",
+      "why": "Catastro de Ensenada (1752). Comprobar si existen los tomos de Requena, que entonces era de la provincia de Cuenca. Desde aquí da 403. Si existieran, darían todos los cabezas de casa de Requena un siglo antes de 1857."
+    },
+    {
+      "url": "https://www.raicesreinovalencia.com/index.php/censos-y-padrones/censos-1646",
+      "why": "Avisar a la asociación de que la opción 'Benaguacil' de 1646 sirve el PDF de la Pobla de Vallbona, y preguntarles si tienen el vecindario de Benaguasil pueblo sin publicar."
+    },
+    {
+      "url": "https://www.raicesreinovalencia.com/sala/cartas_poblas/Betera-1610.html",
+      "why": "Carta pobla de Bétera de 1610, en abierto y transcrita. Bétera está a 10 km de Benaguasil y se repobló igual. Sirve para enseñar en la web cómo era uno de estos documentos, ya que el de Benaguasil no está en abierto."
+    },
+    {
+      "url": "https://www.archivovalencia.san.gva.es/",
+      "why": "Archivo del Reino de Valencia: ahí está la documentación del señorío de Benaguasil (duque de Segorbe, Casa de Medinaceli), donde debería estar la lista nominal de los nuevos pobladores de 1611-1613."
+    }
+  ]
+}

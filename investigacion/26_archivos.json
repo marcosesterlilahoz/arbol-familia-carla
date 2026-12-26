@@ -1,0 +1,739 @@
+{
+ "question": "¿En qué archivos están, exactamente, los papeles con nombres de BENAGUASIL y de REQUENA? ¿Qué tiene cada uno, de qué años, qué hay en internet, y cómo se pide?",
+ "answer": "Mapa verificado de 15 archivos. Lo más importante, por si no se lee el resto: (1) El Archivo Municipal de REQUENA es excepcional. Tiene el Registro Civil de 1837-1870 ESCANEADO Y GRATIS EN INTERNET (nacimientos, matrimonios y defunciones, tres PDF descargables), un inventario exhaustivo en PDF donde cada serie lleva año y signatura, padrones de vecinos casa por casa de 1846-1857 organizados por escuadras y partidas, padrones de habitantes de 1871, 1914, 1920 y 1924, censos y listas electorales de 1861 a 1924, y expedientes de quintas casi año por año desde 1799. La consulta es gratis y se pueden hacer fotos con la cámara propia. Se escribe a archivo@requena.es. (2) Los libros parroquiales viejos de Requena NO están en Cuenca: el propio Archivo Municipal dice que el Archivo Arciprestal está 'en la Iglesia del Carmen de Requena'. Requena fue del obispado de CUENCA hasta el 6 de junio de 1957, así que en Cuenca estarán los expedientes matrimoniales y las dispensas, no los bautismos. (3) BENAGUASIL es el reverso: su archivo municipal existe (Censo-Guía ES.46051, Plaza Mayor 6, L-V 8-14, 90 metros lineales, siglos XIX y XX) pero no tiene web, ni inventario publicado, ni servicios de investigación, y el acceso figura como 'Restringido'. Ahí hay que llamar al 96 273 00 11. (4) En la provincia de Valencia NO existe un Archivo Histórico Provincial aparte: sus funciones, y los protocolos notariales, están en el Archivo del Reino de Valencia. (5) El catálogo de FamilySearch no se ha podido consultar desde aquí: exige iniciar sesión. Queda como visita manual con las instrucciones exactas.",
+ "archivos": [
+  {
+   "id": "A1",
+   "nombre": "Archivo Municipal de Requena (Archivo Histórico Municipal)",
+   "pueblo": "Requena (Valencia)",
+   "que_tiene": [
+    "Fondo del propio Concejo/Ayuntamiento de Requena desde la Edad Media. Es un archivo de alcance COMARCAL: cubre pueblos que se segregaron después.",
+    "Padrones de vecinos casa por casa, organizados por escuadras (barrios) y partidas (aldeas): 1846, 1847, 1848, 1849, 1850, 1851, 1854-1855, 1856, 1857.",
+    "Padrón municipal de habitantes: 1871 (sign. 1807), 1914 (1805), 1920 (1806), 1924 (1809).",
+    "Padrón de vecinos del Barrio de las Peñas de Requena: 1889 (4030/1).",
+    "Censo de población 1857 (sign. 1948 y 4730); extractos estadísticos del padrón 1845-1851 (1951/4).",
+    "Cédulas de vecindad y personales (lista nominal de contribuyentes): 1854-1859, 1872, 1874-1877, 1886-1887, 1897-1898, 1907, 1917, 1918, 1924-1925.",
+    "Censo electoral y listas de electores: 1861, 1862, 1862-1864, 1863, 1864, 1865-1867, 1866, 1881, 1885, 1886, 1887, 1888, 1889, 1890, 1891, 1893 (impreso en Cuenca), 1898, 1903 (listas numeradas, sección por sección y distrito por distrito), 1924.",
+    "Quintas / reemplazos: 'Expediente General de Quintas' casi año por año desde 1799 hasta 1899 y más; además sorteos de milicianos de 1693-1704, 1718, 1720, y cuadernos de mozos de 1769 y 1793-1797 ORDENADOS POR PARROQUIA (Santa María, El Salvador, San Nicolás).",
+    "Amillaramientos de riqueza 1861 (sign. 1360 y 1361) y apéndice 1899-1900 (10226/24); 'Alistamiento de todas las...' 1840 (4718).",
+    "Fondos privados y comarcales: Venancio Serrano Clavero, José Martínez Ortiz, Archivo Sonoro Fermín Pardo, Sección Femenina de la Provincia de Valencia, archivo personal de José Gómez de León y sucesores, prensa comarcal histórica.",
+    "Índice de las respuestas particulares al Catastro del Marqués de la Ensenada de Requena (mediados del XVIII, nombre por nombre de propietarios)."
+   ],
+   "en_linea": "SÍ, y es lo mejor de todo: el Registro Civil municipal de Requena 1837-1870 está escaneado y descargable gratis en PDF (nacimientos sign. 1835, matrimonios 1836, defunciones 1837). Son archivos muy grandes (370 MB, 139 MB y 252 MB). Además el inventario completo y el cuadro de clasificación están en PDF en la web. Casi todas las series del inventario llevan la marca 'Digital', es decir que en el archivo existe copia digital.",
+   "url_en_linea": "https://requena.es/sites/www.requena.es/files/Departamentos/archivo/registrocivil/registros.html",
+   "direccion": "Casa de Santa Teresa, Calle Santa María, 24, 46340 Requena (Barrio Histórico de la Villa)",
+   "telefono": "96 230 42 28",
+   "email": "archivo@requena.es",
+   "horario": "La ficha web dice 'Lunes a Viernes de 08:00 a 15:00 horas' y, para consultar originales, 'De lunes a viernes de 9 a 14 horas, excepto festivos y días de traslado de documentación'. El FAQ del propio archivo dice 9 a 15:00. LOS TRES DATOS NO COINCIDEN: hay que escribir antes.",
+   "coste": "Gratis. 'No. La consulta es un servicio gratuito.' Las copias se hacen con la cámara del propio investigador.",
+   "que_piden": "Rellenar una solicitud en el propio archivo para la documentación de libre acceso. Para documentación restringida (intimidad de las personas) hay que justificar el derecho a consultarla. Avisar antes por correo es la opción preferente. El personal orienta pero no investiga por ti.",
+   "quotes": [
+    {
+     "q": "C/ Santa María, 24, 46340, Requena",
+     "url": "https://www.requena.es/pagina/archivo-municipal-0"
+    },
+    {
+     "q": "El horario de atención al publico es de 9 a 15:00 horas, de lunes a viernes, siempre que el personal del archivo se encuentre disponible. Es recomendable que avise de su visita por correo electrónico archivo@requena.es (opción preferente) o por teléfono en el 96 230 42 28.",
+     "url": "https://www.requena.es/sites/www.requena.es/files/FAQ%20Preguntas%20frecuentes%20archivo.pdf",
+     "page": "pregunta 1"
+    },
+    {
+     "q": "No. La consulta es un servicio gratuito.",
+     "url": "https://www.requena.es/sites/www.requena.es/files/FAQ%20Preguntas%20frecuentes%20archivo.pdf",
+     "page": "pregunta 6"
+    },
+    {
+     "q": "Si quiere realizar copias de documentos se permite realizarlas con la cámara fotográfica del propio investigador.",
+     "url": "https://www.requena.es/sites/www.requena.es/files/FAQ%20Preguntas%20frecuentes%20archivo.pdf",
+     "page": "pregunta 7"
+    },
+    {
+     "q": "la labor de orientación no incluye la tarea de investigación que deberá realizarse por el propio interesado",
+     "url": "https://www.requena.es/sites/www.requena.es/files/FAQ%20Preguntas%20frecuentes%20archivo.pdf",
+     "page": "pregunta 8"
+    },
+    {
+     "q": "Padrón de vecinos, escuadras de La Villa, San Sebastián, Portalejo, Estrecho, Portal, plaza de la Constitución, Castillo, y partidas de La Portera, Villar de Olmos, El Rebollar, Hortunas, Casa de Lázaro, Albosa, El Derramador, Campo Arcís, San Antonio y San Juan, y Los Pedrones  1848  1810/2  E  Digital.",
+     "url": "https://www.requena.es/sites/www.requena.es/files/Inventario%20exhaustivo%20Archivo%20Hist%C3%B3rico%202023%20septiembre.pdf",
+     "page": "p. 433, serie 12.3.1 Libros padrones"
+    },
+    {
+     "q": "Padrón municipal de habitantes 1914 1805 L Digital.",
+     "url": "https://www.requena.es/sites/www.requena.es/files/Inventario%20exhaustivo%20Archivo%20Hist%C3%B3rico%202023%20septiembre.pdf",
+     "page": "p. 433"
+    },
+    {
+     "q": "Cuadernos de los mozos 1769 exentos de la Parroquia de Santa María del Servicio de Milicias",
+     "url": "https://www.requena.es/sites/www.requena.es/files/Inventario%20exhaustivo%20Archivo%20Hist%C3%B3rico%202023%20septiembre.pdf",
+     "page": "p. 410, serie 11.1.1 Cuerpos regulares. Quintas"
+    },
+    {
+     "q": "Censo electoral de la provincia de Cuenca con expresión de electores por partido y municipio. Imprenta Provincial de Cuenca  1893  11803  E",
+     "url": "https://www.requena.es/sites/www.requena.es/files/Inventario%20exhaustivo%20Archivo%20Hist%C3%B3rico%202023%20septiembre.pdf",
+     "page": "p. 443, serie 13.5.1 Censo electoral"
+    },
+    {
+     "q": "Libro de Registro Civil: Nacimientos Años 1837-1870. Sign. 1835",
+     "url": "https://requena.es/sites/www.requena.es/files/Departamentos/archivo/registrocivil/registros.html"
+    }
+   ],
+   "label": "PROBADO"
+  },
+  {
+   "id": "A2",
+   "nombre": "Archivo Municipal de Benaguacil / Arxiu Municipal de Benaguasil",
+   "pueblo": "Benaguasil (Valencia)",
+   "que_tiene": [
+    "Según el Censo-Guía de Archivos de España del Ministerio de Cultura: 90 metros lineales de documentación y 2 documentos cartográficos, con el área temática 'HISTORIA SIGLOS XIX Y XX'. La ficha NO detalla series ni fechas extremas: los campos de documento más antiguo y más reciente están en blanco.",
+    "Por tanto NO está confirmado qué padrones, censos electorales o quintas conserva. Hay que preguntarlo. Lo normal en un ayuntamiento valenciano de este tamaño es padrones desde mediados del XIX, quintas y actas de plenos, pero eso es HIPÓTESIS, no un dato."
+   ],
+   "en_linea": "No. La web municipal (benaguasil.es) no tiene página de archivo ni inventario publicado: revisadas todas las páginas del menú, no aparece ninguna de archivo.",
+   "direccion": "Censo-Guía: 'PLAZA MAYOR, 6', Benaguasil (Valencia), código ES. 46051. OJO: la web del ayuntamiento da como sede consistorial 'Plaza mayor de la villa, 17 - CP: 46180 Benaguasil'. Los dos números no coinciden; la ficha del Censo-Guía puede estar anticuada.",
+   "telefono": "No consta en el Censo-Guía. Centralita del ayuntamiento: 96 273 00 11",
+   "email": "No consta en el Censo-Guía. Correo general del ayuntamiento: aytovirtual@ajuntamentbenaguasil.es",
+   "horario": "'L-V: 8-14 HORAS' (Censo-Guía)",
+   "coste": "No publicado.",
+   "que_piden": "El Censo-Guía marca el acceso como 'Restringido: Sí' y responde NO a sala de investigadores, petición anticipada de documentos, ayuda a la investigación y servicio de reproducción. En la práctica: hay que escribir o llamar al ayuntamiento y pedir cita con quien lleve el archivo.",
+   "quotes": [
+    {
+     "q": "ARCHIVO MUNICIPAL DE BENAGUACIL | BENAGUASIL (VALENCIA)",
+     "url": "https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=17520"
+    },
+    {
+     "q": "PLAZA MAYOR, 6",
+     "url": "https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=17520"
+    },
+    {
+     "q": "L-V: 8-14 HORAS",
+     "url": "https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=17520"
+    },
+    {
+     "q": "HISTORIA SIGLOS XIX Y XX",
+     "url": "https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=17520"
+    },
+    {
+     "q": "Plaza mayor de la villa, 17 - CP: 46180 Benaguasil",
+     "url": "https://www.benaguasil.es/es/pagina/telefonos-interes"
+    }
+   ],
+   "label": "PROBADO (la ficha existe), pero el contenido del archivo está SIN CONFIRMAR"
+  },
+  {
+   "id": "A3",
+   "nombre": "Registro Civil de Requena — Oficina General del Registro Civil",
+   "pueblo": "Requena (Valencia)",
+   "que_tiene": [
+    "Los libros del Registro Civil de Requena DESDE 1870, cuando la competencia pasó del Ayuntamiento a los juzgados. Nacimientos, matrimonios y defunciones.",
+    "ATENCIÓN: los años 1837-1870 NO están aquí, están en el Archivo Municipal y además escaneados en internet (ver A1).",
+    "Requena es cabeza de partido judicial propio, con Tribunal de Instancia desde la reforma de 2025."
+   ],
+   "en_linea": "Las certificaciones se piden por la sede electrónica del Ministerio de Justicia; los libros antiguos no están en abierto.",
+   "direccion": "Honrubia, s/n - esquina Avda. Reinas, 46340 Requena",
+   "telefono": "963967736 (Oficina General del Registro Civil). Sección Civil y de Instrucción: 963967735",
+   "email": "No publicado en el directorio del Ministerio.",
+   "horario": "No publicado en el directorio. Los registros civiles suelen atender por las mañanas; conviene llamar.",
+   "coste": "La certificación literal es gratuita.",
+   "que_piden": "Nombre y apellidos de la persona, fecha y lugar del hecho, y el parentesco. Para datos de menos de 100 años (nacimientos) hay restricciones de publicidad: se piden como descendiente directo.",
+   "quotes": [
+    {
+     "q": "OFICINA GENERAL DEL REGISTRO CIVIL;;Honrubia, s/n - esquina Avda. Reinas;46340;963967736",
+     "url": "https://www.mjusticia.gob.es/BUSCADIR/ReportBUSCADIR?tipo=csv",
+     "page": "fila de localidad Requena"
+    },
+    {
+     "q": "el Ayuntamiento se encargó del Registro Civil desde su creación en 1837 hasta 1870, en que pasó a los juzgados",
+     "url": "https://requena.es/sites/www.requena.es/files/Departamentos/archivo/registrocivil/registros.html",
+     "page": "resumen de la página (paráfrasis del texto introductorio)"
+    }
+   ],
+   "label": "PROBADO (dirección y teléfono). El plazo de 100 años: NO verificado en fuente, preguntar."
+  },
+  {
+   "id": "A4",
+   "nombre": "Registro Civil que sirve a Benaguasil — Oficina General del Registro Civil de Llíria (partido judicial de Llíria)",
+   "pueblo": "Benaguasil (Valencia)",
+   "que_tiene": [
+    "Benaguasil pertenece al partido judicial de Llíria. El Registro Civil del partido está en Llíria.",
+    "Los libros propios del Registro Civil de Benaguasil (1871 en adelante) se llevaron históricamente en el Juzgado de Paz del pueblo, hoy convertido en Oficina de Justicia en el Municipio. DÓNDE ESTÁN FÍSICAMENTE AHORA no lo he podido confirmar: hay que preguntarlo en el ayuntamiento (96 273 00 11) y en Llíria (963967711).",
+    "No confundir con la 'Oficina Justiprop Benaguasil', que es orientación jurídica gratuita, no registro: C/Palau Nº 4 (Espai de la dona), 'Viernes en horario de 10:00H a 14:00H'."
+   ],
+   "en_linea": "Certificaciones por la sede electrónica del Ministerio de Justicia.",
+   "direccion": "Plà de L'Arc, s/n, 46160 Llíria",
+   "telefono": "963967711",
+   "email": "No publicado.",
+   "horario": "No publicado en el directorio.",
+   "coste": "Certificación literal gratuita.",
+   "que_piden": "Igual que en Requena.",
+   "quotes": [
+    {
+     "q": "OFICINA GENERAL DEL REGISTRO CIVIL;;Plà de L'Arc, s/n;46160;963967711",
+     "url": "https://www.mjusticia.gob.es/BUSCADIR/ReportBUSCADIR?tipo=csv",
+     "page": "fila de localidad Llíria"
+    },
+    {
+     "q": "Información sobre trámites administrativos ante los registros civil, mercantil y de la propiedad.",
+     "url": "https://www.benaguasil.es/content/oficina-justiprop-benaguasil"
+    },
+    {
+     "q": "Viernes en horario de 10:00H a 14:00H",
+     "url": "https://www.benaguasil.es/content/oficina-justiprop-benaguasil"
+    }
+   ],
+   "label": "PROBADO (Llíria). Dónde están los libros viejos de Benaguasil: NO ENCONTRADO."
+  },
+  {
+   "id": "A5",
+   "nombre": "Archivo Arciprestal de Requena (parroquias de Santa María, El Salvador y San Nicolás)",
+   "pueblo": "Requena (Valencia)",
+   "que_tiene": [
+    "ESTE ES EL DATO CLAVE PARA LOS BAUTISMOS DE REQUENA. El propio Archivo Municipal de Requena, al recomendar otros archivos, dice que está 'en la Iglesia del Carmen de Requena'. Es decir: los libros parroquiales viejos de Requena NO hay que ir a buscarlos a Cuenca, están en Requena.",
+    "Requena tuvo tres parroquias históricas, y eso se ve en los papeles municipales: los sorteos de milicianos de 1769 y 1793-1797 se hicieron 'por las Parroquias de San Salvador, San Nicolás y Santa María'. Si buscas un bautismo hay que mirar en las tres.",
+    "Hasta el 6 de junio de 1957 Requena y Utiel pertenecieron al obispado de CUENCA, no al de Valencia. Por eso los pleitos, dispensas matrimoniales y visitas pastorales anteriores a 1957 se tramitaron en Cuenca, aunque los libros de bautismo se quedaran en la parroquia."
+   ],
+   "en_linea": "No consta nada en línea.",
+   "direccion": "Iglesia de Nuestra Señora del Carmen, Requena (46340). Dirección postal exacta y teléfono: NO ENCONTRADOS en fuente oficial.",
+   "telefono": "NO ENCONTRADO. Se puede pedir al Arzobispado de Valencia (96 382 97 00) o al Archivo Municipal, que es quien lo cita.",
+   "email": "NO ENCONTRADO.",
+   "horario": "No publicado.",
+   "coste": "Las parroquias suelen pedir un donativo por búsqueda y certificado; no hay tarifa publicada.",
+   "que_piden": "Carta o llamada previa con nombre, apellidos, fecha aproximada y nombres de los padres. Nunca presentarse sin avisar.",
+   "quotes": [
+    {
+     "q": "Otros archivos con documentación interesante de Requena son el Archivo Arciprestal de Requena (en la Iglesia del Carmen de Requena)",
+     "url": "https://www.requena.es/sites/www.requena.es/files/FAQ%20Preguntas%20frecuentes%20archivo.pdf",
+     "page": "pregunta 10"
+    },
+    {
+     "q": "Expedientes de reemplazos de soldados milicianos por las Parroquias de San Salvador, San Nicolás y Santa María  1794-1797  3530  L  Digital",
+     "url": "https://www.requena.es/sites/www.requena.es/files/Inventario%20exhaustivo%20Archivo%20Hist%C3%B3rico%202023%20septiembre.pdf",
+     "page": "p. 410"
+    },
+    {
+     "q": "6 June 1957 Territory Lost Diocese of Cuenca (Requena-Utiel) Archdiocese of Valencia",
+     "url": "https://catholic-hierarchy.org/diocese/dcues.html"
+    }
+   ],
+   "label": "PROBADO que el archivo arciprestal está en la Iglesia del Carmen (lo dice el Archivo Municipal). PROBABLE que allí estén los libros de bautismo de las tres parroquias."
+  },
+  {
+   "id": "A6",
+   "nombre": "Parròquia de l'Assumpció de la Mare de Déu (Nuestra Señora de la Asunción), Benaguasil",
+   "pueblo": "Benaguasil (Valencia)",
+   "que_tiene": [
+    "Los libros sacramentales (bautismos, matrimonios, defunciones) de Benaguasil, en principio en la propia parroquia. Benaguasil siempre fue del arzobispado de VALENCIA.",
+    "AVISO IMPORTANTE Y HONESTO: muchos archivos parroquiales valencianos se perdieron en 1936. No he podido comprobar qué se conserva en Benaguasil. Hay que preguntarlo antes de hacerse ilusiones.",
+    "El pueblo fue morisco hasta 1609, así que los libros anteriores a esa fecha, si existieran, serían de los pocos cristianos viejos."
+   ],
+   "en_linea": "No.",
+   "direccion": "La parroquia está en el casco antiguo de Benaguasil (46180). Dirección postal exacta y teléfono: NO ENCONTRADOS en fuente oficial. El registro de campanarios la recoge como 'Parròquia de l'Assumpció de la Mare de Déu' de Benaguasil.",
+   "telefono": "NO ENCONTRADO. Vía Arzobispado de Valencia: 96 382 97 00",
+   "email": "NO ENCONTRADO. Arzobispado: archivalencia@archivalencia.org",
+   "horario": "No publicado.",
+   "coste": "Donativo, sin tarifa publicada.",
+   "que_piden": "Carta o llamada previa; nombre, apellidos, fecha aproximada, nombres de los padres.",
+   "quotes": [
+    {
+     "q": "Parròquia de l'Assumpció de la Mare de Déu",
+     "url": "https://www.campaners.com/php/torrepdf.php?numer=99",
+     "page": "ficha de la torre nº 99, Benaguasil"
+    },
+    {
+     "q": "C/ Palau, 2. 46003 Valencia | Tel: 96 382 97 00 | archivalencia@archivalencia.org",
+     "url": "https://www.archivalencia.org/",
+     "page": "pie de página"
+    }
+   ],
+   "label": "PROBABLE (que exista el archivo parroquial). Contacto directo: NO ENCONTRADO."
+  },
+  {
+   "id": "A7",
+   "nombre": "Archivo Diocesano de Valencia / Archivo Histórico de la Archidiócesis",
+   "pueblo": "Para Benaguasil, y para Requena DESPUÉS de 1957",
+   "que_tiene": [
+    "Expedientes matrimoniales, dispensas, visitas pastorales y, cada vez más, archivos parroquiales depositados. El Arzobispado dice que el archivo lleva años abierto a los investigadores.",
+    "Un inventario reciente de archivos parroquiales de la archidiócesis cubre 338 archivos parroquiales, 210 de ellos de la provincia de Valencia: señal de que el arzobispado sabe dónde está cada libro. Vale la pena preguntarles por Benaguasil y por Requena."
+   ],
+   "en_linea": "No hay buscador público de libros sacramentales.",
+   "direccion": "C/ Palau, 2. 46003 Valencia (Palacio Arzobispal)",
+   "telefono": "96 382 97 00",
+   "email": "archivalencia@archivalencia.org",
+   "horario": "NO PUBLICADO en la web. Hay que pedir cita.",
+   "coste": "No publicado.",
+   "que_piden": "Cita previa y explicar la investigación. No verificado el procedimiento exacto.",
+   "quotes": [
+    {
+     "q": "C/ Palau, 2. 46003 Valencia",
+     "url": "https://www.archivalencia.org/",
+     "page": "pie de página"
+    },
+    {
+     "q": "338 archivos parroquiales: 210 de la provincia de Valencia, 34 de la capital y su área metropolitana, 82 de Alicante y 12 de Castellón",
+     "url": "https://www.eldebate.com/espana/20260626/archidiocesis-inventario-archivo-archivo-destruccion-registros-parroquiales-agujero-ley-nietos-no-puede-verifica_432784_amp.html",
+     "page": "cifras del inventario (cita obtenida de resumen de buscador, conviene releer el artículo)"
+    }
+   ],
+   "label": "PROBADO la dirección. Horario y normas: NO ENCONTRADOS."
+  },
+  {
+   "id": "A8",
+   "nombre": "Archivo Diocesano de Cuenca",
+   "pueblo": "Requena ANTES de 1957 (obispado de Cuenca)",
+   "que_tiene": [
+    "Archivo de la Dignidad Episcopal desde finales del siglo XV, fondos del priorato de Uclés, y la famosa Sección de Inquisición (el único fondo inquisitorial que sigue en su sitio).",
+    "Está absorbiendo los archivos parroquiales 'de la mayoría de los pueblos del obispado'. Pero Requena SALIÓ del obispado en 1957, así que esa recogida no la alcanza: por eso los libros de Requena deben seguir en el Archivo Arciprestal de Requena (ver A5).",
+    "Aquí sí estarían los expedientes matrimoniales, dispensas de consanguinidad, visitas pastorales y pleitos de Requena anteriores a 1957. Eso, para una familia, es oro: una dispensa dice los nombres de cuatro generaciones."
+   ],
+   "en_linea": "No.",
+   "direccion": "C/ Ronda Julián Romero, s/n, 16001 CUENCA (dependencias del Claustro de la Catedral, junto al Archivo Capitular)",
+   "telefono": "969 230096",
+   "email": "No publicado en la normativa.",
+   "horario": "'Horario: de lunes a viernes de 10.00 h. a 14.00h. Cerrado el mes de septiembre.'",
+   "coste": "'El acceso al Archivo Diocesano será libre y gratuito'. Las copias se piden por escrito y con autorización (ANEXOS 3 y 4).",
+   "que_piden": "MUCHO, y conviene saberlo antes: DNI y 'la petición previa por escrito (ANEXO 1) del permiso, dirigido al Ilmo. Sr. Vicario General del Obispado de Cuenca'. Después el Director concierta la cita. Los documentos se piden con otro impreso (ANEXO 2). NO se pueden hacer fotos: 'No está permitido el uso de cámaras de foto, de video o móviles'. Y, aviso: 'El personal del Archivo no efectuará trabajos de investigación ni búsquedas genealógicas'.",
+   "quotes": [
+    {
+     "q": "C/ Ronda Julián Romero, s/n 16001 CUENCA  Tfno: 969 230096  Horario: de lunes a viernes de 10.00 h. a 14.00h. Cerrado el mes de septiembre.",
+     "url": "https://www.diocesisdecuenca.es/wp-content/uploads/2018/07/13_Normativa-para-el-Archivo-Diocesano-1.pdf",
+     "page": "encabezado"
+    },
+    {
+     "q": "El acceso al Archivo Diocesano será libre y gratuito, sin perjuicio de que los usuarios tengan que acreditar su identidad.",
+     "url": "https://www.diocesisdecuenca.es/wp-content/uploads/2018/07/13_Normativa-para-el-Archivo-Diocesano-1.pdf",
+     "page": "apartado Acceso"
+    },
+    {
+     "q": "será necesario la presentación del DNI y la petición previa por escrito (ANEXO 1) del permiso, dirigido al Ilmo. Sr. Vicario General del Obispado de Cuenca",
+     "url": "https://www.diocesisdecuenca.es/wp-content/uploads/2018/07/13_Normativa-para-el-Archivo-Diocesano-1.pdf",
+     "page": "apartado Acceso"
+    },
+    {
+     "q": "El personal del Archivo no efectuará trabajos de investigación ni búsquedas genealógicas.",
+     "url": "https://www.diocesisdecuenca.es/wp-content/uploads/2018/07/13_Normativa-para-el-Archivo-Diocesano-1.pdf",
+     "page": "apartado Consulta en sala"
+    },
+    {
+     "q": "En la actualidad se le están incorporando los archivos parroquiales de la mayoría de los pueblos del obispado.",
+     "url": "https://www.diocesisdecuenca.es/wp-content/uploads/2018/07/13_Normativa-para-el-Archivo-Diocesano-1.pdf",
+     "page": "apartado Historia"
+    }
+   ],
+   "label": "PROBADO"
+  },
+  {
+   "id": "A9",
+   "nombre": "Archivo del Reino de Valencia (ARV) — hace también de Archivo Histórico Provincial de Valencia",
+   "pueblo": "Benaguasil y Requena (y toda la provincia)",
+   "que_tiene": [
+    "22 fondos. Época foral: 'Real Cancillería, Mestre Racional, Consejo de Aragón, Real Audiencia Foral; Gobernación, Bailía General, Generalidad y Justicias de Valencia'. Época postforal: 'Real Audiencia Borbónica, Intendencia General, Contaduría de Hipotecas, Propiedades Antiguas, Audiencia Territorial, Juzgados de Primera Instancia, Jurados Mixtos, Magistraturas de Trabajo, Administración Central Delegada'. Semipúblicos: 'Clero, Notarios, Corredores de Comercio'. Facticios: 'Mapas y Planos, Diversos'.",
+    "Para la familia lo útil es: NOTARIOS (protocolos notariales: testamentos, capítulos matrimoniales, cartas de dote — ahí salen los nombres de los padres), CLERO (de los conventos desamortizados) y CONTADURÍA DE HIPOTECAS (compraventas de tierra, siglo XVIII-XIX).",
+    "AVISO DE PRECISIÓN: en la provincia de Valencia NO existe un 'Archivo Histórico Provincial' aparte. Sus funciones las cumple el ARV; la Ley 3/2005 lo cita como archivo de titularidad estatal junto a los AHP de Alicante y Castellón. No perdáis tiempo buscando un edificio que no existe.",
+    "Benaguasil fue señorío (los duques de Mandas / el Real Patrimonio): la documentación señorial del pueblo está en la Bailía General y en Real Patrimonio, dentro del ARV. Eso es HIPÓTESIS razonable, no comprobado."
+   ],
+   "en_linea": "Catálogo SAVEX: https://savex.gva.es/flora/jsp/index_opac_es.jsp (hay una guía de uso en PDF en la web del archivo).",
+   "direccion": "Passeig de l'Albereda, 22 - 46010 València",
+   "telefono": "96 120 67 30",
+   "email": "arv@gva.es",
+   "horario": "'Dilluns, dimecres, dijous i divendres de 9.00 a 14.00 h i dimarts de 9.00 a 18.00 h.' Del 15 de mayo al 15 de octubre: lunes a viernes de 9 a 14.",
+   "coste": "La consulta en sala es gratuita (hay unas 'Normas de consulta de sala' en PDF en la web).",
+   "que_piden": "Identificación y ficha de investigador. Ver las normas de sala publicadas.",
+   "quotes": [
+    {
+     "q": "Passeig de l'Albereda, 22 - 46010 València",
+     "url": "https://arv.gva.es/",
+     "page": "pie de página"
+    },
+    {
+     "q": "Dilluns, dimecres, dijous i divendres de 9.00 a 14.00 h i dimarts de 9.00 a 18.00 h.",
+     "url": "https://arv.gva.es/",
+     "page": "apartado Horari"
+    },
+    {
+     "q": "Clero, Notarios, Corredores de Comercio",
+     "url": "https://arv.gva.es/es/contingut-i-organitzacio-dels-fons",
+     "page": "organismos semipúblicos"
+    },
+    {
+     "q": "el Archivo del Reino de Valencia, junto con los archivos históricos provinciales de Alicante y Castellón, es de titularidad estatal",
+     "url": "https://www.boe.es/eli/es-vc/l/2005/06/15/3/con/20251229",
+     "page": "Ley 3/2005 del Patrimonio Documental Valenciano, texto consolidado (paráfrasis; conviene localizar el artículo exacto)"
+    }
+   ],
+   "label": "PROBADO (dirección, horario, fondos). Lo de Benaguasil como señorío: HIPÓTESIS."
+  },
+  {
+   "id": "A10",
+   "nombre": "Archivo General y Fotográfico de la Diputación de València",
+   "pueblo": "Provincia de Valencia",
+   "que_tiene": [
+    "Documentación de obras y empresas encargadas por la Diputación en tierras valencianas, y 'una pequeña colección de protocolos notariales de los siglos XVI y XVII'.",
+    "La Diputación gestionó históricamente la Beneficencia (Hospital General, Casa de Misericordia, expósitos). Si en la familia hubo un niño expósito o un ingreso hospitalario, esa pista está aquí. NO lo he comprobado en la ficha: hay que mirarlo en su catálogo propio, archivo.dival.es.",
+    "También conserva un fondo fotográfico de los pueblos de la provincia, útil para las fotos de la página."
+   ],
+   "en_linea": "Catálogo propio: http://archivo.dival.es/val",
+   "direccion": "Calle Beato Nicolás Factor, 1, 46007 Valencia (antiguo psiquiátrico de la calle Jesús)",
+   "telefono": "963 882 587",
+   "email": "No consta en la ficha.",
+   "horario": "'De lunes a viernes de 9 a 14:30 h, excepto festivos'",
+   "coste": "No publicado.",
+   "que_piden": "No publicado; llamar antes.",
+   "quotes": [
+    {
+     "q": "Calle Beato Nicolás Factor, 1 46007 Valencia",
+     "url": "https://cultural.valencia.es/es/archivo/archivo-general-y-fotografico-de-la-diputacion-de-valencia/"
+    },
+    {
+     "q": "De lunes a viernes de 9 a 14:30 h, excepto festivos",
+     "url": "https://cultural.valencia.es/es/archivo/archivo-general-y-fotografico-de-la-diputacion-de-valencia/"
+    },
+    {
+     "q": "una pequeña colección de protocolos notariales de los siglos XVI y XVII",
+     "url": "https://cultural.valencia.es/es/archivo/archivo-general-y-fotografico-de-la-diputacion-de-valencia/"
+    }
+   ],
+   "label": "PROBADO (contacto). Fondos de beneficencia/expósitos: SIN COMPROBAR."
+  },
+  {
+   "id": "A11",
+   "nombre": "Archivo Histórico Provincial de Cuenca",
+   "pueblo": "Requena ANTES de 1851 (cuando era provincia de Cuenca)",
+   "que_tiene": [
+    "Documentación de los siglos XII al XXI, de instituciones públicas y privadas de la provincia de Cuenca. El núcleo de un AHP son los PROTOCOLOS NOTARIALES.",
+    "NO HE PODIDO CONFIRMAR que conserve protocolos de escribanos de Requena. Es una pregunta abierta y concreta que hay que hacerles por correo. Lo lógico es que los protocolos de Requena se quedaran en Requena o pasaran a Valencia tras el cambio de provincia en 1851, pero hay que preguntar en los dos sitios.",
+    "Sí está PROBADO que la administración de Cuenca imprimía los censos electorales que afectaban a Requena: el Archivo Municipal de Requena conserva el 'Censo electoral de la provincia de Cuenca' de 1893, 'Imprenta Provincial de Cuenca'."
+   ],
+   "en_linea": "Parte de los AHP de Castilla-La Mancha están en el buscador de la Junta y en PARES (pares.cultura.gob.es).",
+   "direccion": "Calle del Trabuco, Cuenca (número exacto NO CONFIRMADO)",
+   "telefono": "NO ENCONTRADO en fuente oficial.",
+   "email": "NO ENCONTRADO en fuente oficial.",
+   "horario": "'de 9 a 14 horas de lunes a viernes' (nota de prensa de castillalamancha.es, sin fecha visible: CONFIRMAR)",
+   "coste": "'acceso libre, previa presentación del DNI'",
+   "que_piden": "DNI.",
+   "quotes": [
+    {
+     "q": "el horario de atención al público es de 9 a 14 horas de lunes a viernes",
+     "url": "https://castillalamancha.es/print/372760",
+     "page": "nota de prensa sobre el AHP de Cuenca (sin fecha visible)"
+    },
+    {
+     "q": "Censo electoral de la provincia de Cuenca con expresión de electores por partido y municipio. Imprenta Provincial de Cuenca  1893  11803  E",
+     "url": "https://www.requena.es/sites/www.requena.es/files/Inventario%20exhaustivo%20Archivo%20Hist%C3%B3rico%202023%20septiembre.pdf",
+     "page": "p. 443"
+    }
+   ],
+   "label": "PROBABLE / SIN CONFIRMAR. Hay que escribirles."
+  },
+  {
+   "id": "A12",
+   "nombre": "Arxiu Municipal de Molins de Rei",
+   "pueblo": "Molins de Rei (Barcelona) — rama ARÚS",
+   "que_tiene": [
+    "Fondo documental del municipio. Su misión declarada es conservar y difundir el patrimonio documental del pueblo. Las series concretas (padrons d'habitants, quintes) NO están publicadas: hay que preguntarlas.",
+    "OJO CON LA COMARCA: Molins de Rei NO es del Vallès Occidental, es del BAIX LLOBREGAT. Su archivo comarcal es el Arxiu Comarcal del Baix Llobregat, en Sant Feliu de Llobregat, no el de Terrassa. (Esto no lo he verificado en una ficha oficial en esta ronda: comprobadlo.)"
+   ],
+   "en_linea": "La web municipal tiene una sección 'Els secrets de l'arxiu municipal'.",
+   "direccion": "Carrer de Jacint Verdaguer, 95 bis (Ca n'Ametller), 08750 Molins de Rei",
+   "telefono": "93 680 33 40, extensión 145",
+   "email": "arxiu@molinsderei.cat",
+   "horario": "Dilluns de 16h a 19h i de dimarts a divendres de 10h a 13h",
+   "coste": "No publicado.",
+   "que_piden": "No publicado; escribir antes.",
+   "quotes": [
+    {
+     "q": "carrer de Jacint Verdaguer, 95 bis (Ca n'Ametller), 08750 Molins de Rei",
+     "url": "https://molinsderei.cat/arxiu"
+    },
+    {
+     "q": "Dilluns de 16h a 19h i de dimarts a divendres de 10h a 13h",
+     "url": "https://molinsderei.cat/arxiu"
+    }
+   ],
+   "label": "PROBADO (contacto). Series: SIN CONFIRMAR."
+  },
+  {
+   "id": "A13",
+   "nombre": "Arxiu Municipal de Cerdanyola del Vallès",
+   "pueblo": "Cerdanyola del Vallès (Barcelona) — rama ARÚS",
+   "que_tiene": [
+    "1.052 metros lineales de documentos producidos por el ayuntamiento de Cerdanyola. Series concretas no publicadas."
+   ],
+   "en_linea": "No comprobado: la web cerdanyola.cat no respondió desde aquí.",
+   "direccion": "Passatge de l'Ajuntament, 18, 08290 Cerdanyola del Vallès (una ficha patrimonial de la Diputació dice 'Passatge de l'Ajuntament, 1': los dos números no coinciden, el folleto municipal de 2024 es más reciente)",
+   "telefono": "935 808 888, extensión 3164",
+   "email": "arxiu@cerdanyola.cat",
+   "horario": "NO ENCONTRADO.",
+   "coste": "No publicado.",
+   "que_piden": "No publicado.",
+   "quotes": [
+    {
+     "q": "Passatge de l'Ajuntament, 18, 08290 Cerdanyola del Vallès",
+     "url": "https://cerdanyola.cat/sites/default/files/quadriptic_jornades_arxius_2024.pdf",
+     "page": "cuadríptico de las Jornades d'Arxius 2024 (dato tomado de resumen de buscador: conviene abrir el PDF)"
+    }
+   ],
+   "label": "PROBABLE (contacto, no abierto directamente)."
+  },
+  {
+   "id": "A14",
+   "nombre": "Arxiu Comarcal del Vallès Occidental (ACVOC), Terrassa",
+   "pueblo": "Cerdanyola, Ripollet, Rubí, Terrassa, Sabadell — rama ARÚS",
+   "que_tiene": [
+    "315 fondos documentales y 5.466 metros lineales, de origen municipal, real, señorial, NOTARIAL, religioso, de empresa y privado. Ámbito cronológico: siglos IX-XXI. Lo más antiguo es un fragmento de códice con escritura visigótica del siglo IX.",
+    "Lo clave para los Arús: los fondos NOTARIALES de la comarca (capítulos matrimoniales y testamentos, que en Cataluña son especialmente ricos: el hereu, el pubill, los nombres de los abuelos) y los fondos parroquiales depositados."
+   ],
+   "en_linea": "Buscador Arxius en Línia de la Generalitat (arxiusenlinia.cultura.gencat.cat).",
+   "direccion": "C/ Baldrich 268, 08223 Terrassa",
+   "telefono": "(+34) 937 39 70 68",
+   "email": "acvallesoccidental.cultura@gencat.cat",
+   "horario": "Invierno: lunes a viernes de 9.00 a 14.00 y lunes a jueves de 15.30 a 18.00; viernes tarde solo con cita. Verano (1 de junio a 30 de septiembre): de 8.00 a 15.00.",
+   "coste": "No publicado; los arxius comarcals catalanes son de consulta gratuita.",
+   "que_piden": "Identificación; cita para la tarde del viernes.",
+   "quotes": [
+    {
+     "q": "C/ Baldrich 268",
+     "url": "https://patrimoni.gencat.cat/en/node/29324"
+    },
+    {
+     "q": "315 documentary collections totaling 5,466 linear metres",
+     "url": "https://patrimoni.gencat.cat/en/node/29324",
+     "page": "versión en inglés de la ficha"
+    },
+    {
+     "q": "Chronological scope: 9th-21st centuries",
+     "url": "https://patrimoni.gencat.cat/en/node/29324"
+    }
+   ],
+   "label": "PROBADO"
+  },
+  {
+   "id": "A15",
+   "nombre": "Archivo General de la Administración (AGA), Alcalá de Henares",
+   "pueblo": "Para el expediente de un maestro nacional",
+   "que_tiene": [
+    "Es uno de los ocho archivos nacionales y guarda la parte más reciente de la memoria histórica de España, sobre todo del siglo XX y en especial de su segunda mitad: recibe los documentos de los organismos de la Administración General del Estado cuando dejan de hacer falta en las oficinas.",
+    "Ahí es donde acaban los EXPEDIENTES PERSONALES DE MAESTROS del antiguo Ministerio de Educación: nombramientos, traslados, hojas de servicios y, para los años 1936-1945, los expedientes de depuración del magisterio. Si en la familia hubo un maestro o una maestra, su expediente con nombre y apellidos está aquí.",
+    "Esto último (que los expedientes de maestros estén en el AGA) lo dicen bases de datos de investigación y las instrucciones del Archivo Central del Ministerio de Educación, no la propia ficha del AGA: queda como PROBABLE."
+   ],
+   "en_linea": "PARES (pares.cultura.gob.es) permite buscar por nombre en parte de los fondos del AGA.",
+   "direccion": "C/ Paseo de Aguadores, 2, 28871 Alcalá de Henares (la propia web del Ministerio de Cultura da el CP 28871; las instrucciones del Ministerio de Educación dan 28804 para la misma calle: hay discrepancia de código postal)",
+   "telefono": "No figura en la página de contacto del AGA. Archivo Central del Ministerio de Educación: 91 835 95 42",
+   "email": "El AGA solo ofrece formulario de contacto. Archivo Central de Educación: archivo.central@educacion.gob.es",
+   "horario": "NO PUBLICADO en la página de contacto; hay una subpágina 'Horario' dentro de 'Consulta en Sala'.",
+   "coste": "No publicado.",
+   "que_piden": "Para una consulta electrónica al Archivo Central de Educación hay que resumir el asunto, por ejemplo 'expediente personal de...', y se puede pedir cita para ir en persona.",
+   "quotes": [
+    {
+     "q": "C/ Paseo de Aguadores, 2 | 28871 Alcalá de Henares",
+     "url": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/aga/contacte.html"
+    },
+    {
+     "q": "Paseo de Aguadores, 2 (8ª planta), 28804 Alcalá de Henares | archivo.central@educacion.gob.es | 91 835 95 42",
+     "url": "https://www.educacionfpydeportes.gob.es/eu/dam/jcr:79cb5f28-7468-48e3-a006-d83d7f83138f/2025-instrucciones-consulta-electronica.pdf",
+     "page": "instrucciones 2025, datos de contacto"
+    }
+   ],
+   "label": "PROBADO la dirección. Expedientes de maestros: PROBABLE."
+  }
+ ],
+ "people": [],
+ "places": [
+  {
+   "place": "Requena",
+   "province": "Valencia",
+   "branch": "GÓMEZ MARTÍNEZ y NAVARRO CANGAS",
+   "label": "FAMILIA + PROBABLE",
+   "evidence": "Los padrones de vecinos de 1846-1857 están organizados por escuadras (La Villa, San Sebastián, Portalejo, Estrecho, Portal, plaza de la Constitución, Castillo) y partidas (Campo Arcís, El Derramador, Albosa, Los Pedrones, Hortunas, La Portera, El Rebollar, Villar de Olmos, Casa de Lázaro, San Antonio y San Juan). Es justo el material que permite reconstruir 'casas' enteras.",
+   "against": "Nada en el inventario municipal se ha cotejado todavía con los ocho apellidos: este encargo era el mapa de archivos, no la búsqueda de nombres."
+  },
+  {
+   "place": "Benaguasil",
+   "province": "Valencia",
+   "branch": "CASTILLO CERVERA",
+   "label": "PROBABLE",
+   "evidence": "Censo-Guía confirma que el archivo municipal existe y conserva 90 metros lineales de los siglos XIX y XX.",
+   "against": "No hay inventario publicado: no sabemos si se conservan padrones del XIX. Muchos archivos valencianos perdieron fondos en 1936."
+  },
+  {
+   "place": "Cuenca",
+   "province": "Cuenca",
+   "branch": "Requena antes de 1851 (provincia) y de 1957 (obispado)",
+   "label": "PROBADO",
+   "evidence": "El Archivo Municipal de Requena conserva el censo electoral de 1893 de la provincia de Cuenca, impreso en la Imprenta Provincial de Cuenca; Catholic-Hierarchy fecha el traspaso del territorio de Requena-Utiel a Valencia el 6 de junio de 1957.",
+   "against": "No está confirmado que el AHP de Cuenca guarde protocolos notariales de Requena."
+  }
+ ],
+ "facts": [
+  {
+   "year": "",
+   "text_es": "Archivo Municipal de Requena (Archivo Histórico Municipal) — Casa de Santa Teresa, Calle Santa María, 24, 46340 Requena (Barrio Histórico de la Villa). Tel. 96 230 42 28. archivo@requena.es. Horario: La ficha web dice 'Lunes a Viernes de 08:00 a 15:00 horas' y, para consultar originales, 'De lunes a viernes de 9 a 14 horas, excepto festivos y días de traslado de documentación'. El FAQ del propio archivo dice 9 a 15:00. LOS TRES DATOS NO COINCIDEN: hay que escribir antes.",
+   "quote": "C/ Santa María, 24, 46340, Requena",
+   "url": "https://www.requena.es/pagina/archivo-municipal-0",
+   "page": "",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": "",
+   "text_es": "Archivo Municipal de Benaguacil / Arxiu Municipal de Benaguasil — Censo-Guía: 'PLAZA MAYOR, 6', Benaguasil (Valencia), código ES. 46051. OJO: la web del ayuntamiento da como sede consistorial 'Plaza mayor de la villa, 17 - CP: 46180 Benaguasil'. Los dos números no coinciden; la ficha del Censo-Guía puede estar anticuada.. Tel. No consta en el Censo-Guía. Centralita del ayuntamiento: 96 273 00 11. No consta en el Censo-Guía. Correo general del ayuntamiento: aytovirtual@ajuntamentbenaguasil.es. Horario: 'L-V: 8-14 HORAS' (Censo-Guía)",
+   "quote": "ARCHIVO MUNICIPAL DE BENAGUACIL | BENAGUASIL (VALENCIA)",
+   "url": "https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=17520",
+   "page": "",
+   "confidence": "PROBADO (la ficha existe), pero el contenido del archivo está SIN CONFIRMAR"
+  },
+  {
+   "year": "",
+   "text_es": "Registro Civil de Requena — Oficina General del Registro Civil — Honrubia, s/n - esquina Avda. Reinas, 46340 Requena. Tel. 963967736 (Oficina General del Registro Civil). Sección Civil y de Instrucción: 963967735. No publicado en el directorio del Ministerio.. Horario: No publicado en el directorio. Los registros civiles suelen atender por las mañanas; conviene llamar.",
+   "quote": "OFICINA GENERAL DEL REGISTRO CIVIL;;Honrubia, s/n - esquina Avda. Reinas;46340;963967736",
+   "url": "https://www.mjusticia.gob.es/BUSCADIR/ReportBUSCADIR?tipo=csv",
+   "page": "fila de localidad Requena",
+   "confidence": "PROBADO (dirección y teléfono). El plazo de 100 años: NO verificado en fuente, preguntar."
+  },
+  {
+   "year": "",
+   "text_es": "Registro Civil que sirve a Benaguasil — Oficina General del Registro Civil de Llíria (partido judicial de Llíria) — Plà de L'Arc, s/n, 46160 Llíria. Tel. 963967711. No publicado.. Horario: No publicado en el directorio.",
+   "quote": "OFICINA GENERAL DEL REGISTRO CIVIL;;Plà de L'Arc, s/n;46160;963967711",
+   "url": "https://www.mjusticia.gob.es/BUSCADIR/ReportBUSCADIR?tipo=csv",
+   "page": "fila de localidad Llíria",
+   "confidence": "PROBADO (Llíria). Dónde están los libros viejos de Benaguasil: NO ENCONTRADO."
+  },
+  {
+   "year": "",
+   "text_es": "Archivo Arciprestal de Requena (parroquias de Santa María, El Salvador y San Nicolás) — Iglesia de Nuestra Señora del Carmen, Requena (46340). Dirección postal exacta y teléfono: NO ENCONTRADOS en fuente oficial.. Tel. NO ENCONTRADO. Se puede pedir al Arzobispado de Valencia (96 382 97 00) o al Archivo Municipal, que es quien lo cita.. NO ENCONTRADO.. Horario: No publicado.",
+   "quote": "Otros archivos con documentación interesante de Requena son el Archivo Arciprestal de Requena (en la Iglesia del Carmen de Requena)",
+   "url": "https://www.requena.es/sites/www.requena.es/files/FAQ%20Preguntas%20frecuentes%20archivo.pdf",
+   "page": "pregunta 10",
+   "confidence": "PROBADO que el archivo arciprestal está en la Iglesia del Carmen (lo dice el Archivo Municipal). PROBABLE que allí estén los libros de bautismo de las tres parroquias."
+  },
+  {
+   "year": "",
+   "text_es": "Parròquia de l'Assumpció de la Mare de Déu (Nuestra Señora de la Asunción), Benaguasil — La parroquia está en el casco antiguo de Benaguasil (46180). Dirección postal exacta y teléfono: NO ENCONTRADOS en fuente oficial. El registro de campanarios la recoge como 'Parròquia de l'Assumpció de la Mare de Déu' de Benaguasil.. Tel. NO ENCONTRADO. Vía Arzobispado de Valencia: 96 382 97 00. NO ENCONTRADO. Arzobispado: archivalencia@archivalencia.org. Horario: No publicado.",
+   "quote": "Parròquia de l'Assumpció de la Mare de Déu",
+   "url": "https://www.campaners.com/php/torrepdf.php?numer=99",
+   "page": "ficha de la torre nº 99, Benaguasil",
+   "confidence": "PROBABLE (que exista el archivo parroquial). Contacto directo: NO ENCONTRADO."
+  },
+  {
+   "year": "",
+   "text_es": "Archivo Diocesano de Valencia / Archivo Histórico de la Archidiócesis — C/ Palau, 2. 46003 Valencia (Palacio Arzobispal). Tel. 96 382 97 00. archivalencia@archivalencia.org. Horario: NO PUBLICADO en la web. Hay que pedir cita.",
+   "quote": "C/ Palau, 2. 46003 Valencia",
+   "url": "https://www.archivalencia.org/",
+   "page": "pie de página",
+   "confidence": "PROBADO la dirección. Horario y normas: NO ENCONTRADOS."
+  },
+  {
+   "year": "",
+   "text_es": "Archivo Diocesano de Cuenca — C/ Ronda Julián Romero, s/n, 16001 CUENCA (dependencias del Claustro de la Catedral, junto al Archivo Capitular). Tel. 969 230096. No publicado en la normativa.. Horario: 'Horario: de lunes a viernes de 10.00 h. a 14.00h. Cerrado el mes de septiembre.'",
+   "quote": "C/ Ronda Julián Romero, s/n 16001 CUENCA  Tfno: 969 230096  Horario: de lunes a viernes de 10.00 h. a 14.00h. Cerrado el mes de septiembre.",
+   "url": "https://www.diocesisdecuenca.es/wp-content/uploads/2018/07/13_Normativa-para-el-Archivo-Diocesano-1.pdf",
+   "page": "encabezado",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": "",
+   "text_es": "Archivo del Reino de Valencia (ARV) — hace también de Archivo Histórico Provincial de Valencia — Passeig de l'Albereda, 22 - 46010 València. Tel. 96 120 67 30. arv@gva.es. Horario: 'Dilluns, dimecres, dijous i divendres de 9.00 a 14.00 h i dimarts de 9.00 a 18.00 h.' Del 15 de mayo al 15 de octubre: lunes a viernes de 9 a 14.",
+   "quote": "Passeig de l'Albereda, 22 - 46010 València",
+   "url": "https://arv.gva.es/",
+   "page": "pie de página",
+   "confidence": "PROBADO (dirección, horario, fondos). Lo de Benaguasil como señorío: HIPÓTESIS."
+  },
+  {
+   "year": "",
+   "text_es": "Archivo General y Fotográfico de la Diputación de València — Calle Beato Nicolás Factor, 1, 46007 Valencia (antiguo psiquiátrico de la calle Jesús). Tel. 963 882 587. No consta en la ficha.. Horario: 'De lunes a viernes de 9 a 14:30 h, excepto festivos'",
+   "quote": "Calle Beato Nicolás Factor, 1 46007 Valencia",
+   "url": "https://cultural.valencia.es/es/archivo/archivo-general-y-fotografico-de-la-diputacion-de-valencia/",
+   "page": "",
+   "confidence": "PROBADO (contacto). Fondos de beneficencia/expósitos: SIN COMPROBAR."
+  },
+  {
+   "year": "",
+   "text_es": "Archivo Histórico Provincial de Cuenca — Calle del Trabuco, Cuenca (número exacto NO CONFIRMADO). Tel. NO ENCONTRADO en fuente oficial.. NO ENCONTRADO en fuente oficial.. Horario: 'de 9 a 14 horas de lunes a viernes' (nota de prensa de castillalamancha.es, sin fecha visible: CONFIRMAR)",
+   "quote": "el horario de atención al público es de 9 a 14 horas de lunes a viernes",
+   "url": "https://castillalamancha.es/print/372760",
+   "page": "nota de prensa sobre el AHP de Cuenca (sin fecha visible)",
+   "confidence": "PROBABLE / SIN CONFIRMAR. Hay que escribirles."
+  },
+  {
+   "year": "",
+   "text_es": "Arxiu Municipal de Molins de Rei — Carrer de Jacint Verdaguer, 95 bis (Ca n'Ametller), 08750 Molins de Rei. Tel. 93 680 33 40, extensión 145. arxiu@molinsderei.cat. Horario: Dilluns de 16h a 19h i de dimarts a divendres de 10h a 13h",
+   "quote": "carrer de Jacint Verdaguer, 95 bis (Ca n'Ametller), 08750 Molins de Rei",
+   "url": "https://molinsderei.cat/arxiu",
+   "page": "",
+   "confidence": "PROBADO (contacto). Series: SIN CONFIRMAR."
+  },
+  {
+   "year": "",
+   "text_es": "Arxiu Municipal de Cerdanyola del Vallès — Passatge de l'Ajuntament, 18, 08290 Cerdanyola del Vallès (una ficha patrimonial de la Diputació dice 'Passatge de l'Ajuntament, 1': los dos números no coinciden, el folleto municipal de 2024 es más reciente). Tel. 935 808 888, extensión 3164. arxiu@cerdanyola.cat. Horario: NO ENCONTRADO.",
+   "quote": "Passatge de l'Ajuntament, 18, 08290 Cerdanyola del Vallès",
+   "url": "https://cerdanyola.cat/sites/default/files/quadriptic_jornades_arxius_2024.pdf",
+   "page": "cuadríptico de las Jornades d'Arxius 2024 (dato tomado de resumen de buscador: conviene abrir el PDF)",
+   "confidence": "PROBABLE (contacto, no abierto directamente)."
+  },
+  {
+   "year": "",
+   "text_es": "Arxiu Comarcal del Vallès Occidental (ACVOC), Terrassa — C/ Baldrich 268, 08223 Terrassa. Tel. (+34) 937 39 70 68. acvallesoccidental.cultura@gencat.cat. Horario: Invierno: lunes a viernes de 9.00 a 14.00 y lunes a jueves de 15.30 a 18.00; viernes tarde solo con cita. Verano (1 de junio a 30 de septiembre): de 8.00 a 15.00.",
+   "quote": "C/ Baldrich 268",
+   "url": "https://patrimoni.gencat.cat/en/node/29324",
+   "page": "",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": "",
+   "text_es": "Archivo General de la Administración (AGA), Alcalá de Henares — C/ Paseo de Aguadores, 2, 28871 Alcalá de Henares (la propia web del Ministerio de Cultura da el CP 28871; las instrucciones del Ministerio de Educación dan 28804 para la misma calle: hay discrepancia de código postal). Tel. No figura en la página de contacto del AGA. Archivo Central del Ministerio de Educación: 91 835 95 42. El AGA solo ofrece formulario de contacto. Archivo Central de Educación: archivo.central@educacion.gob.es. Horario: NO PUBLICADO en la página de contacto; hay una subpágina 'Horario' dentro de 'Consulta en Sala'.",
+   "quote": "C/ Paseo de Aguadores, 2 | 28871 Alcalá de Henares",
+   "url": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/aga/contacte.html",
+   "page": "",
+   "confidence": "PROBADO la dirección. Expedientes de maestros: PROBABLE."
+  }
+ ],
+ "carta_modelo_es": "Modelo de carta (vale para un archivo municipal o para una parroquia).\nRellenar lo que va entre corchetes y quitar los corchetes.\n\n----------------------------------------------------------------------\n[Ciudad], [día] de [mes] de [año]\n\nA la atención de [la persona responsable del Archivo Municipal de ______ /\nel señor cura párroco de la parroquia de ______, en ______]\n\nEstimados señores:\n\nMe dirijo a ustedes para pedirles ayuda en una investigación familiar, sin\nningún fin comercial: estoy reconstruyendo el árbol genealógico de mi familia\npara un regalo a mi [padre / madre / abuelo].\n\nSegún los datos que conservamos en casa, [NOMBRE Y DOS APELLIDOS DE LA PERSONA]\nnació en [PUEBLO] hacia el año [AÑO APROXIMADO], hijo/a de [NOMBRE DEL PADRE]\ny de [NOMBRE DE LA MADRE]. Me gustaría saber si en ese archivo se conserva\n[su partida de bautismo / su inscripción de nacimiento / el padrón de\nhabitantes del año ______ donde pudiera figurar la familia] y, en caso\nafirmativo, si sería posible obtener una copia simple o una fotografía del\nasiento, o bien conocer la signatura del libro para poder consultarlo yo\nmismo/a en sala.\n\nLes agradecería también que me indicaran:\n  1. Si hace falta cita previa y en qué horario puedo acudir.\n  2. Si hay alguna tasa o donativo por la búsqueda o por las copias.\n  3. Qué documentación debo aportar o qué impreso debo rellenar.\n\nQuedo a su entera disposición para cualquier aclaración y les agradezco de\nantemano su tiempo y su amabilidad: sé que este tipo de consultas da trabajo\ny que la labor de búsqueda me corresponde a mí.\n\nReciban un cordial saludo,\n\n[Nombre y apellidos]\n[Teléfono]\n[Correo electrónico]\n[Dirección postal, si se pide respuesta por carta]\n----------------------------------------------------------------------\n\nConsejo: enviarla por correo electrónico y en texto plano, corta y sin\nadjuntos pesados. Si es para el Archivo Diocesano de Cuenca, hay que usar\nademás su impreso ANEXO 1 dirigido al Vicario General.\n",
+ "photos": [],
+ "sensitive": "(retirado de la copia pública: podía nombrar a personas vivas)",
+ "dead_ends": [
+  "FamilySearch: el catálogo (familysearch.org/search/catalog) redirige a la pantalla de inicio de sesión y las fichas individuales también. No se ha podido listar NINGUNA colección de microfilm de Benaguacil, Benaguasil ni Requena. NO INVENTO los números de rollo. Queda como visita manual.",
+  "censoarchivos.mcu.es con /CensoGuia/buscarArchivos.htm devolvió 503; el dominio nuevo censoarchivos.cultura.gob.es sí funciona para las fichas directas.",
+  "www.cerdanyola.cat no responde desde este entorno (código 000): los datos de su archivo vienen de un folleto municipal de 2024 y de una ficha patrimonial de la Diputació, no de la web del archivo.",
+  "old.ripollet.cat/arxiu y /arxiu-municipal devolvieron 503 dos veces: NO hay datos del Arxiu Municipal de Ripollet en este informe.",
+  "No se ha encontrado página propia del Arxiu Diocesà de Barcelona ni del Arxiu Diocesà de Terrassa: www.arxiudiocesabarcelona.cat y arxiu.arqbcn.cat no resuelven; www.bisbatdeterrassa.org/arxiu-diocesa da 404. Sin dirección, teléfono ni horario verificados.",
+  "El Arzobispado de Valencia no publica horario ni normas de su Archivo Diocesano en archivalencia.org.",
+  "No hay teléfono ni correo verificados de la parroquia de la Asunción de Benaguasil, ni del Archivo Arciprestal de Requena.",
+  "La página de la Oficina de Justicia en el Municipio de Benaguasil no aparece en el directorio BUSCADIR del Ministerio (que solo recoge órganos judiciales), ni se ha podido abrir el PDF de equivalencias Juzgados de Paz / OJM de 31-12-2025 (error del servidor).",
+  "Descargas por curl a www.requena.es cortadas varias veces por el proxy (ws_closed_mid_exchange); se resolvió bajando los PDF por otra vía.",
+  "La lista de fondos y series del Archivo Municipal de Benaguacil en el Censo-Guía (fondosbyarchivo.htm?id=17520) devuelve la portada del Censo-Guía, no la ficha: no se ha podido obtener el detalle de series ni fechas extremas de Benaguasil por esta vía."
+ ],
+ "manual_visits": [
+  {
+   "url": "https://www.familysearch.org/search/catalog/results?q.text=Requena%2C%20Valencia",
+   "why": "Hay que entrar con cuenta gratuita de FamilySearch y buscar en el catálogo por LUGAR, probando las tres grafías: 'Requena, Valencia, España', 'Benaguacil, Valencia, España' y 'Benaguasil'. Anotar, de cada resultado: título, años, número de rollo de microfilm y si el icono es una cámara abierta (se ve desde casa), una cámara con llave (solo en un centro de historia familiar o afiliado) o un carrete (sin digitalizar). Benaguacil es la grafía antigua y es la que suele usar FamilySearch."
+  },
+  {
+   "url": "https://requena.es/sites/www.requena.es/files/Departamentos/archivo/registrocivil/registros.html",
+   "why": "Descargar los tres PDF del Registro Civil de Requena 1837-1870 (son 370, 139 y 252 MB) y buscar en ellos GÓMEZ MARTÍNEZ, NAVARRO CANGAS, MARTÍNEZ y CANGAS. Es la fuente con nombres más accesible de todas y es gratis."
+  },
+  {
+   "url": "https://www.requena.es/sites/www.requena.es/files/Inventario%20exhaustivo%20Archivo%20Hist%C3%B3rico%202023%20septiembre.pdf",
+   "why": "Inventario exhaustivo de 25.000 líneas, ya descargado como n26_req_inv.pdf / n26_req_inv.txt en esta carpeta. Buscar dentro los ocho apellidos: el inventario cita nombres propios en muchos expedientes."
+  },
+  {
+   "url": "https://savex.gva.es/flora/jsp/index_opac_es.jsp",
+   "why": "Catálogo SAVEX del Archivo del Reino de Valencia: buscar 'Benaguasil' y 'Benaguacil' en protocolos notariales y en los fondos de Bailía y Real Patrimonio."
+  },
+  {
+   "url": "http://archivo.dival.es/val",
+   "why": "Catálogo del Archivo de la Diputació: comprobar si conserva los fondos de Beneficencia (Hospital General, expósitos) y buscar fotografías antiguas de Benaguasil y Requena."
+  },
+  {
+   "url": "https://arxiusenlinia.cultura.gencat.cat/",
+   "why": "Arxius en Línia: buscar ARÚS en los fondos del Arxiu Comarcal del Vallès Occidental y en los municipales de Cerdanyola, Ripollet y Rubí."
+  },
+  {
+   "url": "https://pares.cultura.gob.es/",
+   "why": "PARES: buscar por apellido en los fondos del AGA, incluidos expedientes de maestros y de depuración del magisterio."
+  },
+  {
+   "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Organos-judiciales/Otras-direcciones/Directorio-de-Juzgados-de-Paz-de-la-Comunidad-Valenciana",
+   "why": "Directorio del CGPJ: confirmar la dirección y el teléfono de la Oficina de Justicia en el Municipio de Benaguasil (antiguo Juzgado de Paz) y dónde están sus libros del Registro Civil desde 1871."
+  },
+  {
+   "url": "https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=17520",
+   "why": "Abrir la ficha del Archivo Municipal de Benaguacil y pinchar en su enlace de 'Fondos', que desde aquí no se ha podido seguir: ahí debería estar el cuadro de clasificación con las series (padrones, quintas, actas) y sus años."
+  }
+ ]
+}
