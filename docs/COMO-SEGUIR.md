@@ -196,3 +196,57 @@ Hay que hacerse una cuenta, que es gratis. Y conviene saber esto antes de perder
 3. Con los nombres de los bisabuelos, escribir al archivo municipal del pueblo pidiendo el
    padrón del año que toque. Ahí sale la casa entera.
 4. Y solo entonces, a la parroquia, a por los bautismos.
+
+---
+
+# Trucos técnicos (esto ahorra horas)
+
+Esto lo hemos aprendido a base de chocarnos. Si alguien sigue con esto desde un ordenador,
+que lo lea antes.
+
+## El Boletín Oficial de la Provincia de Valencia (fondosdigitales.dival.es)
+
+Es la fuente más rica de todas: publica las listas de electores y de contribuyentes de cada
+pueblo, con nombre y dos apellidos, desde 1833.
+
+- El OCR de un número entero se saca así, **con el id a diez cifras**:
+  `https://fondosdigitales.dival.es/pandora/text.vm?id=0000007004&page=1`
+  Con el id corto devuelve cero bytes, que es lo que despista.
+- Para saber en qué página está una palabra:
+  `https://fondosdigitales.dival.es/pandora/json/hits.vm?id=0000007004&search=Cervera`
+- Y la imagen de una página, a 400 puntos por pulgada, con la que se lee de verdad:
+  `https://fondosdigitales.dival.es/pandora/pdf.raw?query=id:0000007004&page=7&jpeg=true&width=2048`
+- El OCR confunde la C con la G casi siempre: «Gervera» es Cervera y «Gastillo» es Castillo.
+  Hay que buscar las dos formas.
+
+## El Registro Civil de Requena
+
+- La web del Ayuntamiento **corta la conexión** con las herramientas normales. Lo único que
+  funcionó fue forzar una versión antigua de TLS:
+  `curl --tlsv1.2 --tls-max 1.2 --ciphers ECDHE-RSA-AES128-GCM-SHA256`
+- Los PDF **no tienen texto**: son fotos de páginas manuscritas. Hay que leerlos a ojo.
+- Y un aviso que cuesta caro: la mitad derecha de cada libro va **medio renglón más alta** que
+  la izquierda, por la curvatura del escaneo. Si se lee en horizontal salen parentescos falsos.
+  Hay que contar los renglones desde el encabezado del mes, en cada mitad por separado.
+- Qué hay en cada libro: nacimientos de 1837 a 1870 (463 páginas), matrimonios de 1837 a 1870
+  (228) y defunciones de 1837 a 1870 (407). El nombre del fichero de matrimonios pone 1879, pero
+  es una errata: el libro acaba en diciembre de 1870.
+- **Lo ya leído:** el libro de matrimonios entero y los folios 1 a 48 de nacimientos. **Lo que
+  queda, y es lo más rico que hay:** los folios 49 a 460 de nacimientos, de 1841 a 1870. Cada
+  partida de nacimiento da el niño, sus padres y **sus cuatro abuelos**.
+
+## Los anuarios del comercio
+
+La Universitat de Barcelona los tiene abiertos, con el texto de cada página por API y sin
+captcha, que es lo raro:
+`https://bipadi.ub.edu/digital/bl/dmwebservices/index.php?q=dmGetItemInfo/anuariocomerc/<id>/json`
+Están el Bailly-Baillière de 1903, 1910 y 1911 y el Anuario-Riera de 1896 a 1908. Faltan
+1879-1902, 1906-1907, 1909 y de 1912 en adelante, que están en la Biblioteca Nacional y solo se
+pueden mirar con un navegador normal.
+
+## Lo que no funciona desde un programa
+
+La Biblioteca Nacional, Prensa Histórica, Bivaldi de la Generalitat Valenciana y el catálogo de
+FamilySearch devuelven error a cualquier cliente automático. Hay que abrirlos a mano, con el
+navegador. Wikimedia Commons corta por exceso de peticiones si se le piden muchas fotos
+seguidas: hay que ir despacio.
