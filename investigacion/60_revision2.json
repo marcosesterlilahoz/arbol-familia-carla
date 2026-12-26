@@ -1,0 +1,596 @@
+{
+ "question": "Segunda revisión de las dos páginas publicadas (web/publicado/arus/datos.js y web/publicado/gomez/datos.js): qué se arregló de la primera revisión, qué está mal ahora y qué falta.",
+ "answer": "De los quince fallos graves de la primera revisión, nueve están arreglados de verdad, cinco a medias y uno no se tocó: los pies de foto cortados a mitad de palabra, que eran nueve y ahora son más de ciento veinte. Lo nuevo y lo peor es que las páginas han crecido y el crecimiento está mal montado: entre la familia y el bloque de vecinos hay un agujero vacío de 7.320 píxeles en arus y 3.590 en gomez, con los rótulos de época y de grupo colgados sobre la nada y tres botones que llevan a una pantalla en blanco, mientras los rótulos que sí tienen gente debajo son los equivocados (los Arús catalanes aparecen bajo «Castillo y Cervera por el Camp de Túria» y los vecinos de 1892-1896 bajo «Las casas de Requena en 1857»); los paneles, las líneas y las bodas están duplicados hasta cuatro veces y se pintan unos encima de otros. En fuentes hay tres errores serios: dos Arús (Isidoro Arús Jube y Miguel Arús Galobardes) están citados a un BOE que no los contiene —lo he abierto entero y el único Arús es Juan Arús Borrás—; Genaro Gómez Martínez, que es el mejor hallazgo de toda la búsqueda porque lleva los dos apellidos del abuelo Felipe, aparece como «escribano» cuando el papel dice que era el juez de primera instancia de Requena; y dos de las tres fuentes de nombres de Requena son papeles de juzgado que la página presenta como si fueran vecindarios: una citación por juegos prohibidos y una sentencia de embargo, las dos prohibidas por las reglas del encargo. Treinta fichas llevan un «Nacido hacia 18xx» que no está en ningún documento, y una madre sale diez años más joven que su hija. El obispado de Cuenca, que es el dato más útil para buscar partidas, está mal en dos de los tres sitios donde se cuenta: las parroquias de Requena no pasaron a Valencia en 1851 sino el 6 de junio de 1957. Hay además una foto repetida en el mismo álbum (p20 y mp05 son la misma litografía), 46 de las 77 fotos de gomez son idénticas a las de arus, 21 fotos del Centre Excursionista llevan una licencia CC BY-NC-ND que exige citar el archivo y no se cita, cinco autores siguen con derechos en España, y el enlace entre las dos páginas está escondido en el móvil. Lo bueno: todas las cifras del INE son exactas, las he vuelto a pedir una a una; el plano de 1905, el censo de Llíria de 1882, el vecindario de 1646 y las tres Gacetas de Benaguasil dicen exactamente lo que la página dice que dicen; y los recuerdos, que eran treinta y cinco repetidos, ya están repartidos bien.",
+ "revision_31_los_quince_graves": [
+  {
+   "n": 1,
+   "item": "gomez F.caps «Por qué llevamos dos apellidos» copiado de arus y hablando de Francisco Arús",
+   "estado": "arreglado",
+   "comprobacion": "Ahora es F.caps[4] y dice «el padre de Felipe se apellidaba Gómez y su madre Martínez, y que el padre de Ángeles se apellidaba Navarro y su madre Cangas». No queda ni un Arús en ese capítulo."
+  },
+  {
+   "n": 2,
+   "item": "gomez F.caps «Un apellido que es una pista» clonado, con Cangas llamado «el de la otra rama»",
+   "estado": "arreglado",
+   "comprobacion": "Reescrito como F.caps[5] «Un apellido raro y tres de los más corrientes». Cangas ya es el de esta rama y las cifras están bien: he vuelto a consultar el INE hoy y Gómez 496.272, Martínez 832.396 y Navarro 176.842 suman 1.505.510, o sea «más de un millón y medio»."
+  },
+  {
+   "n": 3,
+   "item": "gomez F.origen.ap Navarro: el gráfico no se dibujaba porque dos valores eran la palabra «mucho»",
+   "estado": "arreglado",
+   "comprobacion": "Ahora es [[\"En Requena\",18.5],[\"Provincia de Valencia\",8.3],[\"Media de España\",3.6]]: tres números y la misma unidad, así que Math.max ya da un número y las barras salen. Queda un resto menor, que apunto aparte: el gráfico de Cangas de al lado sigue en personas y no en por mil, con el mismo dibujo."
+  },
+  {
+   "n": 4,
+   "item": "Nueve pies de foto cortados a mitad de palabra (e01, e02, e03, e04, e14, e15, e21, e26, e34)",
+   "estado": "NO arreglado, y a peor",
+   "comprobacion": "No se tocó ni uno. e01 sigue en «…Andrés Ripollés y Baranda, 1845-1»; e02, e03 y e04 en «…de M. R.»; e26 en «…Ajuntament de Girona (». Y ahora hay muchísimos más: contando solo los cortes evidentes salen 104 campos entre las dos páginas, y pasan de 120 si se cuentan los títulos cortados en mitad de un nombre propio. Es el punto peor parado de toda la revisión anterior."
+  },
+  {
+   "n": 5,
+   "item": "El BOE citado no contenía a ningún «Gómez Martínez»; la cita juntaba dos anuncios con un solo enlace",
+   "estado": "arreglado a medias",
+   "comprobacion": "La parte buena: el enlace cambió al anuncio de 2023 (BOE-B-2023-9287) y lo he abierto: ahí SÍ está «Gomez Martinez, Dionisio (Herederos de)», en la relación de Requena, finca Y-46.2135-0069. La parte mala: ese anuncio es de ADIF, sobre la renovación de la línea de ferrocarril Buñol-Utiel, y SRC.boeReq lo sigue describiendo como «una línea eléctrica»; y «Navarro Cangas» no está en él, está en el otro anuncio, el de 2024, que la página no enlaza."
+  },
+  {
+   "n": 6,
+   "item": "Privacidad: la página publicaba polígono, parcela, cultivo y referencia catastral",
+   "estado": "arreglado",
+   "comprobacion": "Han desaparecido «polígono 35», «polígono 57» y la referencia catastral, tanto del capítulo como de SRC.boeReq. Queda otra cosa distinta, que cuento como hallazgo nuevo: el nombre completo de Dionisio Gómez Martínez sigue escrito, justo al lado de la frase que dice que no se ponen los nombres completos."
+  },
+  {
+   "n": 7,
+   "item": "«Se llama igual que la abuela» (la maestra María Ángeles Cangas Fernández-Larrínaga)",
+   "estado": "arreglado",
+   "comprobacion": "El capítulo entero ha desaparecido de las dos páginas. He buscado «Cangas Fernández», «maestra» y el BOE de 1945 en los dos ficheros: no queda nada. La pregunta sobre el apellido Cangas sigue, bien formulada: «El apellido Cangas también es raro, unas 430 personas. Es asturiano y gallego de origen. ¿Se sabe cómo llegó a la familia?»"
+  },
+  {
+   "n": 8,
+   "item": "Luis Arús Rodríguez: fuente que no acredita nada y, a la vez, dibujado dentro del árbol",
+   "estado": "arreglado a medias",
+   "comprobacion": "La privacidad, arreglada: P.luisA ya no existe, no está en F.pos ni en F.col, el panel «Los hermanos Arús Rodríguez» tiene los tres de verdad (aurelio, anaMaria, abuelo1) y la pregunta 13 es exactamente la que pedía la revisión. La fuente, no: he abierto la ficha de Trencadís y solo da «Tarrasa información — 13 Juny 1957 — Terrassa», mientras el capítulo sigue diciendo «en una lista del sindicato textil» y «Sale una sola vez»."
+  },
+  {
+   "n": 9,
+   "item": "F.limite contradecía al primer capítulo en las dos páginas",
+   "estado": "arreglado",
+   "comprobacion": "Ya no dice «todavía no sabemos de qué pueblos viene la familia»; ahora separa lo que se sabe de la familia y lo que son vecinos. Pero se arregló escribiendo el mismo párrafo, palabra por palabra, en las dos páginas, y cada una tendría que decir algo distinto: lo apunto como hallazgo nuevo."
+  },
+  {
+   "n": 10,
+   "item": "«cuatro abuelos y ocho bisabuelos» en páginas que enseñan dos y cuatro",
+   "estado": "arreglado a medias",
+   "comprobacion": "En gomez está bien del todo: «su madre Ana María y sus abuelos maternos, Felipe y Ángeles […] cuatro bisabuelos […] La otra mitad de la familia, los Arús y los Castillo, tiene su propia página». En arus el párrafo 2 ya dice «cuatro bisabuelos», pero el párrafo 1 sigue diciendo «sus padres y sus cuatro abuelos» en una página con dos. Y las preguntas de las dos siguen hablando de «los cuatro abuelos» y «los ocho bisabuelos»."
+  },
+  {
+   "n": 11,
+   "item": "Martínez dado como tercer apellido de España cuando es el sexto",
+   "estado": "arreglado",
+   "comprobacion": "Ahora dice «El sexto apellido más frecuente de España, y el más corriente de los ocho». Lo he vuelto a comprobar en el widget del INE: Martínez 832.396 de primer apellido, por detrás de García, Rodríguez (939.214), González, Fernández y López."
+  },
+  {
+   "n": 12,
+   "item": "Los 35 recuerdos idénticos en las dos páginas, y mal repartidos",
+   "estado": "arreglado",
+   "comprobacion": "Ahora arus tiene 14 y gomez 23, y solo coinciden dos: «El frío de arriba y la huerta templada de abajo» y «La marcha a la ciudad», que son precisamente los dos que hablan de los dos pueblos a la vez. El reparto es el que pedía la revisión. De ese mismo punto quedan sin arreglar las otras dos partes: las fotos repetidas (eran 33, ahora son 46) y las preguntas (eran 10 de 13, siguen siendo 10)."
+  },
+  {
+   "n": 13,
+   "item": "Recuerdos puestos en boca de los abuelos de Carla que nadie ha contado",
+   "estado": "arreglado a medias",
+   "comprobacion": "El de la Fiesta de la Vendimia ya no dice «Los abuelos la recuerdan», dice «Quien lo vivió lo recuerda»; el del mortero pasó de «Muchos abuelos reconocen» a «Mucha gente de allí reconoce». Pero el de las cuevas de la Villa sigue igual que estaba: «Quien vivió allí de niño se acuerda del frío que salía de la escalera». Y el «Patio del Mercado del Arrabal» sigue sin estar en la fuente citada."
+  },
+  {
+   "n": 14,
+   "item": "«Aviso importante: Benaguasil NO es una de las ocho acequias…», nota interna dentro del texto",
+   "estado": "arreglado",
+   "comprobacion": "El «Aviso importante» y el NO en mayúsculas han desaparecido, y la coletilla de la Zurra («Conviene saberlo para no atribuirlas a los abuelos de joven») también. Queda la frase mal construida, «Benaguasil no es una de las ocho acequias», que es cosa menor y la apunto aparte."
+  },
+  {
+   "n": 15,
+   "item": "Las dos páginas no se enlazaban entre sí y no había un índice",
+   "estado": "arreglado a medias",
+   "comprobacion": "Cada index.html tiene ya en el <nav> el enlace a la otra, con el texto que pedía la revisión, y además se añadió noindex,nofollow,noarchive, que estaba muy bien pensado. Pero estilo.css lo esconde con @media(max-width:860px){.otra{display:none}}, o sea en todos los móviles, que es donde va a leerlo la familia; y sigue sin existir web/publicado/index.html."
+  }
+ ],
+ "hallazgos": [
+  {
+   "gravedad": "alta",
+   "pagina": "arus y gomez",
+   "donde": "F.pos, F.eras, F.grupos, F.ir y el botón «Ver todo»",
+   "problema": "El árbol tiene un agujero vacío enorme en el medio, y los rótulos que lo encabezan no están sobre nadie. En arus las personas ocupan y=480..1780 (la familia) y y=9100..11070 (los vecinos): entre medias hay 7.320 píxeles sin una sola ficha. En gomez el hueco va de 1780 a 5370, 3.590 píxeles. Y en ese vacío están colocados los rótulos: en arus, tres épocas «Entre 1851 y 1958» (y=2430, 4220, 6540), tres grupos «Los Arús que hemos encontrado» (y=2450, 4240, 6560) y tres botones «Todos los Arús» (y=2900, 4690, 7010); en gomez, la época «Vecinos con nuestros apellidos» (2430), el grupo «Las otras casas del pueblo» (2450) y el botón «Las otras casas» (2900). Quien pulse cualquiera de esos botones se queda mirando una pantalla en blanco. Además los rótulos que sí tienen gente debajo son los equivocados: en arus, «Castillo y Cervera por el Camp de Túria» (y=8880) encabeza a los Arús catalanes (y=9100), y los Castillo y Cervera están 1.100 px más abajo; en gomez, «Las casas de Requena en 1857» y la época «En 1857» (y=5130/5150) encabezan a los vecinos de 1892, 1893 y 1896, y la gente que sí es del padrón de 1857 (y=7720..9160) se queda sin rótulo. Y «Ver todo» usa F.frente (8770 en arus, 5040 en gomez), así que centra la vista justo en el hueco.",
+   "arreglo_propuesto": "Subir el bloque de vecinos hasta justo debajo de la familia y dejar un solo rótulo por bloque, en su sitio. En arus: restar 6.400 a la Y de todas las fichas a_*, c_*, l_* y b_* (a_vicenc/a_maria/a_jaime/a_francisco pasan de 9100 a 2700; a_joan de 9480 a 3080; a_ramon/a_juan/a_miguel/a_isidoro de 10010 a 3610; c_vicenteC/c_miguelC/c_bautistaC de 10010 a 3610; c_miguel/c_juanb de 10540 a 4140; l_* de 10540 a 4140 y de 11070 a 4670; b_* de 11070 a 4670); poner F.mundo en [2799,5220] y F.frente en 2100. F.eras pasa a: [[460,\"Los bisabuelos\"],[880,\"Los abuelos\"],[1320,\"Los padres\"],[1760,\"Carla y Pablo\"],[2350,\"Vecinos con nuestros apellidos: no está probado que sean familia\"]]. F.grupos pasa a: [[698,384,\"Los Arús\",\"#6d2a45\"],[1512,384,\"Los Castillo\",\"#1d5a78\"],[999.5,2520,\"Los Arús de la provincia de Barcelona, 1850-1958\",\"#7d7169\"],[1632,3430,\"Los Cervera del campo de Benaguasil, 1905\",\"#7d7169\"],[1500,3960,\"Castillo y Cervera por el Camp de Túria, 1646-1911\",\"#7d7169\"]]. F.ir pasa a: [[\"Los padres\",1472,1520],[\"Los abuelos\",1105,1080],[\"Los Arús\",698,640],[\"Los Castillo\",1512,640],[\"Carla y Pablo\",1472,1940],[\"Los otros Arús\",999.5,2700],[\"Las otras casas de Benaguasil y Llíria\",1500,4140]]. En gomez: restar 2.900 a la Y de todas las fichas q_* y r_* (q_nicolasa 5370→2470, q_elisa/q_jose/q_fco/q_carmen 5750→2850, q_tomas/q_salva 6280→3380, q_ocho 6660→3760, q_* de 7190→4290, r_isidro/r_agustina 7720→4820, r_h* 8100→5200, r_antonio… 8630→5730, r_aniceto… 9160→6260); F.mundo [2188,6810], F.frente 2100; F.eras [[460,\"Los bisabuelos\"],[880,\"Los abuelos\"],[1320,\"Los padres\"],[1760,\"Carla y Pablo\"],[2350,\"Vecinos con nuestros apellidos: no está probado que sean familia\"],[4750,\"El padrón de Requena de 1857\"]]; F.grupos [[487,384,\"Los Gómez\",\"#a35c16\"],[1301,384,\"Los Navarro\",\"#4c7638\"],[894,2390,\"Vecinos de Requena y Utiel en los papeles del Estado, 1892-1896\",\"#7d7169\"],[994,4770,\"Las casas del padrón de Requena de 1857\",\"#7d7169\"]]; F.ir [[\"Los padres\",1158,1520],[\"Los abuelos\",894,1080],[\"Los Gómez\",487,640],[\"Los Navarro\",1301,640],[\"Carla y Pablo\",1158,1940],[\"Vecinos de 1892-1896\",894,2600],[\"El padrón de 1857\",994,5000]].",
+   "quote": "\"eras\": [[2430,\"Entre 1851 y 1958\"],[4220,\"Entre 1851 y 1958\"],[6540,\"Entre 1851 y 1958\"],[8860,\"Entre 1646 y 1911\"]] — y la primera ficha de esa zona está en y=9100",
+   "url": ""
+  },
+  {
+   "gravedad": "alta",
+   "pagina": "arus y gomez",
+   "donde": "F.panel, F.lin y F.bodas",
+   "problema": "Hay bloques repetidos literalmente, y el dibujo los pinta encima de sí mismos: los rectángulos salen más oscuros y los rótulos aparecen dos, tres y hasta cuatro veces superpuestos (en SVG, un <text> repetido se ve emborronado). En arus, F.panel tiene 27 entradas pero solo 11 distintas: [a_vicenc,a_maria,a_joan] «La casa de Castellar del Vallès» aparece 4 veces, [a_jaime,a_francisco] «Los hermanos Arús Font» 4 veces, [a_ramon,a_juan,a_miguel,a_isidoro] «Y uno en Valencia» 4 veces, [c_vicenteC,c_miguelC,c_bautistaC] 3 veces y [c_miguel,c_juanb] 3 veces. F.lin repite 4 veces [\"a_vicenc+a_maria\",\"a_joan\",1] y F.bodas repite 4 veces [\"a_vicenc\",\"a_maria\",1]. En gomez, F.panel repite los tres bloques de 1892-1896, F.lin repite cinco líneas y F.bodas repite [\"q_tomas\",\"q_salva\",1].",
+   "arreglo_propuesto": "Dejar una sola copia de cada uno. En arus, F.panel debe quedar en estas 11 entradas y ninguna más: los padres de Francisco; los padres de Concepción; los hermanos Arús Rodríguez; las hermanas Castillo Cervera; los hermanos Arús Castillo; Carla y Pablo; La casa de Castellar del Vallès; Los hermanos Arús Font; Y uno en Valencia; Los Cervera del campo, en el plano de 1905; Y dos que mandaron en el pueblo; Los Castillo Cervera de Llíria, en 1882; Y en 1911 seguían allí; Cuatro casas de 1646. F.lin de arus debe terminar en [\"a_vicenc+a_maria\",\"a_joan\",1] una sola vez (10 líneas de familia + 1). F.bodas de arus debe quedar en 5 entradas: bis1+bis2, bis3+bis4, abuelo1+abuela1, javier+anaM, a_vicenc+a_maria. En gomez, F.panel baja de 17 a 14 entradas (quitar los índices 9, 10 y 11, que repiten los 6, 7 y 8), F.lin baja de 23 a 18 (quitar las cinco repeticiones de q_nicolasa→q_elisa/q_jose/q_fco/q_carmen y q_tomas+q_salva→q_ocho) y F.bodas baja de 9 a 8 (una sola vez q_tomas+q_salva).",
+   "quote": "\"panel\": [ … [\"a_vicenc\",\"a_maria\",\"a_joan\"],\"#7d7169\",\"La casa de Castellar del Vallès\"] × 4 …",
+   "url": ""
+  },
+  {
+   "gravedad": "alta",
+   "pagina": "arus",
+   "donde": "P.a_isidoro y P.a_miguel, y SRC.cornella58",
+   "problema": "Dos personas están citadas a un documento que no las contiene. He descargado el BOE núm. 100 de 26 de abril de 1958, páginas 3630-3633 (el enlace de SRC.cornella58) y he buscado en las cuatro páginas: el único Arús es «26 D. Juan Arus Borrás», en la relación de propietarios de Cornellà de Llobregat. No aparece ningún «Isidoro Arús Jube», ni ningún «Miguel Arús Galobardes», ni la palabra «Jube», «Galobardes» o «Santa Coloma». Las dos fichas dicen «De dónde lo sabemos: Propietarios de Cornellà de Llobregat, 1958» y dan esa cita literal, que es de otro hombre. Es lo más grave que puede pasarle a una página que presume de citar cada dato.",
+   "arreglo_propuesto": "O se pone el documento verdadero de cada uno, con su enlace y su página, o se quitan las dos fichas. Si no aparece la fuente, borrar P.a_isidoro y P.a_miguel, sus entradas de F.pos y F.col, y dejar el panel «Y uno en Valencia» con dos nombres: [[\"a_ramon\",\"a_juan\"],\"#7d7169\",\"Un Arús en Valencia y un propietario en Cornellà\"].",
+   "quote": "\"a_isidoro\": { \"n\": \"Isidoro Arús Jube\", … \"s\": [\"cornella58\"] } — y en el PDF solo está «26 D. Juan Arus Borrás»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1958/100/B03630-03633.pdf"
+  },
+  {
+   "gravedad": "alta",
+   "pagina": "gomez",
+   "donde": "P.r_genaro y SRC.requena1859",
+   "problema": "El oficio y el sitio están cambiados. He abierto la página 3 del Boletín Oficial de la Provincia de Valencia de 21 de abril de 1859 y el texto dice: «Núm. 1,159. D. Genaro Gómez Martínez, juez de primera instancia del partido de Requena. […] Dado en Requena á 19 de Abril de 1859.=Genaro Gómez Martínez.=Por su mandado, Isidoro de Escobar.» O sea: Genaro Gómez Martínez era el JUEZ, y el escribano era Isidoro de Escobar, el otro nombre de la cita. La ficha le pone «Trabajo: escribano» y el título de la fuente dice «firma en el Ayuntamiento de Requena», cuando es el Juzgado de primera instancia. Y le pone «Nacido hacia 1839», lo que le daría 20 años siendo juez de partido: imposible. Encima es el hallazgo más valioso de toda la página (lleva los dos apellidos del abuelo Felipe, Gómez Martínez, en el mismo pueblo) y está escondido al final, en «Otros vecinos de Requena».",
+   "arreglo_propuesto": "P.r_genaro pasa a: {\"n\":\"Genaro Gómez Martínez\",\"fem\":0,\"rel\":\"juez de primera instancia de Requena\",\"cer\":\"prob\",\"y\":\"\",\"mote\":\"Requena, 1859\",\"d\":[[\"Trabajo\",\"juez de primera instancia del partido de Requena\"],[\"Cuándo\",\"abril de 1859\"]],\"p\":[\"Es el único hombre que hemos encontrado con los dos apellidos del abuelo Felipe, Gómez y Martínez, en Requena y en papel. Firmaba los edictos del Juzgado del partido en abril de 1859.\",\"Ojo con una cosa: los jueces de partido eran destinados de fuera, así que ser juez en Requena no quiere decir ser de Requena. Es un hilo para tirar, no una prueba.\"],\"s\":[\"requena1859\"],\"r\":[]}. En SRC.requena1859, cambiar \"t\" por \"Genaro Gómez Martínez, juez de Requena, 1859\" y \"q\" por \"D. Genaro Gómez Martínez, juez de primera instancia del partido de Requena […] Dado en Requena á 19 de Abril de 1859\". Y sacarlo del panel «Otros vecinos de Requena» para darle su propio panel: [[\"r_genaro\"],\"#a35c16\",\"Los dos apellidos del abuelo Felipe, en Requena, en 1859\"].",
+   "quote": "\"r_genaro\": { \"n\": \"Genaro Gómez Martínez\", \"rel\": \"escribano\", \"y\": \"Nacido hacia 1839\" }",
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=37979&view=general&lang=es&page=3"
+  },
+  {
+   "gravedad": "alta",
+   "pagina": "gomez",
+   "donde": "P.q_atanasio, P.q_atanasio2, P.q_juan, P.q_nicolasa y sus cuatro hijos; SRC.gaz1892 y SRC.gaz1896",
+   "problema": "Dos de las tres fuentes de nombres de la página son papeles de juzgado, y la página no lo dice. (1) La Gaceta de 16 de enero de 1892 es un edicto del Juzgado de Motilla del Palancar que cita a «Atanasio Navarro Sancho, vecino de Utiel; Vicente Jiménez Pardo, de Requena; […] Juan Troy Tomás, de Requena» para que comparezcan «á declarar en el correspondiente juicio de faltas, por estar así mandado en la causa que se les ha seguido en este Juzgado sobre JUEGOS PROHIBIDOS». (2) La Gaceta de 31 de diciembre de 1896 es una sentencia de juicio ejecutivo por 30.000 pesetas contra Elisa, José, Francisco y Carmen García de Leonardo é Ibáñez y su madre viuda Nicolasa Ibáñez y Plandolid, en rebeldía, que manda «seguir la ejecución adelante hasta hacer trance y remate de los bienes embargados». La página los presenta como «Otros vecinos de la comarca» y «Una viuda de Requena y sus cuatro hijos», sin decir nada: quien pulse «Abrir la página original» se encuentra con una causa por juego y con un embargo. El encargo lo prohíbe con todas las letras: «Nada de esquelas, juicios, multas, muertes de guerra ni enfermedades en el material para la página».",
+   "arreglo_propuesto": "Quitar de la página las siete fichas que salen de esos dos pleitos (q_atanasio, q_atanasio2, q_juan, q_nicolasa, q_elisa, q_jose, q_fco, q_carmen), con sus entradas de F.pos, F.col, F.lin, F.panel y F.bodas, y borrar SRC.gaz1892 y SRC.gaz1896 de SRC y de F.fuentes. Si se quiere conservar el caso de la casa de Utiel (q_tomas, q_salva, q_ocho), que es un expediente de cambio de apellido y no un pleito contra nadie, se queda: pero hay que cambiar q_emilio, que no está en la Gaceta de 1896 sino en la de 1893, firmando ese mismo expediente, y no era «juez municipal». Si se conserva, P.q_emilio pasa a {\"n\":\"Emilio García y Claramunt\",\"fem\":0,\"rel\":\"juez de primera instancia de Requena\",\"cer\":\"prob\",\"y\":\"\",\"mote\":\"Requena, 1893\",\"d\":[[\"Trabajo\",\"juez de primera instancia del partido de Requena, en funciones\"]],\"p\":[\"Es quien firmó en Requena, el 20 de julio de 1893, el expediente de la casa de Utiel que se cuenta más arriba.\"],\"s\":[\"gaz1893\"],\"r\":[]}.",
+   "quote": "«para que […] comparezcan ante el Juzgado municipal de esta villa á declarar en el correspondiente juicio de faltas, por estar así mandado en la causa que se les ha seguido en este Juzgado sobre juegos prohibidos»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1892/016/A00173-00179.pdf"
+  },
+  {
+   "gravedad": "alta",
+   "pagina": "arus y gomez",
+   "donde": "El campo «y» («Nacido hacia…») de casi todas las fichas de vecinos, y el campo «d» de cada una",
+   "problema": "Las fichas muestran en grande, encima del nombre, una fecha de nacimiento que en la mayoría de los casos no sale de ningún documento. He comprobado los papeles uno a uno: el BOE de 1958 no da la edad de Juan Arús Borrás («hacia 1915»); la Gaceta de 1933 no da la de Ramón Arús Net («hacia 1913»); la Gaceta de 1905 no da la de Juan Bautista Cervera Arrué («hacia 1865»); la de 1897 no da la de Miguel Cervera Durá («hacia 1860»); el plano de 1905 no da ni la edad ni el oficio de Vicente, Miguel y Bautista Cervera («hacia 1860», «labrador»); la Gaceta de 1896 no da ninguna edad de los García de Leonardo («hacia 1875, 1876, 1880, 1882»); la de 1892 no da la de los tres citados («hacia 1870»); la enciclopedia catalana no da las de los padres del poeta («hacia 1862» y «hacia 1865»). Y en los censos electorales la edad es un TECHO, no una media: para votar en 1882 había que tener 25 años, así que los seis de Llíria nacieron ANTES de 1857, no «hacia 1857»; y para 1911 el tope son 25 años también, o sea antes de 1886, no «hacia 1888». La propia ficha de l_manuel lo dice bien en el texto («así que nació antes de 1857») y mal en el rótulo.",
+   "arreglo_propuesto": "Donde el papel no dé la edad, dejar \"y\" vacío (\"\") y quitar la línea [\"Nació\",\"hacia …\"] de \"d\". Donde el dato venga de un censo electoral, escribir el techo: en los seis de Llíria de 1882, \"y\":\"Nacido antes de 1857\" y [\"Nació\",\"antes de 1857, porque en 1882 ya votaba y hacían falta 25 años\"]; en los dos de 1911, \"y\":\"Nacido antes de 1886\" y [\"Nació\",\"antes de 1886, porque en 1911 ya estaba en el censo electoral\"]. Las únicas fechas que se sostienen y se quedan: a_joan (Castellar del Vallès, 1 de enero de 1891, según la Gran Enciclopèdia Catalana), q_tomas (37 años en julio de 1893, luego hacia 1856) y los del padrón de Requena de 1857, que sí trae la edad de cada vecino.",
+   "quote": "\"y\": \"Nacido hacia 1857\" (los seis de Llíria) frente a \"Para votar en 1882 había que tener veinticinco años, así que nació antes de 1857.\"",
+   "url": ""
+  },
+  {
+   "gravedad": "alta",
+   "pagina": "gomez",
+   "donde": "P.q_nicolasa frente a P.q_elisa, P.q_jose, P.q_fco y P.q_carmen; F.panel «La casa de la viuda Nicolasa, 1896»",
+   "problema": "El panel pinta a una madre más joven que sus hijos. Nicolasa Ibáñez y Plandolid sale con «Nacida hacia 1865» y sus cuatro hijos con «hacia 1875», «hacia 1876», «hacia 1880» y «hacia 1882». Eso la haría madre a los diez años. Se ve de un vistazo en el árbol, porque los cuatro cuelgan de ella con línea de descendencia. Ninguna de las cinco fechas está en el documento.",
+   "arreglo_propuesto": "Si se conservan estas fichas (ver el punto del pleito de 1896, que recomienda quitarlas), poner \"y\":\"\" en las cinco y, en \"d\", solo lo que dice el papel: en q_fco y q_carmen, [\"Edad\",\"menor de edad en 1896\"]; en q_jose, [\"Trabajo\",\"estudiante\"]; en q_elisa, [\"Trabajo\",\"sus labores\"]; en q_nicolasa, [\"Estado\",\"viuda\"].",
+   "quote": "\"q_nicolasa\": { \"y\": \"Nacida hacia 1865\" } y \"q_elisa\": { \"y\": \"Nacida hacia 1875\" }",
+   "url": ""
+  },
+  {
+   "gravedad": "alta",
+   "pagina": "arus y gomez",
+   "donde": "F.album: los campos t, c, y, a de más de 120 fichas",
+   "problema": "Los textos del álbum siguen cortados a mitad de palabra, que es lo que la primera revisión puso como fallo número cuatro. No se arregló ninguno, y ahora hay muchos más: contando solo los cortes evidentes salen 104 campos, y pasan de 120 si se añaden los títulos que acaban en « :» o en mitad de un nombre propio. Se ven todos: app.js imprime el pie como [a.y, a.c, a.a && 'Foto: '+a.a].join('. '). Ejemplos de lo que lee la familia: el año de tres mapas dice «1951 (hoja 695 'Liria'; hay ta», «1950 (ano de edicion de la min» y «siglo XVIII (la Biblioteca Val»; veinte fotos de Requena acreditan a «Biblioteca Valenciana Digital, dominio»; seis a «Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional»; tres a «Venancio Gombau (1861-1929), en «Por la España desconocida», de M. R.»; una a «Fons Fotografia Unal (ficha: «Unal Alá, Amís»). Ajuntament de Girona (»; y la primera foto de la página, la de portada, se titula «Benaguasil, desde la Pobla de».",
+   "arreglo_propuesto": "Recortar nada: completar. Los más visibles, uno a uno. benaguasil.t → «Benaguasil, vista desde la Pobla de Vallbona». p29.t → «Benaguasil desde el aire, vuelo americano Serie B (1956-1957): el casco viejo y la huerta». e01.a → «Anónimo, s. XIX. Colección Ripollés (Andrés Ripollés y Baranda, 1845-1920). Biblioteca Regional de Madrid». e07 a e12 .a → «Anónimo, s. XIX. Colección Ripollés. Biblioteca Regional de Madrid». e02, e03 y e04 .a → «Venancio Gombau (1861-1929), en «Por la España desconocida», de Maurice Legendre. Biblioteca Digital de Castilla y León». e13, e16 y e21 .a → «No consta. Archivo de la Diputación Provincial de Cáceres» (e21, de Castellón). e14.a → «Colección de la Diputación Provincial de Cáceres». e23.a → «Muñoz (fotógrafo). Archivo de la Diputación Provincial de Castellón». e26.a → «Fons Fotografia Unal. Ajuntament de Girona (CRDI)». e30 y e31 .a → «Desconocido. Ajuntament de Girona (CRDI)». e13.t → «Mercado en la Plaza Mayor de Plasencia». e19.t → «Mujeres con cántaros cerca de un pozo». e20.t → «Dos pastores junto a un macho cabrío». e21.t → «Sant Mateu. Bodega cooperativa en tiempo de vendimia». hu16, hu17, hu18 y hu20 .a → acabar en «dominio público». p01 a p20 .a → «Biblioteca Valenciana Digital, dominio público». p21.t → «Rondalla de Mayos hacia 1925. La Villa de Requena, arco de Paniagua» y .a → «Archivo Municipal de Requena, CC BY-SA 4.0». p25.t → «Requena desde el aire, vuelo americano Serie B (1956-1957): La Villa y el ensanche». p02.y → «probablemente primer tercio del siglo XX». dc03.y → «entre 1750 y 1830». mp06.y → «1951». mp07.y → «1951». mp08.y y mp09.y → «1950». mp10.y → «siglo XVIII». mp01.t → «Planimetría del término de Requena, Instituto Geográfico y Estadístico, 1903». mp02.t → «Planimetría del término de Benaguasil, Instituto Geográfico y Estadístico, 1905». mp11.t → «Mapa geográfico del Reyno de Valencia, dividido en sus trece gobernaciones o partidos». mp04.t → «El Reyno de Valencia dividido en sus dos goviernos, 1752». Y, sobre todo, buscar de dónde sale el corte: los cortes caen en 60, 69, 70 y 75 caracteres, así que hay un truncado en el guion que genera los datos; mientras no se quite, volverá a pasar.",
+   "quote": "\"y\": \"1950 (ano de edicion de la min\"",
+   "url": ""
+  },
+  {
+   "gravedad": "alta",
+   "pagina": "arus",
+   "donde": "P.b_gomes, P.b_vicent, P.b_viuda, P.b_miguel; F.panel «Cuatro casas de 1646»; F.grupos; SRC.benag1646",
+   "problema": "Cuatro personas están en la página equivocada, bajo el rótulo equivocado, y de un pueblo que no es el que parece. (1) Se llaman Miguel Gomes, Vicent Martines, la viuda de Batiste Martines y Miguel Martines: son GÓMEZ y MARTÍNEZ, los apellidos de la rama materna, y están en la página de los Arús y los Castillo, bajo el rótulo «Castillo y Cervera por el Camp de Túria». (2) El propio SRC.benag1646 reconoce que el vecindario es el de La Pobla de Vallbona («als. de Beniguacil»), y lo he confirmado leyendo el manuscrito: la cabecera dice «del Justicia y Jurats de la Vila de la Pobla de Vallbona als. de Benieguacil», tres de noviembre de 1646. Pero en las fichas no aparece la palabra «Pobla» por ninguna parte: el lector cree que está viendo casas de Benaguasil. (3) La explicación que se da de la abreviatura es inventada y además se contradice sola: «Jh.» no puede querer decir «Jaume» (es un nombre de pila) y a la vez «casa», y de hecho va delante de todas las entradas, incluida «Jh. Viuda de Batiste martines».",
+   "arreglo_propuesto": "Mover las cuatro fichas a la página de los Gómez, donde les tocan los apellidos, y decir de qué pueblo son. El panel pasa a [[\"b_miguel\",\"b_viuda\",\"b_vicent\",\"b_gomes\"],\"#7d7169\",\"Martines y Gomes en La Pobla de Vallbona, 1646\"]. En cada ficha, \"mote\":\"La Pobla de Vallbona, 1646\". Y la nota de b_miguel pasa a: «Sale en el vecindario de 1646, escrito a la valenciana. Delante de cada vecino hay una abreviatura, «Jh.», que se repite en toda la lista y marca una casa; no sabemos con seguridad qué palabra abrevia, así que no la traducimos.» Añadir en la ficha de b_gomes: «La Pobla de Vallbona se llamaba entonces «la Pobla de Benaguasil»: son dos pueblos pegados, pero no el mismo.»",
+   "quote": "\"p\": [\"Sale en el vecindario de 1646, escrito a la valenciana: «Jh.» delante quiere decir «Jaume», o sea casa.\"]",
+   "url": "https://www.raicesreinovalencia.com/sala/censos/manuscritos/1646/benaguacil_1646.pdf"
+  },
+  {
+   "gravedad": "alta",
+   "pagina": "arus y gomez",
+   "donde": "arus F.caps[10] y gomez F.caps[7] «Dos reinos, sesenta kilómetros», frente a gomez F.caps[6] «Un aviso para quien vaya a buscar»",
+   "problema": "El dato más útil de toda la página para quien vaya a buscar partidas está mal en dos de los tres sitios donde se cuenta, y la página de los Gómez se contradice en dos capítulos seguidos. Requena pasó de la provincia de Cuenca a la de Valencia en 1851, pero sus parroquias siguieron dependiendo del OBISPADO DE CUENCA hasta el 6 de junio de 1957, cuando el territorio de Requena-Utiel pasó al arzobispado de Valencia. El capítulo 6 de gomez lo dice bien («hasta mediados del siglo XX») y el 7, justo debajo, dice «y sus parroquias al obispado de Cuenca» como si hubiera acabado en 1851. En arus solo está la versión mala. Quien se fíe de ella buscará en Valencia los bautismos de 1860 o de 1900 y no los encontrará: están en Cuenca.",
+   "arreglo_propuesto": "En los dos capítulos «Dos reinos, sesenta kilómetros», sustituir el párrafo 1 por: «Hay un detalle que a primera vista no se ve y que lo cambia todo. Hasta 1851, Requena no era valenciana: pertenecía a Castilla, a la provincia de Cuenca. Benaguasil, en cambio, siempre fue del Reino de Valencia. Y hay más: aunque en 1851 Requena pasó a la provincia de Valencia, sus parroquias siguieron siendo del obispado de Cuenca hasta el 6 de junio de 1957. O sea que los libros de bautismos de Requena de todo el siglo XIX y de media parte del XX se llevaban desde Cuenca.» En gomez F.caps[6], párrafo 1, poner la fecha exacta: «Requena pasó de la provincia de Cuenca a la de Valencia en 1851. Pero sus parroquias siguieron dependiendo del obispado de Cuenca hasta el 6 de junio de 1957.»",
+   "quote": "\"Hasta 1851, Requena no era valenciana: pertenecía a Castilla, a la provincia de Cuenca, y sus parroquias al obispado de Cuenca.\"",
+   "url": "https://www.catholic-hierarchy.org/diocese/dcues.html"
+  },
+  {
+   "gravedad": "alta",
+   "pagina": "gomez",
+   "donde": "F.caps[8] «Hasta dónde se podría llegar», párrafo 2",
+   "problema": "Dice que no hay nada en internet, y la propia página se desmiente dos secciones más abajo. El padrón de Requena de 1857, con sus 352 páginas casa por casa, está escaneado y abierto en la web de la Diputación de Valencia: es SRC.padron1857, la fuente de dieciocho de las personas de esta misma página. Y además el Ayuntamiento de Requena tiene colgados, gratis y en PDF, los registros civiles de nacimientos, matrimonios y defunciones de 1837 a 1870, que es justo donde hay que empezar. Decirle a la familia que tiene que ir al pueblo cuando puede mirarlo esta noche desde el sofá es el peor consejo de la página.",
+   "arreglo_propuesto": "Sustituir el párrafo por: «O sea que, si la familia es de Requena y los papeles acompañan, se podría llegar casi al siglo XVI. Cinco siglos. Y no hace falta empezar yendo al pueblo: el Ayuntamiento de Requena tiene escaneados y gratis, en tres PDF, los registros civiles de nacimientos, matrimonios y defunciones de 1837 a 1870, y la Diputación de Valencia tiene colgado el padrón de 1857 entero, casa por casa. Una partida de nacimiento nombra al niño, a sus padres y muchas veces a los cuatro abuelos: con un solo nombre y una fecha aproximada se puede subir dos generaciones de golpe. Los libros de la parroquia, los anteriores a 1837, sí hay que ir a verlos.» Y añadir a SRC una entrada nueva: \"regcivil\": {\"t\":\"El registro civil de Requena, 1837-1870, escaneado y gratis\",\"c\":\"el Ayuntamiento de Requena\",\"d\":\"Tres PDF con los nacimientos, los matrimonios y las defunciones, publicados por el archivo municipal\",\"q\":\"Registro Civil de Requena 1837-1870: nacimientos, matrimonios y defunciones\",\"u\":\"https://requena.es/sites/www.requena.es/files/Departamentos/archivo/registrocivil/registros.html\"}, meterla en F.fuentes y citarla en este capítulo.",
+   "quote": "\"Está todo en la parroquia y en el archivo del pueblo, no en internet, pero existe.\"",
+   "url": "https://requena.es/sites/www.requena.es/files/Departamentos/archivo/registrocivil/registros.html"
+  },
+  {
+   "gravedad": "alta",
+   "pagina": "gomez",
+   "donde": "SRC.boeReq (campos d, q y u) y F.caps[0] párrafo 2",
+   "problema": "La ficha de la fuente describe un documento y enlaza otro. He abierto el enlace: BOE-B-2023-9287 es el anuncio de ADIF sobre la «Renovación Integral de la Línea en el Tramo: Buñol-Utiel. Plataforma y Vía» (BOE núm. 76, de 30 de marzo de 2023, páginas 14616-14619), o sea una obra de FERROCARRIL, no «una línea eléctrica». En ese documento sí está, en la relación de Requena, «Gomez Martinez, Dionisio (Herederos de)»: ese dato es bueno y ahora por fin tiene enlace. Lo que NO está en ese documento es «Navarro Cangas»: eso sale en otro anuncio, el de la línea eléctrica de 400 kV Platea-Requena de Red Eléctrica (BOE-B-2024-39399, de 31 de octubre de 2024), que la página no enlaza. Así que la cita literal de SRC junta dos papeles distintos bajo un solo enlace, y la descripción es del papel que no se enlaza.",
+   "arreglo_propuesto": "Partir la fuente en dos. SRC.boeReq pasa a: {\"t\":\"Unos herederos de Dionisio Gómez Martínez, con tierras en Requena\",\"c\":\"un anuncio del BOE\",\"d\":\"Boletín Oficial del Estado núm. 76, de 30 de marzo de 2023, páginas 14616 a 14619. Anuncio de ADIF sobre la renovación de la línea de ferrocarril Buñol-Utiel, con la relación de fincas por las que pasa la obra\",\"q\":\"Gomez Martinez, Dionisio (Herederos de) — término municipal de Requena\",\"u\":\"https://www.boe.es/diario_boe/txt.php?id=BOE-B-2023-9287\"}. Y añadir SRC.boeReq2: {\"t\":\"Un apellido Navarro Cangas en el término de Requena\",\"c\":\"otro anuncio del BOE\",\"d\":\"Boletín Oficial del Estado núm. 263, de 31 de octubre de 2024. Anuncio de Red Eléctrica sobre la línea de 400 kV Platea-Requena, con la relación de fincas afectadas\",\"q\":\"Navarro Cangas — viña de secano, término de Requena\",\"u\":\"https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-39399\"}. Poner las dos en F.caps[0].s y en F.fuentes. En el párrafo 2, cambiar «El Estado publica, cuando se hace una obra, la lista de las fincas que atraviesa. En dos de esas listas, de 2023 y 2024,» por «Cuando se hace una obra grande, el Estado publica en el BOE la lista de las fincas por las que va a pasar. En dos de esas listas —la del ferrocarril Buñol-Utiel, de 2023, y la de una línea eléctrica hasta Requena, de 2024—».",
+   "quote": "\"d\": \"Boletín Oficial del Estado. Expedientes de una línea eléctrica que cruza el término de Requena, con la relación de fincas afectadas (2023 y 2024)\"",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2023-9287"
+  },
+  {
+   "gravedad": "alta",
+   "pagina": "gomez",
+   "donde": "F.caps[0] «Requena, y esta vez con papeles», párrafos 2 y 3, y SRC.boeReq.q",
+   "problema": "PRIVACIDAD, y además la página se desdice en la misma frase. El párrafo dice «No ponemos aquí ni los nombres completos ni dónde está cada finca, porque puede tratarse de gente viva» y dos líneas antes ha escrito «los herederos de un Dionisio Gómez Martínez»: el nombre completo, con sus dos apellidos. Y la ficha de la fuente, que se abre con un clic desde ese mismo capítulo, lo repite: «Gómez Martinez, Dionisio (Herederos de)». Dionisio Gómez Martínez es el nombre del hermano del abuelo Felipe, que puede estar vivo; la página lo une por escrito a unas tierras heredadas en Requena. Las reglas del encargo dicen que de los abuelos y sus hermanos «ninguna dirección, teléfono, deuda, multa, salud ni dato económico». Tierras heredadas es dato económico.",
+   "arreglo_propuesto": "Escoger una de las dos cosas y hacerla entera. Lo coherente con las reglas es no dar el nombre: cambiar el párrafo 2 por «Cuando se hace una obra grande, el Estado publica en el BOE la lista de las fincas por las que va a pasar. En dos de esas listas, de 2023 y 2024, hay tierras en el término de Requena a nombre de dos apellidos que son exactamente los de los abuelos maternos: Gómez Martínez y Navarro Cangas. No ponemos aquí los nombres de pila ni dónde está cada finca, porque puede tratarse de gente viva; quien quiera comprobarlo tiene los dos enlaces.» Y cambiar el párrafo 3 por «Lo que importa es esto: en el primer listado, el nombre de pila que acompaña a Gómez Martínez es el mismo que el del hermano del abuelo Felipe. Y Navarro Cangas es un par de apellidos rarísimo, de los pocos que hay en toda España.» En SRC.boeReq, dejar \"q\" en «Gomez Martinez (Herederos de) — término municipal de Requena».",
+   "quote": "\"No ponemos aquí ni los nombres completos ni dónde está cada finca, porque puede tratarse de gente viva\" — justo después de \"los herederos de un Dionisio Gómez Martínez\"",
+   "url": ""
+  },
+  {
+   "gravedad": "alta",
+   "pagina": "arus y gomez",
+   "donde": "La sección «De dónde sale todo» (app.js la pinta con un texto fijo) y SRC.*.img",
+   "problema": "La sección de fuentes promete algo que no existe: «Pantallazos de los documentos y páginas. El amarillo lo hemos puesto nosotros para que se encuentre la frase.» No hay ni un solo pantallazo. Las carpetas arus/src y gomez/src están vacías, ningún SRC tiene campo img (solo mapa1905, y vale null), y las veintiuna fichas de fuentes de arus y las quince de gomez salen todas con el cuadradito gris que pone «Página web». Es la promesa más llamativa de la página y es falsa de arriba abajo.",
+   "arreglo_propuesto": "O se hacen los pantallazos con su recuadro amarillo y se guardan en arus/src/ y gomez/src/ con su campo \"img\" en SRC, o se cambia el texto. Lo segundo es inmediato: en app.js, sustituir «Pantallazos de los documentos y páginas. El amarillo lo hemos puesto nosotros para que se encuentre la frase.» por «Cada dato de esta página sale de uno de estos documentos. Pulsa en cualquiera para leer la frase exacta y abrir el original.» Y borrar \"img\": null de SRC.mapa1905.",
+   "quote": "\"<h2>De dónde sale todo</h2><p>Pantallazos de los documentos y páginas. El amarillo lo hemos puesto nosotros para que se encuentre la frase.</p>\"",
+   "url": ""
+  },
+  {
+   "gravedad": "alta",
+   "pagina": "arus y gomez",
+   "donde": "La sección «Año a año» (F.tiempo) y su texto fijo en app.js",
+   "problema": "La sección se presenta así: «Año a año. La familia, de los más antiguos a los de hoy. Toca un nombre para abrir su ficha.» Y no hay ni una sola persona de la familia en ella. Las 16 entradas de arus y las 19 de gomez son historia del pueblo: ninguna lleva la marca «n» de familia, ninguna lleva el campo «g» con personas, así que no se dibuja ningún nombre ni ningún filtro, y no hay nada que tocar. Además 13 de las 16 de arus y 12 de las 19 de gomez citan como fuente la Wikipedia, en una página que en todas las demás secciones presume de cita literal con página y enlace.",
+   "arreglo_propuesto": "Cambiar el texto fijo de app.js por «La historia del pueblo, de lo más antiguo a lo de hoy. Cuando aparezcan las fechas de la familia, se verán aquí mezcladas con ella.» Y enganchar a la línea del tiempo lo poco que ya hay documentado: en arus, añadir \"g\":[\"l_manuel\"] a una entrada nueva de 1882 («1882. Un Castillo Cervera vota en Llíria») y \"g\":[\"c_juanb\"] a otra de 1905 («1905. Un Cervera es alcalde de Benaguasil»); en gomez, \"g\":[\"r_genaro\"] a una de 1859 y \"g\":[\"r_isidro\"] a una de 1857. Donde la fuente sea la Wikipedia y el dato importe, buscarle el libro o el archivo; donde no, decirlo: añadir al pie de la sección «La historia del pueblo está resumida de la Wikipedia y de las guías de turismo de la Diputación; las fechas de la familia, no: esas llevan su documento.»",
+   "quote": "\"<h2>Año a año</h2><p>La familia, de los más antiguos a los de hoy. Toca un nombre para abrir su ficha.</p>\"",
+   "url": ""
+  },
+  {
+   "gravedad": "alta",
+   "pagina": "arus",
+   "donde": "F.album, campo «a» de las 21 fotos de mdc.csuc.cat de los fondos afcecemc, afceccf y afcecag",
+   "problema": "Veintiuna fotos del álbum de los Arús son del Arxiu Fotogràfic del Centre Excursionista de Catalunya, y la licencia pide dos cosas que la página no hace. He consultado la ficha de catálogo (API de la Memòria Digital de Catalunya) y dice literalmente: «Gestió dels drets: Còpia permesa amb finalitat d'estudi o recerca, citant l'autor i la font: 'Arxiu Fotogràfic Centre Excursionista de Catalunya'. Per a qualsevol altre ús o adquisició cal adreçar-se a arxiufotografic@cec.cat», y la licencia que declara a Europeana es CC BY-NC-ND 3.0. La página cita solo al fotógrafo («Izard i Llonch, Arnau, 1897-1993»), sin el archivo y sin la licencia, que es justo lo que la condición exige. Y hay un problema aparte: cinco de esos autores siguen con derechos en España, donde los fallecidos antes de 1987 están protegidos 80 años: Arnau Izard i Llonch (†1993, vl08 y vl21), Josep Maria Co i de Triola (†1965, vl22), Rossend Flaquer i Barrera (†1947, vl05 y vl06), Lluís Estasen i Pla (†1947, vl04) y, en «La España de entonces», Antonio González Martín-Gamero (†1949, e17 a e20). Las nueve del fondo Salvany son dominio público, pero la Biblioteca de Catalunya también pide que se la cite como fuente y tampoco aparece.",
+   "arreglo_propuesto": "Poner el crédito completo en las 21 fichas del CEC: añadir al final de \"a\" « · Arxiu Fotogràfic Centre Excursionista de Catalunya, CC BY-NC-ND 3.0». Por ejemplo vl08.a pasa a «Izard i Llonch, Arnau, 1897-1993 · Arxiu Fotogràfic Centre Excursionista de Catalunya, CC BY-NC-ND 3.0». En las nueve del fondo Salvany (vl03, vl07, vl10, vl11, vl13, vl17, vl19, vl29, vl30), \"a\" pasa a «Salvany i Blanch, Josep, 1866-1929 · Biblioteca de Catalunya, dominio público». Y escribir a arxiufotografic@cec.cat pidiendo permiso para las cinco de autores aún con derechos, o quitarlas: vl04, vl05, vl06, vl08, vl21 y vl22, y e17, e18, e19 y e20 en las dos páginas. Mientras tanto, la nota del pie («Esta página es para uso de la familia») cubre el NC, pero no el ND ni el crédito, que son obligatorios igualmente.",
+   "quote": "\"Gestió dels drets\": \"Còpia permesa amb finalitat d'estudi o recerca, citant l'autor i la font: 'Arxiu Fotogràfic Centre Excursionista de Catalunya'. Per a qualsevol altre ús o adquisició cal adreçar-se a arxiufotografic@cec.cat\"",
+   "url": "https://mdc.csuc.cat/digital/collection/afceccf/id/24894"
+  },
+  {
+   "gravedad": "alta",
+   "pagina": "arus",
+   "donde": "F.caps[1] «Lo que sabemos hoy», párrafo 1",
+   "problema": "No cuadran las cuentas, que es justo lo que la primera revisión pidió arreglar y se arregló a medias. El párrafo 2 ya dice bien «cuatro bisabuelos», pero el párrafo 1 sigue diciendo «sus cuatro abuelos» y en el árbol de esta página solo hay dos: Francisco y Concepción. Lo mismo pasa en las preguntas: arus pregunta por «cada uno de los cuatro abuelos» y por «los ocho bisabuelos» en una página que enseña dos y cuatro.",
+   "arreglo_propuesto": "Párrafo 1 de arus F.caps[1]: «Esta página empieza por el final: Carla y Pablo, su padre Francisco Javier y sus dos abuelos paternos, Francisco y Concepción. Todo eso lo ha contado la familia y es seguro.» En F.preg, cambiar la pregunta 2 por «¿De qué pueblo eran el abuelo Francisco y la abuela Concepción? Es lo primero y lo más importante: con el pueblo se puede buscar en los archivos; sin él, casi nada. Los otros dos abuelos están en la otra página.» y la 4 por «¿Cómo se llamaban los padres de Francisco y los de Concepción? Es decir, los cuatro bisabuelos de esta rama, con sus dos apellidos si se saben.» En gomez, las equivalentes: «¿De qué pueblo eran el abuelo Felipe y la abuela Ángeles? …» y «¿Cómo se llamaban los padres de Felipe y los de Ángeles? …».",
+   "quote": "\"Esta página empieza por el final: Carla y Pablo, sus padres y sus cuatro abuelos.\"",
+   "url": ""
+  },
+  {
+   "gravedad": "alta",
+   "pagina": "gomez",
+   "donde": "P.r_tomas, P.r_aniceto, P.r_herme y F.panel «Los Martínez de la misma casa»",
+   "problema": "El panel dice «de la misma casa» y pone «¿Hermanos?» entre los tres, y uno de ellos no puede serlo. Aniceto y Hermenegildo se apellidan Martínez y González; Tomás se apellida Martínez y TOLO. Con el sistema español de dos apellidos, que esta misma página explica en un capítulo entero, dos hermanos comparten los dos apellidos: si la madre es González en dos de ellos y Tolo en el tercero, el tercero no es hermano de los otros dos. Además Tomás aparece con «hacia 1841» y los otros dos con «hacia 1835».",
+   "arreglo_propuesto": "Quitar las relaciones «¿Hermanos?» entre r_tomas y los otros dos (en los tres \"r\") y partir el panel en dos: [[\"r_aniceto\",\"r_herme\"],\"#7d7169\",\"Dos Martínez González, quizá hermanos\"] y [[\"r_tomas\"],\"#7d7169\",\"Un Martínez Tolo, pastor\"]. En la nota de r_tomas, añadir: «No es hermano de los otros dos Martínez de esta fila: su segundo apellido es Tolo, no González.»",
+   "quote": "\"r_tomas\": { \"n\": \"Tomás Martínez y Tolo\", \"r\": [[\"¿Hermanos?\",\"r_aniceto\"],[\"¿Hermanos?\",\"r_herme\"]] }",
+   "url": ""
+  },
+  {
+   "gravedad": "alta",
+   "pagina": "arus y gomez",
+   "donde": "P: los campos n, ap, viv y rel de las personas vivas, y las dos páginas publicadas",
+   "problema": "No son once personas vivas, son quince, y de todas se publica el nombre de pila, los DOS apellidos y el parentesco exacto. En arus: Carla, Pablo, Francisco Javier, Ana María (la madre), Mónica, David, Lina, Concepción, Francisco, Ana María (hermana del abuelo) y Aurelio. En gomez: Carla, Pablo, Francisco Javier, Ana María, María Ángeles, Ángeles, Felipe y Dionisio. Son quince personas distintas. El campo \"ap\" sigue ahí en todas y app.js lo imprime debajo del nombre en el árbol, en los botones de los capítulos y en la cabecera de cada ficha, así que en la pantalla se lee «Concepción / Castillo Cervera», «Felipe / Gómez Martínez», «Ángeles / Navarro Cangas». Lo que está bien hecho: no hay ni una fecha, ni un lugar, ni una foto, ni nada más que el nombre y el parentesco, que es lo que pidió el encargo; y los dos index.html llevan noindex,nofollow,noarchive y referrer no-referrer. Lo que falta: que la familia lo decida antes de repartir los enlaces, porque quince nombres con sus parentescos exactos es más de lo que suele querer quien no ha dado permiso.",
+   "arreglo_propuesto": "Hablarlo con la familia antes de mandar los enlaces, y tener preparada la versión mínima por si alguien dice que no: borrar el campo \"ap\" de las personas con \"viv\":1 y dejar solo el nombre de pila en el árbol, los botones y la ficha. Son once líneas en arus y ocho en gomez; el diseño no cambia nada, porque app.js ya imprime el apellido solo si existe (P[i].viv && P[i].ap). Los apellidos siguen estando donde hacen falta, en el texto de los capítulos que explican cómo se transmiten. Y conviene decirlo en el pie: añadir al footer de los dos index.html «De las personas vivas solo ponemos el nombre que ha dado la familia. Si alguien prefiere no aparecer, se quita y ya está.»",
+   "quote": "\"n\": \"Concepción\", \"ap\": \"Castillo Cervera\", \"rel\": \"La abuela paterna\", \"viv\": 1",
+   "url": ""
+  },
+  {
+   "gravedad": "media",
+   "pagina": "gomez",
+   "donde": "F.album: p20 y mp05",
+   "problema": "La misma fotografía está dos veces en el mismo álbum, con dos nombres de archivo, dos categorías, dos pies y dos créditos distintos. Las dos son la litografía de Bacler d'Albe de 1824, el mismo registro de la Biblioteca Valenciana (id=8014) y la misma imagen de 400×527 píxeles: lo he comprobado abriendo las dos. p20 está en «Requena y su campo» con el crédito «Biblioteca Valenciana Digital, dominio» y el título cortado «Environs de Requena, Royaume de»; mp05 está en «Mapas antiguos» con el crédito «Dominio público», el mismo título cortado y un pie que además va sin acentos.",
+   "arreglo_propuesto": "Borrar la ficha p20 del álbum y quedarse con una sola, la de «Mapas antiguos», completa y con acentos: {\"f\":\"mp05\",\"k\":\"Mapas antiguos\",\"t\":\"Environs de Requena, Royaume de Valence\",\"c\":\"La imagen más antigua que tenemos de Requena, de 1824. Unas casas agarradas a la peña en la entrada del pueblo, dos figuras pequeñas en el camino, pitas y una palmera al fondo. La dibujó el general Bacler d'Albe, cartógrafo de Napoleón, que estuvo en la guerra de España: es la lámina 70 del tomo II de sus «Recuerdos pintorescos».\",\"y\":\"1824\",\"a\":\"Louis-Albert-Ghislain Bacler d'Albe (1761-1824). Biblioteca Valenciana Digital, dominio público\",\"u\":\"https://bivaldi.gva.es/es/consulta/registro.do?id=8014\"}. Y borrar el fichero img/p20.jpg y img/p20.m.jpg.",
+   "quote": "\"f\": \"p20\", \"u\": \"https://bivaldi.gva.es/es/consulta/registro.do?id=8014\"  /  \"f\": \"mp05\", \"u\": \"https://bivaldi.gva.es/es/consulta/registro.do?id=8014\"",
+   "url": "https://bivaldi.gva.es/es/consulta/registro.do?id=8014"
+  },
+  {
+   "gravedad": "media",
+   "pagina": "arus y gomez",
+   "donde": "F.album completo",
+   "problema": "Las dos páginas comparten 46 fotos de 94 y 77, con el mismo pie palabra por palabra. Son la categoría entera «La España de entonces» (33 fotos de Madrid, Salamanca, Las Hurdes, Cáceres, Burgos, Castellón y Girona), las cuatro de «La huerta» y ocho de «Mapas antiguos». La primera revisión ya contó 33 repetidas; ahora son 46. Y están cruzadas: en la página de Benaguasil hay el plano de Requena (mp01); en la página de Requena, que es tierra de vino y secano, hay cuatro postales de la huerta valenciana (barracas de Ruzafa, naranjas, Tribunal de las Aguas), el plano de Benaguasil (mp02), Benaguasil en el mapa de 1951 (mp07) y la Virgen de Montiel (mp10), que es la patrona de Benaguasil.",
+   "arreglo_propuesto": "Repartir. En arus quedarse con mp02, mp03, mp04, mp07, mp08, mp10 y mp11, y quitar mp01 (Requena). En gomez quedarse con mp01, mp03, mp04, mp05, mp06, mp09 y mp11, y quitar mp02, mp07, mp10 y las cuatro de «La huerta» (hu16, hu17, hu18, hu20), que son de la huerta de Valencia y no de Requena. De «La España de entonces», dejar en cada página la mitad que le pegue por paisaje: en gomez las de campo abierto y mercados de ganado de Cáceres y Castellón (e13 a e23); en arus las de Girona y Cataluña (e24 a e34) y las de Madrid (e01, e07 a e12). Y cambiar el nombre de la categoría por algo que diga la verdad: «Cómo era España entonces (no son fotos de aquí)».",
+   "quote": "46 ficheros idénticos con pie idéntico: e01…e34, dc15, hu16, hu17, hu18, hu20, mp01, mp02, mp03, mp04, mp07, mp08, mp10, mp11",
+   "url": ""
+  },
+  {
+   "gravedad": "media",
+   "pagina": "arus y gomez",
+   "donde": "estilo.css, línea 196, y la falta de web/publicado/index.html",
+   "problema": "El enlace entre las dos páginas, que se añadió bien en el <nav>, desaparece en el móvil: la regla @media(max-width:860px){.otra{display:none}} lo esconde. Y es en el móvil donde va a leer esto casi toda la familia. Como además no hay ningún web/publicado/index.html que presente las dos, quien reciba el enlace de los Gómez en el teléfono no tiene forma de llegar a los Arús, y los capítulos que dicen «la otra mitad de la familia tiene su propia página» quedan en el aire.",
+   "arreglo_propuesto": "Quitar esa regla de estilo.css y, en su lugar, dejar que el enlace baje al pie en pantallas pequeñas: «@media(max-width:860px){.otra{display:block;margin:0 auto 10px;text-align:center}}». Y crear web/publicado/index.html con las dos entradas y una línea: «<h1>El árbol de Carla y Pablo</h1><p>La familia va por dos caminos. Esta es la casa del padre y esta es la de la madre. Las dos páginas se hicieron a la vez y se pueden leer en cualquier orden.</p><ul><li><a href=\"arus/\">Los Arús y los Castillo — la familia del padre</a></li><li><a href=\"gomez/\">Los Gómez y los Navarro — la familia de la madre</a></li></ul>». Añadirle también <meta name=\"robots\" content=\"noindex,nofollow,noarchive\">.",
+   "quote": "@media(max-width:860px){.otra{display:none}}",
+   "url": ""
+  },
+  {
+   "gravedad": "media",
+   "pagina": "arus y gomez",
+   "donde": "F.album, campo «u» de 19 fotos (arus) y 10 (gomez)",
+   "problema": "Diecinueve fotos de la página de los Arús y diez de la de los Gómez tienen como «página original» un enlace que no es una página. Once y seis apuntan a https://www.ign.es/wms/minutas-cartograficas?request=GetCapabilities&service=WMS o a .../primera-edicion-mtn?request=GetCapabilities: eso devuelve un XML de servicio de mapas, no algo que una persona pueda mirar. Y cuatro y cuatro apuntan a https://fototeca.cnig.es/ a secas, la portada del buscador, sin el número de la foto: nadie va a volver a encontrarla. En el visor de fotos sale como «Abrir la página original», así que se pulsa.",
+   "arreglo_propuesto": "Para las del vuelo americano, poner el enlace del visor con el fotograma: la ficha de cada foto en https://fototeca.cnig.es/fototeca/ y, si no se guardó el identificador, al menos https://fototeca.cnig.es/fototeca/?serie=B_1956_1957 y decir en el pie el nombre del vuelo y la fecha. Para los mapas del IGN, enlazar el visor público en vez del servicio: https://www.ign.es/web/mapasantiguos/ y, para el Mapa Topográfico Nacional de primera edición y las minutas, https://www.ign.es/web/comparador_pnoa/index.html o la ficha de la hoja en la Cartoteca Digital. Si no se puede dar un enlace estable, mejor dejar \"u\" vacío que mandar al lector a un XML.",
+   "quote": "\"u\": \"https://www.ign.es/wms/minutas-cartograficas?request=GetCapabilities&service=WMS\"",
+   "url": ""
+  },
+  {
+   "gravedad": "media",
+   "pagina": "arus y gomez",
+   "donde": "F.album, categoría «Mapas antiguos» (8 fichas en arus, 11 en gomez)",
+   "problema": "Los pies de los mapas están escritos sin un solo acento ni una sola eñe, y salen cosas feas. En mp08 y mp09 el año dice «1950 (ano de edicion de la min»: «ano» sin eñe. En mp10 se lee «la Virgen en su altar, corona de doce estrellas y el Nino en el brazo derecho». En mp05, «unas casas agarradas a la pena» (que es otra palabra), «dos figuras pequenas», «la guerra de Espana». En mp03 y mp11, «Tomas Lopez» y «Liria». Son diecinueve fichas en total entre las dos páginas y es lo que más delata que esto lo ha escrito una máquina.",
+   "arreglo_propuesto": "Volver a escribir las diecinueve con acentos. Las correcciones obligadas: «ano»→«año», «edicion»→«edición», «Nino»→«Niño», «pena»→«peña», «pequenas»→«pequeñas», «Espana»→«España», «Tomas Lopez»→«Tomás López», «Liria»→«Llíria», «Planimetria»→«Planimetría», «termino»→«término», «Geografico»→«Geográfico», «topografo recorrio»→«topógrafo recorrió», «lamina»→«lámina», «dibujo»→«dibujó», «cartografo de Napoleon»→«cartógrafo de Napoleón», «mapa pequeno»→«mapa pequeño», «caserio»→«caserío», «rio»→«río», «version»→«versión», «aqui»→«aquí», «ahi»→«ahí», «mas antigua»→«más antigua», «Benaguacil» cuando se habla del pueblo de hoy→«Benaguasil» (en los títulos históricos se deja como lo escribe el mapa).",
+   "quote": "\"y\": \"1950 (ano de edicion de la min\"",
+   "url": ""
+  },
+  {
+   "gravedad": "media",
+   "pagina": "arus",
+   "donde": "SRC.liria1882 (campos d y q)",
+   "problema": "La página está mal para uno de los cuatro nombres citados. He bajado las imágenes del Boletín Oficial de la Provincia de Valencia de 4 de octubre de 1882: la lista de Llíria ocupa varias páginas, la 18 empieza en el número 150, y el número 142, «Cervera Castillo, Mauricio», está en la 17. En la 18 sí están, y los he leído: «182 Castillo Civera, Matías», «199 Cervera Castillo, Vicente», «200 Castillo Civera, Gaspar» y «254 Castillo Cervera, Manuel». De paso: en la misma lista hay un «183 Cervera Castillo, Bautista» que la página no recoge y que encaja con el Bautista Cervera de la casilla 24 del plano de 1905.",
+   "arreglo_propuesto": "En SRC.liria1882, cambiar \"d\" por «Boletín Oficial de la Provincia de Valencia, digitalizado por la Diputación, 4 de octubre de 1882. Lista de Llíria: el número 142 está en la página 17 y los demás en la 18» y \"q\" por «142 Cervera Castillo, Mauricio (p. 17) · 182 Castillo Civera, Matías · 199 Cervera Castillo, Vicente · 200 Castillo Civera, Gaspar · 254 Castillo Cervera, Manuel (p. 18)». Y añadir una ficha para el 183: {\"n\":\"Bautista Cervera Castillo\",\"fem\":0,\"rel\":\"Vecino\",\"cer\":\"prob\",\"y\":\"Nacido antes de 1857\",\"mote\":\"Llíria\",\"d\":[[\"Vivía en\",\"Llíria\"]],\"p\":[\"Número 183 de la misma lista. Se llama igual que el Bautista Cervera de la casilla 24 del plano de Benaguasil de 1905, que está a cinco kilómetros. Puede ser el mismo hombre o puede no serlo.\"],\"s\":[\"liria1882\"],\"r\":[]}.",
+   "quote": "\"d\": \"Boletín Oficial de la Provincia de Valencia, digitalizado por la Diputación, 4 de octubre de 1882, página 18\", \"q\": \"254 Castillo Cervera, Manuel. · 142 Cervera Castillo, Mauricio. …\"",
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=7004&view=general&lang=es&page=18"
+  },
+  {
+   "gravedad": "media",
+   "pagina": "arus",
+   "donde": "F.caps[6] «Un Luis Arús Rodríguez, en 1957», párrafo 2, y SRC.terrassa57",
+   "problema": "La mitad del capítulo no está en la fuente. La primera revisión ya lo dijo y solo se arregló lo otro (sacarlo del árbol, que está bien hecho). He abierto el registro de Trencadís: la ficha da el título «Tarrasa información», la fecha «13 Juny 1957» y el municipio «Terrassa», y nada más. No hay página 3, no hay nombre, no hay lista sindical, y desde ahí no se puede sostener que «sale una sola vez» en toda la prensa catalana digitalizada.",
+   "arreglo_propuesto": "Párrafo 2: «Es un Luis Arús Rodríguez, en el periódico Tarrasa Información del 13 de junio de 1957. El buscador de la prensa local de la Diputación de Barcelona lo encuentra en ese ejemplar; el recorte concreto hay que ir a verlo al archivo.» Párrafo 1: cambiar «Sale una sola vez.» por «Con los dos apellidos juntos solo sale una vez en el buscador de prensa local de la Diputación de Barcelona, que es el que hemos podido consultar.» Y en SRC.terrassa57, cambiar \"d\" por «Tarrasa Información, 13 de junio de 1957. Ficha del catálogo Trencadís, Diputació de Barcelona; el ejemplar hay que verlo en el archivo» y \"q\" por «Tarrasa información — 13 Juny 1957 — Terrassa».",
+   "quote": "\"Es un Luis Arús Rodríguez, en el periódico Tarrasa Información del 13 de junio de 1957, en una lista del sindicato textil.\"",
+   "url": "https://trencadis.diba.cat/dem/catalog/details/91408"
+  },
+  {
+   "gravedad": "media",
+   "pagina": "arus",
+   "donde": "SRC.arusfont y P.a_jaime, P.a_francisco",
+   "problema": "La fuente de los dos hermanos Arús Font no lleva a ninguna parte: el enlace es https://www.boe.es/buscar/gazeta.php, que es el formulario de búsqueda de la Gaceta, no un documento. El lector pulsa «Abrir la página original» y se encuentra una caja de búsqueda vacía. La descripción dice «Gaceta de Madrid, 1878 y 1886», sin número, sin fecha y sin página, y las fechas de nacimiento («hacia 1850» y «hacia 1860») no están en ningún sitio.",
+   "arreglo_propuesto": "Buscar los dos documentos y poner el PDF de cada uno, con la forma que usan las demás fuentes de esta página (https://www.boe.es/datos/pdfs/BOE//AAAA/NNN/AXXXXX-XXXXX.pdf). Mientras no se tengan, SRC.arusfont pasa a: {\"t\":\"Los Arús Font, notario y médico\",\"c\":\"la Gaceta del siglo XIX\",\"d\":\"Gaceta de Madrid. Pendiente de anotar el número, la fecha y la página de cada uno de los dos anuncios\",\"q\":\"Jaime Arús y Font, Notario de Vilassar de Mar\",\"u\":\"https://www.boe.es/buscar/gazeta.php\"} y, en las dos fichas, \"y\":\"\" y fuera la línea [\"Nació\",\"hacia …\"].",
+   "quote": "\"u\": \"https://www.boe.es/buscar/gazeta.php\"",
+   "url": "https://www.boe.es/buscar/gazeta.php"
+  },
+  {
+   "gravedad": "media",
+   "pagina": "arus y gomez",
+   "donde": "SRC.libros, y arus F.caps[11] y gomez F.caps[8]",
+   "problema": "La cita no está en la página que se enlaza. He abierto https://www.raicesreinovalencia.com/sala/parroquias/indexadas/parroquias_digit.php: es un desplegable con los nombres de las parroquias digitalizadas y nada más; no aparece «índice de bautismos desde 1532» ni ninguna fecha. Así que los tres datos del capítulo de gomez (bautismos desde 1532, matrimonios desde 1564, difuntos desde 1554) no se pueden comprobar ahí. Y hay una cosa que esa lista sí dice y que la página calla: entre las parroquias digitalizadas están las tres de Requena (San Nicolás, San Salvador y Santa María) y no hay ninguna de Benaguasil. Eso es información útil, y es la respuesta a la pregunta del capítulo de arus.",
+   "arreglo_propuesto": "En SRC.libros, cambiar \"q\" por «Requena - San Nicolás · Requena - San Salvador · Requena - Santa María» y \"d\" por «raicesreinovalencia.com, lista de las parroquias de la provincia de Valencia cuyos libros están digitalizados e indexados. Benaguasil no está en la lista». En gomez F.caps[8], párrafo 1: «Las tres parroquias de Requena —San Nicolás, San Salvador y Santa María— están entre las que tienen los libros digitalizados e indexados. El libro de bautismos más antiguo que se cita de Requena es de 1532; hay que confirmar en el archivo desde cuándo arrancan los de matrimonios y los de difuntos.» En arus F.caps[11], párrafo 3, añadir: «Y una advertencia para Benaguasil: su parroquia no está en la lista de las que tienen los libros digitalizados, así que ahí habrá que ir en persona o escribir.»",
+   "quote": "\"q\": \"Requena, San Nicolás: índice de bautismos desde 1532\"",
+   "url": "https://www.raicesreinovalencia.com/sala/parroquias/indexadas/parroquias_digit.php"
+  },
+  {
+   "gravedad": "media",
+   "pagina": "arus",
+   "donde": "F.caps[3] «Un apellido que es una pista», párrafo 3, frente a F.caps[0] y F.origen.ap[3]",
+   "problema": "La página se desmiente sola sobre Cervera. Aquí dice que Cervera es «de los más corrientes de España», y dos pantallas más allá dice que solo lo llevan 13.477 personas (lo he comprobado en el INE: 13.477 de primer apellido, 0,274 por mil) y que en Benaguasil es noventa y una veces más frecuente que la media española, que es precisamente el argumento central de la página. Un apellido que está en el puesto quinientos y pico de España no es «de los más corrientes».",
+   "arreglo_propuesto": "Párrafo 3: «Tres de los otros (Castillo, Gómez, Martínez, Navarro y Rodríguez) están entre los más corrientes de España: con ellos, un nombre suelto no demuestra nada. Cervera es distinto: solo lo llevan 13.477 personas, y casi cuatro de cada diez nacieron en la provincia de Valencia. No es tan raro como Arús, pero en un papel de Benaguasil vale mucho.»",
+   "quote": "\"Los otros seis (Castillo, Cervera, Gómez, Martínez, Navarro y Rodríguez) son de los más corrientes de España\"",
+   "url": "https://www.ine.es/apellidos/widget?apellido=CERVERA"
+  },
+  {
+   "gravedad": "media",
+   "pagina": "arus y gomez",
+   "donde": "arus F.caps[3] párrafo 1, gomez F.caps[5] párrafo 1 y F.origen.ap[0] de las dos páginas",
+   "problema": "La misma frase, cuatro veces, y dice lo contrario de lo que la página predica. «Es tan raro que, cuando aparezca uno en un papel antiguo, será casi seguro de la familia» está igual en las dos páginas (cambiando Arús por Cangas) y además en el bloque de «De dónde venimos» de cada una. Choca de frente con la regla que la propia página sigue en todo lo demás («coincidir en el apellido no es parentesco») y con sus propios capítulos: dos pantallas después, de Rossend Arús y de Joan Arús dice «No consta parentesco con ninguno», y de Luis Arús Rodríguez, «No sabemos si es de la familia».",
+   "arreglo_propuesto": "Cambiar las cuatro por una frase honrada y distinta en cada página. En arus: «Es tan raro que, cuando aparezca un Arús en un papel antiguo, vale la pena pararse: no prueba que sea de la familia, pero es un hilo corto y se puede seguir hasta el final.» En gomez: «Es tan raro que cada Cangas que salga en un papel antiguo merece anotarse. No prueba nada por sí solo, pero son tan pocos que se pueden seguir todos.» Y en F.origen.ap[0].t de cada página, quitar la última frase y dejar el párrafo acabando en «...se quedó pegado a la familia.»",
+   "quote": "\"Es tan raro que, cuando aparezca uno en un papel antiguo, será casi seguro de la familia.\"",
+   "url": ""
+  },
+  {
+   "gravedad": "media",
+   "pagina": "arus y gomez",
+   "donde": "F.limite (idéntico en las dos páginas)",
+   "problema": "El pie de la sección de fuentes se arregló, pero se arregló copiando el mismo texto en las dos páginas, palabra por palabra. Quien abra los dos enlaces, que es lo que va a pasar, lee lo mismo dos veces. Y es un sitio donde cada página tendría algo distinto que decir, porque lo que se sabe de cada rama no es lo mismo: de los Castillo hay un pueblo casi seguro y de los Arús no hay pueblo.",
+   "arreglo_propuesto": "En arus: «De la familia misma sabemos hasta los abuelos; de los bisabuelos, solo el apellido. De la rama Castillo-Cervera sí sabemos casi seguro el pueblo: Benaguasil. De los Arús sabemos la provincia, Barcelona, y nos falta el pueblo. Lo que sale debajo del árbol son vecinos de esos pueblos con nuestros apellidos: gente real, pero sin ningún papel que los una a la familia. Lo siguiente está en «Para preguntar».» En gomez: «De la familia misma sabemos hasta los abuelos; de los bisabuelos, solo el apellido. De Requena hay dos papeles que apuntan en la buena dirección, pero ninguno une todavía a la familia con el pueblo. Lo que sale debajo del árbol son vecinos de Requena y de Utiel con nuestros apellidos: gente real, pero sin ningún papel que los una a la familia. Lo siguiente está en «Para preguntar».»",
+   "quote": "\"De la familia misma sabemos hasta los abuelos. De los bisabuelos solo conocemos el apellido. […]\" — igual en arus y en gomez",
+   "url": ""
+  },
+  {
+   "gravedad": "media",
+   "pagina": "gomez",
+   "donde": "F.origen.mig[1]",
+   "problema": "En la línea «La gente que fue llegando» de la página de los Gómez hay una entrada que es de la otra rama: «1495 — Ni un Arús en Aragón». Arús no es apellido de esta página; el lector lo busca en el árbol y no está. Es un resto de copiar el bloque entero de la página de los Arús.",
+   "arreglo_propuesto": "Sustituir esa entrada por una de esta rama: [\"1257\",\"Requena entra en Castilla\",\"Alfonso X le da a Requena su carta puebla y el Fuero de Cuenca. Desde ese día y hasta 1851, los papeles de Requena se hacen y se guardan como castellanos, no como valencianos: eso cambia dónde hay que buscarlos.\",\"https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)\"].",
+   "quote": "[\"1495\",\"Ni un Arús en Aragón\",\"En el recuento de casas del reino de Aragón aparecen 52.710 familias de 1.414 pueblos. No hay ni un Arús. …\"]",
+   "url": ""
+  },
+  {
+   "gravedad": "media",
+   "pagina": "arus y gomez",
+   "donde": "F.origen.ap[].mapa",
+   "problema": "Los dos gráficos de barras de cada página miden cosas distintas y se dibujan igual, sin unidad. En gomez, el de Cangas son personas (Badajoz 90, Asturias 75, Madrid 44…) y el de Navarro son personas por cada mil (Requena 18,5; provincia de Valencia 8,3; media de España 3,6): el lector ve «90» al lado de «18,5» con la misma barra. En arus pasa lo mismo entre Arús (12, 13, 11, 10, 6 personas por pueblo) y Cervera (207, 158, 43, 59). Y las barras no están ordenadas: en Arús va «Molins de Rei 12» antes que «Cerdanyola del Vallès 13», y en Cervera «Llíria 43» antes que «Requena 59», así que la segunda barra es más larga que la primera y la tercera más corta que la cuarta. Además el texto de Arús dice que donde más pesa «en proporción» es en Molins de Rei, y el gráfico enseña números absolutos.",
+   "arreglo_propuesto": "Ordenar de mayor a menor y decir la unidad en el rótulo de cada fila. En arus, ap[0].mapa pasa a [[\"Cerdanyola del Vallès (personas)\",13],[\"Molins de Rei (personas)\",12],[\"Ripollet (personas)\",11],[\"Rubí (personas)\",10],[\"Martorell (personas)\",6]] y ap[3].mapa a [[\"Benaguasil (personas)\",207],[\"Vilamarxant (personas)\",158],[\"Requena (personas)\",59],[\"Llíria (personas)\",43]]. En gomez, ap[0].mapa a [[\"Badajoz (personas)\",90],[\"Asturias (personas)\",75],[\"Madrid (personas)\",44],[\"Bizkaia (personas)\",37],[\"Barcelona (personas)\",25],[\"Pontevedra (personas)\",17]] y ap[1].mapa a [[\"Requena (por mil)\",18.5],[\"Provincia de Valencia (por mil)\",8.3],[\"Media de España (por mil)\",3.6]]. Y en el texto de Arús, cambiar «donde más pesa en proporción es en Molins de Rei, Ripollet, Cerdanyola del Vallès y Rubí» por «donde más hay, en número, es en Cerdanyola del Vallès, Molins de Rei, Ripollet y Rubí; y como son pueblos medianos, también es donde más pesan en proporción».",
+   "quote": "\"mapa\": [[\"Molins de Rei\",12],[\"Cerdanyola del Vallès\",13],[\"Ripollet\",11],[\"Rubí\",10],[\"Martorell\",6]]",
+   "url": ""
+  },
+  {
+   "gravedad": "media",
+   "pagina": "gomez",
+   "donde": "SRC.padron1857 (campo u) y las 18 fichas r_*",
+   "problema": "Dieciocho personas se citan a un documento de 352 páginas sin decir en cuál están. El enlace de SRC.padron1857 es la portada del visor, sin &page=. El encargo pide «cita literal, URL y página para cada dato», y aquí no hay página para ninguno de los dieciocho. Como el padrón de 1857 es lo más valioso que se ha encontrado de Requena (nombres, edades, oficios y casas), no poder volver a la hoja concreta hace casi inútil el trabajo.",
+   "arreglo_propuesto": "Anotar la página de cada ficha y ponerla en la propia ficha, no en la fuente. En cada r_*, añadir a \"d\" la línea [\"Dónde está\",\"padrón de Requena de 1857, página NN\"] y cambiar \"s\" para que apunte a la fuente con su página; y en SRC.padron1857 dejar \"u\" como https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es y añadir a \"d\": «El visor permite ir a cada página con &page=NN; el OCR de una página se baja en https://fondosdigitales.dival.es/pandora/text.vm?id=69584&page=NN&view=censos&lang=es». Si no se guardaron las páginas, hay que volver a buscarlas antes de publicar: sin ellas, los dieciocho nombres no son comprobables.",
+   "quote": "\"u\": \"https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es\" — sin número de página, para 18 personas",
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es"
+  },
+  {
+   "gravedad": "media",
+   "pagina": "gomez",
+   "donde": "P.q_juan, P.q_atanasio2, P.q_emilio y los cinco García de Leonardo, frente a F.limite",
+   "problema": "El pie de la página dice que lo que hay debajo del árbol son «vecinos de los pueblos con nuestros apellidos», y de las doce personas del bloque de 1892-1896 solo una lleva alguno de los ocho apellidos de la familia (Atanasio Navarro Sancho, y Navarro a secas no demuestra nada, como la propia página explica). Los otros once son Jiménez Pardo, Troy Tomás, García y Claramunt, García de Leonardo é Ibáñez, Ibáñez y Plandolid, San José y Ferrando: ninguno es Gómez, Martínez, Navarro ni Cangas. El lector cuenta y no entiende qué pintan ahí.",
+   "arreglo_propuesto": "Si se quitan los que vienen de pleitos (ver el punto correspondiente) queda la casa de Utiel, que se sostiene por lo que cuenta, no por el apellido. Entonces hay que decirlo en el rótulo: el panel pasa a [[\"q_tomas\",\"q_salva\",\"q_ocho\"],\"#7d7169\",\"Una casa de Utiel en 1893: no llevan nuestros apellidos, pero enseñan cómo se vivía\"], y F.limite añade al final: «Hay además una casa de Utiel que no lleva ninguno de nuestros apellidos y que está aquí solo porque su papel cuenta muy bien cómo era aquello.»",
+   "quote": "\"Lo que sale debajo del árbol son vecinos de los pueblos con nuestros apellidos\"",
+   "url": ""
+  },
+  {
+   "gravedad": "media",
+   "pagina": "arus",
+   "donde": "F.recuerdos[0] y F.tr",
+   "problema": "El primer recuerdo de la página de Benaguasil es de Requena. La sección se titula «Así se vivía en Benaguasil» y abre con «Las morcillas de cebolla», con la etiqueta «En Requena» debajo del título y un texto sobre la güeña y la matanza requenense. Los otros trece sí son de Benaguasil y del Camp de Túria, así que este desentona desde la primera línea.",
+   "arreglo_propuesto": "Quitar F.recuerdos[0] de la página de arus; en gomez ya hay matanza y embutido de Requena de sobra. Y empezar la sección por el que sí es de aquí: «La cebolla, el motor de Benaguasil».",
+   "quote": "{\"k\":\"Requena\",\"h\":\"Las morcillas de cebolla\"} — en una sección titulada \"Así se vivía en Benaguasil\"",
+   "url": ""
+  },
+  {
+   "gravedad": "media",
+   "pagina": "gomez",
+   "donde": "F.tiempo[16] frente a F.recuerdos[4]",
+   "problema": "La misma página da dos años distintos para la misma fiesta, a dos secciones de distancia. En «Año a año» dice «1948. La primera Fiesta de la Vendimia» sin ninguna duda; en «Así se vivía» dice «nació a finales de los años cuarenta […]; las fuentes no se ponen de acuerdo en el año, unas dicen 1947 y otras que los primeros bailes y la primera reina fueron en septiembre de 1948». Además esa segunda frase está escrita como una nota de trabajo: al lector le da igual que las fuentes no se pongan de acuerdo, lo que quiere es el año.",
+   "arreglo_propuesto": "Dejar la duda en un solo sitio y contada como la contaría una persona. F.tiempo[16], campo d: «La feria medieval de Requena se convirtió en Fiesta de la Vendimia a finales de los años cuarenta: unas fuentes dan 1947 y otras 1948. En 1967 fue declarada de Interés Turístico. Desde entonces, cada agosto: la reina vendimial, el pisado de la uva y la bendición del mosto.» Y en F.recuerdos[4], sustituir la primera frase por: «La Feria y Fiesta de la Vendimia de Requena es la más antigua de España; empezó a finales de los años cuarenta.»",
+   "quote": "\"1948\" en F.tiempo frente a \"unas dicen 1947 y otras que los primeros bailes y la primera reina fueron en septiembre de 1948\" en F.recuerdos",
+   "url": ""
+  },
+  {
+   "gravedad": "media",
+   "pagina": "arus",
+   "donde": "F.recuerdos[5] «Las acequias de la huerta», última frase",
+   "problema": "El aviso en mayúsculas se quitó, que era lo que pedía la primera revisión, pero lo que quedó está mal escrito: «Benaguasil no es una de las ocho acequias del Tribunal de las Aguas de Valencia». Un pueblo no es una acequia. Y sigue sonando a corrección de datos puesta al final de un recuerdo.",
+   "arreglo_propuesto": "Sustituir la última frase por: «El agua de Benaguasil es la del Turia por su propia acequia mayor; el Tribunal de las Aguas que se reúne en la catedral de Valencia juzga las ocho acequias de la vega de abajo, que son otras.»",
+   "quote": "\"Benaguasil no es una de las ocho acequias del Tribunal de las Aguas de Valencia, que son las de la Vega de abajo.\"",
+   "url": ""
+  },
+  {
+   "gravedad": "media",
+   "pagina": "gomez",
+   "donde": "F.recuerdos[2], última frase",
+   "problema": "Sigue puesta en boca de un recuerdo que nadie ha contado, que es lo que pedía arreglar el punto 13 de la primera revisión. Dice «Quien vivió allí de niño se acuerda del frío que salía de la escalera». Nadie de esta familia ha dicho que viviera en las cuevas de la Villa, y ni siquiera sabemos todavía si son de Requena.",
+   "arreglo_propuesto": "Sustituir por: «De aquellas escaleras salía un frío que no se olvida.»",
+   "quote": "\"Quien vivió allí de niño se acuerda del frío que salía de la escalera.\"",
+   "url": ""
+  },
+  {
+   "gravedad": "media",
+   "pagina": "arus",
+   "donde": "F.caps[0] párrafo 3, y dc02.c",
+   "problema": "Se le atribuye un pueblo a una persona que puede estar viva, y se dice casi como un hecho. «Así que la abuela Concepción Castillo Cervera casi con seguridad era de Benaguasil» está sostenido solo en estadística de apellidos del censo de 2025: no hay ni un papel que la nombre. Las reglas del encargo dicen que de los abuelos solo interesan el pueblo y la fecha «y solo si salen en una fuente histórica o en un anuncio oficial». Aquí no sale en ninguna.",
+   "arreglo_propuesto": "Párrafo 3: «Así que, si la familia de la abuela Concepción es de algún pueblo de Valencia, Benaguasil es con mucha diferencia el sitio más probable: es donde sus dos apellidos pesan más, y con bastante ventaja. Ojo: esto lo dice una estadística de hoy, no un papel antiguo. Mientras no aparezca una partida con su nombre, es una pista muy buena y nada más.» Y en el pie de dc02, cambiar «No está probado que sean familia de la abuela Concepción Castillo Cervera» por «No está probado que sean familia de la abuela Concepción: solo son los Cervera que labraban el campo de Benaguasil en 1905.»",
+   "quote": "\"Así que la abuela Concepción Castillo Cervera casi con seguridad era de Benaguasil, o de allí venía su familia.\"",
+   "url": ""
+  },
+  {
+   "gravedad": "media",
+   "pagina": "gomez",
+   "donde": "F.caps[2] «Cómo se llamaba la gente entonces», párrafo 2",
+   "problema": "Se da por hecho algo que el documento no dice. El edicto cuenta que Tomás de San José fue prohijado por Juan García Ramón, «que lo prohijó, educó y dejó heredero al fallecer», y que por eso pide cambiarse el apellido por el de García Ramón. No dice nada de inclusa ni de niño expósito. Que «San José» fuera un apellido de inclusa es cierto como costumbre, pero aquí se está contando como si lo dijera el papel. Además la página dice que quería pasar a llamarse «García» y el documento dice «García Ramón».",
+   "arreglo_propuesto": "Párrafo 2: «En 1893, un comerciante de Utiel pidió cambiarse el apellido. Se llamaba Tomás de San José, uno de esos apellidos que se les ponían a los niños sin familia conocida, y quería llamarse García Ramón, como el hombre que lo crió y lo dejó heredero. Tenía treinta y siete años, una mujer, Salvadora, y ocho hijos. El papel los nombra a todos: Luis, Tadeo, Pilar, Toribia, Bienvenida Tadea, Vicente Judas Tadeo, Hormidas-Eusebio y Milagro.»",
+   "quote": "«Tomás de San José, de treinta y siete años de edad, casado con Salvadora Ferrando Rivelles, del comercio, natural de Valencia, vecino de Utiel […] por los de García Ramón, que son los que tenía la persona […] de Juan García Ramón, que lo prohijó, educó y dejó heredero al fallecer»",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1893/225/A00570-00572.pdf"
+  },
+  {
+   "gravedad": "media",
+   "pagina": "arus y gomez",
+   "donde": "F.preg de las dos páginas",
+   "problema": "Diez de las catorce preguntas de arus y diez de las doce de gomez son la misma frase exacta. La primera revisión contó diez repetidas de trece y siguen siendo diez. En una página hecha para enseñársela a la familia, que las dos hojas acaben con la misma lista resta mucho.",
+   "arreglo_propuesto": "Dejar cuatro comunes (libro de familia, papeles en el cajón, fotos antiguas y la persona mayor a quien preguntar esta semana) y hacer las demás de cada rama. Para arus, añadir: «¿Suena en casa Benaguasil, Llíria o la Pobla de Vallbona?»; «¿El abuelo Francisco o sus hermanos hablaron alguna vez de Cataluña, de Terrassa, de Sabadell o del Vallès?»; «¿Alguien recuerda a qué se dedicaba el padre del abuelo Francisco?»; «De los Castillo y los Cervera, ¿hay algún mote de casa?». Para gomez, añadir: «¿Suena en casa Requena, Utiel, Camporrobles o Venta del Moro?»; «El apellido Cangas, ¿venía de Asturias, de Extremadura o nadie lo sabe?»; «¿Alguien recuerda a los padres de la abuela Ángeles, aunque sea solo el nombre de pila?»; «¿Hubo vendimia en la familia, bodega o viña?».",
+   "quote": "10 preguntas idénticas en las dos páginas",
+   "url": ""
+  },
+  {
+   "gravedad": "media",
+   "pagina": "arus",
+   "donde": "F.ir",
+   "problema": "La barra de ir a un sitio tiene tres botones que se llaman igual: «Todos los Arús», «Todos los Arús» y «Todos los Arús», en las posiciones 2900, 4690 y 7010. Aparte de que los tres caen en zona vacía (lo cuento en el punto del hueco), tres botones idénticos seguidos no se puede distinguir cuál es cuál.",
+   "arreglo_propuesto": "Dejar dos botones con nombre propio, ya recolocados: [\"Los otros Arús\",999.5,2700] y [\"Las otras casas de Benaguasil y Llíria\",1500,4140].",
+   "quote": "[[\"Todos los Arús\",999.5,2900],[\"Todos los Arús\",1099.5,4690],[\"Todos los Arús\",1199.5,7010]]",
+   "url": ""
+  },
+  {
+   "gravedad": "media",
+   "pagina": "arus",
+   "donde": "P.c_bautistaC, P.c_miguelC, P.c_vicenteC",
+   "problema": "A tres personas se les pone un oficio que el documento no dice. El plano de 1905 solo escribe «22 id de Vicente Cervera», «23 id de Miguel Cervera», «24 id de Bautista Cervera» en la lista de las casillas del campo. Las tres fichas ponen «Trabajo: labrador» en el sitio donde el lector espera un dato comprobado. Que el dueño de una casilla del campo labrara la tierra es muy probable, pero es una deducción.",
+   "arreglo_propuesto": "Cambiar la línea del oficio en las tres por [\"Qué sabemos\",\"tenía una casa en el campo de Benaguasil, según el plano de 1905\"] y, en \"rel\", poner «dueño de una casilla del campo» en vez de «labrador». El resto de la ficha se queda igual.",
+   "quote": "\"d\": [[\"Nació\",\"hacia 1860\"],[\"Trabajo\",\"labrador\"],[\"Vivía en\",\"Casilla 24, en el campo\"]]",
+   "url": "https://roderic.uv.es/uv_ma_i17968902"
+  },
+  {
+   "gravedad": "baja",
+   "pagina": "arus",
+   "donde": "SRC.mapa1905 y SRC.libros",
+   "problema": "Dos restos de montaje. SRC.mapa1905 lleva «\"img\": null», que no hace nada y no está en ninguna otra fuente. Y SRC.libros existe, se cita desde el capítulo «Hasta dónde se podría llegar», pero no está en F.fuentes, así que es la única fuente de la página que no aparece en la rejilla de «De dónde sale todo».",
+   "arreglo_propuesto": "Borrar la línea \"img\": null de SRC.mapa1905. Y añadir \"libros\" al final del array F.fuentes de arus, para que las 22 fuentes estén las 22.",
+   "quote": "\"mapa1905\": { \"t\": \"...\", \"c\": \"el plano de 1905\", \"img\": null, ... }",
+   "url": ""
+  },
+  {
+   "gravedad": "baja",
+   "pagina": "arus y gomez",
+   "donde": "index.html, etiqueta meta name=\"claude:search\"",
+   "problema": "Las dos páginas llevan en la cabecera una etiqueta pensada para una máquina, con un texto que describe la página desde fuera y que además promete lo que no hay: «fuentes con pantallazos. Fondo blanco, letra de imprenta antigua y fotos en sepia. También: genealogía, historia familiar, recuerdos del pueblo». No se ve en pantalla, pero se ve al mirar el código y no pinta nada en una página familiar.",
+   "arreglo_propuesto": "Borrar la etiqueta <meta name=\"claude:search\" ...> de los dos index.html. La descripción que importa, la de og:description, ya está puesta y dice lo justo.",
+   "quote": "<meta name=\"claude:search\" content=\"Álbum familiar de los Arús: … fuentes con pantallazos. …\">",
+   "url": ""
+  },
+  {
+   "gravedad": "baja",
+   "pagina": "gomez",
+   "donde": "P.q_atanasio2",
+   "problema": "La clave de la ficha no tiene nada que ver con la persona: q_atanasio2 se llama Vicente Jiménez Pardo, mientras que q_atanasio sí es Atanasio Navarro Sancho. No se ve en pantalla, pero el día que alguien toque el fichero se va a equivocar.",
+   "arreglo_propuesto": "Si la ficha se conserva, renombrar la clave a \"q_vicente\" y cambiarla también en F.pos, F.col y F.panel. (Si se sigue la recomendación de quitar las fichas que salen del edicto por juegos prohibidos, desaparece el problema.)",
+   "quote": "\"q_atanasio2\": { \"n\": \"Vicente Jiménez Pardo\" }",
+   "url": ""
+  },
+  {
+   "gravedad": "baja",
+   "pagina": "arus",
+   "donde": "P.b_vicent",
+   "problema": "La ficha de Vicent Martines tiene un párrafo vacío: \"p\": [\"\"]. app.js pinta un <p></p> y queda un hueco en blanco en la ficha, justo donde las otras tres tienen una línea explicando algo.",
+   "arreglo_propuesto": "Poner algo o quitar el array. Propuesta: \"p\": [\"Sale en el vecindario de 1646 de La Pobla de Vallbona, en la misma lista que los otros tres. Martines es como se escribía Martínez en valenciano.\"].",
+   "quote": "\"p\": [\"\"]",
+   "url": ""
+  },
+  {
+   "gravedad": "baja",
+   "pagina": "arus y gomez",
+   "donde": "F.album, mp11 y mp03",
+   "problema": "La imagen del mapa de Tomás López que se publica lleva estampada abajo a la izquierda la marca de agua «© Cartography Associates / David Rumsey Collection», que se ve en la foto y no se menciona en el crédito. El crédito dice solo «Public domain» (PD-old-100-expired, CC-PD-Mark)». El mapa de 1788 es dominio público, sí, pero el escaneo concreto es de la colección Rumsey y la cortesía es nombrarla.",
+   "arreglo_propuesto": "mp11.a y mp03.a pasan a «Tomás López, 1788. Dominio público. Digitalización de la David Rumsey Map Collection, vía Wikimedia Commons». Y mp03, que es un recorte de mp11, conviene decirlo en el pie: añadir al final de mp03.c «Es un trozo del mapa grande que está dos fotos más allá.»",
+   "quote": "\"a\": \"«Public domain» (PD-old-100-expired, CC-PD-Mark)\"",
+   "url": "https://commons.wikimedia.org/wiki/File:(Composite_map)_Mapa_geografico_del_reyno_de_Valencia_-_dividido_en_sus_trece_Gobernaciones_o_Partidos_..._Por_Don_Thomas_(IA_dr_composite-map-mapa-geografico-del-reyno-de-valencia-dividido-en-sus-tre-11510110).jpg"
+  }
+ ],
+ "lo_que_falta": [
+  "El registro civil de Requena de 1837 a 1870, escaneado y gratis en tres PDF por el propio Ayuntamiento, no se menciona en ninguna parte. Es lo primero que haría cualquiera que lea la página y quiera avanzar: una partida de nacimiento da el niño, los padres y muchas veces los cuatro abuelos. Enlace: https://requena.es/sites/www.requena.es/files/Departamentos/archivo/registrocivil/registros.html",
+  "Un plan de la semana que viene, por orden y con enlaces: a quién escribir (archivo municipal de Requena, parroquia del Carmen, archivo diocesano de Cuenca para lo anterior a 1957, parroquia de Benaguasil, archivo del Centre Excursionista para las fotos), qué pedir exactamente y cuánto suele tardar. Ahora la página acaba en «Para preguntar en casa» y no dice qué hacer después de preguntar.",
+  "Una forma de contestar. El pie dice «Si algo está mal, manda la familia», y no hay ni un correo ni un sitio donde avisar de un error o mandar una foto. Hace falta una línea del tipo: «Si sabes algo, si algo está mal o si tienes fotos antiguas, escribe a …».",
+  "Un mapa. Hay dos pueblos a 55 kilómetros, una provincia a 350 y la página no enseña ni una vez dónde cae cada cosa. Con un mapa sencillo con Benaguasil, Llíria, La Pobla de Vallbona, Requena, Utiel y, arriba, el Vallès, se entendería de un vistazo de qué va todo esto.",
+  "La lista de lo que se ha buscado y NO se ha encontrado. El propio encargo dice que «no encontrado» es un resultado bueno, y la página solo lo cuenta una vez (los Arús que no están en Valencia). Falta saber qué censos, qué años y qué pueblos se han mirado ya, para que el siguiente que busque no repita el trabajo.",
+  "Un sitio donde pedir las fotos de la familia. Hay 171 fotos y ninguna es de ellos; la página avisa honradamente («No es su retrato»), pero no aprovecha para decir lo obvio: «Las fotos de la familia las tenéis vosotros. Si alguien abre la caja de los retratos y hace una foto con el móvil de cada uno, con lo que se sepa escrito detrás, esta página se llena.»",
+  "Un índice o un buscador de personas. Entre las dos páginas hay 83 fichas y solo se llega a ellas arrastrando el mapa o pulsando en un capítulo. Una lista alfabética al final de cada página costaría poco.",
+  "Una explicación de por qué el pueblo se escribe Benaguasil, Benaguacil y Benaguazil según el papel. Las tres grafías aparecen en la misma página, en títulos, pies y fuentes, y el lector no sabe si son el mismo sitio.",
+  "Qué se ha mirado ya del apellido Arús en los archivos parroquiales de Barcelona. La página dice que ahí está la mina («FamilySearch tiene indexados más de ochocientos mil bautismos de esa provincia») y no dice si alguien ha entrado a mirar ni qué salió."
+ ],
+ "verificado_ok": [
+  "Las cifras del INE: las he vuelto a pedir una a una al widget oficial y coinciden exactamente. Arús 255, Cangas 430, Cervera 13.477, Castillo 94.139, Navarro 176.842, Gómez 496.272, Martínez 832.396, Rodríguez 939.214.",
+  "Los multiplicadores de Benaguasil salen de esas cifras y son correctos: Cervera 24,91 por mil en Benaguasil frente a 0,274 de media española es 91 veces; Castillo 16,37 frente a 1,916 es 8,5 veces. La frase central de la página de los Arús se sostiene.",
+  "Arús por provincia de nacimiento: 207 en Barcelona y 5 en Valencia, consultado hoy en la tabla del INE por provincia de nacimiento. Y Cervera en la provincia de Valencia, 4.949, que es el 37% de los 13.477 de España: también correcto.",
+  "El plano de Benaguasil de 1905: he leído el recuadro de «Notas» de la imagen publicada y están, con estos números, «5 Casilla de Cervera», «22 id de Vicente Cervera», «23 id de Miguel Cervera», «24 id de Bautista Cervera», y la lista acaba en «43 Más de Sámpa». Las tres casillas seguidas, las cuarenta y tres casas y los nombres del pie (Segarra, Soriano, la viuda de Barrina, Faus, Belloc, Mauricio Ibáñez) son todos exactos.",
+  "Gaceta de 1897: «Suspender de los cargos de Concejales […] D. Miguel Cervera Dura» entre siete concejales del Ayuntamiento de Benaguacil, por la providencia del Gobernador de 10 de noviembre. El capítulo dice «junto con otros seis» y es correcto.",
+  "Gaceta de 1905: he contado las firmas y son tres, las tres «Benaguacil (Valencia) 24 de Octubre de 1905 = Juan Bautista Cervera», bajo el encabezado «D. Juan Bautista Cervera Arrúe, Alcalde constitucional de Benaguacil». «Firmó tres edictos» es exacto.",
+  "Gaceta de 1933: «Vocales efectivos: D. Eduardo García Capilla, D. Ramón Arus Net…» en la Sección de Patronos y Camareros del Jurado mixto de la Industria Hotelera de Valencia. Correcto.",
+  "Censo de Llíria de 1882: he leído la imagen de la página 18 y están «182 Castillo Civera, Matías», «199 Cervera Castillo, Vicente», «200 Castillo Civera, Gaspar» y «254 Castillo Cervera, Manuel», tal como dice la página. Que para votar en 1882 hicieran falta 25 años también es correcto.",
+  "Vecindario de 1646: he leído el manuscrito y está, literal, «Jh. miguel martines. Jh. Viuda de Batiste martines». La cita es exacta.",
+  "Gaceta de 1893: «Tomás de San José, de treinta y siete años de edad, casado con Salvadora Ferrando Rivelles […] sus hijos Luis, Tadeo, Pilar, Toribia, Bienvenida Tadea, Vicente Judas Tadeo, Hormidas-Eusebio y Milagro». Los ocho nombres y los treinta y siete años están bien.",
+  "Las 24 URL de SRC: las he abierto todas. 20 responden 200, tres del BOE solo responden a ratos (son del proxy, no de la página) y una, sobrecullidas.com, da 403.",
+  "Los ficheros de imagen: las 94 fotos de arus y las 77 de gomez existen todas en su carpeta, con su miniatura .m.jpg. No falta ninguna.",
+  "La estructura de datos: no hay ninguna clave repetida en P, ninguna persona sin posición, ninguna posición sin persona, ninguna referencia a una fuente que no exista y ninguna relación sin su recíproca. Eso está bien hecho.",
+  "La privacidad en lo esencial: ninguna persona viva lleva fecha, lugar, foto, oficio ni dato económico propio; las dos páginas llevan noindex,nofollow,noarchive y referrer no-referrer."
+ ],
+ "people": [],
+ "places": [],
+ "facts": [],
+ "photos": [],
+ "sensitive": [],
+ "dead_ends": [
+  "www.boe.es responde a ratos a través del proxy («ws_closed_mid_exchange»). Los PDF de la Gaceta acabaron bajando tras dos o tres intentos, pero no he podido descargar el PDF del anuncio BOE-B-2024-39399, así que no he podido confirmar con mis ojos que «Navarro Cangas, María Ángeles» esté en él: lo dice la revisión anterior y me fío, pero queda sin recomprobar. En cualquier caso ese anuncio no está enlazado en la página.",
+  "fondosdigitales.dival.es solo sirve las imágenes en «medium.raw» (400 px de ancho). «high.raw» devuelve cero bytes incluso con cookie de sesión y «pdf.raw» da 500. He podido leer la página 18 del censo de Llíria ampliando y afilando, pero el padrón de Requena de 1857 no se puede comprobar línea a línea a esa resolución.",
+  "sobrecullidas.com (el recuento de casas de Aragón de 1495, SRC.fogaje de arus) devuelve 403. No lo he rodeado.",
+  "europeana.eu devuelve 403 desde aquí, así que las licencias de las 21 fotos que vienen de ahí (Diputación de Cáceres, Diputación de Castellón, Ajuntament de Girona) no las he podido leer en su ficha. Sí he podido leer las de la Memòria Digital de Catalunya por su API, y son las que denuncio.",
+  "mdc.csuc.cat no sirve la ficha en HTML al convertidor de páginas; he tenido que pedirla por su API JSON (/digital/api/collections/<col>/items/<id>/false), que sí funciona."
+ ],
+ "manual_visits": [
+  {
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-39399",
+   "why": "Confirmar con los ojos que «Navarro Cangas, María Ángeles» está en la relación de Requena, y anotar la página exacta. Desde aquí el BOE corta la conexión a mitad y el convertidor de páginas trunca el documento."
+  },
+  {
+   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es",
+   "why": "Anotar en qué página del padrón de Requena de 1857 está cada una de las 18 personas. Desde aquí solo se sirve la imagen a 400 píxeles y no se puede leer."
+  },
+  {
+   "url": "https://sobrecullidas.com/",
+   "why": "Devuelve 403. Hay que comprobar a mano que en el recuento de casas de Aragón de 1495 no hay ningún Arús, que es lo que afirma la línea de 1495 de las dos páginas."
+  },
+  {
+   "url": "https://trencadis.diba.cat/dem/catalog/details/91408",
+   "why": "Ir a la imagen de la página 3 del Tarrasa Información de 13 de junio de 1957 y comprobar si ahí está Luis Arús Rodríguez y si es una lista sindical. La ficha del catálogo no lo dice."
+  }
+ ]
+}

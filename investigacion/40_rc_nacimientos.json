@@ -6229,13 +6229,7 @@
    "note": "Pagina 453 del PDF, partida 36"
   }
  ],
- "sensitive": [
-  {
-   "tipo": "nacimientos sin padre conocido",
-   "texto": "En el libro hay bastantes criaturas inscritas como 'expositos' o con 'padres no conocidos', y alguna con la madre declarada soltera. Son datos de hace mas de 150 años y no afectan a nadie vivo, pero no hacen falta en la pagina: no los pongas con nombre y apellido salvo que aporten algo al arbol.",
-   "ejemplos": "PDF pag. 176 (Ramon Gomez, padre 'no conocido', madre Maria Antonia Gomez); PDF pag. 406 (Mauricio Gimenez, hijo natural, madre Daniela Gomez, soltera)"
-  }
- ],
+ "sensitive": "(retirado de la copia pública: nombra a personas que pueden estar vivas)",
  "dead_ends": [
   "El PDF de nacimientos no tiene capa de texto: 463 paginas, cero caracteres (pdftotext devuelve solo saltos de pagina y pdffonts no encuentra ninguna fuente). Es un escaneo de imagenes JPEG hecho con Adobe Acrobat 8 en 2010. No hay forma de buscar por texto; hay que leerlo a ojo.",
   "El OCR automatico no sirve: es letra manuscrita inglesa del XIX, con abreviaturas (Fran.co, M.a, Ant.a, Mnz) y comillas de repeticion. Lo he leido con vision, pagina a pagina.",

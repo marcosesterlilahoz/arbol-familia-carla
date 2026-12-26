@@ -2898,10 +2898,7 @@
   }
  ],
  "photos": [],
- "sensitive": [
-  "Varios de los nombres encontrados salen en edictos penales, de responsabilidades políticas o de deudas. No van al material de la página y aquí se dejan solo apuntados, sin detalle: un vecino de Los Isidros en un sumario de 1952; un natural de San Juan de Requena y vecino de Los Pedrones en un expediente de Fiscalía de 1951 (de él se sabe la edad, 46 años, y los nombres de sus padres, Genaro y Filomena: ese dato sí es genealógico y útil); un vecino de La Portera al que le robaron la bicicleta en 1953; varias relaciones de responsabilidades políticas de 1943-1944 con vecinos de Calderón, San Juan, Los Cojos y Casas de Pradas.",
-  "Todas las listas del BOP de 1965 en adelante (deudas, descubiertos, embargos, multas) se han dejado fuera: nombran a gente que puede estar viva y son datos económicos."
- ],
+ "sensitive": "(retirado de la copia pública: nombra a personas que pueden estar vivas)",
  "dead_ends": [
   "PADRÓN DE REQUENA DE 1857 (fondosdigitales.dival.es, id 69584, 352 páginas). Probado: la fuente existe y el visor funciona, pero NO tiene OCR. La llamada text.vm?id=0000069584&page=N&view=censos devuelve 352 bytes vacíos para las páginas 1, 20 y 50. Es un manuscrito: hay que leerlo como imagen, casa por casa. Es la fuente más valiosa que queda pendiente y la única que daría las casas de 1857 con edades y oficios.",
   "GACETA DE MADRID / BOE (www.boe.es): no se ha podido cruzar aldea por aldea. Con curl fallaron 111 conexiones por el proxy ('ws_closed_mid_exchange'). Con WebFetch la web SÍ responde, pero devolvió «Los valores de búsqueda enviados son incorrectos»: el formulario de la Gaceta no acepta los parámetros que le mandé. Queda pendiente repetirlo con la URL de búsqueda correcta, aldea por aldea.",

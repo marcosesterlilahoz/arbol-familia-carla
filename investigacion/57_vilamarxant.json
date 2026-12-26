@@ -2886,28 +2886,7 @@
    "note": "Montaje de tres recortes a 300 ppp de las páginas 19 y 20."
   }
  ],
- "sensitive": [
-  {
-   "text": "En 1895 el Boletín publica dos anuncios de subasta de bienes «en la causa por lesiones contra Mauricio Cervera Castillo» (Llíria). No se pone en la web.",
-   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=35174&view=general&lang=es&page=8"
-  },
-  {
-   "text": "En 1911, el acuerdo de la Junta de Llíria excluye a varios electores «por justificarse debidamente que han fallecido»; entre ellos Modesto Castillo Cervera. En la web sólo se dice que su nombre figura en el censo de Llíria, sin el motivo.",
-   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=41990&view=general&lang=es&page=15"
-  },
-  {
-   "text": "En 1858 un edicto cita a «Juan Cervera Trilles (alias Chato de Cano), vecino de Villamarchante»; es una requisitoria judicial. No se pone en la web.",
-   "url": "https://fondosdigitales.dival.es/pandora/"
-  },
-  {
-   "text": "El buscador del Boletín devuelve muchas personas vivas apellidadas Castillo Cervera (multas de tráfico, pleitos, listas de personal de los años 1980-2002). No se han anotado nombres ni datos: sólo sirve para decir que el apellido doble sigue existiendo en Benaguasil y en Paterna.",
-   "url": "https://fondosdigitales.dival.es/pandora/"
-  },
-  {
-   "text": "La lista de 1934 de Villamarchante y Llíria (BOP 9/6/1934, p.2) es en realidad un expediente de apremio por débitos de contribución. En la web sólo se dice que esas personas tenían tierras o pagaban contribución en el pueblo, sin hablar de deudas.",
-   "url": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=15793&view=general&lang=es&page=2"
-  }
- ],
+ "sensitive": "(retirado de la copia pública: nombra a personas que pueden estar vivas)",
  "dead_ends": [
   {
    "what": "Serie «Censos electorales de 1883» de la Diputació de València (parent:0000076276)",
