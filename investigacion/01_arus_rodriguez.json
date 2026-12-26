@@ -1,0 +1,350 @@
+{
+ "question": "¿De qué pueblo son los hermanos ARÚS RODRÍGUEZ (Francisco, Aurelio y Ana María), nacidos probablemente entre 1925 y 1945? ¿Quiénes eran sus padres (un Arús y una Rodríguez, casados hacia 1915-1945)?",
+ "answer": "NO SE PUEDE DETERMINAR con total seguridad, pero sí se ha estrechado muchísimo. No existe en fuentes abiertas ningún documento que nombre a Francisco, Aurelio ni Ana María ARÚS RODRÍGUEZ. Lo que sí está PROBADO, con datos del INE, es de dónde es el apellido ARÚS, que es rarísimo (255 personas en toda España como primer apellido). Mirando el municipio DE NACIMIENTO (no el de residencia), 207 de esas 255 personas nacieron en la provincia de Barcelona, 23 en la ciudad de Madrid, 5 en la de Valencia y 8 en el extranjero. Dentro de la provincia de Barcelona, los pueblos donde el apellido es más denso son Molins de Rei (0,862 por mil), Ripollet (0,772), Cerdanyola del Vallès (0,723), Rubí (0,396) y Martorell (0,325). Es decir: el apellido Arús es de la franja que va del Baix Llobregat (Molins de Rei, Martorell) al Vallès Occidental de poniente (Rubí, Ripollet, Cerdanyola). Y por otro lado, el único documento de toda la prensa local catalana digitalizada que junta los dos apellidos es 'Luis Arús Rodríguez', en el boletín 'Tarrasa Información' del 13 de junio de 1957, en TERRASSA. Podría ser un cuarto hermano, pero coincidir en los dos apellidos no es parentesco y no está probado. La lectura que mejor encaja con todo: una familia Arús de la zona Rubí-Ripollet-Cerdanyola-Molins de Rei (el padre), casada con una Rodríguez venida de fuera (la madre), con la familia viviendo en Terrassa o en Rubí hacia los años 40 y 50, cuando los hijos eran pequeños. Pero esto es HIPÓTESIS, no prueba. EL DOCUMENTO QUE LO RESOLVERÍA: la inscripción de nacimiento de Francisco, Aurelio o Ana María Arús Rodríguez en el Libro de Nacimientos del Registro Civil del pueblo donde nacieron, o la inscripción de matrimonio de sus padres (un Arús con una Rodríguez, hacia 1915-1945) en el Registro Civil o en el Llibre de Matrimonis de la parroquia. Cualquiera de las dos da el pueblo y los nombres de los padres y abuelos de golpe. Como los hermanos pueden estar vivos, esas inscripciones solo las puede pedir la propia familia. EL ATAJO QUE NO TOCA DATOS DE PERSONAS VIVAS: preguntar a Carla o a su padre en qué pueblo nacieron el abuelo Francisco y sus hermanos, y con ese dato pedir el padrón municipal de ese pueblo de 1940 o 1945, que da el lugar de nacimiento de cada miembro de la casa.",
+ "people": [
+  {
+   "name": "Luis Arús Rodríguez",
+   "birth": "desconocida; adulto en 1957, así que probablemente nacido entre 1910 y 1935",
+   "place": "Terrassa (Vallès Occidental, Barcelona)",
+   "trade": "aparece en una relación de la Caja de Jubilaciones de la Industria Textil, así que trabajaba en el textil de Terrassa",
+   "relation_to": "Francisco, Aurelio y Ana María Arús Rodríguez",
+   "relation": "posible hermano (NO probado)",
+   "label": "HIPÓTESIS",
+   "evidence": "Es la única persona en toda la prensa local catalana digitalizada del Trencadís (Diputació de Barcelona) que lleva a la vez los apellidos Arús y Rodríguez. Arús es un apellido rarísimo (255 personas en España), así que la pareja de apellidos es una señal fuerte. Además está en Terrassa, la comarca donde el apellido Arús es hoy más denso.",
+   "against": "Rodríguez es un apellido corquísimo y Terrassa fue en esos años una ciudad de inmigración masiva: la misma lista está llena de apellidos de fuera (Heredia, Carretero, Almendro, Atienza, Ayala, Aragón). Puede ser una familia Arús-Rodríguez distinta. No sabemos su fecha ni lugar de nacimiento, ni los nombres de sus padres. La familia solo ha hablado de tres hermanos, no de cuatro.",
+   "quote": "Luis Arús Rodríguez",
+   "url": "https://trencadis.diba.cat/dem/catalog/details/91408",
+   "page": "'Tarrasa Información', 13 de junio de 1957, página 3 del ejemplar (PDF de 8 páginas, página 3). Columna titulada 'DELEGACIÓN COMARCAL DE SINDICATOS', relación de adjudicatarios de viviendas del Plan Sindical 1955-56 pertenecientes a la Caja de Jubilaciones de la Industria Textil.",
+   "crop": "no descargado: el Trencadís solo autoriza la reproducción para uso privado, docencia e investigación"
+  },
+  {
+   "name": "Francisco Arús Cabanas (el OCR lo lee 'Arùs Cnnanas')",
+   "birth": "desconocida; aparece en 1892",
+   "place": "Terrassa (Vallès Occidental, Barcelona)",
+   "trade": "no consta",
+   "relation_to": "familia Arús de Terrassa",
+   "relation": "ninguna probada con Carla",
+   "label": "HIPÓTESIS",
+   "evidence": "Prueba que había Arús viviendo en Terrassa ya en 1892, y que allí se usaba el nombre de pila Francisco en esa familia. Aparece en una lista de nombres junto a vecinos del pueblo.",
+   "against": "No hay ningún vínculo documentado con Carla. El OCR del periódico es malo y el segundo apellido podría leerse mal.",
+   "quote": "Justliin Holg Colom Isidro Nlcolnu Vendrell Francisco Arùs Cnnanas Teresa Ccllrin Saboter",
+   "url": "https://trencadis.diba.cat/dem/catalog/searches?dem_discovery_search%5Bfulltext%5D=%22Francisco+Ar%C3%BAs%22&dem_discovery_search%5Bis_fulltext_search%5D=1",
+   "page": "'El Tarrasense', 6 de marzo de 1892, Terrassa",
+   "crop": ""
+  },
+  {
+   "name": "Francisco Arús",
+   "birth": "desconocida; aparece en 1914",
+   "place": "Terrassa (Vallès Occidental, Barcelona)",
+   "trade": "socio de una mutualidad de socorros mutuos",
+   "relation_to": "familia Arús de Terrassa",
+   "relation": "ninguna probada con Carla",
+   "label": "HIPÓTESIS",
+   "evidence": "Aparece en el 'Boletín de la Mutualitat Terrassenca, Asociación Benéfica Regional de Socorros Mútuos' del 1 de mayo de 1914, en una relación con calles de Terrassa. Confirma Arús en Terrassa en la generación que podría ser la de los bisabuelos.",
+   "against": "No hay nada que lo una a Carla. 'Francisco Arús' sin segundo apellido no identifica a nadie.",
+   "quote": "Francisco Arús Roi Martin, 87 Nueva Junqueras, 82 Unión, 19 Gurre a, 55 Padre Sellarés, 105",
+   "url": "https://trencadis.diba.cat/dem/catalog/searches?dem_discovery_search%5Bfulltext%5D=%22Francisco+Ar%C3%BAs%22&dem_discovery_search%5Bis_fulltext_search%5D=1",
+   "page": "Boletín de la Mutualitat Terrassenca, 1 de mayo de 1914, Terrassa",
+   "crop": ""
+  },
+  {
+   "name": "Joan Arús i Colomer",
+   "birth": "1 de enero de 1891, murió el 17 de mayo de 1982",
+   "place": "Castellar del Vallès (Vallès Occidental, Barcelona)",
+   "trade": "poeta y ensayista",
+   "relation_to": "apellido Arús",
+   "relation": "ninguna probada con Carla",
+   "label": "PROBADO (que existió y de dónde era), HIPÓTESIS (cualquier parentesco)",
+   "evidence": "La Gran Enciclopèdia Catalana lo da nacido y muerto en Castellar del Vallès, y el Ayuntamiento puso una placa en la casa donde nació, vivió y murió. Hay 'casa pairal' (casa familiar de siempre) de los Arús en la calle Major de Castellar. Es la prueba más clara de que Arús es un apellido de raíz vieja en el Vallès Occidental.",
+   "against": "No hay ningún indicio de parentesco con Carla. Es solo contexto del apellido.",
+   "quote": "Aquí va néixer, va viure i va morir el poeta Joan Arús i Colomer (1891-1982)",
+   "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/joan-arus-i-colomer",
+   "page": "",
+   "crop": ""
+  },
+  {
+   "name": "Jaume Arús i Cuixart",
+   "birth": "activo hacia 1851",
+   "place": "L'Hospitalet de Llobregat (Barcelonès)",
+   "trade": "alcalde de L'Hospitalet y socio fundador del Casino del Centre; mandó construir Can Arús en 1851",
+   "relation_to": "apellido Arús",
+   "relation": "ninguna probada con Carla",
+   "label": "HIPÓTESIS",
+   "evidence": "Inventario de patrimonio cultural de la Diputació de Barcelona: la masía Can Arús de L'Hospitalet se construyó en 1851 por iniciativa suya.",
+   "against": "Ningún vínculo con Carla.",
+   "quote": "",
+   "url": "https://patrimonicultural.diba.cat/",
+   "page": "ficha de Can Arús, L'Hospitalet de Llobregat",
+   "crop": ""
+  },
+  {
+   "name": "Isidoro Arús",
+   "birth": "desconocida; maestro activo entre 1920 y 1930",
+   "place": "Sant Quintí de Mediona (Alt Penedès, Barcelona)",
+   "trade": "maestro de escuela",
+   "relation_to": "apellido Arús",
+   "relation": "ninguna probada con Carla",
+   "label": "HIPÓTESIS",
+   "evidence": "Siete fotografías del Trencadís lo retratan con sus alumnos en Sant Quintí de Mediona entre 1920 y 1930, hechas por el fotógrafo Josep M. Poch Puig. Explica el pequeño núcleo de Arús que hoy hay en el Alt Penedès (6 personas).",
+   "against": "Ningún vínculo con Carla.",
+   "quote": "Grup escolar amb el mestre Isidoro Arús",
+   "url": "https://trencadis.diba.cat/dem/catalog/searches?dem_discovery_search%5Bfulltext%5D=%22Isidoro+Ar%C3%BAs%22&dem_discovery_search%5Bis_fulltext_search%5D=1",
+   "page": "",
+   "crop": ""
+  },
+  {
+   "name": "Francisco Arús Barbier",
+   "birth": "desconocida",
+   "place": "Fraga (Baix Cinca, Huesca)",
+   "trade": "no consta",
+   "relation_to": "apellido Arús",
+   "relation": "ninguna probada con Carla",
+   "label": "HIPÓTESIS",
+   "evidence": "Único registro de DARA (archivos de Aragón) con el apellido Arús: un pleito civil de la Audiencia Territorial de Zaragoza, Francisco Arús Barbier contra Lucía Vidal Pueyo, por desahucio, en Fraga. Signatura ES/AHPZ - J/016630/000004. Es la pista de que también hay Arús en la Franja de Ponent, la zona de habla catalana de Aragón, pegada a Lleida. Y repite el nombre Francisco.",
+   "against": "Es un pleito, no un dato familiar; no hay fecha; el segundo apellido es Barbier, no Rodríguez; y DARA no tiene ningún otro Arús en todo Aragón, así que es un caso aislado. Ningún vínculo con Carla.",
+   "quote": "Francisco Arús Barbier contra Lucía Vidal Pueyo, deshaucio, Fraga",
+   "url": "https://dara.aragon.es/opac/app/results?q=Ar%C3%BAs",
+   "page": "ES/AHPZ - J/016630/000004, Pleitos civiles, AHP Zaragoza",
+   "crop": ""
+  }
+ ],
+ "places": [
+  {
+   "place": "Molins de Rei",
+   "province": "Barcelona (Baix Llobregat)",
+   "branch": "Arús (origen del apellido)",
+   "label": "HIPÓTESIS — 16%",
+   "evidence": "Es el municipio de España donde el apellido ARÚS es más denso por nacimiento: 12 personas vivas nacidas allí lo llevan como primer apellido, 0,862 por mil. Eso es veinte veces más que Terrassa y veintitrés veces más que Barcelona ciudad. Datos del INE, censo anual a 1 de enero de 2025, consulta 'Apellidos por municipio de nacimiento'.",
+   "against": "Son solo 12 personas: con cifras tan pequeñas, un par de familias numerosas disparan la densidad. No hay ni un documento que una Arús con Rodríguez en Molins de Rei. El Trencadís no tiene prensa digitalizada de Molins de Rei, así que no se puede comprobar: la ausencia no significa nada."
+  },
+  {
+   "place": "Ripollet",
+   "province": "Barcelona (Vallès Occidental)",
+   "branch": "Arús (origen del apellido)",
+   "label": "HIPÓTESIS — 14%",
+   "evidence": "Segunda densidad más alta de España: 11 personas nacidas allí con Arús de primer apellido, 0,772 por mil (INE, municipio de nacimiento, 2025). Está en el mismo corredor que Cerdanyola y Rubí.",
+   "against": "Mismas pegas: cifras pequeñas, ningún documento, y el Trencadís no tiene prensa de Ripollet."
+  },
+  {
+   "place": "Cerdanyola del Vallès",
+   "province": "Barcelona (Vallès Occidental)",
+   "branch": "Arús (origen del apellido)",
+   "label": "HIPÓTESIS — 13%",
+   "evidence": "13 personas nacidas allí con Arús de primer apellido, 0,723 por mil (INE, 2025). Es la tercera densidad de España y la cifra absoluta más alta después de Barcelona y Sabadell.",
+   "against": "Cerdanyola creció muchísimo con la inmigración de los años 60 y 70, así que parte de esos nacimientos pueden ser de familias Arús que llegaron de otro sitio. Sin prensa digitalizada para comprobar."
+  },
+  {
+   "place": "Rubí",
+   "province": "Barcelona (Vallès Occidental)",
+   "branch": "Arús (origen del apellido) y posible pueblo de la familia",
+   "label": "HIPÓTESIS — 12%",
+   "evidence": "10 personas nacidas allí con Arús de primer apellido, 0,396 por mil (INE, 2025), y además la prensa local de Rubí digitalizada en el Trencadís menciona el apellido Arús en 137 documentos, muchísimo para un pueblo de su tamaño. Rubí está pegado a Terrassa, lo que encajaría con que una rama se moviera a las fábricas textiles de Terrassa.",
+   "against": "Ningún documento con los dos apellidos juntos. No he mirado uno por uno esos 137 documentos."
+  },
+  {
+   "place": "Terrassa",
+   "province": "Barcelona (Vallès Occidental)",
+   "branch": "posible pueblo donde vivió la familia",
+   "label": "HIPÓTESIS — 12%",
+   "evidence": "Es el ÚNICO sitio de toda la prensa local catalana digitalizada donde aparecen juntos los apellidos Arús y Rodríguez: Luis Arús Rodríguez, 'Tarrasa Información', 13 de junio de 1957. Además el apellido Arús sale en la prensa de Terrassa de forma continuada (1892, 1914, 1957) y en esa rama se repite el nombre Francisco, igual que en el abuelo y el padre de Carla.",
+   "against": "MUY IMPORTANTE: por nacimiento, Terrassa tiene una de las densidades MÁS BAJAS del apellido, 0,045 por mil (solo 8 personas), veinte veces menos que Molins de Rei. O sea que Arús no es un apellido de Terrassa: si Luis vivía allí en 1957, lo más probable es que su familia hubiera llegado de fuera, como casi todos los de su lista (Heredia, Carretero, Almendro, Atienza, Ayala, Aragón). Y el archivo Trencadís está muy escorado hacia Terrassa (403 de las 1.589 menciones de Arús en toda Cataluña), así que encontrar allí el documento puede ser un efecto del archivo."
+  },
+  {
+   "place": "Sabadell",
+   "province": "Barcelona (Vallès Occidental)",
+   "branch": "Arús",
+   "label": "HIPÓTESIS — 10%",
+   "evidence": "28 personas nacidas en Sabadell llevan Arús de primer apellido, la cifra absoluta más alta después de Barcelona ciudad (INE, 2025), con 0,139 por mil. Es la capital de la comarca donde el apellido es más denso.",
+   "against": "La densidad es media-baja, seis veces menor que la de Molins de Rei. La prensa de Sabadell casi no está en el Trencadís (solo 2 documentos), así que no he podido comprobar nada; habría que ir al Arxiu Històric de Sabadell."
+  },
+  {
+   "place": "Martorell",
+   "province": "Barcelona (Baix Llobregat)",
+   "branch": "Arús",
+   "label": "HIPÓTESIS — 8%",
+   "evidence": "6 personas nacidas allí con Arús de primer apellido, 0,325 por mil (INE, 2025). La prensa local de Martorell menciona el apellido en 232 documentos del Trencadís, una barbaridad para un pueblo pequeño, y entre ellos un Francisco Arús Rosell en el boletín municipal del 19 de junio de 1971.",
+   "against": "Ninguna conexión con Rodríguez ni con Carla. Francisco Arús Rosell lleva otro segundo apellido."
+  },
+  {
+   "place": "Barcelona ciudad",
+   "province": "Barcelona (Barcelonès)",
+   "branch": "Arús",
+   "label": "HIPÓTESIS — 7%",
+   "evidence": "69 personas vivas nacieron en Barcelona con Arús de primer apellido, la cifra absoluta más alta de España. Es también donde más fácil era un matrimonio mixto Arús-Rodríguez entre 1915 y 1945.",
+   "against": "La densidad es de las más bajas, 0,037 por mil: Barcelona tiene muchos Arús porque tiene mucha gente, no porque el apellido sea de allí. Es una ciudad imán, no un origen."
+  },
+  {
+   "place": "L'Hospitalet de Llobregat y Santa Coloma de Gramenet",
+   "province": "Barcelona (Barcelonès)",
+   "branch": "Arús",
+   "label": "HIPÓTESIS — 4%",
+   "evidence": "En Santa Coloma nacieron 10 personas con Arús de primer apellido (0,139 por mil) y en L'Hospitalet 13 lo llevan de segundo (0,100 por mil). En L'Hospitalet está la masía Can Arús, que mandó construir en 1851 Jaume Arús i Cuixart, alcalde del pueblo.",
+   "against": "Las dos son ciudades de inmigración masiva del siglo XX; sus cifras se explican mejor por llegada que por raíz. La masía de 1851 no se ha podido ligar a ninguna otra rama."
+  },
+  {
+   "place": "Madrid ciudad",
+   "province": "Madrid",
+   "branch": "Arús",
+   "label": "HIPÓTESIS — 3%",
+   "evidence": "23 personas nacidas en Madrid llevan Arús de primer apellido (INE, 2025). Es el segundo núcleo de España por detrás de la provincia de Barcelona, y hay que tenerlo en cuenta por si la familia de Carla vive allí.",
+   "against": "La densidad es bajísima, 0,007 por mil, cinco veces menor que la de Barcelona ciudad y más de cien veces menor que la de Molins de Rei. Con esa cifra, lo normal es que sean hijos y nietos de Arús catalanes que emigraron a Madrid en los años 50 y 60, no un núcleo propio del apellido."
+  },
+  {
+   "place": "Valencia, Illes Balears, Girona y resto",
+   "province": "varias",
+   "branch": "Arús",
+   "label": "HIPÓTESIS — 1%",
+   "evidence": "5 personas nacidas en la provincia de Valencia, 6 con Arús de segundo apellido nacidas en Balears y 13 en Girona. Ningún municipio concreto llega al mínimo de 5 que el INE publica.",
+   "against": "Cifras minúsculas y sin ningún municipio identificable. En Lleida, Tarragona y Huesca el INE no publica ninguna cifra, así que el Arús de Fraga que encontré en DARA es un caso aislado y no un núcleo."
+  }
+ ],
+ "facts": [
+  {
+   "year": 2025,
+   "text_es": "ARÚS es un apellido rarísimo: solo 255 personas en toda España lo llevan como primer apellido, y 259 como segundo. Es un 0,005% de la población.",
+   "quote": "\"Apellido\" : \"ARUS\", \"Total1\" : 255.0, \"Porcentaje1\" : 0.005, \"Total2\" : 259.0, \"Porcentaje2\" : 0.005",
+   "url": "https://www.ine.es/apellidos/widget?apellido=ARUS",
+   "page": "INE, buscador de apellidos",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2025,
+   "text_es": "De esas 255 personas, 206 viven en Cataluña (el 81%). ARÚS es, por tanto, un apellido catalán.",
+   "quote": "Primer cognom: 206 (0,03 ‰); Segon cognom: 223 (0,03 ‰) — Catalunya, 2025",
+   "url": "https://www.idescat.cat/cognoms/?id=82765",
+   "page": "Idescat, Cognoms de la població",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2025,
+   "text_es": "Dentro de Cataluña el apellido Arús se concentra en el Vallès Occidental (Terrassa, Sabadell, Castellar): 79 personas de 206, con una densidad de 0,08 por mil, cuatro veces la media catalana. Le siguen el Barcelonès (41), el Baix Llobregat (26), el Maresme (18) y el Vallès Oriental (14).",
+   "quote": "Vallès Occidental 79 (0,08 ‰) · Barcelonès 41 (0,02 ‰) · Baix Llobregat 26 (0,03 ‰) · Maresme 18 (0,04 ‰) · Vallès Oriental 14 (0,03 ‰) · Alt Penedès 6 · Garraf 5",
+   "url": "https://www.idescat.cat/cognoms/?id=82765",
+   "page": "Idescat, Cognoms de la població, desglose por comarcas (solo se publican las comarcas con 4 personas o más)",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1957,
+   "text_es": "El 13 de junio de 1957 el boletín 'Tarrasa Información' publicó una lista de la Delegación Comarcal de Sindicatos de Terrassa en la que figura Luis Arús Rodríguez. Es el único documento de toda la prensa local catalana digitalizada que junta los apellidos Arús y Rodríguez.",
+   "quote": "Luis Arús Rodríguez",
+   "url": "https://trencadis.diba.cat/dem/catalog/details/91408",
+   "page": "'Tarrasa Información', 13 de junio de 1957, p. 3",
+   "confidence": "PROBADO (que el documento dice eso) / HIPÓTESIS (que sea de esta familia)"
+  },
+  {
+   "year": 1892,
+   "text_es": "El apellido Arús ya aparece en la prensa de Terrassa en 1892, y vuelve a aparecer en 1914 en el boletín de la Mutualitat Terrassenca. En esa rama se repite el nombre de pila Francisco.",
+   "quote": "Francisco Arùs Cnnanas (OCR de 'Francisco Arús Cabanas')",
+   "url": "https://trencadis.diba.cat/dem/catalog/searches?dem_discovery_search%5Bfulltext%5D=%22Francisco+Ar%C3%BAs%22&dem_discovery_search%5Bis_fulltext_search%5D=1",
+   "page": "'El Tarrasense', 6 de marzo de 1892",
+   "confidence": "PROBADO (que aparece) / HIPÓTESIS (que sea familia)"
+  },
+  {
+   "year": 1891,
+   "text_es": "En Castellar del Vallès está la casa familiar de siempre de los Arús, en la calle Major: allí nació, vivió y murió el poeta Joan Arús i Colomer (1891-1982), y el Ayuntamiento puso una placa.",
+   "quote": "Aquí va néixer, va viure i va morir el poeta Joan Arús i Colomer (1891-1982)",
+   "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/joan-arus-i-colomer",
+   "page": "Gran Enciclopèdia Catalana",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2026,
+   "text_es": "En el Trencadís (la prensa local digitalizada de la Diputació de Barcelona) el apellido Arús sale en 1.589 documentos de toda Cataluña, y 403 de ellos son de Terrassa, una cuarta parte del total. Pero cuidado: el Trencadís tiene casi completos 'El Eco de Tarrasa' y 'El Tarrasense', así que parte de esa concentración es del archivo, no de la realidad.",
+   "quote": "Mostrant 1 - 15 de 403 documents (filtro: Terrassa) / Mostrant 1 - 15 de 1589 documents (toda Cataluña)",
+   "url": "https://trencadis.diba.cat/dem/catalog/searches?dem_discovery_search%5Bfulltext%5D=%22Ar%C3%BAs%22&dem_discovery_search%5Bis_fulltext_search%5D=1",
+   "page": "Trencadís, búsqueda a texto completo",
+   "confidence": "PROBADO (las cifras) / con la reserva del sesgo del archivo"
+  },
+  {
+   "year": 2025,
+   "text_es": "Mirando dónde NACIÓ la gente que hoy lleva el apellido Arús (no dónde vive), 207 de las 255 personas con Arús de primer apellido nacieron en la provincia de Barcelona, 23 en la ciudad de Madrid, 5 en la provincia de Valencia y 8 en el extranjero. En Lleida, Girona, Tarragona, Huesca y Balears el INE no publica ninguna cifra de primer apellido, porque no llegan al mínimo de 5.",
+   "quote": "Barcelona 207 (0,051 ‰) · Madrid 27 (0,006 ‰) · Valencia/València 5 (0,003 ‰) · Nacido en el extranjero 8 (0,001 ‰)",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=3",
+   "page": "INE, Frecuencias de apellidos, 'Apellidos por provincia de nacimiento', apellido ARUS, Censo anual de población a 01/01/2025",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2025,
+   "text_es": "Y bajando a pueblos: el apellido Arús es más denso, por nacimiento, en Molins de Rei (12 personas, 0,862 por mil), Ripollet (11, 0,772), Cerdanyola del Vallès (13, 0,723), Rubí (10, 0,396) y Martorell (6, 0,325). En cambio Sabadell tiene muchos en número (28) pero poca densidad (0,139), y Terrassa (8, 0,045) y Barcelona ciudad (69, 0,037) están entre las más bajas. Conclusión: el apellido Arús es de la franja que va del Baix Llobregat al Vallès Occidental de poniente, no de Terrassa ni de Barcelona capital.",
+   "quote": "Barcelona 69 (0,037‰) · Hospitalet de Llobregat, L' .. / 13 2º apellido (0,100‰) · Martorell 6 (0,325‰) · Molins de Rei 12 (0,862‰) · Ripollet 11 (0,772‰) · Rubí 10 (0,396‰) · Sabadell 28 (0,139‰) · Sant Cugat del Vallès .. / 6 2º apellido · Santa Coloma de Gramenet 10 (0,139‰) · Cerdanyola del Vallès 13 (0,723‰) · Terrassa 8 (0,045‰)",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=6",
+   "page": "INE, Frecuencias de apellidos, 'Apellidos por municipio de nacimiento', apellido ARUS, los 311 municipios de la provincia de Barcelona. Por secreto estadístico solo se publican los municipios con 5 personas o más, así que faltan unas 40 personas repartidas en pueblos pequeños.",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2026,
+   "text_es": "Aviso para quien siga: el Trencadís no tiene prensa digitalizada de Molins de Rei, Ripollet ni Cerdanyola del Vallès, que son justo los tres pueblos donde el apellido es más denso. Que no salga nada de ellos no quiere decir nada. Sí tiene Terrassa (403 menciones de Arús), Martorell (232) y Rubí (137), y casi nada de Sabadell (2).",
+   "quote": "Molins de Rei: 0 documents · Ripollet: 0 documents · Cerdanyola del Vallès: 0 documents · Rubí: 137 documents · Martorell: 232 documents · Sabadell: 2 documents · Terrassa: 403 documents",
+   "url": "https://trencadis.diba.cat/dem/catalog/searches?dem_discovery_search%5Bfulltext%5D=%22Ar%C3%BAs%22&dem_discovery_search%5Bis_fulltext_search%5D=1",
+   "page": "Trencadís, búsqueda a texto completo de \"Arús\" filtrada por municipio",
+   "confidence": "PROBADO"
+  }
+ ],
+ "photos": [
+  {
+   "file": "NO DESCARGADA",
+   "title": "Grup escolar amb el mestre Isidoro Arús",
+   "caption_es": "Grupo escolar con el maestro Isidoro Arús en Sant Quintí de Mediona (Alt Penedès), hacia 1920. NO está probado que tenga nada que ver con la familia de Carla: solo coincide el apellido. Sirve para ver cómo era una escuela de pueblo catalana con alguien de apellido Arús.",
+   "year": "1920 (fecha aproximada según el archivo)",
+   "place": "Sant Quintí de Mediona, Alt Penedès",
+   "author": "Josep M. Poch Puig",
+   "license": "Diputació de Barcelona. Reproducción permitida solo para uso privado, docencia e investigación citando la fuente; para cualquier otro uso hace falta autorización. NO se puede publicar en una web sin permiso.",
+   "page_url": "https://trencadis.diba.cat/dem/catalog/searches?dem_discovery_search%5Bfulltext%5D=%22Isidoro+Ar%C3%BAs%22&dem_discovery_search%5Bis_fulltext_search%5D=1",
+   "quote": "Grup escolar amb el mestre Isidoro Arús — La data d'aquesta fotografia és aproximada",
+   "note": "Hay 7 fotos de la misma serie (1920, 1924, 1930...). No las he descargado a propósito, porque la licencia no permite republicarlas. Si se quisieran usar, hay que pedir permiso a la Gerència de Serveis de Biblioteques de la Diputació de Barcelona."
+  }
+ ],
+ "sensitive": "(retirado de la copia pública: podía nombrar a personas vivas)",
+ "dead_ends": [
+  "BOE y Gaceta de Madrid (https://www.boe.es/buscar/): el buscador rechaza cualquier URL construida a mano con el mensaje 'Los valores de búsqueda enviados son incorrectos. Acceda a los servicios del buscador utilizando los formularios de búsqueda'. Hay que usar el formulario a mano desde un navegador. Además, boe.es corta la conexión TLS a curl.",
+  "PARES (https://pares.cultura.gob.es/): HTTP 403. No se ha intentado rodear.",
+  "Geneanet (https://es.geneanet.org/apellidos/ARUS): HTTP 403.",
+  "Hemeroteca Digital de la BNE (https://hemerotecadigital.bne.es/): HTTP 403.",
+  "Biblioteca Virtual de Prensa Histórica (https://prensahistorica.mcu.es/): HTTP 403.",
+  "Hemeroteca de La Vanguardia (http://hemeroteca.lavanguardia.com/): no se puede acceder desde aquí. Es una fuente muy buena para 1915-1945 y habría que mirarla a mano.",
+  "ARCA, Arxiu de Revistes Catalanes Antigues (https://arca.bnc.cat/): tiene comprobación anti-robot ('Making sure you're not a bot!'). No se ha rodeado.",
+  "Arxius en Línia de la Generalitat (https://arxiusenlinia.cultura.gencat.cat/): es una aplicación de una sola página con rutas con '#', así que no se puede consultar con URL. Hay que buscar a mano.",
+  "Memòria Digital de Catalunya (https://mdc.csuc.cat/): 14 resultados buscando Arús y Rodríguez a la vez, todos irrelevantes (epistolario de Víctor Balaguer, catálogos de discos, programas del Palau de la Música).",
+  "DARA, archivos de Aragón: solo 1 resultado en todo Aragón con el apellido Arús (Francisco Arús Barbier, Fraga). La segunda consulta cayó por mantenimiento del servicio.",
+  "Trencadís: búsquedas de frase exacta sin ningún resultado para 'Aurelio Arús', 'Ana María Arús' y 'Arús Castillo'. 'Luis Arús' solo devuelve el documento de 1957.",
+  "El INE no publica el desglose por provincias en el widget de apellidos: probé provincia, prov, cod_prov e idprovincia y siempre devuelve el total nacional. El desglose catalán lo saqué del Idescat."
+ ],
+ "manual_visits": [
+  {
+   "url": "https://www.boe.es/buscar/gazeta.php y https://www.boe.es/buscar/boe.php",
+   "why": "Buscar a mano, desde el formulario, el texto exacto 'Arús Rodríguez' en el BOE (1936 en adelante). Podría salir en oposiciones, licencias o anuncios oficiales y dar un pueblo."
+  },
+  {
+   "url": "http://hemeroteca.lavanguardia.com/search.html?q=%22Ar%C3%BAs+Rodr%C3%ADguez%22",
+   "why": "La Vanguardia está digitalizada desde 1881 y cubre muy bien Barcelona y su área. Es el sitio con más probabilidades de dar una boda Arús-Rodríguez entre 1915 y 1945."
+  },
+  {
+   "url": "https://arxiusenlinia.cultura.gencat.cat/",
+   "why": "Buscar 'Arús' a mano en los archivos comarcales catalanes, sobre todo el Arxiu Comarcal del Vallès Occidental (Terrassa) y el Arxiu Històric de Sabadell."
+  },
+  {
+   "url": "https://arxiumunicipal.terrassa.cat/ y el Arxiu Històric de Terrassa",
+   "why": "Pedir el padrón municipal de Terrassa de 1940, 1945 o 1950 y buscar la casa de un Arús casado con una Rodríguez. El padrón da el pueblo de nacimiento de cada miembro de la casa: es el documento que resolvería la pregunta."
+  },
+  {
+   "url": "https://arxiu.castellarvalles.cat/ (Arxiu d'Història de Castellar del Vallès)",
+   "why": "Allí está el legado de Joan Arús i Colomer y la documentación de la familia Arús de Castellar. Serviría para saber si los Arús de Castellar y los de Terrassa son la misma familia."
+  },
+  {
+   "url": "https://www.familysearch.org/search/ (catálogo: Spain, Barcelona, registros municipales y parroquiales)",
+   "why": "FamilySearch tiene indexados padrones y libros parroquiales de la provincia de Barcelona. Requiere cuenta, por eso no lo he mirado."
+  },
+  {
+   "url": "Arxiu Municipal de Molins de Rei, Arxiu Municipal de Ripollet y Arxiu Municipal de Cerdanyola del Vallès",
+   "why": "Son los tres pueblos donde el apellido Arús es más denso de toda España y donde NO hay nada digitalizado. Hay que pedir allí el padrón municipal de 1930, 1940 o 1945 y buscar una casa con un Arús casado con una Rodríguez. Es el camino con más probabilidades de dar con la familia."
+  },
+  {
+   "url": "Arxiu Municipal de Rubí y Arxiu Comarcal del Vallès Occidental (Terrassa)",
+   "why": "Rubí está pegado a Terrassa, tiene densidad alta del apellido y 137 documentos en el Trencadís sin repasar uno por uno. Y en el archivo comarcal está el padrón de Terrassa, que diría de dónde vino la familia de Luis Arús Rodríguez."
+  },
+  {
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=6",
+   "why": "Para repetir y ampliar la consulta por municipio de nacimiento con otros apellidos de la familia (Castillo Cervera, Gómez Martínez, Navarro Cangas). Hay que elegir los municipios a mano en el formulario; con los 311 de la provincia de Barcelona funciona de una vez."
+  }
+ ]
+}

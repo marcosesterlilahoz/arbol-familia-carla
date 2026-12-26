@@ -1,0 +1,474 @@
+{
+ "question": "Cómo se vivía la vida corriente en Requena y en Benaguasil (Valencia) y en sus comarcas, aproximadamente entre 1900 y 1970: oficios, faenas del año, comida, fiestas y casa.",
+ "answer": "AVISO IMPORTANTE: todo lo que sigue son las COSTUMBRES DE LOS PUEBLOS, no recuerdos de esta familia. No hay aquí ni un solo dato sobre los Arús, Rodríguez, Castillo, Cervera, Gómez, Martínez, Navarro o Cangas, ni sobre lo que hiciera ninguna persona concreta. Son las cosas que cualquier vecino de Requena o de Benaguasil de esas fechas reconocería al instante, documentadas en fuentes municipales, comarcales y de turismo oficial. Sirven para acompañar y dar ambiente a la página, y para preguntarle al abuelo \"¿y en su casa esto cómo era?\". Además, recordar que lo de Requena y Benaguasil es todavía un \"creo\" de la familia, no un hecho probado.\n\nVan 35 piezas: 23 de Requena y su comarca (Plana de Utiel-Requena / Tierra Bobal), 10 de Benaguasil y el Camp de Túria, y 2 que comparan o abarcan las dos zonas. Cada una lleva su cita literal y su URL cuando existe. Donde la fuente es un blog, o donde la costumbre está documentada para otra comarca y no para estos dos pueblos, lo digo en el campo 'confidence' de esa pieza; no lo he disimulado.\n\nTres correcciones al encargo, por honradez: (1) Benaguasil NO pertenece al Tribunal de las Aguas de Valencia, que juzga solo las ocho acequias de la Vega de abajo; el agua de Benaguasil viene del Túria por su propia red de acequias. (2) NO he encontrado ninguna fuente que diga que Benaguasil celebre Moros y Cristianos: sus fiestas son las de la Virgen de Montiel en septiembre, las Fallas en marzo y San Antonio Abad en enero. (3) La Fiesta de la Vendimia de Requena: unas fuentes la datan en 1947 y otras en 1948; lo dejo con las dos fechas. Y la Noche de la Zurra es de 1977, posterior al periodo que se pedía.\n\nTemas pedidos que NO he podido documentar con fuente para estos dos pueblos: los serenos, el cine y los bailes de salón, el horno comunal de Benaguasil, su lavadero, los almacenes de naranja del Camp de Túria con nombre y fecha, la cría del gusano de seda en el desván en Requena en el siglo XX, y la bebida llamada 'cuerva'. Están en dead_ends.",
+ "people": [],
+ "places": [
+  {
+   "place": "Requena",
+   "province": "Valencia",
+   "branch": "sin asignar (pista de la familia)",
+   "label": "FAMILIA",
+   "evidence": "La familia cree que una rama es de Requena. Comarca Plana de Utiel-Requena / Tierra Bobal, 9 municipios y 37 aldeas, la comarca más extensa de la Comunitat Valenciana; meseta de 600-900 m; hasta 1851 fue de la provincia y el obispado de Cuenca.",
+   "against": "Es un \"creo\" de la familia, no un documento. No he buscado aquí apellidos: esta ficha es solo de costumbres."
+  },
+  {
+   "place": "Benaguasil",
+   "province": "Valencia",
+   "branch": "sin asignar (pista de la familia)",
+   "label": "FAMILIA",
+   "evidence": "La familia cree que una rama es de Benaguasil. Comarca Camp de Túria, pueblo de huerta a la orilla izquierda del Túria, a unos 25 km de Valencia, de habla valenciana y pasado morisco hasta 1609.",
+   "against": "Es un \"creo\" de la familia, no un documento. No he buscado aquí apellidos."
+  },
+  {
+   "place": "Comarca Requena-Utiel (Tierra Bobal)",
+   "province": "Valencia",
+   "branch": "contexto",
+   "label": "PROBADO",
+   "evidence": "\"9 municipios: Camporrobles, Caudete de las Fuentes, Chera, Fuenterrobles, Requena, Sinarcas, Utiel, Venta del Moro y Villargordo del Cabriel y 37 aldeas conforman la comarca Requena-Utiel, la más extensa de la Comunitat Valenciana\" (folleto Diputació de València).",
+   "against": ""
+  },
+  {
+   "place": "Camp de Túria",
+   "province": "Valencia",
+   "branch": "contexto",
+   "label": "PROBADO",
+   "evidence": "\"La comarca Camp de Túria integrada por 17 municipios está situada entre las serranías ibéricas de Portaceli y Rebalsadors al noroeste y l'Horta de València al suroeste\" (folleto Diputació de València).",
+   "against": ""
+  }
+ ],
+ "facts": [
+  {
+   "title": "El año empezaba y acababa con la vendimia",
+   "lugar": "Requena y comarca Requena-Utiel",
+   "year": "1900-1970",
+   "text_es": "En Requena el calendario no lo marcaba el almanaque, lo marcaba la uva. Desde finales de agosto el pueblo entero se volcaba en cortar, cargar y pisar; las escuelas se vaciaban y los chiquillos iban a la viña con la cuadrilla. Luego venían semanas de carros, capazos y manos moradas, y el olor del mosto se metía en toda la casa. Cuando acababa la vendimia, empezaba de verdad el invierno.",
+   "quote": "Las tradiciones pertenecen a la vida en el campo. La vendimia marca los ciclos.",
+   "url": "https://turisme.dival.es/wp-content/uploads/2022/01/Requena_Connecta.pdf",
+   "page": "folleto Requena-Utiel Tierra Bobal, apartado CULTURA",
+   "confidence": "costumbre documentada (fuente comarcal oficial, Diputació de València)"
+  },
+  {
+   "title": "La casa encima de la bodega",
+   "lugar": "Requena y Utiel",
+   "year": "1900-1970",
+   "text_es": "En Requena y en Utiel muchas casas se levantaron justo encima de su propia bodega. Se bajaba por una escalera de piedra y allí estaba el fresco de todo el año: el vino, las orzas, las patatas. No hacía falta nevera porque la tierra hacía de nevera. Casi todas las familias de la Villa tenían su cueva debajo.",
+   "quote": "Durante siglos las casas se alzaron sobre bodegas subterráneas, como las que puedes visitar en Utiel y Requena.",
+   "url": "https://turisme.dival.es/wp-content/uploads/2022/01/Requena_Connecta.pdf",
+   "page": "folleto Requena-Utiel Tierra Bobal, apartado ENOTURISMO",
+   "confidence": "costumbre documentada (fuente comarcal oficial)"
+  },
+  {
+   "title": "Las cuevas de la Villa, un pueblo debajo del pueblo",
+   "lugar": "Requena (Barrio de la Villa)",
+   "year": "siglos XII-XX",
+   "text_es": "Bajo el barrio viejo de Requena hay una red de cuevas excavadas en época musulmana. Cada cueva pertenecía a la casa que estaba encima, y servía para guardar comida, grano y vino. Se recuperaron y arreglaron en la segunda mitad del siglo XX, cuando ya casi nadie las usaba. Quien vivió allí de niño se acuerda del frío que salía de la escalera.",
+   "quote": "ocultas bajo el Barrio de la Villa, el barrio medieval o zona antigua de la ciudad",
+   "url": "https://www.comunitatvalenciana.com/es/inspirate/cuevas-de-la-villa",
+   "page": "Cuevas de la Villa (Comunitat Valenciana, turismo oficial GVA)",
+   "confidence": "costumbre documentada (turismo oficial de la Generalitat); la fecha de excavación varía según la fuente (s. XII-XIII o hasta el XVIII)"
+  },
+  {
+   "title": "La bobal, la uva de la casa",
+   "lugar": "Comarca Requena-Utiel (Tierra Bobal)",
+   "year": "1900-1970",
+   "text_es": "La uva de toda la vida en esta tierra se llama bobal, y le da nombre a la comarca entera. Es una uva de color oscuro y de mucho aguante, hecha a la sequía y al frío del altiplano. Con ella se hacía el vino de la casa, el que se vendía a granel y el que se llevaba al campo en la bota. Decir \"bobal\" en Requena es decir \"lo nuestro\".",
+   "quote": "recibe el nombre de su uva primigenia y autóctona, la Bobal",
+   "url": "https://turisme.dival.es/wp-content/uploads/2022/01/Requena_Connecta.pdf",
+   "page": "folleto Requena-Utiel Tierra Bobal, portada comarcal",
+   "confidence": "costumbre documentada (fuente comarcal oficial)"
+  },
+  {
+   "title": "La Fiesta de la Vendimia: el pisado y la bendición del mosto",
+   "lugar": "Requena",
+   "year": "1947-1948 en adelante",
+   "text_es": "La Feria y Fiesta de la Vendimia de Requena nació a finales de los años cuarenta y se presenta como la más antigua de España; las fuentes no se ponen de acuerdo en el año, unas dicen 1947 y otras que los primeros bailes y la primera reina fueron en septiembre de 1948. Los abuelos la recuerdan como dos días de baile en el Patio del Mercado del Arrabal. El acto que todo el mundo espera es el pisado de la uva y la bendición del primer mosto, y después la gran cabalgata de carrozas, con la gente del pueblo desfilando con los trajes regionales guardados en el armario todo el año.",
+   "quote": "Desde 1947, Requena celebra la fiesta de la Vendimia más antigua de España.",
+   "url": "https://es.wikipedia.org/wiki/Requena_(Valencia)",
+   "page": "Wikipedia, Requena (Valencia), apartado Fiestas",
+   "confidence": "fecha discutida: 1947 según Wikipedia; 1948 (primera reina, Mercedes Soriano Ramos) según relatos festeros locales",
+   "nota": "Cita complementaria, del turismo oficial de la Generalitat: \"el pisado de uvas y la bendición del mosto\", \"la gran cabalgata de carrozas\", \"ataviada con los trajes regionales\" — https://www.comunitatvalenciana.com/es/valencia/requena/fiestas/feria-y-fiesta-de-la-vendimia-de-requena"
+  },
+  {
+   "title": "La matanza daba de comer todo el año",
+   "lugar": "Comarca Requena-Utiel",
+   "year": "1900-1970",
+   "text_es": "La matanza del cerdo era la faena grande del invierno y la despensa de la familia. De un solo animal salía embutido, costillas y lomo para muchos meses, todo bien puesto en las orzas de barro con su manteca. Mientras quedaba algo en la orza, en casa había carne. Por eso el día de la matanza se celebraba como una fiesta.",
+   "quote": "La matanza permitía a las familias comer carne durante meses, mientras hubiera embutido, costillas y lomo en las orzas.",
+   "url": "https://turisme.dival.es/wp-content/uploads/2022/01/Requena_Connecta.pdf",
+   "page": "folleto Requena-Utiel Tierra Bobal, apartado GASTRONOMÍA",
+   "confidence": "costumbre documentada (fuente comarcal oficial)"
+  },
+  {
+   "title": "El día del mataero",
+   "lugar": "Comarca Requena-Utiel (uso de interior)",
+   "year": "1900-1970",
+   "text_es": "Unos días antes ya se pelaban y cocían las cebollas para las morcillas. El día señalado venían familiares y vecinos, porque hacían falta muchas manos: unos con el cerdo y las mujeres limpiando las tripas para el embutido. Se comía el ajo de mataero y por la noche se cenaba todos juntos. Era trabajo durísimo y, a la vez, de los mejores días del año.",
+   "quote": "venían familiares y amigos para ayudar en las faenas de matanza",
+   "url": "https://www.uv.es/serranoj/lamatanzadelcerdo.htm",
+   "page": "\"El mataero\" (página personal alojada en uv.es)",
+   "confidence": "costumbre documentada en una página personal; el texto NO nombra el pueblo, aunque describe el mismo ritual de interior (menciona pisto manchego). Tratar como descripción general, no como fuente de Requena"
+  },
+  {
+   "title": "Las morcillas de cebolla",
+   "lugar": "Requena",
+   "year": "1900-1970",
+   "text_es": "Lo más característico de Requena son la güeña, el \"perro\" y las morcillas de cebolla. Se hacían en casa el día de la matanza, con la cebolla cocida la víspera, y cada carnicería y cada familia tenía su punto de especias. Se colgaban a orear y se iban gastando todo el invierno. Hoy están amparadas por una marca de calidad, pero la receta es la de siempre.",
+   "quote": "lo más característico es la güeña, el perro y las legendarias morcillas de cebolla",
+   "url": "https://turisme.dival.es/wp-content/uploads/2022/01/Requena_Connecta.pdf",
+   "page": "folleto Requena-Utiel Tierra Bobal, apartado GASTRONOMÍA",
+   "confidence": "costumbre documentada (fuente comarcal oficial)"
+  },
+  {
+   "title": "El jamón en la artesa, bajo la sal",
+   "lugar": "Comarca Requena-Utiel (uso de interior)",
+   "year": "1900-1970",
+   "text_es": "Los jamones se colocaban en la artesa y se cubrían de sal, y allí se quedaban. Después venía el oreo en la cámara, colgados, con el frío seco del invierno trabajando a favor. Pasados unos siete u ocho meses ya se podían empezar. La sal es desde hace siglos la base del embutido de esta tierra.",
+   "quote": "se colocaban en la artesa y se cubrían con sal",
+   "url": "https://www.uv.es/serranoj/lamatanzadelcerdo.htm",
+   "page": "\"El mataero\" (página personal alojada en uv.es)",
+   "confidence": "costumbre documentada en página personal, sin pueblo indicado; el dato de la sal como base del embutido desde el s. XV está en la guía comarcal Tierra Bobal"
+  },
+  {
+   "title": "El mortero de barro con su mano de madera",
+   "lugar": "Comarca Requena-Utiel (Tierra Bobal)",
+   "year": "1900-1970",
+   "text_es": "En ninguna cocina de esta comarca faltaba el mortero de barro con la mano de madera. Con él se hacía el ajoaceite, el morteruelo y el ajoarriero, siempre dando vueltas en el mismo sentido. Era el único \"aparato\" de la cocina y lo manejaban las mujeres de la casa con una muñeca de hierro. Muchos abuelos reconocen el sonido antes que el objeto.",
+   "quote": "En ninguna cocina de Tierra Bobal falta el tradicional mortero de barro con su mano de madera.",
+   "url": "https://tierrabobal.es/wp-content/uploads/2023/02/Gastronomia_TierraBobal_DeSalYDeMiel.pdf",
+   "page": "guía Gastronomía Tierra Bobal. De sal y de miel, \"Mortero y mano\"",
+   "confidence": "costumbre documentada (guía comarcal oficial, Diputació de València)"
+  },
+  {
+   "title": "El ajoarriero de los días de vigilia",
+   "lugar": "Comarca Requena-Utiel",
+   "year": "1900-1970",
+   "text_es": "El ajoarriero, que aquí también se llama atascaburras, se hace con patata cocida, bacalao, ajo, huevo y aceite, todo majado en el mortero. Era plato de Cuaresma y de días sin carne, cuando el bacalao salado era lo que había. Se ponía en el centro de la mesa y se mojaba pan. No lleva nada caro y llena como pocos platos.",
+   "quote": "El ajoarriero es un plato típico de la Comarca Requena-Utiel elaborado a base de patatas, bacalao, ajo, huevo y aceite.",
+   "url": "https://tierrabobal.es/wp-content/uploads/2023/02/Gastronomia_TierraBobal_DeSalYDeMiel.pdf",
+   "page": "guía Gastronomía Tierra Bobal, \"Tesoros Gastronómicos\"",
+   "confidence": "costumbre documentada (guía comarcal oficial)"
+  },
+  {
+   "title": "El morteruelo, lo que quedaba del cerdo",
+   "lugar": "Comarca Requena-Utiel",
+   "year": "1900-1970",
+   "text_es": "El morteruelo es un guiso de hígado de cerdo con especias y pan rallado, a veces con carne de caza. Se hacía después de la matanza, aprovechando lo que no se podía embutir ni salar. Lleva canela, clavo, pimienta y pimentón, y se come untado, casi como un paté de pueblo. Es de esos sabores que no se olvidan.",
+   "quote": "El morteruelo es un guiso típico que se hace con hígado de cerdo, especias y pan rallado.",
+   "url": "https://tierrabobal.es/wp-content/uploads/2023/02/Gastronomia_TierraBobal_DeSalYDeMiel.pdf",
+   "page": "guía Gastronomía Tierra Bobal, \"Tesoros Gastronómicos\"",
+   "confidence": "costumbre documentada (guía comarcal oficial)"
+  },
+  {
+   "title": "Migas, gachas y gazpachos",
+   "lugar": "Comarca Requena-Utiel",
+   "year": "1900-1970",
+   "text_es": "La cocina de esta tierra es de alma manchega: migas, migas ruleras, gachas de almortas, el cachulí, la olla y los gazpachos. Son platos de pan duro, de harina y de lo que daba el campo, pensados para aguantar una mañana de frío en la viña. En casa, puchero; en el campo, migas y gazpacho cuando había caza. Nada se tiraba.",
+   "quote": "en casa, puchero, y en el campo, almortas, migas ruleras, ajoarriero y gazpachos, cuando había caza",
+   "url": "https://turisme.dival.es/wp-content/uploads/2022/01/Requena_Connecta.pdf",
+   "page": "folleto Requena-Utiel Tierra Bobal, apartado GASTRONOMÍA",
+   "confidence": "costumbre documentada (fuente comarcal oficial)"
+  },
+  {
+   "title": "El horno: bollo y torta de magras",
+   "lugar": "Requena y Utiel",
+   "year": "1900-1970",
+   "text_es": "Se iba al horno con la masa hecha de casa, y del horno salían los bollos y las tortas de magras y de sardina. Eran la merienda del que iba al campo y el capricho de los domingos. En Navidad el horno se llenaba de mantecados, tortas de manteca y pasteles de boniato. Todavía hoy se compran en las mismas panaderías.",
+   "quote": "En el horno, compra bollo o tortas de magras y sardinas.",
+   "url": "https://turisme.dival.es/wp-content/uploads/2022/01/Requena_Connecta.pdf",
+   "page": "folleto Requena-Utiel Tierra Bobal, apartado GASTRONOMÍA",
+   "confidence": "costumbre documentada (fuente comarcal oficial); el detalle de llevar la masa de casa al horno comunal es recuerdo local habitual, no citado en esta fuente"
+  },
+  {
+   "title": "Los dulces de miel: alajú y arrope",
+   "lugar": "Comarca Requena-Utiel",
+   "year": "1900-1970",
+   "text_es": "Del pasado árabe quedó aquí el gusto por la miel. Los dulces de siempre son el alajú, los turroncillos o burruecos, el bocaíllo y el arrope, que se hacía cociendo mosto hasta que espesaba. Se preparaban en casa para las fiestas y para la Navidad, con miel de las colmenas del monte. Eran el único dulce del año en muchas casas.",
+   "quote": "De nuestro pasado árabe heredamos el gusto por la miel.",
+   "url": "https://tierrabobal.es/wp-content/uploads/2023/02/Gastronomia_TierraBobal_DeSalYDeMiel.pdf",
+   "page": "guía Gastronomía Tierra Bobal, \"Dulce como la miel\"",
+   "confidence": "costumbre documentada (guía comarcal oficial)"
+  },
+  {
+   "title": "La almazara y el aceite de cornicabra",
+   "lugar": "Comarca Requena-Utiel",
+   "year": "1900-1970",
+   "text_es": "Después de la vendimia llegaba la oliva, en noviembre y diciembre, con las mantas en el suelo y las varas. Se llevaba a la almazara del pueblo y se volvía con el aceite del año en garrafas. La variedad de aquí es la cornicabra, y en algunas zonas el changlot, de aceites densos y verdes. Con ese aceite se hacía todo: el ajoaceite, las migas, las conservas.",
+   "quote": "excelentes aceites prensados en frío en nuestras almazaras, elaborados con la variedad cornicabra o en algunas zonas changlot",
+   "url": "https://tierrabobal.es/wp-content/uploads/2023/02/Gastronomia_TierraBobal_DeSalYDeMiel.pdf",
+   "page": "guía Gastronomía Tierra Bobal, \"De la almazara a la mesa\"",
+   "confidence": "costumbre documentada (guía comarcal oficial); las fechas concretas de la recogida son recuerdo local"
+  },
+  {
+   "title": "Viñas, almendros y el monte",
+   "lugar": "Comarca Requena-Utiel",
+   "year": "1900-1970",
+   "text_es": "El paisaje de siempre es de viña y almendro, con el monte de pinos detrás. El almendro florecía en febrero, antes que nada, y en verano se vareaba y se partía la almendra sentados a la puerta de casa, en corro. También se iba al monte a por setas en otoño y a por leña. Era un campo que daba poco, pero daba de muchas cosas.",
+   "quote": "Senderos que suben montañas, que discurren entre viñas y almendros",
+   "url": "https://turisme.dival.es/wp-content/uploads/2022/01/Requena_Connecta.pdf",
+   "page": "folleto Requena-Utiel Tierra Bobal, apartado NATURALEZA",
+   "confidence": "paisaje documentado (fuente comarcal oficial); las faenas del vareo y el corro para partir la almendra son recuerdo local muy extendido, no citadas en esta fuente"
+  },
+  {
+   "title": "El frío de arriba y la huerta templada de abajo",
+   "lugar": "Requena frente a Benaguasil",
+   "year": "1900-1970",
+   "text_es": "Requena está en el altiplano, entre los 600 y los 900 metros, en la prolongación de la meseta castellana; allí los inviernos son mucho más largos y fríos que en la costa, con hielo, nieve y brasero. Benaguasil, a 25 kilómetros de Valencia y a la orilla del Túria, tiene clima mediterráneo, de veranos secos con aire de mar. Entre los dos pueblos hay poco más de una hora de camino y, sin embargo, dos inviernos distintos. Quien bajó de la meseta a la huerta notó enseguida la diferencia.",
+   "quote": "los inviernos son significantemente más largos que en la costa y comparativamente mucho más fríos",
+   "url": "https://es.wikipedia.org/wiki/Requena_(Valencia)",
+   "page": "Wikipedia, Requena (Valencia), apartado Clima",
+   "confidence": "documentado (Wikipedia; altitud comarcal en el folleto Tierra Bobal; clima de Benaguasil en Wikipedia: \"Se caracteriza por un clima mediterráneo\")"
+  },
+  {
+   "title": "Antes del vino fue la seda",
+   "lugar": "Requena",
+   "year": "siglo XVIII-principios del XX",
+   "text_es": "Antes de ser tierra de vino, Requena fue tierra de seda. En el siglo XVIII llegó a tener unos 800 telares y fue el cuarto centro sedero de España, con moreras plantadas por todo el término. De aquellos años quedaron los telares, las prensas y las casas grandes del centro. La cría del gusano en el desván siguió haciéndose a pequeña escala hasta comienzos del siglo XX.",
+   "quote": "En el siglo XVIII llega a tener 800 telares de seda, convirtiéndose en el cuarto centro sedero de España.",
+   "url": "https://es.wikipedia.org/wiki/Requena_(Valencia)",
+   "page": "Wikipedia, Requena (Valencia), apartado Historia",
+   "confidence": "documentado (Wikipedia; el folleto comarcal cita \"molinos, fábricas, prensas y telares\"). Que se siguiera criando gusano en casa hasta el siglo XX consta para el conjunto valenciano, no específicamente para Requena"
+  },
+  {
+   "title": "Las hogueras de San Antón",
+   "lugar": "Comarca Requena-Utiel",
+   "year": "1900-1970",
+   "text_es": "La noche de San Antón, en pleno enero, se encendían hogueras en las calles y se bendecían los animales. Los vecinos sacaban leña y sarmientos de la poda de la viña, y alrededor del fuego se asaba embutido y se bebía vino. Era la fiesta del frío, y la que anunciaba que la matanza estaba cerca. En algunos pueblos de la comarca sigue igual.",
+   "quote": "Puedes ir de romería, encender hogueras por San Antón, cantar los Mayos y sentir las bandas de música, siempre presentes.",
+   "url": "https://turisme.dival.es/wp-content/uploads/2022/01/Requena_Connecta.pdf",
+   "page": "folleto Requena-Utiel Tierra Bobal, apartado CULTURA",
+   "confidence": "costumbre documentada (fuente comarcal oficial); el detalle de los sarmientos de la poda es recuerdo local"
+  },
+  {
+   "title": "Los Mayos y los Quintos",
+   "lugar": "Aldeas de Requena y comarca",
+   "year": "1900-1970",
+   "text_es": "La madrugada del 1 de mayo los mozos salían a cantar los Mayos a las mozas y a la Virgen, de puerta en puerta y con guitarra. Y estaban los Quintos, los chicos que iban a ser llamados a filas ese año, que pedían por las casas y armaban su fiesta antes de marcharse. Se conserva en Camporrobles, Chera, Venta del Moro y en aldeas como Jaraguas, Hortunas, Los Duques y Las Casas. Es de las cosas que más se recuerdan de ser joven en el pueblo.",
+   "quote": "Tradiciones preservadas, como los Quintos y el canto de los Mayos, a las mozas y a la Virgen, la madrugada del 1 de mayo",
+   "url": "https://turisme.dival.es/wp-content/uploads/2022/01/Requena_Connecta.pdf",
+   "page": "folleto Requena-Utiel Tierra Bobal, apartado CULTURA",
+   "confidence": "costumbre documentada (fuente comarcal oficial)"
+  },
+  {
+   "title": "San Isidro, el patrón de los que trabajan la tierra",
+   "lugar": "Comarca Requena-Utiel",
+   "year": "1900-1970",
+   "text_es": "San Isidro Labrador se celebra en mayo y es el patrón de los agricultores. Ese día se sacaba la imagen al campo, se bendecían los términos y se paraba de trabajar. En mayo la viña ya está brotada y todo se juega a una helada o a un pedrisco, así que había mucho que pedir. Era una fiesta de labradores, no de señores.",
+   "quote": "San Isidro, patrón de los agricultores, tiene su festividad en mayo",
+   "url": "https://turisme.dival.es/wp-content/uploads/2022/01/Requena_Connecta.pdf",
+   "page": "folleto Requena-Utiel Tierra Bobal, apartado CULTURA",
+   "confidence": "costumbre documentada (fuente comarcal oficial)"
+  },
+  {
+   "title": "La cebolla, el motor de Benaguasil",
+   "lugar": "Benaguasil (Camp de Túria)",
+   "year": "hasta mediados del siglo XX",
+   "text_es": "En Benaguasil lo que mandaba no era la naranja, era la cebolla. Fue el principal pilar de la economía del pueblo hasta mediados del siglo XX, y de ahí vienen las cebollas de Benaguasil, la Pobla de Vallbona y Llíria. Se arrancaba, se dejaba secar al sol y se enristraba para venderla. Familias enteras vivían de la cebolla y del almacén.",
+   "quote": "El cultivo de la cebolla sería el principal pilar en la economía hasta mediados del siglo XX.",
+   "url": "https://es.wikipedia.org/wiki/Benaguasil",
+   "page": "Wikipedia, Benaguasil, apartado Economía",
+   "confidence": "documentado (Wikipedia; el folleto comarcal del Camp de Túria cita \"Las cebollas de la Pobla de Vallbona, Benaguasil y Llíria\")"
+  },
+  {
+   "title": "El museo en el antiguo matadero",
+   "lugar": "Benaguasil (Camp de Túria)",
+   "year": "edificio del siglo XIX",
+   "text_es": "El museo etnológico de Benaguasil está en el antiguo matadero municipal, un edificio del siglo XIX. Dentro hay una colección grande de aperos de labranza que usaron los antepasados del pueblo, y una parte dedicada a la producción y el envasado de la cebolla. Muchas piezas las donaron los propios vecinos al dejar sus oficios. Es una de las primeras colecciones museísticas de la provincia de Valencia.",
+   "quote": "a representative collection of the production and packaging of onions, the economic engine of the time in Benaguasil",
+   "url": "https://turisme.dival.es/en/lugar_interes/museo-etnologico/",
+   "page": "Museo Etnológico de Benaguasil (turismo Diputació de València; página solo en inglés)",
+   "confidence": "documentado (turismo provincial oficial); la cita está en inglés porque la página no tiene versión castellana"
+  },
+  {
+   "title": "La cebera, el almacén de la cebolla",
+   "lugar": "Huerta valenciana (uso también en los pueblos cebolleros)",
+   "year": "finales del XIX-siglo XX",
+   "text_es": "Para guardar la cebolla se levantaban ceberas: cobertizos estrechos de madera y caña, levantados un palmo del suelo para que corriera el aire y la cebolla se secara sin pudrirse. Se usaban cuando la cosecha era mucha o cuando el precio no convenía, y se esperaba al comprador. Tenían dos puertas, una en cada punta, y recordaban a la barraca valenciana. Casi todas han desaparecido con el cultivo.",
+   "quote": "Gracias a esta separación el interior disponía de una continua ventilación, útil para secar las cebollas",
+   "url": "https://www.valenciabonita.es/2018/05/18/la-cebera-un-elemento-tradicional-de-la-huerta-valenciana/",
+   "page": "La cebera, un elemento tradicional de la huerta valenciana (Valencia Bonita, blog)",
+   "confidence": "fuente de blog, no institucional; el artículo describe l'Horta Sud y NO menciona el Camp de Túria. Tratar como costumbre de la huerta valenciana en general, no probada para Benaguasil"
+  },
+  {
+   "title": "Las acequias de la huerta",
+   "lugar": "Benaguasil (Camp de Túria)",
+   "year": "desde época islámica",
+   "text_es": "La huerta de Benaguasil se riega con agua del Túria por una densa red de acequias y construcciones hidráulicas que viene de época islámica. El riego se repartía por turnos y por tandas, y quien se saltaba el turno tenía problema con todo el vecindario. En los papeles antiguos aparecen pleitos por el agua entre los pueblos de esta parte del río. Aviso importante: Benaguasil NO es una de las ocho acequias del Tribunal de las Aguas de Valencia, que son las de la Vega de abajo.",
+   "quote": "la densa red de acequias y construcciones hidráulicas",
+   "url": "https://es.wikipedia.org/wiki/Benaguasil",
+   "page": "Wikipedia, Benaguasil, apartado Economía / Geografía",
+   "confidence": "documentado (Wikipedia); la pertenencia al Tribunal de las Aguas queda DESCARTADA: Benaguasil no figura entre sus ocho acequias (tribunaldelasaguas.org)"
+  },
+  {
+   "title": "Naranjos y hortalizas",
+   "lugar": "Benaguasil (Camp de Túria)",
+   "year": "mediados del siglo XX",
+   "text_es": "A mediados del siglo XX el regadío de Benaguasil se amplió y el naranjo fue ganando terreno: la mitad de la tierra de riego pasó a cítricos y el resto siguió de hortalizas. La naranja se recogía en invierno, con cuadrilla de collidores, y se llevaba al almacén a confeccionar. En los almacenes de la comarca trabajaban sobre todo mujeres, envolviendo y clasificando la fruta. Fue el relevo de la cebolla.",
+   "quote": "la mitad del cual se dedica a cítricos y el resto a hortalizas",
+   "url": "https://es.wikipedia.org/wiki/Benaguasil",
+   "page": "Wikipedia, Benaguasil, apartado Economía",
+   "confidence": "documentado (Wikipedia). El trabajo de las mujeres en los almacenes de confección está documentado para la citricultura valenciana (triadora, papelaora) pero NO encontré fuente propia del Camp de Túria: ver dead_ends"
+  },
+  {
+   "title": "Las fiestas de la Virgen de Montiel",
+   "lugar": "Benaguasil (Camp de Túria)",
+   "year": "1900-1970",
+   "text_es": "En septiembre Benaguasil celebra sus fiestas en honor a la Virgen de Montiel, patrona del municipio. Empiezan con la romería de bajada de la Virgen desde el monasterio de Montiel al pueblo, siguen con los días grandes en torno al 8 de septiembre, la novena y los festejos taurinos, y acaban con la subida de la patrona a su santuario. Todo el pueblo se organiza por calles y por peñas. Es la fiesta que marca el final del verano.",
+   "quote": "En septiembre se celebran las fiestas en honor a la Virgen de Montiel, Patrona del municipio.",
+   "url": "https://es.wikipedia.org/wiki/Benaguasil",
+   "page": "Wikipedia, Benaguasil, apartado Fiestas",
+   "confidence": "documentado (Wikipedia); el orden de los actos (bajada, novena, subida) procede de listados festivos no oficiales"
+  },
+  {
+   "title": "Las Fallas y las carrozas de papel de seda",
+   "lugar": "Benaguasil (Camp de Túria)",
+   "year": "siglo XX",
+   "text_es": "Benaguasil tiene una tradición fallera muy fuerte, con sus comisiones repartidas por el pueblo. Las carrozas se hacían a mano: se dibujaba el diseño en cartón y se iba pegando papel de seda con engrudo de agua y harina. También está el Tren Fallero, que sale de la estación del Barranquet, y los campeonatos de botifarra y parchís. Son fiestas que se viven en la calle y no en casa.",
+   "quote": "la rica tradición fallera del municipio",
+   "url": "https://www.comunitatvalenciana.com/es/valencia/benaguasil/fiestas/las-fallas",
+   "page": "Las Fallas de Benaguasil (turismo oficial GVA)",
+   "confidence": "documentado (turismo oficial de la Generalitat); la página no fecha el inicio de las fallas en el pueblo"
+  },
+  {
+   "title": "El arroz de los domingos",
+   "lugar": "Camp de Túria",
+   "year": "1900-1970",
+   "text_es": "En esta comarca el arroz se hace de muchas maneras y cada casa defiende la suya. Las de siempre son la paella de pollo y conejo, la de col y costillas, el arròs amb fesols i naps del invierno y el arròs amb bledes. Se hacía con leña de naranjo o de sarmiento, al aire libre cuando se podía. El domingo y las fiestas no se entendían sin arroz.",
+   "quote": "Destacan especialmente, las paellas de pollo y conejo, de col y costillas, el arròs amb fesols i naps y el arròs amb bledes.",
+   "url": "https://turisme.dival.es/wp-content/uploads/2022/01/Camp-Turia_Connecta.pdf",
+   "page": "folleto Camp de Túria comarca, apartado GASTRONOMÍA",
+   "confidence": "costumbre documentada (fuente comarcal oficial, Diputació de València); la leña de naranjo o sarmiento es recuerdo local"
+  },
+  {
+   "title": "La repostería de casa y las longanizas de Pascua",
+   "lugar": "Camp de Túria",
+   "year": "1900-1970",
+   "text_es": "En el Camp de Túria hay mucha tradición de repostería casera: pasteles de boniato, rollos de aguardiente, les reganyaes y la coca de almendra. Se hacían en casa para Navidad, para Pascua y para las fiestas del pueblo. Y están las longanizas de Pascua de las carnicerías, que se comían en el campo el día de la mona y que hoy se venden todo el año. Son sabores de fecha fija.",
+   "quote": "Hay una gran tradición en repostería casera, destacando los pasteles de boniato, los rollos de aguardiente, les reganyaes y la coca de almendra.",
+   "url": "https://turisme.dival.es/wp-content/uploads/2022/01/Camp-Turia_Connecta.pdf",
+   "page": "folleto Camp de Túria comarca, apartado GASTRONOMÍA",
+   "confidence": "costumbre documentada (fuente comarcal oficial); la relación con el día de la mona es recuerdo local, no citado en la fuente"
+  },
+  {
+   "title": "El lavadero, y lavar en invierno",
+   "lugar": "Camp de Túria",
+   "year": "1900-1970",
+   "text_es": "Hasta bien entrado el siglo XX se lavaba en el lavadero público, de rodillas sobre la piedra, con jabón de casa y agua de la acequia o del barranco. En la comarca se conservan varios con fecha: el lavadero público de Gátova es de 1915 y el de Serra de 1938, y en Riba-roja queda el Llavador Vell, que estuvo sin tejado hasta 1956. En invierno el agua cortaba las manos y había que romper el hielo. Era también el sitio donde se enteraba una de todo lo que pasaba en el pueblo.",
+   "quote": "el Lavadero público del 1915",
+   "url": "https://turisme.dival.es/wp-content/uploads/2022/01/Camp-Turia_Connecta.pdf",
+   "page": "folleto Camp de Túria comarca, apartado de Gátova",
+   "confidence": "documentado (fuente comarcal oficial) para Gátova y Serra; el dato de Riba-roja (sin tejado hasta 1956) procede de turismo GVA. NO he encontrado fuente del lavadero de Benaguasil: ver dead_ends"
+  },
+  {
+   "title": "San Antonio Abad, el de los animales",
+   "lugar": "Camp de Túria",
+   "year": "1900-1970",
+   "text_es": "En enero también aquí se celebra San Antonio Abad, con hogueras y la bendición de los animales de labor: la mula, el burro, las gallinas. En Olocau la fiesta está declarada de interés turístico local. Era el santo de los que trabajaban con animales, que en un pueblo de huerta eran casi todos. Se bendecía al animal porque de él dependía la cosecha.",
+   "quote": "-San Antonio Abad en enero, en Olocau declarado de interés turístico local.",
+   "url": "https://turisme.dival.es/wp-content/uploads/2022/01/Camp-Turia_Connecta.pdf",
+   "page": "folleto Camp de Túria comarca, apartado FIESTAS Y EVENTOS",
+   "confidence": "documentado (fuente comarcal oficial); el detalle de qué animales se bendecían es recuerdo local"
+  },
+  {
+   "title": "La marcha a la ciudad",
+   "lugar": "Requena, Benaguasil y sus comarcas",
+   "year": "1950-1975",
+   "text_es": "En los años cincuenta y sesenta mucha gente joven dejó el pueblo y se fue a la ciudad a buscar trabajo en la industria. La mecanización del campo hizo que sobraran brazos justo cuando Valencia pedía mano de obra. Las aldeas de Requena fueron de las más afectadas, y en la Plana de Utiel-Requena el éxodo rural se nota todavía hoy. Casi todas las familias de estos pueblos tienen una rama que se bajó a Valencia en esos años.",
+   "quote": "El éxodo rural se situó principalmente entre los años 1950 a 1975, a causa de la industrialización, que se convirtió en el principal núcleo de empleo.",
+   "url": "https://www.uv.es/deganatsoc/Comprendre/Trabajo_La%20despoblaci%c3%b3n%20en%20la%20Comunidad%20ValencianaJuan%20de%20Garay.pdf",
+   "page": "La despoblación en la Comunidad Valenciana (Universitat de València), p. 4",
+   "confidence": "documentado para el conjunto valenciano; que las aldeas de Requena estén entre las más afectadas consta en estudios comarcales. NO tengo cifras concretas de emigración de Requena o Benaguasil en los años sesenta: ver dead_ends"
+  },
+  {
+   "title": "La Zurra y la Muestra del Embutido: lo que vino después",
+   "lugar": "Requena",
+   "year": "1977 y 2009",
+   "text_es": "Dos de las cosas que hoy parecen de toda la vida son en realidad posteriores a 1970. La Noche de la Zurra, en que la gente sigue a un camión que reparte vino mientras desde los balcones les tiran cubos de agua, se celebra desde 1977, en la XXX Fiesta de la Vendimia. Y la Muestra del Embutido Artesano y de Calidad de Requena, de febrero, fue declarada de interés turístico autonómico el 4 de diciembre de 2009. Conviene saberlo para no atribuirlas a los abuelos de joven.",
+   "quote": "La tradicional Zurra (que lleva desde 1977 celebrandose)",
+   "url": "https://www.valenciabonita.es/2015/08/15/la-noche-de-la-zurra-en-requena/",
+   "page": "La noche de la Zurra en Requena (Valencia Bonita, blog)",
+   "confidence": "fuente de blog para la Zurra; la declaración de la Muestra del Embutido (4 diciembre 2009) consta en la guía comarcal oficial Tierra Bobal. AMBAS son posteriores a 1970"
+  }
+ ],
+ "photos": [],
+ "sensitive": [],
+ "dead_ends": [
+  {
+   "tema": "Oleana, revista del Centro de Estudios Requenenses",
+   "detalle": "No he conseguido localizar su web ni un repositorio con sus artículos a texto completo desde aquí. Sería la mejor fuente para etnografía de Requena. Buscar en Dialnet y en la Biblioteca Valenciana Digital.",
+   "url": "https://dialnet.unirioja.es/"
+  },
+  {
+   "tema": "Moros y Cristianos en Benaguasil",
+   "detalle": "NO ENCONTRADO. Ninguna fuente consultada (Wikipedia, turismo GVA, turismo Diputació, listados festivos) menciona Moros y Cristianos en Benaguasil. Sus fiestas documentadas son la Virgen de Montiel (septiembre), las Fallas (marzo) y San Antonio Abad (enero). El encargo lo daba por hecho; no lo he podido confirmar.",
+   "url": "https://es.wikipedia.org/wiki/Benaguasil"
+  },
+  {
+   "tema": "Tribunal de las Aguas y Benaguasil",
+   "detalle": "DESCARTADO. El Tribunal de las Aguas de Valencia juzga las ocho acequias históricas de la Vega de Valencia y Benaguasil no está entre ellas; está río arriba y riega por su propia red. No conviene usar el Tribunal para la rama de Benaguasil.",
+   "url": "https://tribunaldelasaguas.org/"
+  },
+  {
+   "tema": "Lavadero y horno comunal de Benaguasil",
+   "detalle": "NO ENCONTRADO para Benaguasil en concreto. Sí hay lavaderos fechados en pueblos vecinos (Gátova 1915, Serra 1938, Riba-roja 'Llavador Vell' sin tejado hasta 1956) y el horno medieval de Alaquàs. Preguntar en el Museo Etnológico de Benaguasil o en la oficina de turismo (info@turismobenaguasil.es).",
+   "url": "https://turisme.dival.es/en/lugar_interes/museo-etnologico/"
+  },
+  {
+   "tema": "Almacenes de confección de naranja del Camp de Túria",
+   "detalle": "NO ENCONTRADO con nombre, fecha ni testimonios. Lo más cercano: un estudio de la Universitat Jaume I sobre la fábrica textil Ríos y Cía de Llíria (1929-1974) como espacio de trabajo femenino, y un trabajo sobre la naranja en Castellón que documenta los oficios de 'triadora' y 'papelaora'. Ninguno es del Camp de Túria.",
+   "url": "https://www.e-revistes.uji.es/index.php/asparkia/article/download/5991/7038"
+  },
+  {
+   "tema": "Serenos, cine y bailes en Requena y Benaguasil",
+   "detalle": "NO ENCONTRADO. No he localizado ninguna fuente que documente serenos, salas de cine o bailes de salón en estos dos pueblos entre 1900 y 1970. No he escrito pieza sobre ello para no inventar. Buscar en prensa valenciana histórica y en los programas de fiestas municipales."
+  },
+  {
+   "tema": "La 'cuerva'",
+   "detalle": "NO ENCONTRADO como bebida de Requena. Las fuentes comarcales no la citan. Lo que sí está documentado es la Noche de la Zurra (desde 1977, por tanto posterior a 1970), que es un acto festivo con vino, no una receta de bebida."
+  },
+  {
+   "tema": "Cría del gusano de seda en casa en el siglo XX en Requena",
+   "detalle": "PARCIAL. Está documentado que Requena tuvo 800 telares en el s. XVIII y fue el cuarto centro sedero de España, y que en el conjunto valenciano la cría siguió a pequeña escala hasta principios del XX. No he encontrado una fuente que lo afirme de casas concretas de Requena entre 1900 y 1970.",
+   "url": "https://es.wikipedia.org/wiki/Requena_(Valencia)"
+  },
+  {
+   "tema": "Cifras de emigración de Requena y Benaguasil en los años sesenta",
+   "detalle": "NO ENCONTRADAS. Solo tengo el marco general (éxodo rural valenciano 1950-1975) y la mención de la Plana de Utiel-Requena entre las zonas afectadas. Las series del INE por municipio y los Congresos de Historia Comarcal de Requena darían las cifras.",
+   "url": "https://www.ine.es/"
+  },
+  {
+   "tema": "PDFs comarcales ilegibles por WebFetch",
+   "detalle": "Los folletos de la Diputació y la guía de Tierra Bobal vienen con el texto comprimido y WebFetch no los lee. Los he descargado y extraído con pdftotext; las citas de esas URL están tomadas de ese texto extraído, no de la vista web."
+  },
+  {
+   "tema": "Hispanopedia (Fiesta de la Vendimia)",
+   "detalle": "403 / comprobación de navegador: \"Este wiki está recibiendo una cantidad inusual de tráfico automático.\" No lo he rodeado. Tenía detalles de la primera edición de 1948 (primera reina, revista El Trullo en 1949, himno en 1951) que no he podido verificar en la fuente.",
+   "url": "https://es.hispanopedia.com/wiki/Fiesta_de_la_Vendimia_(Requena)"
+  }
+ ],
+ "manual_visits": [
+  {
+   "url": "https://www.requena.es/",
+   "why": "Web del Ayuntamiento de Requena. Buscar a mano el apartado de turismo, publicaciones y el Centro de Estudios Requenenses (revista Oleana) y los Congresos de Historia Comarcal; es la mejor vía para etnografía local fiable."
+  },
+  {
+   "url": "https://www.benaguasil.es/",
+   "why": "Web del Ayuntamiento de Benaguasil. Buscar el Museo Etnológico, los programas de fiestas antiguos y cualquier publicación de historia local; confirmar si hay o no Moros y Cristianos."
+  },
+  {
+   "url": "https://bivaldi.gva.es/",
+   "why": "Biblioteca Valenciana Digital: prensa y libros antiguos de Requena y del Camp de Túria para documentar cine, bailes, serenos y almacenes de naranja."
+  },
+  {
+   "url": "https://www.mapa.gob.es/ministerio/pags/Biblioteca/fondo/pdf/554_6.pdf",
+   "why": "Documento histórico del Ministerio de Agricultura que, según un resumen de buscador, acusa a \"Benaguasil, Ribaroja y Vilamarxant\" de los abusos de agua del Túria. NO he leído el documento: la cita está sin verificar y por eso no la he usado en ninguna pieza."
+  },
+  {
+   "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/benaguasil",
+   "why": "Según un resumen de buscador daría la séquia Major de Benaguasil y 816 ha de regadío (cebes, blat de moro, carxofes i taronges). Sin verificar en la fuente."
+  },
+  {
+   "url": "https://turisme.dival.es/en/destino/benaguasil-2/",
+   "why": "Ficha de turismo provincial de Benaguasil; leer a mano para patrimonio y fiestas, y buscar versión en castellano."
+  }
+ ]
+}

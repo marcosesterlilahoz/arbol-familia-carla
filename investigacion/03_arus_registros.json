@@ -1,0 +1,108 @@
+{
+ "question": "¿Qué ARÚS nacidos antes de 1920 aparecen en registros históricos abiertos, y de qué pueblos son? ¿Hay algún Arús casado con una Rodríguez, o algún Francisco o Aurelio Arús de 1880-1920 que pudiera ser el padre de Francisco Arús Rodríguez?",
+ "answer": "EN CURSO. Lo primero y más sólido: ARÚS es un apellido rarísimo y casi exclusivamente catalán. En toda España hay 255 personas con Arús de primer apellido y 259 de segundo (INE, 2024). De ellas, 206+223 viven en Cataluña y 192+196 solo en la provincia de Barcelona: es decir, unas tres de cada cuatro personas Arús de España están en la provincia de Barcelona. Dentro de Cataluña la concentración relativa más alta con diferencia está en el VALLÈS OCCIDENTAL (Sabadell, Terrassa, Castellar del Vallès): 79 primeros + 69 segundos, 0,08 y 0,07 por mil, más del doble de la media catalana. Le siguen en proporción el Alt Penedès (0,05) y el Maresme y el Vallès Oriental (0,03-0,04). El Barcelonès tiene números altos en bruto (41+54) pero por debajo de la media en proporción, lo que encaja con gente que llegó a la capital, no con un foco antiguo. CONTRA: el Vallès Occidental fue también destino de muchísima inmigración en el siglo XX, así que la densidad de hoy no prueba por sí sola que el apellido naciera allí. En Aragón el apellido es practicamente inexistente: en DARA, todo el buscador de archivos aragoneses da UN solo registro con Arús. En la Gaceta de Madrid y el BOE (1661-1959) la frase exacta 'Arús Rodríguez' NO aparece ni una vez.",
+ "people": [
+  {
+   "name": "Francisco ARÚS MISSIEGO",
+   "birth": "aprox. 1910-1920 (deducido: ingresó en la Policía Armada hacia 1940 y se retiró en 1959)",
+   "place": "no consta en los documentos",
+   "trade": "Policía Armada y de Tráfico: brigada, luego alférez (1950) y teniente (1959)",
+   "relation_to": "",
+   "relation": "ningún documento lo relaciona con la familia de Carla",
+   "label": "PROBADO (que existió y lo que hizo); HIPÓTESIS sin ninguna prueba que tenga que ver con los Arús de Carla",
+   "evidence": "Aparece con nombre y dos apellidos en tres disposiciones oficiales: el ascenso a alférez de 1 de junio de 1950, la rectificación de su puesto en el escalafón de 28 de junio de 1950 (que lo cita en el propio título) y su retiro como teniente en 1959.",
+   "against": "Su segundo apellido es MISSIEGO, no Rodríguez. Nada lo ata a Cataluña ni a ningún Arús de la familia de Carla. Que se llame Francisco Arús es una coincidencia de nombre y apellido, y eso no es parentesco.",
+   "quote": "7.—D. Francisco Arus Missiego.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1950/155/A02439-02440.pdf",
+   "page": "BOE núm. 155, de 4 de junio de 1950, página 2440",
+   "crop": "photos/n03/1950_boe155_arus_missiego_alferez_p2_0.png"
+  },
+  {
+   "name": "Francisco ARÚS BARBIER",
+   "birth": "no consta",
+   "place": "Fraga (Huesca)",
+   "trade": "no consta",
+   "relation_to": "",
+   "relation": "ningún documento lo relaciona con la familia de Carla",
+   "label": "PROBADO (que existió); sin relación probada con la familia",
+   "evidence": "Único registro con el apellido Arús en todo DARA, el buscador de los archivos de Aragón: un pleito civil del Archivo Histórico Provincial de Zaragoza, signatura J/016630/000004, localizado en Fraga.",
+   "against": "No sabemos la fecha. Fraga está en la Franja, pegada a Lleida, así que no contradice el origen catalán del apellido, pero tampoco lo conecta con la familia de Carla.",
+   "quote": "Apelación de don Francisco Arús Barbier contra doña Lucía Vidal Pueyo, sobre deshaucio. (Fraga).",
+   "url": "https://dara.aragon.es/opac/app/results/?q=Ar%C3%BAs&vm=nv",
+   "page": "ES/AHPZ - J/016630/000004",
+   "crop": ""
+  }
+ ],
+ "places": [
+  {
+   "place": "Vallès Occidental (Sabadell, Terrassa, Castellar del Vallès)",
+   "province": "Barcelona",
+   "branch": "ARÚS",
+   "label": "PROBABLE como foco del apellido",
+   "evidence": "Es la comarca con la concentración relativa más alta de Arús de toda Cataluña: 79 primeros apellidos y 69 segundos, 0,08 y 0,07 por mil, más del doble de la media catalana (Idescat, Cens de població 2025).",
+   "against": "El Vallès Occidental recibió muchísima inmigración en el siglo XX; una densidad alta hoy puede venir de gente que llegó, no de un linaje antiguo del lugar."
+  },
+  {
+   "place": "Provincia de Barcelona",
+   "province": "Barcelona",
+   "branch": "ARÚS",
+   "label": "PROBADO como zona del apellido hoy",
+   "evidence": "192 personas con Arús de primer apellido y 196 de segundo viven en la provincia de Barcelona, sobre 255 y 259 en toda España.",
+   "against": "Es la foto de hoy, no la del siglo XIX."
+  },
+  {
+   "place": "Aragón",
+   "province": "Huesca/Zaragoza/Teruel",
+   "branch": "ARÚS",
+   "label": "DESCARTADO como foco",
+   "evidence": "Todo el buscador DARA de los archivos aragoneses devuelve un único registro con el apellido Arús.",
+   "against": "DARA no lo tiene todo digitalizado; la ausencia no es prueba absoluta."
+  }
+ ],
+ "facts": [
+  {
+   "year": 2024,
+   "text_es": "Arús es un apellido rarísimo: en toda España hay 255 personas que lo llevan de primer apellido y 259 de segundo. Poco más de quinientas personas en el país entero.",
+   "quote": "\"Apellido\" : \"ARUS\", \"Total1\" : 255.0, \"Porcentaje1\" : 0.005, \"Total2\" : 259.0, \"Porcentaje2\" : 0.005",
+   "url": "https://www.ine.es/apellidos/widget?apellido=ARUS",
+   "page": "INE, Estadística de apellidos",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2025,
+   "text_es": "Tres de cada cuatro Arús de España viven en la provincia de Barcelona, y la comarca donde más pesa el apellido es el Vallès Occidental.",
+   "quote": "Coincidència exacta (1) ARUS 79 0,08 69 0,07",
+   "url": "https://www.idescat.cat/cognoms/?q=Arus&res=d40",
+   "page": "Idescat, Cognoms de la població, Vallès Occidental, 2025",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1950,
+   "text_es": "El 1 de junio de 1950 ascendió a alférez de la Policía Armada y de Tráfico un Francisco Arús Missiego. Es el Arús que más veces sale en el BOE con los dos apellidos.",
+   "quote": "7.—D. Francisco Arus Missiego.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1950/155/A02439-02440.pdf",
+   "page": "BOE núm. 155, 4-VI-1950, p. 2440",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1959,
+   "text_es": "En 1959 el mismo Francisco Arús Missiego, ya teniente, pasó a la situación de retirado.",
+   "quote": "del Teniente del Cuerpo de Policia Armada y de Tráfico don Francisco Arus Missledo",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1959/162/A09561-09561.pdf",
+   "page": "BOE núm. 162, 8-VII-1959, p. 9561",
+   "confidence": "PROBADO (el apellido sale mal escaneado como 'Missledo')"
+  },
+  {
+   "year": 1959,
+   "text_es": "Buscando la frase exacta 'Arús Rodríguez' en toda la Gaceta de Madrid y el BOE desde 1661 hasta 1959 no sale absolutamente nada. Es un resultado útil: los Arús Rodríguez no aparecen en ningún anuncio oficial de esos tres siglos.",
+   "quote": "0 resultados para \"Arús Rodríguez\"",
+   "url": "https://www.boe.es/buscar/gazeta.php",
+   "page": "Gazeta: Colección Histórica, búsqueda a texto completo",
+   "confidence": "PROBADO (ausencia)"
+  }
+ ],
+ "photos": [],
+ "sensitive": "(retirado de la copia pública: podía nombrar a personas vivas)",
+ "dead_ends": [],
+ "manual_visits": []
+}

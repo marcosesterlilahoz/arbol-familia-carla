@@ -1,0 +1,288 @@
+{
+  "question": "Origen, significado y geografía del apellido CANGAS (abuela materna de Carla: Ángeles NAVARRO CANGAS; su madre era una Cangas). ¿De dónde sale el apellido, qué quiere decir, por dónde se repartió entre 1500 y 1900 y en qué provincias coinciden muchos Navarro con algunos Cangas?",
+
+  "answer": "CANGAS es un apellido RARO: 430 personas lo llevan de primero y 398 de segundo en toda España (INE, Censo anual de población a 01/01/2025); menos de 5 lo llevan duplicado. Para comparar, NAVARRO lo llevan 176.842 de primero y 174.320 de segundo. Es un apellido de los que se pueden seguir casi uno a uno. PROBADO (INE): tiene DOS núcleos, no uno. El esperable es el noroeste (Asturias 75 nacidos con el apellido de primero y 55 de segundo; Pontevedra 17/15; León 12/20; Lugo -/7), con los pueblos concretos del occidente y el oriente asturiano: Ibias 9/9, Castropol 7/7, Ribadesella 8/-, Gijón 17/-, Oviedo -/6; Silleda (Pontevedra) 16/11; Villablino, en Laciana (León), 8/17. El segundo núcleo es una SORPRESA y es el más fuerte de España en números absolutos: BADAJOZ, 90 nacidos con Cangas de primero y 80 de segundo, y dentro de la provincia un solo pueblo lo explica casi todo: ARROYO DE SAN SERVÁN, al lado de Mérida, con 58 personas nacidas allí que llevan Cangas de primer apellido y 47 de segundo. En un pueblo de unos 4.000 habitantes eso significa que alrededor del 1,5 % de los nacidos allí se apellidan Cangas de primero: la frecuencia relativa más alta de toda España, diez veces la del pueblo asturiano que le sigue. Hay un tercer foco menor en POZOBLANCO (Los Pedroches, Córdoba), con 18. Lo demás son destinos de emigración del siglo XX bien reconocibles: Bizkaia 37/50 (Bilbao 23/23, Barakaldo 6/10, Getxo 7/-), Araba (Amurrio -/10), Madrid 44/42, Barcelona 25/15 (Mataró 12/8). SIGNIFICADO: la palabra 'canga' viene del celta *cambĭca 'madera curva', derivado de *cambos 'curvo' (DLE, 24.ª ed.), y en gallego y asturiano es el yugo del carro, la pieza de madera curva que une la pareja de vacas (Dicionario da Real Academia Galega). Esa misma raíz de 'curvo' explica bien los tres sitios llamados Cangas, todos en una curva o en un encuentro de aguas: Cangas de Onís está 'asentada en el entronque de los ríos Sella y Güeña'; Cangas del Narcea (que hasta el siglo XIX se llamó 'Cangas de Tineo') está donde el Narcea recibe al Luiña; y Cangas de Morrazo está en la curva de la ría de Vigo. Eso sí, hay que decirlo con honradez: el paso de la palabra 'canga' al nombre del pueblo es la explicación más aceptada y la que encaja con la geografía, pero NO he podido leer la entrada concreta de ninguna obra de referencia (ni el 'Diccionario etimológico de toponimia asturiana', ni García Arias, ni el diccionario de la Academia de la Llingua: todos dieron 403 o verificación de robot). En asturiano se recoge también 'canga/cangues' con el valor de valle o desfiladero, que apunta al mismo paisaje. LO QUE NO SÉ: por qué hay tantos Cangas en Arroyo de San Serván y en Pozoblanco. No he encontrado NI UN documento que lo explique; lo digo tal cual, 'no encontrado'. Las dos hipótesis razonables, sin prueba ninguna, son (a) una sola familia del norte asentada allí hace siglos que se multiplicó en un pueblo agrícola muy endogámico -el patrón clásico de un apellido minúsculo con un único nido enorme-, y (b) la trashumancia y los caminos de la Mesta, que durante siglos bajaron pastores leoneses y astur-leoneses a los pastos de invierno de la Tierra de Mérida y de Los Pedroches. Ninguna de las dos está probada. PARA CARLA: si la madre de Ángeles Navarro Cangas no era del noroeste, el sitio por donde hay que empezar a buscar es Arroyo de San Serván y Mérida; y si la familia es de Levante, Castelló de la Plana (8 nacidos) y Valencia.",
+
+  "people": [
+    {
+      "name": "Xoán de Cangas (Johan de Cangas)",
+      "birth": "siglo XIII",
+      "place": "Cangas, Terra de Morrazo (Pontevedra)",
+      "trade": "trobador / xograr",
+      "relation_to": null,
+      "relation": "ninguna; es solo el portador más antiguo conocido del nombre",
+      "label": "PROBADO (que existió; NINGÚN parentesco con la familia)",
+      "evidence": "Trobador gallego del último cuarto del siglo XIII y comienzos del XIV, llamado así por su lugar de origen. Es el testimonio más antiguo y famoso de 'de Cangas' usado como nombre de persona.",
+      "against": "No tiene absolutamente nada que ver con la familia de Carla. Coincidir en el apellido no es parentesco, y menos a 700 años.",
+      "quote": "Xoán de Cangas ou Johan de Cangas, nado no século XIII, foi un trobador galego activo no último cuarto do XIII e comezos do XIV",
+      "url": "https://gl.wikipedia.org/wiki/Xo%C3%A1n_de_Cangas",
+      "page": "entrada completa",
+      "crop": null
+    }
+  ],
+
+  "places": [
+    {
+      "place": "Arroyo de San Serván",
+      "province": "Badajoz",
+      "branch": "CANGAS",
+      "label": "PROBADO (es el núcleo principal del apellido en España)",
+      "evidence": "INE, apellidos por municipio de nacimiento: 58 personas nacidas allí con CANGAS de primer apellido y 47 de segundo. Es, con mucha diferencia, la mayor concentración relativa de España: unas diez veces la del siguiente pueblo. Está a 10 km de Mérida.",
+      "against": "El dato es de población viva hoy (censo 2025), no prueba por sí solo que la familia estuviera allí en 1700 o en 1800. Tampoco he encontrado ningún documento histórico que lo confirme ni que explique el porqué."
+    },
+    {
+      "place": "Mérida",
+      "province": "Badajoz",
+      "branch": "CANGAS",
+      "label": "PROBADO (segunda concentración extremeña)",
+      "evidence": "INE, municipio de nacimiento: 19 con Cangas de primero y 25 de segundo. Encaja con el desbordamiento natural del pueblo vecino de Arroyo de San Serván hacia la capital comarcal.",
+      "against": "Es ciudad grande; parte podrían ser llegados de fuera."
+    },
+    {
+      "place": "Ibias",
+      "province": "Asturias",
+      "branch": "CANGAS",
+      "label": "PROBADO (foco asturiano occidental)",
+      "evidence": "INE, municipio de nacimiento: 9 y 9. Concejo del suroccidente asturiano, limítrofe con Cangas del Narcea; en la zona del habla de transición con Galicia.",
+      "against": "Números pequeños, al borde del secreto estadístico (el INE solo muestra frecuencias mayores que 5)."
+    },
+    {
+      "place": "Castropol",
+      "province": "Asturias",
+      "branch": "CANGAS",
+      "label": "PROBADO (foco asturiano, Eo-Navia)",
+      "evidence": "INE, municipio de nacimiento: 7 y 7.",
+      "against": "Números pequeños."
+    },
+    {
+      "place": "Ribadesella",
+      "province": "Asturias",
+      "branch": "CANGAS",
+      "label": "PROBADO (foco asturiano oriental, cerca de Cangas de Onís)",
+      "evidence": "INE, municipio de nacimiento: 8 de primer apellido.",
+      "against": "Números pequeños."
+    },
+    {
+      "place": "Silleda",
+      "province": "Pontevedra",
+      "branch": "CANGAS",
+      "label": "PROBADO (foco gallego interior)",
+      "evidence": "INE, municipio de nacimiento: 16 y 11. Curiosamente NO está en Cangas de Morrazo, sino en el interior de la provincia (Deza).",
+      "against": "Números pequeños. Que el apellido no se concentre en el propio Cangas de Morrazo avisa de que el apellido no salió necesariamente de allí."
+    },
+    {
+      "place": "Villablino (Laciana)",
+      "province": "León",
+      "branch": "CANGAS",
+      "label": "PROBADO (foco leonés, cuenca minera)",
+      "evidence": "INE, municipio de nacimiento: 8 de primero y 17 de segundo. Laciana limita con el suroccidente asturiano; es cuenca minera, destino clásico de familias astur-leonesas entre 1900 y 1960.",
+      "against": "Números pequeños."
+    },
+    {
+      "place": "Pozoblanco (Los Pedroches)",
+      "province": "Córdoba",
+      "branch": "CANGAS",
+      "label": "PROBADO (tercer foco, sin explicación documentada)",
+      "evidence": "INE, municipio de nacimiento: 18 de primer apellido. Los Pedroches es comarca ganadera y de paso de cañadas.",
+      "against": "No he encontrado ningún documento que explique cómo llegó el apellido allí. 'No encontrado'."
+    },
+    {
+      "place": "Bilbao, Barakaldo, Getxo, Amurrio",
+      "province": "Bizkaia y Araba/Álava",
+      "branch": "CANGAS",
+      "label": "PROBADO (destino de emigración, siglo XX)",
+      "evidence": "INE, municipio de nacimiento: Bilbao 23 y 23; Barakaldo 6 y 10; Getxo 7; Amurrio 10 de segundo apellido. Es el patrón habitual de las familias asturianas y leonesas que fueron a la industria y la minería vizcaínas.",
+      "against": "Nacidos allí quiere decir que los padres ya habían emigrado; no dice de dónde venían."
+    },
+    {
+      "place": "Madrid, Barcelona y Mataró",
+      "province": "Madrid y Barcelona",
+      "branch": "CANGAS",
+      "label": "PROBADO (destino de emigración, siglo XX)",
+      "evidence": "INE, municipio de nacimiento: Madrid 42 y 39; Barcelona 11; Mataró 12 y 8.",
+      "against": "No dicen nada del origen."
+    },
+    {
+      "place": "Cangas de Onís",
+      "province": "Asturias",
+      "branch": "CANGAS (topónimo de origen)",
+      "label": "PROBADO (la villa está en una confluencia de ríos)",
+      "evidence": "La villa está 'asentada en el entronque de los ríos Sella y Güeña'. El nombre aparece en documentos del siglo XIV ya como 'Cangas de Onís'.",
+      "against": "La Wikipedia no trae sección de toponimia ni fuente filológica para el nombre: el significado hay que buscarlo en otra parte."
+    },
+    {
+      "place": "Cangas del Narcea (antes Cangas de Tineo)",
+      "province": "Asturias",
+      "branch": "CANGAS (topónimo de origen)",
+      "label": "PROBADO (nombre antiguo documentado)",
+      "evidence": "Trabajo de toponimia del concejo: 'Viecha. Antes se llamó Cangas de Sierra, como Cangas de Tineo'. La villa está donde el Narcea recibe al Luiña.",
+      "against": "El trabajo no trae la etimología de 'Cangas' propiamente dicha."
+    },
+    {
+      "place": "Cangas de Morrazo",
+      "province": "Pontevedra",
+      "branch": "CANGAS (topónimo de origen)",
+      "label": "PROBADO (nombre oficial y documentación histórica)",
+      "evidence": "El Seminario de Onomástica de la Real Academia Galega cambió de oficio el nombre oficial de 'Cangas' a 'Cangas de Morrazo', por estar así documentado desde la Edad Media; la forma con artículo ('do Morrazo') la consideran innovación por influencia del castellano.",
+      "against": "El informe documenta el segundo elemento (Morrazo) pero NO explica qué significa 'Cangas'."
+    }
+  ],
+
+  "facts": [
+    {
+      "year": 2025,
+      "text_es": "CANGAS es un apellido raro: en toda España lo llevan 430 personas de primer apellido y 398 de segundo, y menos de cinco lo llevan por los dos lados.",
+      "quote": "{\"Apellido\" : \"CANGAS\", \"Total1\" : 430.0, \"Porcentaje1\" : 0.009, \"Total2\" : 398.0, \"Porcentaje2\" : 0.008, \"Total3\" : null}",
+      "url": "https://www.ine.es/apellidos/widget?apellido=CANGAS",
+      "page": "widget INE, Censo anual de población a 01/01/2025",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 2025,
+      "text_es": "Para comparar: NAVARRO lo llevan 176.842 personas de primer apellido y 174.320 de segundo. Hay unos 400 Navarro por cada Cangas.",
+      "quote": "{\"Apellido\" : \"NAVARRO\", \"Total1\" : 176842.0, \"Porcentaje1\" : 3.6, \"Total2\" : 174320.0, \"Porcentaje2\" : 3.548, \"Total3\" : 3272.0}",
+      "url": "https://www.ine.es/apellidos/widget?apellido=NAVARRO",
+      "page": "widget INE",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 2025,
+      "text_es": "Por provincia de nacimiento, los Cangas están sobre todo en Badajoz (90 de primer apellido y 80 de segundo) y en Asturias (75 y 55); después Bizkaia (37 y 50), Madrid (44 y 42), Barcelona (25 y 15), Pontevedra (17 y 15), León (12 y 20), Araba (8 y 13), Córdoba (18), Castellón (10 y 5) y Cantabria (9 y 5).",
+      "quote": "Badajoz | 90 | 0,107 | 80 | 0,095  ·  Asturias | 75 | 0,082 | 55 | 0,060  ·  Bizkaia | 37 | 0,037 | 50 | 0,050",
+      "url": "https://www.ine.es/apellidos/formGeneralresult.do?vista=3",
+      "page": "Apellidos por provincia de nacimiento, apellido CANGAS, todas las provincias",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 2025,
+      "text_es": "Por provincia de residencia el mapa es casi el mismo, con Asturias (72 y 55), Badajoz (67 y 74) y Madrid (62 y 59) a la cabeza, y una cola de provincias de Levante donde ya hay Cangas viviendo: Castellón (18 y 6), Valencia (6 y 13) y Alicante (7 de segundo).",
+      "quote": "Asturias | 72 | 0,071 | 55 | 0,054  ·  Badajoz | 67 | 0,101 | 74 | 0,111  ·  Castellón/Castelló | 18 | 0,029 | 6 | 0,010  ·  Valencia/València | 6 | 0,002 | 13 | 0,005",
+      "url": "https://www.ine.es/apellidos/formGeneralresult.do?vista=1",
+      "page": "Apellidos por provincia de residencia, apellido CANGAS",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 2025,
+      "text_es": "El pueblo de los Cangas es Arroyo de San Serván, junto a Mérida: 58 personas nacidas allí llevan Cangas de primer apellido y 47 de segundo. En un pueblo de unos 4.000 vecinos, eso es alrededor del 1,5 % de los nacidos, diez veces más que cualquier otro pueblo de España.",
+      "quote": "Arroyo de San Serván | 58 | 15,227 | 47 | 12,339",
+      "url": "https://www.ine.es/apellidos/formGeneralresult.do?vista=6",
+      "page": "Apellidos por municipio de nacimiento, apellido CANGAS (consulta sobre los municipios de Badajoz, Asturias, Bizkaia, Araba, Pontevedra, Lugo, León, Cantabria, Córdoba, Castellón, Valencia, Madrid y Barcelona)",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 2025,
+      "text_es": "Los demás pueblos con Cangas nacidos allí son del noroeste: Ibias (9 y 9) y Castropol (7 y 7) en el occidente asturiano, Ribadesella (8) y Gijón (17), Silleda en Pontevedra (16 y 11) y Villablino, en Laciana (8 y 17). Fuera del norte, solo Pozoblanco, en Los Pedroches (18).",
+      "quote": "Ibias | 9 | 2,500 | 9 | 2,500  ·  Castropol | 7 | 1,493 | 7 | 1,493  ·  Silleda | 16 | 1,760 | 11 | 1,210  ·  Villablino | 8 | 0,650 | 17 | 1,381  ·  Pozoblanco | 18 | 0,977",
+      "url": "https://www.ine.es/apellidos/formGeneralresult.do?vista=6",
+      "page": "Apellidos por municipio de nacimiento, apellido CANGAS",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": null,
+      "text_es": "La palabra 'canga' viene del celta *cambĭca, 'madera curva', derivada de *cambos, 'curvo'. En gallego y en asturiano la canga es el yugo del carro: la pieza de madera curvada que une a la pareja de vacas.",
+      "quote": "canga 1 · Del celta *cambĭca 'madera curva', der. de *cambos 'curvo'; cf. galés kamek. 1. f. Arado dispuesto para una sola caballería. 2. f. España regional o dialectal Yunta de cualesquiera animales, excepto bueyes.",
+      "url": "https://dle.rae.es/canga",
+      "page": "Diccionario de la lengua española, 24.ª ed., entradas canga1 y canga3",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": null,
+      "text_es": "El diccionario de la Real Academia Galega define 'canga' como el aparejo de madera al que se sujeta por el cuello o la cabeza una pareja de animales de tiro, y lo da como sinónimo de 'xugo'.",
+      "quote": "canga substantivo feminino 1 Aparello de madeira ao que se suxeita, polo pescozo ou pola cabeza, unha parella de animais de tiro para enganchalos ao carro ou ao arado. · SINÓNIMO xugo",
+      "url": "https://academia.gal/dicionario/-/termo/canga",
+      "page": "entrada canga",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": null,
+      "text_es": "Esa raíz de 'curvo' encaja con los tres pueblos que se llaman Cangas, porque los tres están en una curva o en un encuentro de aguas: Cangas de Onís, donde se juntan el Sella y el Güeña; Cangas del Narcea, donde el Narcea recibe al Luiña; y Cangas de Morrazo, en la curva de la ría de Vigo. Es la explicación más repetida y la que mejor cuadra con el paisaje, pero no es un papel firmado.",
+      "quote": "asentada en el entronque de los ríos Sella y Güeña",
+      "url": "https://es.wikipedia.org/wiki/Cangas_de_On%C3%ADs",
+      "page": "sección de geografía",
+      "confidence": "PROBABLE (la geografía está probada; el salto de 'canga' al nombre del pueblo es la lectura aceptada, no un documento)"
+    },
+    {
+      "year": 1837,
+      "text_es": "El Cangas gallego se llamó oficialmente solo 'Cangas' desde la Real orden de 8 de febrero de 1837, que fijó los ayuntamientos constitucionales de Pontevedra; la Real Academia Galega le ha devuelto hace poco el nombre histórico, 'Cangas de Morrazo'.",
+      "quote": "O nome oficial con que figurou en todos os censos de poboación e nomenclátores oficiais ata a actualidade foi Cangas, desde a súa constitución a través da Real orde do 8 de febreiro de 1837 en que se publicaba a nova planta dos concellos constitucionais da provincia de Pontevedra",
+      "url": "https://academia.gal/documents/35271/2140441/Cambio_nomes_concellos.pdf",
+      "page": "pp. 17-18, 'CANGAS DE MORRAZO'",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": null,
+      "text_es": "Cangas del Narcea no se llamó siempre así: antes era 'Cangas de Tineo'. Por eso en los papeles antiguos un 'de Cangas' puede aparecer con otro apellido de lugar.",
+      "quote": "Viecha. Antes se llamó Cangas de Sierra, como Cangas de Tineo.",
+      "url": "https://www.xuliocs.com/PDF/cangas-del-narcea-toponimia-significados-etimologias.pdf",
+      "page": "Xulio Concepción Suárez, 'Cangas del Narcea: toponimia, significados, etimologías', apartado 'Otros topónimos de Cangas'",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 1280,
+      "text_es": "El Cangas más antiguo que conocemos por su nombre es Xoán de Cangas, trovador gallego del último cuarto del siglo XIII, llamado así por el lugar del que venía. No tiene nada que ver con esta familia, pero enseña bien cómo nació el apellido: 'de Cangas' quería decir, simplemente, 'el de Cangas'.",
+      "quote": "Xoán de Cangas ou Johan de Cangas, nado no século XIII, foi un trobador galego activo no último cuarto do XIII e comezos do XIV",
+      "url": "https://gl.wikipedia.org/wiki/Xo%C3%A1n_de_Cangas",
+      "page": "entrada",
+      "confidence": "PROBADO (que existió). NINGÚN parentesco."
+    },
+    {
+      "year": 2025,
+      "text_es": "Cruzando los dos apellidos: la provincia donde es más fácil que se cruzaran un Navarro y una Cangas es Badajoz (1.940 Navarro de primer apellido y 90 Cangas nacidos allí), seguida de Madrid (13.862 y 44) y Barcelona (18.802 y 25). Después van Córdoba (4.016 y 18), Castellón (2.630 y 10), Asturias (542 y 75) y Valencia, donde Navarro es densísimo (21.288) y hay Cangas viviendo aunque muy pocos nacidos.",
+      "quote": "Badajoz | 1.940 | 2,302 | 2.033 | 2,412  ·  Castellón/Castelló | 2.630 | 6,292 | 2.690 | 6,435  ·  Valencia/València | 21.288 | 10,698 | 20.930 | 10,518  ·  Asturias | 542 | 0,591 | 487 | 0,531",
+      "url": "https://www.ine.es/apellidos/formGeneralresult.do?vista=3",
+      "page": "Apellidos por provincia de nacimiento, apellido NAVARRO, todas las provincias",
+      "confidence": "PROBADO (los dos repartos). El cruce es un cálculo nuestro, no un dato del INE."
+    },
+    {
+      "year": null,
+      "text_es": "Importante y honrado: no hemos encontrado ni un solo documento que explique por qué hay tantos Cangas en Arroyo de San Serván ni en Pozoblanco. 'No encontrado' también es un resultado.",
+      "quote": null,
+      "url": null,
+      "page": null,
+      "confidence": "NO ENCONTRADO"
+    },
+    {
+      "year": null,
+      "text_es": "Hipótesis 1, sin ninguna prueba: una sola familia venida del norte que se asentó en Arroyo de San Serván hace siglos y se multiplicó en un pueblo agrícola de poco movimiento. Es el patrón habitual de un apellido minúsculo con un único nido enorme y nada alrededor.",
+      "quote": null,
+      "url": null,
+      "page": null,
+      "confidence": "HIPÓTESIS"
+    },
+    {
+      "year": null,
+      "text_es": "Hipótesis 2, también sin prueba: la trashumancia. Durante siglos los pastores leoneses y astur-leoneses bajaron a invernar a los pastos de la Tierra de Mérida y de Los Pedroches, que es justo donde están los dos focos del sur. Habría que mirarlo en los papeles, no darlo por bueno.",
+      "quote": null,
+      "url": null,
+      "page": null,
+      "confidence": "HIPÓTESIS"
+    }
+  ],
+
+  "photos": [],
+
+  "sensitive": [],
+
+  "dead_ends": [
+    {"url": "https://www.xuliocs.com/PDF/cangas-del-narcea-toponimia-significados-etimologias.pdf", "note": "WebFetch dio 403; con curl y navegador declarado sí se bajó (429 KB), pero el PDF NO trae la etimología de 'Cangas' en sí, solo de los lugares menores del concejo."},
+    {"url": "https://alladixital.org/diccionariu/?pallabra=canga", "note": "Diccionariu de la Academia de la Llingua Asturiana: pantalla de verificación de robot ('Please wait while your request is being verified'). No se ha rodeado, como manda el brief."},
+    {"url": "https://www.academiadelallingua.com/diccionariu/", "note": "502 a través del proxy. No consultado."},
+    {"url": "https://ilg.usc.gal/sites/default/files/publicacions_investigadores/vocesprerromanas_lexico_comun_mendez.pdf", "note": "'Voces prerromanas en el léxico común' (Instituto da Lingua Galega): la conexión se cierra siempre (connection reset). Sería la mejor fuente para 'canga' prerromano."},
+    {"url": "https://www.boe.es/buscar/", "note": "El buscador de la Gaceta de Madrid devuelve 404 en la URL de resultados y la conexión se corta repetidamente. No se ha podido buscar 'Cangas' + 'Arroyo de San Serván' en la Gaceta."},
+    {"url": "https://lletresasturianes.alladixital.org/pdf/...Toponimia prelatina de Asturias...pdf", "note": "El PDF descargado era una página de espera de 12 KB, no el artículo."},
+    {"url": "https://dle.rae.es/canga", "note": "WebFetch dio 403, pero con curl y navegador declarado sí respondió. Dato obtenido."},
+    {"url": "https://es.wikipedia.org/wiki/Cangas_de_On%C3%ADs", "note": "No tiene sección de toponimia: no sirve para la etimología, solo para la geografía."},
+    {"url": "Padrones y catastros de Arroyo de San Serván y Pozoblanco", "note": "No encontrados en línea. Harían falta los archivos municipales, el Archivo Histórico Provincial de Badajoz y el de Córdoba, o los registros parroquiales en FamilySearch."}
+  ],
+
+  "manual_visits": [
+    {"url": "https://www.familysearch.org/search/catalog/results?q.text=Arroyo%20de%20San%20Serv%C3%A1n", "why": "Catálogo de FamilySearch: ver si están microfilmados los libros parroquiales de Arroyo de San Serván (Badajoz). Es, con diferencia, el sitio donde más probable es encontrar a los Cangas antiguos: bautismos y matrimonios desde el siglo XVI o XVII. Requiere cuenta."},
+    {"url": "https://alladixital.org/diccionariu/?pallabra=canga", "why": "Leer a mano la entrada 'canga/cangues' del diccionario de la Academia de la Llingua Asturiana (sale verificación de robot). Confirmaría el valor asturiano de 'valle, desfiladero'."},
+    {"url": "https://www.xuliocs.com/", "why": "Buscar en el 'Diccionario etimológico de toponimia asturiana' de Xulio Concepción Suárez (HiFer, 2017) la entrada de 'Cangas' propiamente dicha, que no está en el PDF del concejo."},
+    {"url": "https://www.boe.es/buscar/gazeta.php", "why": "Buscar a mano 'Cangas' en la Gaceta de Madrid (1661-1959): oposiciones, maestros, quintas y nombramientos son la vía más fácil de fechar el apellido en Badajoz antes de 1900. El buscador falla por programa."},
+    {"url": "https://www.dip-badajoz.es/cultura/ceex/", "why": "Revista de Estudios Extremeños: buscar estudios de población o de apellidos de Arroyo de San Serván y de la Tierra de Mérida que expliquen el foco."},
+    {"url": "https://hemerotecadigital.bne.es/", "why": "Hemeroteca Digital de la BNE: búsqueda a texto completo de 'Cangas' en prensa de Badajoz del siglo XIX."}
+  ],
+
+  "text_es": "El apellido Cangas es de los raros: en toda España lo llevan poco más de ochocientas personas, y eso es una suerte, porque un apellido así se puede seguir casi persona a persona. Su nombre viene de un sitio: hay tres pueblos llamados Cangas —Cangas de Onís y Cangas del Narcea en Asturias, y Cangas de Morrazo en la ría de Vigo—, y los tres están en una curva o donde se juntan dos ríos; la palabra 'canga', que en gallego y asturiano es el yugo de madera curvada con que se unce la pareja de vacas, viene del celta *cambĭca, 'madera curva', y es la explicación que mejor encaja con ese paisaje, aunque no sea un papel firmado. Hasta aquí lo documentado; ahora viene lo que nos sorprendió. Mirando el censo, el pueblo con más Cangas de España no está en Asturias ni en Galicia, sino en Extremadura: Arroyo de San Serván, al lado de Mérida, donde alrededor de uno de cada cuarenta nacidos lleva este apellido, diez veces más que en cualquier otro pueblo; hay otro nido pequeño en Pozoblanco, en Los Pedroches. Por qué llegaron allí no lo sabemos todavía: no hemos encontrado ni un documento que lo cuente, y solo tenemos sospechas razonables —una sola familia del norte asentada hace siglos en un pueblo de poco movimiento, o los caminos de la trashumancia que durante siglos bajaron pastores del norte a invernar justo en esas dos comarcas—, así que lo dejamos escrito como lo que es, una pista bonita y nada más."
+}

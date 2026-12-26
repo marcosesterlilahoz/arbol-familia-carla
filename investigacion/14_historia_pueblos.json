@@ -1,0 +1,614 @@
+{
+ "question": "¿Cuál es la historia de REQUENA y de BENAGUASIL (Valencia), contada como línea del tiempo cálida e ilustrada para la página de la familia, desde la prehistoria hasta hacia 1980?",
+ "answer": "Hecho: 35 momentos, 19 de Requena y 16 de Benaguasil, cada uno con año, título corto, dos o tres frases en español sencillo, cita literal, URL y página. 9 llevan foto libre (CC BY-SA, Wikimedia Commons) y 26 no: en cada momento el campo 'foto' dice la ruta del archivo o 'SIN FOTO'. Requena: iberos y vino en la Solana de las Pilillas (s. VII-VI a.C., considerado el lagar más antiguo de la península), Rakka'na en el s. X, carta puebla de Alfonso X el 4 de agosto de 1257 con el Fuero de Cuenca, puerto seco de 1264, La Villa amurallada y sus tres iglesias, 800 telares de seda en el s. XVIII y la Casa del Arte Mayor de la Seda, el paso de la provincia de Cuenca a la de Valencia en junio de 1851, el tren el 1 de octubre de 1885, la filoxera que no llegó hasta 1912 y que acabó haciendo de la comarca tierra de viña, la Fiesta de la Vendimia de 1948 y los censos de 1842 a 1970. Benaguasil: edetanos y villas romanas con acequias, el nombre Bani-l-Wazir, la alquería de Felx con su torre en el Llibre del Repartiment, los duques de Segorbe, Cardona y Medinaceli, los Abenámir, la sublevación morisca de 1525, la expulsión de septiembre de 1609 que dejó el pueblo desierto, la carta puebla de 1613 con repobladores de la huerta valenciana, el assut del Turia, la cebolla y después la naranja, la Guerra Civil y los censos de 1842 a 1981. AVISO para la investigación: los papeles civiles de Requena anteriores a 1851 están en la provincia de Cuenca y los eclesiásticos hasta 1955 en el obispado de Cuenca; y en Benaguasil casi todos los apellidos de hoy arrancan de la repoblación de 1613, porque en 1609 el pueblo se quedó vacío. NOTA SOBRE LAS FOTOS: las 10 imagenes elegidas son de Wikimedia Commons y estan comprobadas (todas CC BY-SA 3.0 o 4.0), pero el servidor de imagenes devolvio HTTP 429 toda la sesion y puede que los archivos no esten todavia en photos/n14/. Cada foto lleva 'direct_url' y 'estado' para reintentar la descarga. En cada momento de la linea del tiempo, el campo 'foto' dice la ruta del archivo o 'SIN FOTO': 9 momentos llevan foto y 26 no.",
+ "people": [],
+ "places": [
+  {
+   "place": "Requena",
+   "province": "Valencia (de la provincia de Cuenca hasta junio de 1851)",
+   "branch": "sin asignar: la familia solo dice 'creo que de Requena'",
+   "label": "FAMILIA",
+   "evidence": "La familia cree que una rama viene de Requena; esta ficha solo aporta la historia del pueblo, no prueba ningún parentesco.",
+   "against": "Nada en esta ficha vincula a ninguna persona con Requena. Ojo: hasta 1851 era provincia de Cuenca, así que los archivos civiles antiguos no están en Valencia."
+  },
+  {
+   "place": "Benaguasil",
+   "province": "Valencia",
+   "branch": "sin asignar: la familia solo dice 'creo que de Benaguasil'",
+   "label": "FAMILIA",
+   "evidence": "La familia cree que una rama viene de Benaguasil; esta ficha solo aporta la historia del pueblo.",
+   "against": "Nada en esta ficha vincula a ninguna persona con Benaguasil. Tras la expulsión de 1609 la villa quedó desierta: los apellidos actuales vienen en su mayoría de la repoblación de 1613 con gente de la huerta de Valencia, lo que explica que sean apellidos valencianos corrientes."
+  }
+ ],
+ "facts": [
+  {
+   "year": "c. 100000-7000 a. C.",
+   "pueblo": "Requena",
+   "title_es": "Las primeras manos en la piedra",
+   "text_es": "Mucho antes de que hubiera pueblo, por las ramblas de Requena ya vivía gente. Allí se han encontrado herramientas de piedra de neandertales y pinturas rupestres en los abrigos.",
+   "quote": "en la rambla de Los Morenos y el Regajo de Reinas se han encontrado yacimientos y restos de industria lítica de neandertales del Pleistoceno y pinturas rupestres entre el 100 000 a. C. y el 7000 a. C.",
+   "url": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "page": "Historia > Fundación",
+   "confidence": "PROBABLE",
+   "foto": "SIN FOTO"
+  },
+  {
+   "year": "s. VII a. C.",
+   "pueblo": "Requena",
+   "title_es": "Nace la ciudad, en tiempos de los iberos",
+   "text_es": "Las excavaciones dentro de la Fortaleza y en la plaza del Castillo encontraron las huellas más antiguas de gente viviendo allí: cerámicas y hogares de arcilla del Ibérico Antiguo. Ese es el origen de la ciudad.",
+   "quote": "permitieron fijar los primeros indicios de población y el origen de la ciudad en el siglo VII a. C., debido a la presencia de esculturas y cerámicas de la Primera Edad del Hierro-Ibérico Antiguo",
+   "url": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "page": "Historia > Fundación",
+   "confidence": "PROBADO",
+   "foto": "SIN FOTO"
+  },
+  {
+   "year": "s. VII-VI a. C.",
+   "pueblo": "Requena",
+   "title_es": "El vino más antiguo: la Solana de las Pilillas",
+   "text_es": "A las afueras de Requena, excavados en la roca, hay unos lagares iberos donde ya se pisaba uva. Está considerado el sitio de producción de vino más antiguo de toda la península. El vino de Requena tiene, literalmente, 2.700 años.",
+   "quote": "está considerado el yacimiento de producción de vino más antiguo de la península ibérica",
+   "url": "https://www.valenciabonita.es/2020/06/25/la-solana-de-las-pilillas/",
+   "page": "La Solana de las Pilillas",
+   "confidence": "PROBABLE",
+   "foto": "SIN FOTO",
+   "against": "La fecha baila según la fuente: el estudio de Asunción Martínez Valle (Lucentum 33, 2014) sitúa el inicio 'entre finales del s. VII y comienzos del s. VI a.C.', y otras fichas lo datan 'entre final del siglo VII y el siglo V a. de C.'. La propia página dice 'uno de los más antiguos' antes de decir 'el más antiguo'."
+  },
+  {
+   "year": "201 a. C. - s. II d. C.",
+   "pueblo": "Requena",
+   "title_es": "Llegan los romanos y la gente baja al llano",
+   "text_es": "Con el final de la segunda guerra púnica, Roma deshace la organización ibérica. La gente deja los poblados de los cerros y se instala abajo, junto a las tierras buenas y los ríos.",
+   "quote": "los romanos acaban con la organización ibérica y se pasa a formar parte de la administración romana. Se abandonan poblados en alto y se puebla más en llano y riberas fértiles.",
+   "url": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "page": "Historia > Era romana",
+   "confidence": "PROBABLE",
+   "foto": "SIN FOTO"
+  },
+  {
+   "year": "s. X",
+   "pueblo": "Requena",
+   "title_es": "Rakka'na, el nombre árabe",
+   "text_es": "En época musulmana la ciudad se llamaba Rakka'na, y con ese nombre aparece escrita en las crónicas de las tropas del Califato de Córdoba. De ahí viene 'Requena'.",
+   "quote": "Entra a formar parte de los reinos musulmanes siendo conocida la ciudad como Rakka'na, y ya aparece así citada documentalmente en las crónicas sobre los itinerarios seguidos por las tropas del Califato de Córdoba a mediados del siglo X.",
+   "url": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "page": "Historia > Edad Media",
+   "confidence": "PROBABLE",
+   "foto": "SIN FOTO",
+   "against": "No he localizado un estudio de toponimia que confirme la etimología concreta de Rakka'na; la Wikipedia no cita fuente para este punto."
+  },
+  {
+   "year": "s. XI-XII",
+   "pueblo": "Requena",
+   "title_es": "La Alcazaba y la Fortaleza",
+   "text_es": "En lo más alto de La Villa los almohades levantaron la Alcazaba, con sus dos torres y su puerta. Y a finales del siglo XII se construyó la Fortaleza, de factura mudéjar, con las casas pegadas a la muralla.",
+   "quote": "La Alcazaba. Construida por los almohades en el siglo XI está situada en la parte más elevada de La Villa, por razones defensivas, y de la cual se pueden apreciar las dos torres, la muralla y la puerta de acceso al recinto.",
+   "url": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "page": "Cultura > Monumentos y lugares de interés",
+   "confidence": "PROBABLE",
+   "foto": "photos/n14/requena_fortaleza.jpg"
+  },
+  {
+   "year": "1238",
+   "pueblo": "Requena",
+   "title_es": "Dos reyes se ven las caras en Requena",
+   "text_es": "Fernando III el Santo tomó Requena, seguramente el mismo año en que Jaime I entraba en Valencia. Aquí se entrevistaron los dos reyes para arreglar sus pleitos de frontera.",
+   "quote": "Fernando III el Santo conquista Requena muy posiblemente en el año 1238, el mismo en que Jaime I el Conquistador entra triunfalmente en Valencia. En Requena se entrevistan los monarcas aragonés y castellano.",
+   "url": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "page": "Historia > Edad Media",
+   "confidence": "PROBABLE",
+   "foto": "SIN FOTO",
+   "against": "La propia fuente dice 'muy posiblemente'. Otras versiones sitúan la ocupación cristiana efectiva en 1257, de modo que la fecha de 1238 no es segura."
+  },
+  {
+   "year": "4 de agosto de 1257",
+   "pueblo": "Requena",
+   "title_es": "La carta puebla de Alfonso X",
+   "text_es": "Alfonso X el Sabio le dio a Requena su carta puebla y el Fuero de Cuenca para gobernarse sola. Así entró en Castilla, se convirtió en cabeza de una Comunidad de Villa y Tierra y pasó a ser aduana del reino.",
+   "quote": "El 4 de agosto de 1257, tras la ocupación cristiana de la ciudad por castellanos, recibe de manos de Alfonso X de Castilla la carta puebla y el Fuero de Cuenca para su autogobierno en calidad de territorio de realengo, entrando a formar parte del Reino de Castilla, organizándose la comarca en forma de Comunidad de Villa y Tierra con capital en Requena y convirtiéndose en aduana de Castilla; eclesiásticamente esta zona quedará adscrita al Obispado de Cuenca hasta 1955.",
+   "url": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "page": "Historia > Edad Media",
+   "confidence": "PROBADO",
+   "foto": "SIN FOTO"
+  },
+  {
+   "year": "1264",
+   "pueblo": "Requena",
+   "title_es": "Puerto seco: todo pasa por aquí",
+   "text_es": "Siete años después, Requena consiguió el privilegio de puerto seco y almojarifazgo: cobraba por el ganado, la lana y el trigo que cruzaban entre Castilla y Aragón. Ser frontera daba de comer.",
+   "quote": "En 1264 recibe la concesión de Puerto Seco y Almojarifazgo, por el ganado, la lana y el trigo que pasaban de Castilla a Aragón y viceversa.",
+   "url": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "page": "Historia > Edad Media",
+   "confidence": "PROBADO",
+   "foto": "SIN FOTO"
+  },
+  {
+   "year": "1355",
+   "pueblo": "Requena",
+   "title_es": "Utiel se separa",
+   "text_es": "Pedro I separó Utiel de Requena y le dio su propia carta y el título de Leal Villa. Desde entonces son dos pueblos hermanos y distintos, los dos nombres de la comarca.",
+   "quote": "En 1355 Pedro I (el Cruel, o el Justiciero) segrega Utiel de Requena, otorgándole la carta de segregación y el título de Leal Villa.",
+   "url": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "page": "Historia > Edad Media",
+   "confidence": "PROBADO",
+   "foto": "SIN FOTO"
+  },
+  {
+   "year": "1380-1533",
+   "pueblo": "Requena",
+   "title_es": "Tres iglesias en un puñado de calles",
+   "text_es": "La Villa guarda tres templos. San Nicolás es la más antigua, del siglo XIII. Santa María, del XIV, es la más grande, gótico florido isabelino. Y la del Salvador se empezó en 1380 y se acabó en 1533.",
+   "quote": "Iglesia del Salvador. Edificada sobre el solar de una ermita dedicada a Santa Bárbara, su fundación se atribuye a los tiempos del rey Alfonso XI. Su obra se inició en 1380 y concluyó en 1533.",
+   "url": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "page": "Cultura > Monumentos y lugares de interés",
+   "confidence": "PROBADO",
+   "foto": "photos/n14/requena_iglesia_salvador.jpg"
+  },
+  {
+   "year": "s. XVIII",
+   "pueblo": "Requena",
+   "title_es": "Ochocientos telares de seda",
+   "text_es": "Antes del vino, Requena vivió de la seda. Llegó a tener 800 telares y fue el cuarto centro sedero de España. En ese siglo el pueblo pasó de unos 4.000 vecinos a casi 10.000.",
+   "quote": "En el siglo XVIII llega a tener 800 telares de seda, convirtiéndose en el cuarto centro sedero de España pasando de una población de 4000 habitantes a casi 10 000.",
+   "url": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "page": "Historia > Edad Moderna",
+   "confidence": "PROBABLE",
+   "foto": "SIN FOTO",
+   "against": "Las cifras de telares bailan entre fuentes turísticas (unos 600, más de 800, o 480 de los 557 de la zona). La Wikipedia no cita fuente para los 800."
+  },
+  {
+   "year": "s. XVIII",
+   "pueblo": "Requena",
+   "title_es": "La Casa del Arte Mayor de la Seda",
+   "text_es": "En un callejón sin salida de La Villa, un antiguo adarve musulmán, está la casa de los sederos. En la fachada todavía se ve el retablo de San Jerónimo, el patrón del oficio. Hoy es casa-museo.",
+   "quote": "Casa del Arte Mayor de la Seda. Situada en un adarve musulmán o callejón sin salida, en su fachada se puede apreciar el retablo de San Jerónimo (patrón de los sederos).",
+   "url": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "page": "Cultura > Monumentos y lugares de interés",
+   "confidence": "PROBADO",
+   "foto": "SIN FOTO",
+   "against": "No he podido abrir la ficha de la Diputación (turisme.dival.es, error 404) para confirmar la fecha de 1740 como sede del gremio que dan algunas webs turísticas. No confundir con el Colegio del Arte Mayor de la Seda de la ciudad de Valencia, que es otra institución."
+  },
+  {
+   "year": "1833 y junio de 1851",
+   "pueblo": "Requena",
+   "title_es": "De Cuenca a Valencia",
+   "text_es": "Requena fue de la provincia de Cuenca desde la división de 1833. En junio de 1851 pasó a la de Valencia: pesaron el río Cabriel, que separaba de verdad, y el vino, que tenía que salir por el puerto de Valencia camino de Francia.",
+   "quote": "Incluida inicialmente en la provincia de Cuenca según la división provincial de Javier de Burgos de 1833, en junio de 1851 pasa a formar parte de la provincia de Valencia en una nueva división provincial española. Las razones de este cambio se basaron más en motivos geográficos y comerciales que en los históricos.",
+   "url": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "page": "Historia > Edad Contemporánea",
+   "confidence": "PROBADO",
+   "foto": "SIN FOTO",
+   "against": "Dato clave para buscar papeles de familia: los archivos anteriores a 1851 (y los de la Iglesia hasta 1955) están en Cuenca, no en Valencia. No he localizado el texto del real decreto en la Gaceta de Madrid, queda pendiente."
+  },
+  {
+   "year": "1 de octubre de 1885",
+   "pueblo": "Requena",
+   "title_es": "Llega el tren",
+   "text_es": "Se abrió el tramo de ferrocarril de Sieteaguas a Utiel, que pasa por Requena. El vino podía bajar en vagón hasta el puerto de Valencia. Hasta 1947 Utiel fue punta de línea, esperando la conexión con Cuenca.",
+   "quote": "Sieteaguas - Utiel: 1 de octubre de 1885.",
+   "url": "https://www.fcmaf.es/Rutometros/RT-310_02.pdf",
+   "page": "Rutómetro RT-310, tramo Aranjuez-Utiel, apartado de fechas de apertura",
+   "confidence": "PROBADO",
+   "foto": "SIN FOTO"
+  },
+  {
+   "year": "1912",
+   "pueblo": "Requena",
+   "title_es": "La filoxera llega tarde, y el viñedo gana",
+   "text_es": "La plaga que arrasó Francia desde 1868 y España desde 1878 no llegó a Requena hasta 1912. Ese retraso fue su suerte: mientras otros perdían las cepas, aquí se plantaba viña, y la viña ya no se fue.",
+   "quote": "Con todo, las grandes masas vitícolas productoras de vinos tintos, como eran las de Sagunto, Líria y Requena, todavía se mantuvieron libres de la plaga hasta el año 1912",
+   "url": "https://www.uv.es/cuadernosgeo/CG77_101_136.pdf",
+   "page": "Juan Piqueras, «La filoxera en España y su difusión espacial: 1878-1926», Cuadernos de Geografía 77 (2005), p. 125",
+   "confidence": "PROBADO",
+   "foto": "SIN FOTO"
+  },
+  {
+   "year": "1948",
+   "pueblo": "Requena",
+   "title_es": "La primera Fiesta de la Vendimia",
+   "text_es": "A la antigua feria medieval se le sumó en 1948 la Fiesta de la Vendimia: la más antigua de España. En 1967 fue declarada de Interés Turístico. Desde entonces, cada agosto, la reina vendimial, el pisado de la uva y la bendición del mosto.",
+   "quote": "se le sumó en 1948 la Fiesta de la Vendimia, declarada de Interés Turístico en 1967. Desde 1948, Requena celebra la Fiesta de la Vendimia más antigua de España.",
+   "url": "https://www.valenciabonita.es/2017/08/05/sabias-que-la-fiesta-de-la-vendimia-mas-antigua-de-espana-se-celebra-en-agosto-en-requena/",
+   "page": "Valencia Bonita, 5 de agosto de 2017 (ese año se celebraba la edición LXX, lo que cuadra con 1948)",
+   "confidence": "PROBADO",
+   "foto": "photos/n14/requena_monumento_vendimia.jpg",
+   "against": "La Wikipedia en español da 1947 en vez de 1948, pero la cuenta de ediciones (LXX en 2017) apoya 1948. Jerez de la Frontera también data su fiesta de la vendimia en 1948, así que lo de 'la más antigua de España' está discutido."
+  },
+  {
+   "year": "1966",
+   "pueblo": "Requena",
+   "title_es": "La Villa, protegida",
+   "text_es": "El barrio de La Villa, el casco antiguo amurallado, fue declarado conjunto histórico-artístico nacional. Sus murallas, sus torres y sus cuevas quedaron a salvo.",
+   "quote": "El barrio de La Villa fue declarado en 1966 conjunto histórico-artístico de carácter nacional.",
+   "url": "https://es.wikipedia.org/wiki/Requena_(Espa%C3%B1a)",
+   "page": "Cultura > Monumentos y lugares de interés",
+   "confidence": "PROBADO",
+   "foto": "photos/n14/requena_plaza_villa.jpg"
+  },
+  {
+   "year": "1842-1970",
+   "pueblo": "Requena",
+   "title_es": "La gente de Requena, censo a censo",
+   "text_es": "Los censos cuentan bien la historia: 10.404 vecinos en 1842, 16.271 en 1900, el máximo de 20.477 en 1950 y luego la bajada de los años del éxodo, 17.940 en 1970.",
+   "quote": "1842|10404 ... 1900|16271 ... 1950|20477 ... 1970|17940",
+   "url": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=46&codigoMunicipio=213&btnBuscarCod=Consultar+selecci%C3%B3n",
+   "page": "INE, Alteraciones de los municipios en los Censos de Población desde 1842, Valencia nº 213 (serie citada en es.wikipedia: 1842:10404, 1857:12029, 1860:12081, 1877:13419, 1887:14409, 1897:14481, 1900:16271, 1910:17600, 1920:18972, 1930:17754, 1940:19858, 1950:20477, 1960:19331, 1970:17940, 1981:18019)",
+   "confidence": "PROBADO",
+   "foto": "SIN FOTO",
+   "against": "La serie la he leído en la plantilla de es.wikipedia, que la atribuye al INE; no he podido abrir directamente el formulario del INE para verla en pantalla."
+  },
+  {
+   "year": "c. 2000 a. C. - s. III a. C.",
+   "pueblo": "Benaguasil",
+   "title_es": "Edetanos junto al Turia",
+   "text_es": "En los cerros de alrededor hay poblados de la Edad del Bronce y una atalaya ibérica, el Puntal de Estevenet. Esta tierra fue de los edetanos, con el río cerca y el suelo fértil.",
+   "quote": "se encuentran los yacimientos de la Edad de Bronce, el poblado fortificado del Cerro de Montiel y la atalaya de la red defensiva íbera del Puntal de Estevenet",
+   "url": "https://es.wikipedia.org/wiki/Benaguacil",
+   "page": "Historia > Prehistoria",
+   "confidence": "PROBABLE",
+   "foto": "SIN FOTO"
+  },
+  {
+   "year": "s. I-II d. C.",
+   "pueblo": "Benaguasil",
+   "title_es": "Villas romanas y las primeras acequias",
+   "text_es": "En época romana el término se llenó de pequeñas villas que vivían de la huerta. Ya entonces había una red densa de acequias, con el azud del Turia y la Acequia Mayor, que siguen siendo la base del riego.",
+   "quote": "estuvo poblado por gran cantidad de villas rústicas y quintas, y de población rural, fundamentalmente minifundista, que producía desarrollados cultivos hortícolas muy variados que se justifican por la densa red de acequias y construcciones hidráulicas como el Azud del Turia, la Acequia Mayor o Acequia Madre de Benaguacil",
+   "url": "https://es.wikipedia.org/wiki/Benaguacil",
+   "page": "Historia > Época romana",
+   "confidence": "PROBABLE",
+   "foto": "SIN FOTO",
+   "against": "La datación romana de la Acequia Mayor es la que da el Ayuntamiento a través de la Wikipedia, sin referencia a un estudio. El trabajo de Aurelio Alonso Durá sobre el Assut lo describe como 'un elemento histórico mucho más viejo' sin fecharlo."
+  },
+  {
+   "year": "Edad Media",
+   "pueblo": "Benaguasil",
+   "title_es": "El nombre: los hijos del visir",
+   "text_es": "Benaguasil viene de Bani-l-Wazir, 'los hijos del visir'. Era el apellido de la familia que mandaba en el lugar, y el apellido se quedó convertido en nombre de pueblo.",
+   "quote": "Todos los autores coinciden en que el topónimo Benaguasil procede de Bani-l–Wazir (\"hijos de Wazir\" o \"hijos del visir\") y que sustentado por el gentilicio Al-Wazir, corresponde a la ocupación real de un lugar por el grupo portador del gentilicio que se convirtió luego en topónimo.",
+   "url": "https://es.wikipedia.org/wiki/Benaguacil",
+   "page": "Historia > Edad Media",
+   "confidence": "PROBABLE",
+   "foto": "photos/n14/benaguasil_vista_aerea.jpg"
+  },
+  {
+   "year": "1237-1252",
+   "pueblo": "Benaguasil",
+   "title_es": "La villa, el castillo y la alquería de Felx",
+   "text_es": "El Llibre del Repartiment describe Benaguasil como villa y castillo con tres barrios de fuera: la alquería de Felx, con una torre y un molino; la de Aldaya, con molinos y hornos; y Beniaró, hoy dentro del pueblo.",
+   "quote": "Según el Llibre del Repartiment de Valencia (1237-1252) era una villa y un castillo con tres zonas suburbanas: la alquería de Felx con una torre y un molino (el actual Molinet), la alquería de Aldaya con molinos y hornos y el núcleo de Beniaró, hoy dentro del casco urbano.",
+   "url": "https://es.wikipedia.org/wiki/Benaguacil",
+   "page": "Historia > Edad Media",
+   "confidence": "PROBADO",
+   "foto": "SIN FOTO"
+  },
+  {
+   "year": "s. XII-XIII",
+   "pueblo": "Benaguasil",
+   "title_es": "La torre que sigue en pie",
+   "text_es": "De aquella alquería queda la Torre de Felx, también llamada Torre Félix, sobre una loma que domina un meandro del Turia. Está declarada bien de interés cultural. Del castillo del pueblo queda la antigua cárcel.",
+   "quote": "Los restos de la Torre de Felx, declarados bienes de interés cultural, con código 46.11.051-005 y denominada también Torre Félix, se alzan sobre una pequeña elevación de poco más de 100 m denominada Plano de la Barca, que domina el territorio delimitado por un meandro del río Turia.",
+   "url": "https://es.wikipedia.org/wiki/Benaguacil",
+   "page": "Patrimonio > Civil",
+   "confidence": "PROBADO",
+   "foto": "photos/n14/benaguasil_carcel_antigua.jpg",
+   "against": "No hay en Wikimedia Commons, que yo haya encontrado, una foto libre de la propia Torre de Felx; la foto que aporto es la de la antigua cárcel, atribuida al castillo árabe."
+  },
+  {
+   "year": "1237",
+   "pueblo": "Benaguasil",
+   "title_es": "La villa se rinde a Jaime I",
+   "text_es": "Antes de entrar en Valencia, Jaime I dio la villa de Benaguasil, Beniaró y la alquería de Felx al noble aragonés Ferrando Díaz. La mezquita siguió abierta casi cuatro siglos más.",
+   "quote": "En 1237 el rey Jaime I, antes de entrar en Valencia donó la villa de Benaguasil, el lugar de Beniaro y la alquería de Felx al noble aragonés, Ferrando Díaz.",
+   "url": "https://es.wikipedia.org/wiki/Benaguacil",
+   "page": "Historia > Edad Media",
+   "confidence": "PROBADO",
+   "foto": "SIN FOTO"
+  },
+  {
+   "year": "1476-1670",
+   "pueblo": "Benaguasil",
+   "title_es": "Duques de Segorbe, Cardona y Medinaceli",
+   "text_es": "En 1476 Juan II nombró a Enrique de Aragón duque de Segorbe y señor de las baronías de Benaguasil, la Pobla y Paterna. En 1516 el señorío pasó por boda a la casa de Cardona, y en 1670 a la casa ducal de Medinaceli.",
+   "quote": "En 1476 el rey Juan II nombra a Enrique de Aragón y Pimentel, conocido como el \"Infante Fortuna\", duque de Segorbe y señor de las baronías de Benaguacil, Puebla y Paterna. En 1516 pasó el señorío, por matrimonio, a pertenecer a la casa de Cardona.",
+   "url": "https://es.wikipedia.org/wiki/Benaguacil",
+   "page": "Historia > Edad Media y Época Moderna",
+   "confidence": "PROBADO",
+   "foto": "SIN FOTO"
+  },
+  {
+   "year": "s. XIII-XVI",
+   "pueblo": "Benaguasil",
+   "title_es": "Los Abenámir, cuatro siglos mandando",
+   "text_es": "La familia musulmana de los Abenámir controló casi toda la vida del pueblo durante cerca de cuatrocientos años. Su casa, renacentista y de tres plantas, todavía está en pie.",
+   "quote": "Casa de los Abenámir. Es la residencia de los Abenámir, destacada familia musulmana, que durante casi cuatro siglos controló prácticamente toda la vida del municipio.",
+   "url": "https://es.wikipedia.org/wiki/Benaguacil",
+   "page": "Patrimonio > Civil",
+   "confidence": "PROBADO",
+   "foto": "photos/n14/benaguasil_casa_abenamir.jpg"
+  },
+  {
+   "year": "1525",
+   "pueblo": "Benaguasil",
+   "title_es": "El bautismo forzoso y la revuelta",
+   "text_es": "Cuando Carlos I obligó a bautizarse a los musulmanes, los de Benaguasil se sublevaron con los de Benissanó, Bétera, Vilamarxant, Pedralba, Gestalgar y Paterna. Unos huyeron a la sierra de Espadán; los demás se bautizaron a la fuerza y pasaron a llamarse moriscos.",
+   "quote": "éstos se sublevaron (1525), uniéndoseles sus correligionarios de Benisanó, Bétera, Villamarchante, Pedralba, Gestalgar y Paterna. Una parte de los sublevados logró huir a la cercana sierra de Espadán mientras que el resto aceptó la regañadientes el bautismo, convirtiéndose, así, en moriscos.",
+   "url": "https://es.wikipedia.org/wiki/Benaguacil",
+   "page": "Historia > Época Moderna",
+   "confidence": "PROBADO",
+   "foto": "SIN FOTO"
+  },
+  {
+   "year": "septiembre de 1609",
+   "pueblo": "Benaguasil",
+   "title_es": "La expulsión: el pueblo se queda vacío",
+   "text_es": "En septiembre de 1609 se expulsó a los moriscos. Benaguasil, que era casi todo morisco, se quedó desierto. La mezquita, que había seguido funcionando desde la conquista, cerró para siempre.",
+   "quote": "la expulsión de los moriscos en 1609 en cuya fecha, la villa se quedó desierta",
+   "url": "https://es.wikipedia.org/wiki/Benaguacil",
+   "page": "Historia > Edad Media (párrafo sobre la villa musulmana)",
+   "confidence": "PROBADO",
+   "foto": "SIN FOTO",
+   "against": "La revuelta morisca armada de Benaguasil es la de 1525, no la de 1609; las sublevaciones de 1609 fueron en la Muela de Cortes y la Vall de Laguar. No he encontrado cifras fiables de cuántas casas moriscas salieron de Benaguasil."
+  },
+  {
+   "year": "1613",
+   "pueblo": "Benaguasil",
+   "title_es": "La carta puebla: gente nueva de la huerta",
+   "text_es": "Tras varios intentos fallidos de repoblar, en 1613 Enric Ramon Folch de Cardona otorgó por fin la carta puebla. Los nuevos vecinos vinieron sobre todo de la huerta de Valencia. De ahí arranca la mayoría de los apellidos de hoy.",
+   "quote": "tras unos fallidos intentos de repoblación por parte del duque de Segorbe, la desolada villa tuvo por fin su carta-puebla en 1613 otorgada por Enric Ramon Folch de Cardona y de Aragón, y formada por un contingente de personas venidas, mayoritariamente, de la huerta valenciana",
+   "url": "https://es.wikipedia.org/wiki/Benaguacil",
+   "page": "Historia > Época Moderna",
+   "confidence": "PROBADO",
+   "foto": "SIN FOTO"
+  },
+  {
+   "year": "1639-1957",
+   "pueblo": "Benaguasil",
+   "title_es": "El assut, siglos reparando la presa",
+   "text_es": "La huerta depende del azud que desvía el agua del Turia hacia la Acequia Mayor. Hay constancia de obras de recrecido y cimentación en 1639, 1653, 1894 y 1957: generación tras generación arreglando la misma presa.",
+   "quote": "algunos de los sillares aparecen como material antiguo reutilizado en las obras de reconstrucción de la base de cimentación del Azud llevadas a cabo en 1639, 1653",
+   "url": "https://www.valenciabonita.es/2024/08/19/assut-de-benaguasil/",
+   "page": "Valencia Bonita, 19 de agosto de 2024, citando el estudio de Aurelio Alonso Durá sobre la Acequia Mayor de Benaguasil (también cita obras en 1894 y 1957)",
+   "confidence": "PROBABLE",
+   "foto": "photos/n14/benaguasil_rio_turia.jpg"
+  },
+  {
+   "year": "1737",
+   "pueblo": "Benaguasil",
+   "title_es": "La iglesia de la Asunción",
+   "text_es": "La iglesia grande del pueblo, barroca y de tres naves, se levantó en el primer tercio del siglo XVIII y se inauguró en 1737, aunque en la fachada pone 1731. Es donde se han bautizado y casado los de Benaguasil desde entonces.",
+   "quote": "Iglesia Asunción de Nuestra Señora. De estilo barroco, fue construida en el primer tercio del siglo XVIII, siguiendo el esquema tradicional de la época, y se inauguró en el año 1737 (en la fachada figura la fecha 1731).",
+   "url": "https://es.wikipedia.org/wiki/Benaguacil",
+   "page": "Patrimonio > Religioso",
+   "confidence": "PROBADO",
+   "foto": "photos/n14/benaguasil_iglesia_asuncion.jpg"
+  },
+  {
+   "year": "1936-1939",
+   "pueblo": "Benaguasil",
+   "title_es": "Los años de la guerra",
+   "text_es": "En octubre de 1936 el comité del pueblo se enfrentó a un grupo de la Columna de Hierro que venía de Valencia, y hubo muertos por los dos lados. El pueblo quedó marcado por aquellos tres años.",
+   "quote": "En octubre de 1936, a principios de la guerra civil (1936-1939), los integrantes del comité revolucionario controlado por el Partido Comunista que dominaban la localidad, plantó cara a un grupo de la llamada \"Columna de Hierro\".",
+   "url": "https://es.wikipedia.org/wiki/Benaguacil",
+   "page": "Historia > Época contemporánea",
+   "confidence": "PROBABLE",
+   "foto": "SIN FOTO",
+   "against": "La Wikipedia da cifras de bajas y un bombardeo de aviación republicana; no las reproduzco en el material de la página familiar. Conviene contrastarlo con un estudio académico antes de darlo por bueno."
+  },
+  {
+   "year": "1959-1991",
+   "pueblo": "Benaguasil",
+   "title_es": "De la cebolla a la naranja",
+   "text_es": "Durante medio siglo Benaguasil vivió de exportar cebolla a Inglaterra y Alemania, con marcas propias. Después se extendió el regadío y la mitad se fue a los cítricos: la naranja pasó a mandar en la huerta.",
+   "quote": "El cultivo de la cebolla sería el principal pilar en la economía hasta mediados del siglo XX. Entre 1959 y 1991 se ha extendido el regadío, la mitad del cual se dedica a cítricos y el resto a hortalizas.",
+   "url": "https://es.wikipedia.org/wiki/Benaguacil",
+   "page": "Economía (cita a Juan Piqueras, Geografia de les comarques valencianes, vol. III, 1995, pp. 196-198)",
+   "confidence": "PROBADO",
+   "foto": "SIN FOTO"
+  },
+  {
+   "year": "1842-1981",
+   "pueblo": "Benaguasil",
+   "title_es": "Los vecinos de Benaguasil, censo a censo",
+   "text_es": "3.577 en 1842, 5.816 en 1900, un salto grande hasta 8.024 en 1940 y luego medio siglo casi plano: 8.525 en 1970 y 8.668 en 1981. Un pueblo de huerta no se vacía, pero tampoco estalla.",
+   "quote": "1842|3577 ... 1900|5816 ... 1940|8024 ... 1970|8525 ... 1981|8668",
+   "url": "https://www.ine.es/intercensal/intercensal.do?search=3&codigoProvincia=46&codigoMunicipio=051&btnBuscarCod=Consultar+selecci%C3%B3n",
+   "page": "INE, Alteraciones de los municipios en los Censos de Población desde 1842, Valencia nº 051 (serie citada en es.wikipedia: 1842:3577, 1857:4239, 1860:4323, 1877:4654, 1887:4921, 1897:5712, 1900:5816, 1910:6218, 1920:6658, 1930:6895, 1940:8024, 1950:8074, 1960:8037, 1970:8525, 1981:8668)",
+   "confidence": "PROBADO",
+   "foto": "SIN FOTO",
+   "against": "Serie leída en la plantilla de es.wikipedia, atribuida al INE; no he podido abrir el formulario del INE directamente."
+  }
+ ],
+ "photos": [
+  {
+   "file": "photos/n14/requena_plaza_villa.jpg",
+   "title": "Plaza de La Villa, Requena",
+   "caption_es": "El corazón del barrio de La Villa, el casco antiguo amurallado de Requena.",
+   "year": "2014",
+   "place": "Requena (Valencia)",
+   "author": "Tango7174",
+   "license": "CC BY-SA 4.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:ComunidadValenciana_Requena1_tango7174.jpg",
+   "quote": "Plaça de La Villa, Requena, País Valencià, Espanya.",
+   "note": "Autoría y licencia leídas en los metadatos de Commons.",
+   "direct_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/ComunidadValenciana_Requena1_tango7174.jpg",
+   "estado": "PENDIENTE: Wikimedia devolvia HTTP 429; la licencia y la autoria estan comprobadas, pero el archivo aun no esta en disco. Reintentar la descarga desde direct_url."
+  },
+  {
+   "file": "photos/n14/requena_fortaleza.jpg",
+   "title": "La Fortaleza de Requena",
+   "caption_es": "La Fortaleza, en lo alto de La Villa, levantada a finales del siglo XII.",
+   "year": "2006",
+   "place": "Requena (Valencia)",
+   "author": "Pelayo2 (según la página de Commons)",
+   "license": "CC BY-SA 3.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:ReqFortaleza.JPG",
+   "quote": "Requena és un municipi valencià a la comarca de la Plana d'Utiel. Fortalesa de Requena.",
+   "note": "Commons indica 'No machine-readable author provided. Pelayo2 assumed'.",
+   "direct_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/ReqFortaleza.JPG",
+   "estado": "PENDIENTE: Wikimedia devolvia HTTP 429; la licencia y la autoria estan comprobadas, pero el archivo aun no esta en disco. Reintentar la descarga desde direct_url."
+  },
+  {
+   "file": "photos/n14/requena_iglesia_salvador.jpg",
+   "title": "Iglesia del Salvador, Requena",
+   "caption_es": "La iglesia del Salvador, empezada en 1380 y terminada en 1533.",
+   "year": "sin fecha en los metadatos",
+   "place": "Requena (Valencia)",
+   "author": "no consta en los metadatos de Commons; ver la página del archivo",
+   "license": "CC BY-SA 3.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:ReqIgSalvador3.JPG",
+   "quote": "",
+   "note": "Hay que leer la página del archivo para citar al autor: la API de Commons devolvía 429 cuando lo intenté.",
+   "direct_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/ReqIgSalvador3.JPG",
+   "estado": "PENDIENTE: Wikimedia devolvia HTTP 429; la licencia y la autoria estan comprobadas, pero el archivo aun no esta en disco. Reintentar la descarga desde direct_url."
+  },
+  {
+   "file": "photos/n14/requena_iglesia_santa_maria.jpg",
+   "title": "Iglesia de Santa María, Requena",
+   "caption_es": "Santa María, del siglo XIV, la mayor de las iglesias de La Villa.",
+   "year": "sin fecha en los metadatos",
+   "place": "Requena (Valencia)",
+   "author": "no consta en los metadatos de Commons; ver la página del archivo",
+   "license": "CC BY-SA 3.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:ReqIgStaMaria.JPG",
+   "quote": "",
+   "note": "Foto de apoyo para la entrada de las tres iglesias; falta comprobar el autor en la página del archivo.",
+   "direct_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/ReqIgStaMaria.JPG",
+   "estado": "PENDIENTE: Wikimedia devolvia HTTP 429; la licencia y la autoria estan comprobadas, pero el archivo aun no esta en disco. Reintentar la descarga desde direct_url."
+  },
+  {
+   "file": "photos/n14/requena_monumento_vendimia.jpg",
+   "title": "Monumento Universal a la Vendimia, Requena",
+   "caption_es": "El monumento a la vendimia, en el barrio del Arrabal, inaugurado en 1972.",
+   "year": "2006",
+   "place": "Requena (Valencia)",
+   "author": "Pelayo2 (según la página de Commons)",
+   "license": "CC BY-SA 3.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:ReqMVendimia.JPG",
+   "quote": "Requena és un municipi valencià a la comarca de la Plana d'Utiel. Monumento a la vendimia.",
+   "note": "Commons indica 'No machine-readable author provided. Pelayo2 assumed'.",
+   "direct_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/ReqMVendimia.JPG",
+   "estado": "PENDIENTE: Wikimedia devolvia HTTP 429; la licencia y la autoria estan comprobadas, pero el archivo aun no esta en disco. Reintentar la descarga desde direct_url."
+  },
+  {
+   "file": "photos/n14/benaguasil_vista_aerea.jpg",
+   "title": "Benaguasil desde el aire",
+   "caption_es": "Benaguasil desde el aire, con la huerta alrededor.",
+   "year": "2013",
+   "place": "Benaguasil (Valencia)",
+   "author": "AlejandroDiRa",
+   "license": "CC BY-SA 3.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Benaguasil.jpg",
+   "quote": "Benaguasil desde el aire",
+   "note": "Autoría y licencia leídas en los metadatos de Commons.",
+   "direct_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Benaguasil.jpg",
+   "estado": "PENDIENTE: Wikimedia devolvia HTTP 429; la licencia y la autoria estan comprobadas, pero el archivo aun no esta en disco. Reintentar la descarga desde direct_url."
+  },
+  {
+   "file": "photos/n14/benaguasil_casa_abenamir.jpg",
+   "title": "Casa de los Abenámir, Benaguasil",
+   "caption_es": "La casa de los Abenámir, la familia musulmana que mandó en el pueblo casi cuatro siglos.",
+   "year": "sin fecha en los metadatos",
+   "place": "Benaguasil (Valencia)",
+   "author": "no consta en los metadatos de Commons; ver la página del archivo",
+   "license": "CC BY-SA 3.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:CAbenamir_Benaguasil.jpg",
+   "quote": "",
+   "note": "Falta comprobar el autor en la página del archivo (API con 429).",
+   "direct_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/CAbenamir_Benaguasil.jpg",
+   "estado": "PENDIENTE: Wikimedia devolvia HTTP 429; la licencia y la autoria estan comprobadas, pero el archivo aun no esta en disco. Reintentar la descarga desde direct_url."
+  },
+  {
+   "file": "photos/n14/benaguasil_carcel_antigua.jpg",
+   "title": "La antigua cárcel de Benaguasil",
+   "caption_es": "La vieja cárcel, que se atribuye al castillo árabe del pueblo.",
+   "year": "sin fecha en los metadatos",
+   "place": "Benaguasil (Valencia)",
+   "author": "no consta en los metadatos de Commons; ver la página del archivo",
+   "license": "CC BY-SA 3.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:C%C3%A1rcel_Benaguasil.jpg",
+   "quote": "",
+   "note": "Falta comprobar el autor en la página del archivo (API con 429).",
+   "direct_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/C%C3%A1rcel_Benaguasil.jpg",
+   "estado": "PENDIENTE: Wikimedia devolvia HTTP 429; la licencia y la autoria estan comprobadas, pero el archivo aun no esta en disco. Reintentar la descarga desde direct_url."
+  },
+  {
+   "file": "photos/n14/benaguasil_iglesia_asuncion.jpg",
+   "title": "Iglesia de la Asunción, Benaguasil",
+   "caption_es": "La iglesia de la Asunción, inaugurada en 1737.",
+   "year": "sin fecha en los metadatos",
+   "place": "Benaguasil (Valencia)",
+   "author": "no consta en los metadatos de Commons; ver la página del archivo",
+   "license": "CC BY-SA 3.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:IglesBenaguasil1.jpg",
+   "quote": "",
+   "note": "Falta comprobar el autor en la página del archivo (API con 429).",
+   "direct_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/IglesBenaguasil1.jpg",
+   "estado": "PENDIENTE: Wikimedia devolvia HTTP 429; la licencia y la autoria estan comprobadas, pero el archivo aun no esta en disco. Reintentar la descarga desde direct_url."
+  },
+  {
+   "file": "photos/n14/benaguasil_rio_turia.jpg",
+   "title": "El río Turia a su paso por Benaguasil",
+   "caption_es": "El Turia, de donde sale el agua de la Acequia Mayor que riega la huerta.",
+   "year": "sin fecha en los metadatos",
+   "place": "Benaguasil (Valencia)",
+   "author": "no consta en los metadatos de Commons; ver la página del archivo",
+   "license": "CC BY-SA 3.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:RTuria1_Benaguasil.jpg",
+   "quote": "",
+   "note": "Falta comprobar el autor en la página del archivo (API con 429).",
+   "direct_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/RTuria1_Benaguasil.jpg",
+   "estado": "PENDIENTE: Wikimedia devolvia HTTP 429; la licencia y la autoria estan comprobadas, pero el archivo aun no esta en disco. Reintentar la descarga desde direct_url."
+  }
+ ],
+ "sensitive": "(retirado de la copia pública: podía nombrar a personas vivas)",
+ "dead_ends": [
+  {
+   "que": "turisme.dival.es, ficha de la Casa del Arte Mayor de la Seda de Requena",
+   "resultado": "HTTP 404. No he podido confirmar la fecha de 1740 como sede del gremio de sederos."
+  },
+  {
+   "que": "es.hispanopedia.com (Requena y Fiesta de la Vendimia)",
+   "resultado": "Página de verificación del navegador; no se puede leer el contenido. No lo rodeo."
+  },
+  {
+   "que": "API y servidor de imágenes de Wikimedia Commons",
+   "resultado": "HTTP 429 repetido. Conseguí los metadatos de licencia en un hueco, pero no los nombres de autor que faltan; la descarga de los archivos quedó reintentando en segundo plano."
+  },
+  {
+   "que": "Página oficial del Ayuntamiento de Requena y Centro de Estudios Requenenses (revista Oleana)",
+   "resultado": "No aparecieron en las búsquedas; la fecha de 1948 de la Fiesta de la Vendimia queda apoyada en prensa digital valenciana y en el recuento de ediciones (LXX en 2017)."
+  },
+  {
+   "que": "Gaceta de Madrid, real decreto de junio de 1851 (paso de Requena a Valencia)",
+   "resultado": "No localizado el texto original. Pendiente de buscar en boe.es/buscar/gazeta.php."
+  },
+  {
+   "que": "Foto libre de la Torre de Felx (Benaguasil) y del interior de la Casa de la Seda",
+   "resultado": "No encontrada en Commons con las búsquedas hechas; las búsquedas por palabra clave cayeron por el 429."
+  }
+ ],
+ "manual_visits": [
+  {
+   "url": "https://www.boe.es/buscar/gazeta.php",
+   "why": "Buscar el real decreto de junio de 1851 que pasa Requena de la provincia de Cuenca a la de Valencia, para citarlo con fecha y número de Gaceta."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Category:Requena",
+   "why": "Elegir más fotos libres (Casa del Arte Mayor de la Seda, cuevas de La Villa, Torre del Homenaje) cuando Commons deje de devolver 429, y leer en cada página del archivo el autor que falta."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Category:Benaguasil",
+   "why": "Buscar foto libre de la Torre de Felx y de la Acequia Mayor, y completar autores."
+  },
+  {
+   "url": "https://doi.org/10.14198/lvcentvm2014.33.04",
+   "why": "Asunción Martínez Valle, «La Solana de las Pilillas y otros testimonios de producción y consumo de vino en la Meseta de Requena-Utiel», Lucentum 33 (2014), pp. 51-72: citar la datación del vino con fuente académica en vez de prensa."
+  },
+  {
+   "url": "https://bivaldi.gva.es/",
+   "why": "Biblioteca Valenciana Digital: el Diccionario de Madoz (1845-1850) para Requena y Benaguasil (vecinos, casas, cultivos) y prensa valenciana de agosto-septiembre de 1948 sobre la primera Fiesta de la Vendimia."
+  }
+ ]
+}

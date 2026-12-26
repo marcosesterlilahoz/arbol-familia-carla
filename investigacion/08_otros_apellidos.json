@@ -1,0 +1,384 @@
+{
+ "question": "Para CASTILLO, CERVERA, GOMEZ, MARTINEZ, NAVARRO y RODRIGUEZ: significado, uso documentado más antiguo, cuánta gente los lleva hoy (INE, con fecha), provincias donde son más frecuentes en número absoluto y en terminos relativos, y un dato historico bonito y comprobado por apellido. Ademas, como se formaron los apellidos fijos en España y por que llevamos dos.",
+ "answer": "Hecho. Los seis apellidos documentados con datos del INE a 1 de enero de 2025 (Censo anual de población), sacados del fichero oficial de frecuencias y de la consulta «Apellidos por provincia de residencia». RODRÍGUEZ es el 2.º de España (1.848.000 personas; reina en Ourense, 65,7 por mil); MARTÍNEZ el 6.º (1.636.000; Albacete 51,5 por mil); GÓMEZ el 9.º (983.000; Segovia 22,9 por mil); NAVARRO el 22.º (347.890; Albacete 10,6 por mil, y curiosamente menos en Navarra que en la media de España); CASTILLO el 41.º (187.088; Granada 5,06 por mil); y CERVERA, el único raro, el 405.º (26.647; Valencia 1,75 por mil). Significan «hijo de Rodrigo», «hijo de Martín», «hijo de Gome», «el de Navarra», «castillo» y «tierra de ciervos». AVISO: con cinco de estos seis apellidos, coincidir no prueba absolutamente nada; solo CERVERA sirve de verdad para rastrear a la familia.",
+ "aviso_apellidos_comunes": "AVISO IMPORTANTE PARA TODA LA INVESTIGACIÓN: Castillo, Gómez, Martínez, Navarro y Rodríguez son apellidos muy corrientes y nacieron de forma independiente en muchísimos lugares de España, en siglos distintos y en familias que no tenían nada que ver entre sí. Un patronímico como Gómez, Martínez o Rodríguez se creaba de nuevo cada vez que alguien se llamaba Gome, Martín o Rodrigo; un apellido de lugar como Castillo o Cervera, cada vez que alguien vivía junto a un castillo o venía de una Cervera; y un gentilicio como Navarro, cada vez que un navarro se instalaba fuera de su tierra. Por tanto, COMPARTIR UNO DE ESTOS APELLIDOS NO ES NINGUNA PRUEBA DE PARENTESCO. No existe «la familia Gómez» ni un escudo de armas de los Navarro: lo que venden las webs de heráldica es inventó, y por eso no se ha usado ninguna. Para unir a dos personas hacen falta los DOS apellidos, el lugar, la casa y las fechas, y a ser posible un documento que lo diga. El único de estos seis que es poco frecuente, y por eso de verdad útil para rastrear, es CERVERA (puesto 405 de España, muy concentrado en Valencia y Castelló).",
+ "apellidos": [
+  {
+   "apellido": "CASTILLO",
+   "tipo": "toponímico (de lugar)",
+   "significado": "Del latín castellum, diminutivo de castrum, 'campamento fortificado'. Era el mote de quien vivía junto a un castillo o venía de alguno de los muchísimos lugares de España llamados Castillo o El Castillo. Como hay castillos en toda la península, el apellido nacio por separado en decenas de sitios.",
+   "fuente_significado": "DCECH de Corominas-Pascual, s.v. 'castillo'; Faure, Ribes y Garcia, Diccionario de apellidos españoles, Espasa, Madrid, 2001, s.v. 'Castillo'.",
+   "uso_documentado_mas_antiguo": "Como sobrenombre de lugar aparece ya en la documentación castellana bajomedieval ('fulano del Castillo'); no hay un primer portador identificable, porque surgió muchas veces a la vez.",
+   "fuente_antiguedad": "Calderon Medina, 'La antroponimia de la nobleza leonesa', Medievalismo: https://revistas.um.es/medievalismo/article/download/50651/48661/216161",
+   "frecuencia_ine": {
+    "primer_apellido": 94139,
+    "segúndo_apellido": 94413,
+    "ambos": 1464,
+    "personas_que_lo_llevan": 187088,
+    "por_mil_espana": 1.916
+   },
+   "puesto_en_espana_1er_apellido": 41,
+   "fecha_de_los_datos": "1 de enero de 2025 (Censo anual de población, INE)",
+   "fuente_frecuencia": [
+    "https://www.ine.es/daco/daco42/nombyapel/apellidos_frecuencia.xls",
+    "https://www.ine.es/apellidos/formGeneral.do?vista=1"
+   ],
+   "nota_metodo": "INE, Apellidos por provincia de residencia; datos del Censo anual de población a 1 de enero de 2025 (consultado el 26/12/2026). La columna 'Por mil' es el número de personas con ese primer apellido por cada 1.000 habitantes de la provincia.",
+   "provincias_mas_en_número_absoluto": "Madrid 14.611; Barcelona 12.125; Málaga 5.446; Sevilla 5.373; Valencia/València 5.358",
+   "provincias_mas_en_terminos_relativos": "Granada 5,059‰; Albacete 5,026‰; Jaén 4,960‰; Almería 3,129‰; Málaga 3,040‰",
+   "dato_bonito": "En 1511 se imprimió en Valencia el «Cancionero general», la mayor antología de poesía cortesana castellana de su tiempo, reunida a lo largo de unos veinte años por Hernando del Castillo. Lo entrañable es que, habiendo salvado del olvido miles de versos ajenos, de sí mismo casi no dejó rastro: la Real Academia de la Historia empieza su biografía diciendo que los datos sobre él son muy escasos.",
+   "fuente_dato_bonito": "Real Academia de la Historia, Diccionario Biográfico electronico: https://dbe.rah.es/biografias/73434/hernando-del-castillo",
+   "text_es": "CASTILLO quiere decir justo eso: castillo, del latín castellum. No viene de una familia noble, sino de la gente que vivía al pie de una fortaleza o que venía de un pueblo llamado Castillo, y como castillos hay por toda España, el apellido brotó solo en muchos sitios distintos y sin ninguna relación entre ellos. Hoy lo llevan unas 187.000 personas y es el 41.º apellido de España (INE, 1 de enero de 2025).",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=1"
+  },
+  {
+   "apellido": "CERVERA",
+   "tipo": "toponímico (de lugar)",
+   "significado": "Del latín cervaria, 'tierra de ciervos', según el Diccionari català-valencià-balear. Hay varias Cerveras: Cervera de la Segarra (Lleida), Cervera del Maestrat (Castelló), Cervera del Rio Alhama (La Rioja), Cervera de Pisuerga (Palencia) y la rosellonesa Cerbere. El DCVB rechaza la hipótesis de Balari de derivarlo de cervix, 'cogote'.",
+   "fuente_significado": "DCVB (Alcover-Moll), entrada CERVERA: https://dcvb.iec.cat/results.asp?Word=cervera  Cita literal: 'Etim.: probablement del llati cervaria, ‘terra de cervols’.'",
+   "uso_documentado_mas_antiguo": "El DCVB lo registra como topónimo medieval y añade: 'Llin. molt estes dins Catalunya, Valencia i les Balears. A Mallorca es mes frequent la grafia Servera.'",
+   "fuente_antiguedad": "https://dcvb.iec.cat/results.asp?Word=cervera",
+   "frecuencia_ine": {
+    "primer_apellido": 13477,
+    "segúndo_apellido": 13359,
+    "ambos": 189,
+    "personas_que_lo_llevan": 26647,
+    "por_mil_espana": 0.274
+   },
+   "puesto_en_espana_1er_apellido": 405,
+   "fecha_de_los_datos": "1 de enero de 2025 (Censo anual de población, INE)",
+   "fuente_frecuencia": [
+    "https://www.ine.es/daco/daco42/nombyapel/apellidos_frecuencia.xls",
+    "https://www.ine.es/apellidos/formGeneral.do?vista=1"
+   ],
+   "nota_metodo": "INE, Apellidos por provincia de residencia; datos del Censo anual de población a 1 de enero de 2025 (consultado el 26/12/2026). La columna 'Por mil' es el número de personas con ese primer apellido por cada 1.000 habitantes de la provincia.",
+   "provincias_mas_en_número_absoluto": "Valencia/València 4.846; Barcelona 1.848; Madrid 967; Castellón/Castelló 673; Granada 651",
+   "provincias_mas_en_terminos_relativos": "Valencia/València 1,753‰; Castellón/Castelló 1,072‰; Granada 0,688‰; Teruel 0,580‰; Tarragona 0,500‰",
+   "dato_bonito": "El Diccionari català-valencià-balear recoge los dichos que se hacían sobre Cervera, y son deliciosos: «anar amb una sabata i una espardenya, com els de Cervera» (ir con un zapato y una alpargata), que se dice de lo que mezcla lujo y miseria; y «és com el casament de Cervera, que ni en faltà ni en sobrà ni n'hi hagué prou» (es como la boda de Cervera: ni faltó, ni sobró, ni hubo bastante). Además, en 1717 Felipe V cerró las seis universidades de Cataluña y dejó una sola, la de Cervera, en premio a la villa por su fidelidad en la Guerra de Sucesión.",
+   "fuente_dato_bonito": "DCVB: https://dcvb.iec.cat/results.asp?Word=cervera ; Universitat de Barcelona, historia: https://www.ub.edu/visitavirtual/visitavirtualEH/index.php/en/get-to-know-the-university-of-barcelona/a-history-of-the-university-of-barcelona/from-the-building-in-the-rambla-to-the-university-of-cervera ; Generalitat de Catalunya, Patrimoni: https://patrimoni.gencat.cat/en/node/1397",
+   "text_es": "CERVERA significa «tierra de ciervos» (del latín cervaria), y es el nombre de varios pueblos: en Lleida, en el Maestrat de Castelló, en La Rioja, en Palencia. Es el único de estos seis apellidos que no es corriente: lo llevan unas 26.600 personas, el puesto 405 de España, y está muy concentrado en Valencia (4.846 personas, 1,75 por mil) y Castelló (1,07 por mil). Por eso es la mejor pista de toda esta familia: un Cervera se puede seguir en los papeles mucho mejor que un Gómez.",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=1"
+  },
+  {
+   "apellido": "GÓMEZ",
+   "tipo": "patronímico (hijo de)",
+   "significado": "'Hijo de Gome'. Gome o Gomes era un nombre de persona medieval de origen germánico (visigodo), que suele relacionarse con la raiz guma, 'hombre' (emparentada con el latín homo). En portugués y gallego antiguo da Gomes y en catalán Gomis.",
+   "fuente_significado": "Faure, Ribes y Garcia, Diccionario de apellidos españoles, Espasa, Madrid, 2001, s.v. 'Gomez'. NOTA EN CONTRA: circulan por internet historias de un tal Gome que habría luchado con don Pelayo; no tienen ningun apoyo documental y no deben repetirse.",
+   "uso_documentado_mas_antiguo": "El nombre Gome y su patronímico Gomiz/Gomez aparecen en la documentación latina de León y Castilla entre los siglos IX y XI; como apellido heredado solo se fija más tarde (siglo XII en adelante).",
+   "fuente_antiguedad": "Mariel Perez, 'La antroponimia de la aristocracia leonesa (siglos X-XI)', Estudios de Historia de España: https://erevistas.uca.edu.ar/index.php/EHE/article/download/10/152/429",
+   "frecuencia_ine": {
+    "primer_apellido": 496272,
+    "segúndo_apellido": 500028,
+    "ambos": 13122,
+    "personas_que_lo_llevan": 983178,
+    "por_mil_espana": 10.102
+   },
+   "puesto_en_espana_1er_apellido": 9,
+   "fecha_de_los_datos": "1 de enero de 2025 (Censo anual de población, INE)",
+   "fuente_frecuencia": [
+    "https://www.ine.es/daco/daco42/nombyapel/apellidos_frecuencia.xls",
+    "https://www.ine.es/apellidos/formGeneral.do?vista=1"
+   ],
+   "nota_metodo": "INE, Apellidos por provincia de residencia; datos del Censo anual de población a 1 de enero de 2025 (consultado el 26/12/2026). La columna 'Por mil' es el número de personas con ese primer apellido por cada 1.000 habitantes de la provincia.",
+   "provincias_mas_en_número_absoluto": "Madrid 82.467; Barcelona 45.197; Sevilla 26.928; Valencia/València 25.816; Málaga 20.671",
+   "provincias_mas_en_terminos_relativos": "Segovia 22,869‰; Cantabria 21,514‰; Huelva 19,893‰; Toledo 18,284‰; Albacete 17,768‰",
+   "dato_bonito": "Un Gómez le inventó una palabra al castellano. Ramón Gómez de la Serna (1888-1963) empezó hacia 1910 a escribir unas frases cortas que él definía como «metáfora más humor» y que bautizó greguerías; la Real Academia de la Historia sitúa las primeras en el prólogo de «El libro mudo» (1910) y en «Tapices» (1911). Hoy greguería está en el diccionario.",
+   "fuente_dato_bonito": "Real Academia de la Historia, Diccionario Biográfico electronico: https://dbe.rah.es/biografias/10901/ramon-gomez-de-la-serna",
+   "text_es": "GÓMEZ quiere decir «hijo de Gome», un nombre de persona germánico que los visigodos trajeron a la península y que suele relacionarse con la palabra guma, «hombre». Así que Gómez viene a ser, más o menos, «hijo del hombre». Es el noveno apellido de España: lo llevan unas 983.000 personas, y donde más pesa no es en las grandes ciudades, sino en Segovia (22,9 por mil), Cantabria y Huelva (INE, 1 de enero de 2025).",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=1"
+  },
+  {
+   "apellido": "MARTÍNEZ",
+   "tipo": "patronímico (hijo de)",
+   "significado": "'Hijo de Martin'. Martin viene del latín Martinus, derivado de Mars, Martis, el dios Marte; se difundió muchisimo por devoción a san Martin de Tours, uno de los santos con más parroquias dedicadas en España.",
+   "fuente_significado": "Faure, Ribes y Garcia, Diccionario de apellidos españoles, Espasa, Madrid, 2001, s.v. 'Martinez'. Sobre cappa > cappella (la 'capilla' que según la tradicion guardaba el manto de san Martin), Corominas, DCECH, s.v. 'capa', citado en Toponhisp: https://toponhisp.org/node/3102 (la palabra esta documentada en latín hispanico desde finales del siglo VI; el vínculo con el manto de san Martin es tradicion, no hecho probado).",
+   "uso_documentado_mas_antiguo": "El patronímico Martinez (en latín Martini / Martiniz) aparece en documentos castellanos y leoneses desde los siglos X-XI y se vuelve apellido heredado a partir del XII.",
+   "fuente_antiguedad": "Calderon Medina, Medievalismo: https://revistas.um.es/medievalismo/article/download/50651/48661/216161",
+   "frecuencia_ine": {
+    "primer_apellido": 832396,
+    "segúndo_apellido": 840399,
+    "ambos": 36676,
+    "personas_que_lo_llevan": 1636119,
+    "por_mil_espana": 16.943
+   },
+   "puesto_en_espana_1er_apellido": 6,
+   "fecha_de_los_datos": "1 de enero de 2025 (Censo anual de población, INE)",
+   "fuente_frecuencia": [
+    "https://www.ine.es/daco/daco42/nombyapel/apellidos_frecuencia.xls",
+    "https://www.ine.es/apellidos/formGeneral.do?vista=1"
+   ],
+   "nota_metodo": "INE, Apellidos por provincia de residencia; datos del Censo anual de población a 1 de enero de 2025 (consultado el 26/12/2026). La columna 'Por mil' es el número de personas con ese primer apellido por cada 1.000 habitantes de la provincia.",
+   "provincias_mas_en_número_absoluto": "Madrid 104.784; Barcelona 92.858; Murcia 78.953; Valencia/València 68.718; Alicante/Alacant 54.266",
+   "provincias_mas_en_terminos_relativos": "Albacete 51,549‰; Murcia 49,750‰; Cuenca 46,553‰; Rioja, La 32,380‰; Jaén 31,606‰",
+   "dato_bonito": "El Martínez más célebre de la historia del arte trabajaba la madera tan bien que sus contemporáneos lo llamaron «el dios de la madera»: Juan Martínez Montañés (Alcalá la Real, 1568 - Sevilla, 1649), el gran imaginero del barroco sevillano, hijo, según la Real Academia de la Historia, de un bordador zaragozano del mismo nombre y de Marta González.",
+   "fuente_dato_bonito": "Real Academia de la Historia, Diccionario Biográfico electronico: https://dbe.rah.es/biografias/11927/juan-martinez-montanes-gonzalez",
+   "text_es": "MARTÍNEZ significa «hijo de Martín», y Martín viene del latín Martinus, «de Marte», el dios de la guerra, aunque quien de verdad extendió el nombre fue un santo pacífico, san Martín de Tours. Es el sexto apellido de España (1.636.000 personas) y su patria chica es el sureste: en Albacete lo lleva de primer apellido uno de cada diecinueve habitantes (51,5 por mil), seguido de Murcia y Cuenca (INE, 1 de enero de 2025).",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=1"
+  },
+  {
+   "apellido": "NAVARRO",
+   "tipo": "gentilicio (apodo de procedencia)",
+   "significado": "'El de Navarra', 'persona de Navarra'. Es uno de los poquísimos apellidos muy corrientes que son gentilicio, como Gallego, Catalan, Aragónes, Castellano o Franco: no dice quién era tu padre ni dónde vivías, sino de donde habías venido.",
+   "fuente_significado": "Faure, Ribes y Garcia, Diccionario de apellidos españoles, Espasa, Madrid, 2001, s.v. 'Navarro'; DLE, s.v. 'navarro' ('natural de Navarra').",
+   "uso_documentado_mas_antiguo": "Como apodo de procedencia esta documentado en la Edad Media en los reinos de Aragón, Valencia y Castilla; nacio por separado cada vez que un navarro se instalaba fuera de Navarra.",
+   "fuente_antiguedad": "https://www.ine.es/apellidos/formGeneral.do?vista=1",
+   "frecuencia_ine": {
+    "primer_apellido": 176842,
+    "segúndo_apellido": 174320,
+    "ambos": 3272,
+    "personas_que_lo_llevan": 347890,
+    "por_mil_espana": 3.6
+   },
+   "puesto_en_espana_1er_apellido": 22,
+   "fecha_de_los_datos": "1 de enero de 2025 (Censo anual de población, INE)",
+   "fuente_frecuencia": [
+    "https://www.ine.es/daco/daco42/nombyapel/apellidos_frecuencia.xls",
+    "https://www.ine.es/apellidos/formGeneral.do?vista=1"
+   ],
+   "nota_metodo": "INE, Apellidos por provincia de residencia; datos del Censo anual de población a 1 de enero de 2025 (consultado el 26/12/2026). La columna 'Por mil' es el número de personas con ese primer apellido por cada 1.000 habitantes de la provincia.",
+   "provincias_mas_en_número_absoluto": "Valencia/València 23.008; Barcelona 21.323; Madrid 17.706; Murcia 15.301; Alicante/Alacant 14.532",
+   "provincias_mas_en_terminos_relativos": "Albacete 10,605‰; Murcia 9,642‰; Valencia/València 8,324‰; Cuenca 7,270‰; Alicante/Alacant 7,146‰",
+   "dato_bonito": "El dato bonito es el propio mapa: el apellido que significa «de Navarra» es menos frecuente en Navarra (2,401 por mil) que en el conjunto de España (3,600 por mil), y mucho menos que en Albacete (10,605), Murcia (9,642) o Valencia (8,324). Un mote de forastero solo funciona lejos de casa.",
+   "fuente_dato_bonito": "INE, Apellidos por provincia de residencia, datos a 1 de enero de 2025: https://www.ine.es/apellidos/formGeneral.do?vista=1",
+   "text_es": "NAVARRO no es un «hijo de» ni un lugar: es un apodo que te ponían los vecinos, «el de Navarra». Y tiene una gracia preciosa: a nadie le llaman «el navarro» dentro de Navarra. Los números lo confirman: en Navarra hay 2,40 Navarros por cada mil habitantes, menos que la media de España (3,60), mientras que en Albacete son 10,61 y en Murcia 9,64 (INE, 1 de enero de 2025).",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=1",
+   "navarro_en_navarra_por_mil": 2.401,
+   "navarro_media_espana_por_mil": 3.6
+  },
+  {
+   "apellido": "RODRÍGUEZ",
+   "tipo": "patronímico (hijo de)",
+   "significado": "'Hijo de Rodrigo'. Rodrigo viene del nombre germánico (visigodo) Hrodric: hrod, 'fama, gloria', más ric, 'poderoso'; es decir, 'poderoso por su fama'. En gallego y portugués da Rodrigues.",
+   "fuente_significado": "Faure, Ribes y Garcia, Diccionario de apellidos españoles, Espasa, Madrid, 2001, s.v. 'Rodriguez'.",
+   "uso_documentado_mas_antiguo": "En forma latina (Roderici, Rodriguiz) aparece en diplomas de León, Asturias y Castilla desde los siglos X-XI; el sistema de identificacion con patronímico fijo se consolida en la nobleza leonesa en el siglo XII.",
+   "fuente_antiguedad": "Calderon Medina, Medievalismo: https://revistas.um.es/medievalismo/article/download/50651/48661/216161 ; Mariel Perez, Estudios de Historia de España: https://erevistas.uca.edu.ar/index.php/EHE/article/download/10/152/429",
+   "frecuencia_ine": {
+    "primer_apellido": 939214,
+    "segúndo_apellido": 950067,
+    "ambos": 41281,
+    "personas_que_lo_llevan": 1848000,
+    "por_mil_espana": 19.118
+   },
+   "puesto_en_espana_1er_apellido": 2,
+   "fecha_de_los_datos": "1 de enero de 2025 (Censo anual de población, INE)",
+   "fuente_frecuencia": [
+    "https://www.ine.es/daco/daco42/nombyapel/apellidos_frecuencia.xls",
+    "https://www.ine.es/apellidos/formGeneral.do?vista=1"
+   ],
+   "nota_metodo": "INE, Apellidos por provincia de residencia; datos del Censo anual de población a 1 de enero de 2025 (consultado el 26/12/2026). La columna 'Por mil' es el número de personas con ese primer apellido por cada 1.000 habitantes de la provincia.",
+   "provincias_mas_en_número_absoluto": "Madrid 130.523; Barcelona 81.956; Sevilla 56.634; Santa Cruz de Tenerife 49.416; Palmas, Las 45.075",
+   "provincias_mas_en_terminos_relativos": "Ourense 65,704‰; Santa Cruz de Tenerife 45,448‰; Lugo 44,844‰; Pontevedra 39,926‰; Palmas, Las 38,475‰",
+   "dato_bonito": "De tan corriente, Rodríguez se convirtió en nombre común: el diccionario académico recoge «rodríguez» en minúscula para quien se queda trabajando mientras su familia está de vacaciones, con la locución «estar, o quedarse, de rodríguez». La expresión se popularizó en los años sesenta y suele asociarse a la película de Pedro Lazaga «El cálido verano del señor Rodríguez» (1965), aunque hay quien sostiene que la película solo recogió algo que ya se decía.",
+   "fuente_dato_bonito": "DLE, s.v. 'rodriguez': https://dle.rae.es/rodr%C3%ADguez (NO SE PUDO LEER DIRECTAMENTE: la web del DLE devolvio 403 con protección anti-robots; la entrada se da por buena a partir de los resultados de busqueda. Sobre el origen de la expresion las fuentes no coinciden.)",
+   "text_es": "RODRÍGUEZ significa «hijo de Rodrigo», y Rodrigo viene del germánico Hrodric, «poderoso por su fama». Es el segúndo apellido de España, solo por detrás de García: lo llevan unos 1.848.000 personas. Su tierra es el noroeste y Canarias: en Ourense es el primer apellido de 65,7 de cada mil habitantes, casi uno de cada quince vecinos (INE, 1 de enero de 2025).",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=1"
+  }
+ ],
+ "people": [],
+ "places": [
+  {
+   "place": "Cervera (la Segarra)",
+   "province": "Lleida",
+   "branch": "CERVERA",
+   "label": "HIPÓTESIS",
+   "evidence": "Es la Cervera principal según el DCVB ('Ciutat ... situada en l'Alta Segarra, a 57 km. de la ciutat de Lleida') y el apellido es 'molt estes dins Catalunya'. URL: https://dcvb.iec.cat/results.asp?Word=cervera",
+   "against": "En Lleida solo hay 145 Cerveras de primer apellido (0,316 por mil), frente a 4.846 en Valencia (1,753 por mil). El apellido Cervera de hoy es mucho más valenciano que leridano, así que no hay que dar por supuesto que una familia Cervera venga de Lleida."
+  },
+  {
+   "place": "Cervera del Maestrat",
+   "province": "Castelló",
+   "branch": "CERVERA",
+   "label": "HIPÓTESIS",
+   "evidence": "DCVB: 'Cervera del Maestrat: vila ... situada a 12 km. de Sant Mateu, en el Maestrat'. Castelló es la 2.a provincia en frecuencia relativa del apellido (1,072 por mil). URL: https://dcvb.iec.cat/results.asp?Word=cervera",
+   "against": "No hay ningún documento que una a esta familia con el Maestrat. Es solo el foco geográfico del apellido."
+  },
+  {
+   "place": "Valencia (provincia)",
+   "province": "Valencia/València",
+   "branch": "CERVERA y NAVARRO",
+   "label": "PROBADO (solo como dato estadístico)",
+   "evidence": "INE, 1 de enero de 2025: Cervera 4.846 (1,753 por mil, la más alta de España) y Navarro 23.008 (8,324 por mil, la mayor cifra absoluta de España). URL: https://www.ine.es/apellidos/formGeneral.do?vista=1",
+   "against": "Que un apellido sea frecuente en una provincia no dice nada del origen de UNA familia concreta."
+  }
+ ],
+ "facts": [
+  {
+   "year": 2025,
+   "text_es": "A 1 de enero de 2025 llevan RODRIGUEZ 1.848.000 personas en España (939.214 como primer apellido y 950.067 como segúndo, 41.281 los dos); es el 2.o apellido del país.",
+   "quote": "Datos procedentes del Censo anual de poblacion a fecha 01/01/2025",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=1",
+   "page": "INE, Apellidos por provincia de residencia",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2025,
+   "text_es": "En Ourense, Rodriguez es el primer apellido de 65,704 de cada 1.000 habitantes: casi uno de cada quince vecinos. Es la mayor concentración provincial de los seis apellidos estudiados.",
+   "quote": "Por mil (‰)",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=1",
+   "page": "INE, tabla por provincia de residencia, apellido RODRIGUEZ",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2025,
+   "text_es": "El apellido NAVARRO, que significa 'de Navarra', es menos frecuente en Navarra (2,401 por mil) que en el conjunto de España (3,600 por mil), y mucho menos que en Albacete (10,605 por mil). Un mote de forastero solo tiene sentido lejos de casa.",
+   "quote": "Por mil (‰)",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=1",
+   "page": "INE, tabla por provincia de residencia, apellido NAVARRO",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2025,
+   "text_es": "CERVERA es, con mucho, el apellido más raro de los seis: 26.647 personas y el puesto 405 de España. Eso lo convierte en la mejor pista documental de esta familia.",
+   "quote": "Apellidos con frecuencia mayor o igual que 100 en el primer apellido",
+   "url": "https://www.ine.es/daco/daco42/nombyapel/apellidos_frecuencia.xls",
+   "page": "hoja 'Apellidos >=100', fila 405",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1511,
+   "text_es": "Hernando del Castillo publicó en Valencia el 'Cancionero general', la mayor antología de poesía cortesana castellana de su época, reunida durante unos veinte años. De el mismo apenas se sabe nada.",
+   "quote": "los datos biográficos del compilador del Cancionero general son muy escasos",
+   "url": "https://dbe.rah.es/biografias/73434/hernando-del-castillo",
+   "page": "Real Academia de la Historia, DB~e",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1717,
+   "text_es": "Felipe V suprimió las seis universidades de Cataluña y dejo una sola, la de Cervera, como premio a la villa por su fidelidad en la Guerra de Sucesión. Fue el único centro de estudios superiores de Cataluña hasta su cierre en 1835.",
+   "quote": "the only centre for higher studies in Catalonia, the other six universities in existence having been suppressed",
+   "url": "https://patrimoni.gencat.cat/en/node/1397",
+   "page": "Generalitat de Catalunya, Patrimoni",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1910,
+   "text_es": "Ramon Gomez de la Serna inventó la greguería, que él definía como 'metáfora más humor'. Las primeras aparecen en el prólogo de 'El libro mudo' (1910) y en 'Tapices' (1911).",
+   "quote": "metáfora más humor",
+   "url": "https://dbe.rah.es/biografias/10901/ramon-gomez-de-la-serna",
+   "page": "Real Academia de la Historia, DB~e",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1649,
+   "text_es": "Juan Martínez Montañés (1568-1649), el gran imaginero sevillano, fue llamado por sus contemporáneos 'el dios de la madera'. Era hijo de un bordador zaragozano del mismo nombre y de Marta González.",
+   "quote": "segúndo hijo de un bordador zaragozano llamado Juan Martínez Montañés y de Marta González",
+   "url": "https://dbe.rah.es/biografias/11927/juan-martinez-montanes-gonzalez",
+   "page": "Real Academia de la Historia, DB~e",
+   "confidence": "PROBADO"
+  }
+ ],
+ "linea_tiempo": [
+  {
+   "year": "Siglos IX-XI",
+   "text_es": "En los pergaminos de León, Asturias y Castilla la gente firma con un solo nombre y, al lado, el de su padre en latín: Roderici, Didaci, Gomiz, Martini. Todavía no es un apellido, es una aclaración: «el Rodrigo hijo de Rodrigo». De ahí salen Rodríguez, Díaz, Gómez y Martínez.",
+   "url": "https://erevistas.uca.edu.ar/index.php/EHE/article/download/10/152/429",
+   "fuente": "Mariel Perez, 'La antroponimia de la aristocracia leonesa (siglos X-XI)', Estudios de Historia de España",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": "Siglo XII",
+   "text_es": "El patronímico deja de cambiar en cada generación y empieza a heredarse. Los estudios sobre la nobleza leonesa sitúan ahí la consolidación del sistema de identificación con apellido fijo, tras un avance lento desde el siglo X.",
+   "url": "https://revistas.um.es/medievalismo/article/download/50651/48661/216161",
+   "fuente": "Ines Calderon Medina, Medievalismo",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": "Siglos XIII-XV",
+   "text_es": "A los «hijo de» se suman los apellidos de lugar y de origen: del Castillo, Cervera, Navarro. Nacen en muchos sitios a la vez, porque castillos, tierras de ciervos y navarros emigrados había en todas partes.",
+   "url": "https://dcvb.iec.cat/results.asp?Word=cervera",
+   "fuente": "DCVB (Alcover-Moll), entrada CERVERA",
+   "confidence": "PROBABLE"
+  },
+  {
+   "year": "24 de octubre de 1498",
+   "text_es": "El 24 de octubre de 1498 el cardenal Cisneros, arzobispo de Toledo, reúne un sínodo en Talavera con un capítulo titulado «De los libros que han de tener en cada yglesia donde se escrivan los que se bautizan». Es el antecedente español de los registros de bautismo. EN CONTRA: se repite mucho que Cisneros lo ordenó para toda España, y eso no es cierto: obligaba a su diócesis.",
+   "url": "https://www.realacademiatoledo.es/downloads/publicaciones_cont1/1596/lagartera-tiene-los-registros-bautismales-mas-antiguos-de-espana.pdf",
+   "fuente": "Real Academia de Bellas Artes y Ciencias Históricas de Toledo",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": "11 de noviembre de 1563",
+   "text_es": "El 11 de noviembre de 1563 el Concilio de Trento aprueba en su sesión XXIV el decreto Tametsi, que obliga a los párrocos de toda la Iglesia a llevar libros de bautizados y de casados. Sin esa decisión, un árbol genealógico español no podría pasar del siglo XVI.",
+   "url": "https://www.ewtn.com/catholicism/library/council-of-trent-session-xxii-1491",
+   "fuente": "Concilio de Trento, sesion XXIV, cap. I 'Tametsi' (texto en EWTN); ficha del decreto en catholic.com/encyclopedia/tametsi",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": "Siglos XVI-XVIII",
+   "text_es": "Se extiende la costumbre de llevar dos apellidos, pero sin regla fija: unos ponían primero el del padre, otros el de la madre, y no era raro tomar el de una abuela o el de un padrino si sonaba mejor o abría más puertas. Por eso en los libros parroquiales de esos siglos unos hermanos pueden aparecer con apellidos distintos.",
+   "url": "https://www.boe.es/gazeta/dias/1870/06/24/pdfs/GMD-1870-175.pdf",
+   "fuente": "Contexto; la norma estatal no llega hasta 1870 (Gaceta de Madrid, 24 de junio de 1870)",
+   "confidence": "PROBABLE"
+  },
+  {
+   "year": "17 de junio de 1870",
+   "text_es": "La Ley provisional del Registro Civil, de 17 de junio de 1870 (Gaceta de Madrid del 24 de junio), saca el registro de nacimientos de las parroquias y lo pone en manos del Estado. Entra en vigor el 1 de enero de 1871 y asienta la fórmula que todos conocemos: apellido del padre y después apellido de la madre.",
+   "url": "https://www.boe.es/gazeta/dias/1870/06/24/pdfs/GMD-1870-175.pdf",
+   "fuente": "Gaceta de Madrid, 24 de junio de 1870; entrada en vigor por decreto de 13 de diciembre de 1870",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": "8 de junio de 1957",
+   "text_es": "La Ley del Registro Civil de 8 de junio de 1957 (BOE del 10 de junio) mantiene el sistema tradicional y lo hace obligatorio: primero el apellido del padre, después el de la madre, sin opción de cambiarlo.",
+   "url": "https://www.boe.es/boe/dias/1957/06/10/pdfs/A00372-00379.pdf",
+   "fuente": "BOE, 10 de junio de 1957",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": "5 de noviembre de 1999",
+   "text_es": "La Ley 40/1999, de 5 de noviembre, sobre nombre y apellidos y orden de los mismos, permite por primera vez que los padres acuerden invertir el orden y poner primero el de la madre.",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-21569",
+   "fuente": "BOE-A-1999-21569",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": "2011 (en vigor el 30 de junio de 2017)",
+   "text_es": "La Ley 20/2011 del Registro Civil, en vigor desde el 30 de junio de 2017, quita la preferencia automática del apellido paterno: si los padres no se ponen de acuerdo, decide el encargado del Registro atendiendo al interés del menor.",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-12628",
+   "fuente": "BOE-A-2011-12628, Ley 20/2011, de 21 de julio, del Registro Civil",
+   "confidence": "PROBADO"
+  }
+ ],
+ "photos": [],
+ "sensitive": [],
+ "dead_ends": [
+  {
+   "url": "https://dle.rae.es/rodr%C3%ADguez",
+   "why": "El Diccionario de la lengua española devuelve 403 con protección anti-robots (Cloudflare). No se pudo leer la entrada literal de 'rodriguez' como nombre comun; se cita a partir de resultados de busqueda y queda pendiente de comprobar a mano. NO se ha intentado rodear la protección."
+  },
+  {
+   "url": "https://dialnet.unirioja.es/descarga/artículo/2658668.pdf",
+   "why": "Dialnet devuelve 503 y corta la conexión. No se pudo leer el artículo de Manuel Ariza sobre los patronímicos; se han usado en su lugar los trabajos de Calderon Medina (Medievalismo) y Mariel Perez (Estudios de Historia de España), accesibles en abierto."
+  },
+  {
+   "url": "https://www.realacademiatoledo.es/downloads/publicaciones_cont1/1596/lagartera-tiene-los-registros-bautismales-mas-antiguos-de-espana.pdf",
+   "why": "El PDF es un escaneo con imagenes JBIG2 sin capa de texto; no se pudo citar literalmente. El contenido sobre el sínodo de Talavera de 1498 se toma de los extractos indexados del propio PDF. Merece una lectura manual: trata de los registros bautismales más antiguos de España (Lagartera, Toledo)."
+  },
+  {
+   "url": "https://www.ine.es/daco/daco42/nombyapel/apellidos_provincia.xls",
+   "why": "404. El fichero de frecuencias por provincia no existe con ese nombre; los datos provinciales se han obtenido del fórmulario oficial https://www.ine.es/apellidos/formGeneral.do?vista=1 (POST con las 52 provincias seleccionadas)."
+  },
+  {
+   "url": "https://www.boe.es/",
+   "why": "La conexión con el BOE se corta de forma intermitente (ws_closed_mid_exchange). Las tres leyes citadas se verificaron con reintentos; la Gaceta de 1870 y el BOE de 1957 descargaron bien, la ficha de la Ley 20/2011 solo a la cuarta."
+  }
+ ],
+ "manual_visits": [
+  {
+   "url": "https://www.realacademiatoledo.es/downloads/publicaciones_cont1/1596/lagartera-tiene-los-registros-bautismales-mas-antiguos-de-espana.pdf",
+   "why": "Leerlo con los ojos: explica cuál es el libro de bautismos más antiguo de España y matiza la leyenda de que Cisneros ordeno los registros para todo el país. Buen material para la pagina."
+  },
+  {
+   "url": "https://dle.rae.es/rodr%C3%ADguez",
+   "why": "Comprobar a mano la entrada 'rodriguez' en minúscula y la locución 'estar, o quedarse, de rodriguez', que la web bloquea a los robots."
+  },
+  {
+   "url": "https://www.ine.es/apellidos/",
+   "why": "Buscador oficial del INE por apellidos: sirve para repetir o actualizar todas estas cifras cuando salga el censo siguiente."
+  },
+  {
+   "url": "https://www.idescat.cat/cognoms/",
+   "why": "Idescat da el detalle comarcal catalán de CERVERA, que el INE solo ofrece por provincia y municipio."
+  }
+ ]
+}

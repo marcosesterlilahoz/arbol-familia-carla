@@ -1,0 +1,117 @@
+{
+  "question": "¿Están los ocho apellidos (Arús, Rodríguez, Castillo, Cervera, Gómez, Martínez, Navarro, Cangas) en BENAGUASIL (Camp de Túria, Valencia) y sus vecinos (Llíria, La Pobla de Vallbona, Vilamarxant, Riba-roja de Túria, Bétera)? ¿Es Benaguasil la casa de la rama ARÚS o de la rama CANGAS?",
+  "answer": "NO ENCONTRADO ningún Arús ni ningún Cangas en Benaguasil ni en el Camp de Túria, en ninguna fuente abierta. Y hay una prueba estadística fuerte EN CONTRA: el apellido ARÚS es de Barcelona (el 81% de los Arús de España nacieron en la provincia de Barcelona; en la provincia de Valencia solo 5 personas, el 2%), y CANGAS es asturiano-extremeño (Badajoz 90, Asturias 75; la provincia de Valencia ni siquiera aparece en la tabla de nacimientos, o sea menos de 5 personas). En cambio CERVERA sí es valenciano hasta la médula (Valencia es la provincia con más Cervera de España, 4.949 nacidos, y la tasa más alta del país, 2,487 por mil), y NAVARRO, MARTÍNEZ, GÓMEZ y CASTILLO son muy corrientes en Valencia. CONCLUSIÓN HONESTA: Benaguasil encaja bien con la rama CASTILLO-CERVERA y razonablemente con GÓMEZ-MARTÍNEZ y NAVARRO, pero NO con Arús y NO con Cangas. No se ha encontrado ninguna pareja documentada en Benaguasil. La pista de la familia no se confirma por aquí: lo que estos números sugieren es que los Arús llegaron a Valencia (si es que están en Valencia) desde Cataluña y no hace muchísimo tiempo.",
+  "people": [],
+  "places": [
+    {
+      "place": "Benaguasil",
+      "province": "Valencia (Camp de Túria)",
+      "branch": "posible para CASTILLO-CERVERA y GÓMEZ-MARTÍNEZ-NAVARRO; descartado de momento para ARÚS y CANGAS",
+      "label": "HIPÓTESIS",
+      "evidence": "Cervera, Navarro, Martínez, Gómez y Castillo son apellidos normales y abundantes en la provincia de Valencia (INE, censo anual).",
+      "against": "No se ha localizado ningún padrón, censo electoral ni partida de Benaguasil en abierto. Ni un solo Arús ni un solo Cangas aparece ligado a Benaguasil ni al Camp de Túria en ninguna fuente consultada (DOGV, BOE, prensa, bibliografía local)."
+    },
+    {
+      "place": "Provincia de Barcelona",
+      "province": "Barcelona",
+      "branch": "ARÚS",
+      "label": "PROBABLE",
+      "evidence": "207 de los 255 Arús de primer apellido de toda España nacieron en la provincia de Barcelona (81%). Residen en Cataluña 206 de primer apellido y 223 de segundo (Idescat).",
+      "against": "No es una prueba de parentesco: es solo geografía del apellido. Puede haber una rama valenciana pequeña y antigua que el censo actual no refleje."
+    },
+    {
+      "place": "Asturias y Badajoz",
+      "province": "Asturias / Badajoz",
+      "branch": "CANGAS",
+      "label": "PROBABLE",
+      "evidence": "Por provincia de nacimiento: Badajoz 90, Asturias 75, Madrid 44, Bizkaia 37, Barcelona 25, Pontevedra 17. Valencia no aparece (menos de 5 personas).",
+      "against": "Igual que arriba: geografía del apellido, no parentesco."
+    }
+  ],
+  "facts": [
+    {
+      "year": 2024,
+      "text_es": "ARÚS es un apellido raro y muy catalán: en toda España hay 255 personas que lo llevan de primer apellido y 259 de segundo. De esas 255, 207 (el 81%) nacieron en la provincia de Barcelona. En la provincia de Valencia solo nacieron 5 (el 2%), y residiendo en Valencia hay menos de 5 con Arús de primer apellido.",
+      "quote": "Barcelona | 207 | 0,051 | 205 | 0,050 ... Valencia/València | 5 | 0,003 | 5 | 0,003",
+      "url": "https://www.ine.es/apellidos/formGeneralresult.do?vista=2",
+      "page": "INE, Apellidos por provincia de nacimiento, apellido ARUS (tabla leída fila a fila; copia local en research/ine_ARUS_nacimiento.html)",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 2024,
+      "text_es": "El Idescat confirma lo mismo desde el otro lado: en Cataluña viven 206 Arús de primer apellido y 223 de segundo. Es decir, en torno al 81-86% de todos los Arús de España viven en Cataluña.",
+      "quote": "ARUS | 206 | 0,03 | 223 | 0,03",
+      "url": "https://www.idescat.cat/cognoms/?q=ARUS",
+      "page": "Idescat, Cognoms de la població, consulta ARUS",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 2024,
+      "text_es": "CANGAS también es raro (430 de primer apellido, 398 de segundo en toda España) y no es valenciano: los que más, nacidos en Badajoz (90) y Asturias (75), después Madrid (44), Bizkaia (37), Barcelona (25) y Pontevedra (17). La provincia de Valencia ni siquiera figura en la tabla de nacimientos, lo que significa menos de 5 personas.",
+      "quote": "Badajoz | 90 | 0,107 | 80 | 0,095 ... Asturias | 75 | 0,082 | 55 | 0,060",
+      "url": "https://www.ine.es/apellidos/formGeneralresult.do?vista=2",
+      "page": "INE, Apellidos por provincia de nacimiento, apellido CANGAS (copia local en research/ine_CANGAS_nacimiento.html)",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 2024,
+      "text_es": "CERVERA sí es de casa: Valencia es la provincia de España con más Cervera nacidos (4.949) y además la de mayor proporción de todo el país, 2,487 por cada mil nacidos allí; le siguen Castellón (1,469) y Teruel (0,985). De los 13.477 Cervera de España, 4.949 (el 37%) nacieron en la provincia de Valencia.",
+      "quote": "Valencia/València | 4.949 | 2,487 | 4.988 | 2,507 | 122 | 0,061",
+      "url": "https://www.ine.es/apellidos/formGeneralresult.do?vista=2",
+      "page": "INE, Apellidos por provincia de nacimiento, apellido CERVERA (copia local en research/ine_CERVERA_nacimiento.html)",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 2024,
+      "text_es": "Los otros cuatro apellidos en la provincia de Valencia, por cada mil nacidos allí: MARTÍNEZ 29,1 (57.909 personas), NAVARRO 10,7 (21.288), GÓMEZ 9,9 (19.794), RODRÍGUEZ 7,4 (14.689) y CASTILLO 1,8 (3.573). Navarro y Martínez son típicamente valencianos; Rodríguez está por debajo de la media española, señal de que en Valencia suele ser apellido de gente venida de fuera.",
+      "quote": "MARTINEZ Valencia/València | 57.909 | 29,100 ; NAVARRO | 21.288 | 10,698 ; GOMEZ | 19.794 | 9,947 ; RODRIGUEZ | 14.689 | 7,381 ; CASTILLO | 3.573 | 1,795",
+      "url": "https://www.ine.es/apellidos/formGeneralresult.do?vista=2",
+      "page": "INE, Apellidos por provincia de nacimiento (seis consultas)",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 1609,
+      "text_es": "Benaguasil era uno de los grandes pueblos moriscos del Reino de Valencia: hacia 1609 se le cuentan unas 250 familias moriscas. Con la expulsión se quedó casi vacío y hubo que repoblarlo.",
+      "quote": "Era un important lloc de moriscs (250 famílies el 1609)",
+      "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/benaguasil",
+      "page": "Gran Enciclopèdia Catalana, voz Benaguasil",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 1611,
+      "text_es": "La repoblación de Benaguasil se hizo con cartas pueblas: la primera el 9 de octubre de 1611, con negociaciones en 1611-1612 para una pobla nueva, una segunda el 13 de abril de 1613, y el 24 de abril de 1614 los poderes para repoblar Benaguasil, Paterna y la Pobla de Vallbona. Por eso casi todos los apellidos de Benaguasil anteriores al siglo XVII no sirven: los de hoy empiezan con esos nuevos pobladores cristianos.",
+      "quote": "1611, octubre 9. Primera de Benaguasil. / 1613, abril 13. Segona de Benaguasil. / 1614, abril 24. Poders per a repoblar Benaguasil, Paterna, la Pobla de Be-",
+      "url": "https://puv.uv.es/documents/get/document/id/6525/62b._cartes_de_poblament_ii_cm.pdf",
+      "page": "Catálogo de cartes de poblament valencianes (PUV), vol. II",
+      "confidence": "PROBADO"
+    },
+    {
+      "year": 1450,
+      "text_es": "Dato curioso del pueblo: hay un linaje medieval, los Maians, que en el siglo XV solo se encuentra en Benaguasil. No tiene nada que ver con esta familia, pero enseña que el pueblo sí tiene apellidos propios bien estudiados.",
+      "quote": "únicament el trobem en la localitat de Benaguasil",
+      "url": "https://ojs.uv.es/index.php/saitabi/article/download/6232/5989",
+      "page": "Saitabi (Universitat de València), estudio de antroponimia medieval",
+      "confidence": "PROBADO"
+    }
+  ],
+  "photos": [],
+  "sensitive": [],
+  "dead_ends": [
+    {"source": "bivaldi.gva.es (Biblioteca Valenciana Digital)", "detail": "La conexión se cortó una y otra vez a través del proxy de la sesión (ws_closed_mid_exchange). No se pudo hacer ninguna búsqueda a texto completo. No es un bloqueo del sitio: hay que repetirlo."},
+    {"source": "www.boe.es (buscador de la Gaceta de Madrid)", "detail": "El formulario rechaza las consultas montadas por URL ('Los valores de búsqueda enviados son incorrectos') y el proxy cortó las conexiones directas. No se pudo buscar 'Arús'+'Benaguacil' en la Gaceta."},
+    {"source": "raicesreinovalencia.com", "detail": "Las secciones de índices, parroquias, censos y padrones, bases de datos e inventarios se cargan pero no nombran Benaguasil ni ningún vecino del Camp de Túria en la parte pública; el contenido útil parece ser de socios."},
+    {"source": "fr.geneawiki.com/wiki/Raices_del_Reino_de_Valencia", "detail": "Devuelve 403. Según los extractos del buscador, su lista de parroquias indexadas NO incluye Benaguasil ni Llíria."},
+    {"source": "FamilySearch, catálogo", "detail": "No se encontró ficha de catálogo para Benaguasil. La colección 'Spain, Valencia, Municipal Records, 1611-1935' solo cubre Alzira, Carcaixent, Corbera, Gandia, Sueca y Torrent: Benaguasil no está."},
+    {"source": "Prensa y boletines valencianos (DOGV, BOP, BOE)", "detail": "Ni un solo 'Arús' ni 'Cangas' asociado a Benaguasil ni al Camp de Túria."},
+    {"source": "Imágenes de tablas", "detail": "Las tablas del INE y del Idescat se leyeron como tablas HTML fila a fila, no como fotografía: no hay recorte que guardar. Se dejan las páginas originales en research/ine_ARUS_nacimiento.html, research/ine_CANGAS_nacimiento.html y research/ine_CERVERA_nacimiento.html."},
+    {"source": "Pareja CASTILLO+CERVERA / NAVARRO+CANGAS / GÓMEZ+MARTÍNEZ en Benaguasil 1880-1945", "detail": "NO ENCONTRADA. Ninguna fuente abierta da matrimonios ni padrones de Benaguasil de esas fechas."}
+  ],
+  "manual_visits": [
+    {"url": "https://www.benaguasil.es/", "why": "Arxiu Municipal de Benaguasil: padrones y censos electorales 1880-1945. Es casi seguro el único sitio donde se puede comprobar si hubo algún Arús o Cangas en el pueblo, y contar cuántos Cervera, Castillo, Navarro, Gómez y Martínez había. Hay que pedirlo por escrito."},
+    {"url": "https://bivaldi.gva.es/", "why": "Repetir la búsqueda a texto completo de 'Arús', 'Cangas' y 'Benaguacil': el proxy cortó la conexión y no se llegó a buscar nada."},
+    {"url": "https://www.boe.es/buscar/gazeta.php", "why": "Buscar 'Arús' y 'Cangas' en la Gaceta de Madrid usando el formulario de la web (por URL no funciona). Serviría para ver si algún Arús tuvo cargo, oposición o anuncio en la provincia de Valencia."},
+    {"url": "https://www.raicesreinovalencia.com/index.php/indices", "why": "Asociación Raíces del Reino de Valencia: preguntarles directamente si tienen índice de Benaguasil o de alguna parroquia del Camp de Túria."},
+    {"url": "https://www.archivovalencia.san.gva.es/", "why": "Archivo del Reino de Valencia: padrones y documentación del señorío de Benaguasil (duque de Segorbe / Medinaceli)."},
+    {"url": "https://www.idescat.cat/cognoms/?q=ARUS", "why": "Si al final la rama Arús resulta ser catalana, aquí está el camino: el Idescat permite ver el apellido comarca a comarca dentro de Cataluña."}
+  ]
+}

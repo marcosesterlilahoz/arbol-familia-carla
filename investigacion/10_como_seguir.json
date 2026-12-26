@@ -1,0 +1,413 @@
+{
+ "question": "Guía práctica y verificada para empezar a investigar una familia española partiendo solo de los nombres de los cuatro abuelos, sin saber los pueblos.",
+ "answer": "Sí se puede, y el orden importa: primero los papeles de casa y las entrevistas a los mayores (eso caduca), luego la certificación LITERAL del Registro Civil de cada abuelo —que nombra a sus padres—, y de ahí hacia atrás. Antes de 1870 hay que ir a las parroquias y a los archivos diocesanos, sabiendo que muchos libros ardieron en 1936. Cuando el camino parroquial se corta, los padrones municipales y los expedientes de quintas reconstruyen la filiación. Todo lo que se afirma aquí está citado literalmente de la página oficial correspondiente; donde no hemos podido verificarlo, lo decimos.",
+ "secciones": [
+  {
+   "titulo": "Antes de nada: cómo averiguar de qué pueblos venís",
+   "texto_es": "Lo único que hace falta para empezar son los cuatro abuelos con sus dos apellidos, que es justo lo que ya tenéis. Lo que todavía no sabemos es de dónde son, y esa es la primera pregunta de toda la investigación: sin un pueblo no hay parroquia a la que escribir ni archivo municipal al que pedir. Así que el primer paso no es buscar en internet, es preguntar en casa y mirar los papeles del cajón.\n\nLos papeles que más rápido dan un pueblo son el Libro de Familia (trae el municipio de nacimiento de los padres), el reverso del DNI antiguo, las cartillas de la Seguridad Social, los recordatorios de comunión y de boda, las fotos con el nombre del fotógrafo y la ciudad en el reverso, y cualquier escritura, cartilla de ahorros o contrato de arrendamiento. Con una sola de esas pistas ya se puede ir al Registro Civil del municipio y pedir la inscripción literal del abuelo, que a su vez nombra a sus padres y suele decir dónde nacieron ellos. Así se avanza una generación cada vez.\n\nMientras llegan los papeles, hay un atajo que cuesta cinco minutos: mirar en qué provincias se concentra cada apellido. El INE publica un buscador gratuito de apellidos por provincia, y el Idescat hace lo propio en Cataluña. Eso no prueba nada por sí solo —coincidir en el apellido no es parentesco—, pero orienta: si un apellido poco corriente se concentra en dos o tres provincias, ya sabéis por dónde empezar a escribir. Con apellidos muy comunes (Gómez, Martínez, Rodríguez, Castillo, Navarro) el mapa no sirve de nada y hay que tirar sí o sí del Registro Civil.\n\nUn consejo de método: apuntad siempre de dónde sale cada dato (archivo, libro, folio, enlace) y distinguid lo que dice un papel de lo que cuenta la familia. Un dato sin fuente se convierte en leyenda familiar en dos años. Y \"no encontrado\" también es un resultado: anotadlo, que evita repetir la misma búsqueda tres veces.",
+   "enlaces": [
+    {
+     "t": "INE – Buscador de apellidos y nombres por provincia",
+     "u": "https://www.ine.es/apellidos/"
+    },
+    {
+     "t": "Idescat – Cognoms (Cataluña)",
+     "u": "https://www.idescat.cat/cognoms/"
+    },
+    {
+     "t": "Ministerio de Justicia – Certificado de nacimiento",
+     "u": "https://www.mjusticia.gob.es/es/ciudadania/tramites/certificadocertificacion"
+    }
+   ],
+   "citas": [
+    {
+     "quote": "Es el documento expedido por el Registro Civil que da fe del hecho del nacimiento de una persona; de la fecha, hora y lugar en que ocurrió, y de la identidad, sexo y filiación de la persona inscrita.",
+     "url": "https://www.mjusticia.gob.es/es/ciudadania/tramites/certificadocertificacion"
+    }
+   ]
+  },
+  {
+   "titulo": "El Registro Civil (desde 1870): la columna vertebral",
+   "texto_es": "El Registro Civil español arranca en 1870 y es la fuente principal desde entonces: nacimientos, matrimonios y defunciones. Lo que os interesa pedir es siempre la certificación LITERAL, no el extracto. El extracto es un resumen; la literal es la copia entera del asiento y es la que nombra a los padres del inscrito, y muchas veces también a los abuelos, con sus pueblos de origen y hasta el oficio. La ley lo dice así de claro: \"Las certificaciones podrán ser literales o en extracto. Salvo solicitud expresa en sentido contrario, se expedirá certificación en extracto\" (art. 82.1 de la Ley 20/2011). O sea: si no pedís literal expresamente, os mandan el resumen. Pedidla siempre literal.\n\n¿Quién puede pedir la de un antepasado? El Registro Civil es público. El Ministerio de Justicia lo resume en su propia página: \"Puede solicitarlo cualquier interesado, pero solo se facilitará en determinados supuestos. El interés en conocer los asientos de los registros civiles se presume en la persona que solicita el certificado\". La ley exige identificarse y tener interés legítimo cuando se piden datos de otra persona (art. 15.3), y la sede electrónica presume ese interés en \"El cónyuge. La pareja de hecho. Los ascendientes y descendientes hasta el segundo grado\". Para abuelos y bisabuelos, por tanto, estáis dentro de lo que se presume o muy cerca; en la práctica basta con explicar el parentesco y, si os lo piden, aportar la cadena de certificados que lo demuestra. Hay un detalle hecho a vuestra medida: el art. 80.4 prevé que \"Con carácter excepcional y con fines de investigación familiar, histórica o científica, se podrá autorizar el acceso a la información registral\".\n\nHay un muro técnico importante que conviene conocer antes de intentarlo por internet: la certificación electrónica automática solo cubre asientos desde 1950. La propia página del Ministerio avisa de que \"No podrán expedirse certificaciones por este procedimiento cuando los asientos se practicasen antes de 1950 o se hubieran realizado en un registro civil delegado (juzgados de paz) o en un registro consular\". Como casi todo lo que buscáis es anterior a 1950, lo normal será pedirlo por correo postal o en persona al registro del municipio donde se inscribió el hecho, con el formulario oficial, el DNI de quien pide y los datos (nombre, apellidos, fecha y lugar aproximados) de la persona sobre la que se pide.\n\nSobre el precio: ni la Ley 20/2011 ni las páginas del Ministerio mencionan tasa alguna por estos certificados, y el Reglamento del Registro Civil declara gratuitas todas las actuaciones \"que no devenguen derechos especialmente señalados en arancel legalmente aprobado\" (art. 370). En la práctica el Registro Civil no cobra por una certificación. Eso sí: no hemos encontrado ninguna página oficial que diga literalmente \"es gratuito\", así que lo damos por cierto con esa reserva honesta.\n\nY una novedad muy útil para pueblos pequeños: los antiguos juzgados de paz son ahora Oficinas de Justicia en el municipio, y siguen siendo oficina colaboradora del Registro Civil. La Ley 20/2011 les encarga, entre otras cosas, \"Expedirán certificaciones de los asientos registrales obrantes en los libros físicos de Registro Civil que estén a su cargo y no puedan certificarse por medios electrónicos\". Traducido: si el abuelo nació en un pueblo de 300 habitantes, la oficina de ese pueblo puede sacaros del libro de papel lo que la sede electrónica no sabe sacar. Llamar por teléfono a esa oficina suele ser el camino más rápido de todos.",
+   "enlaces": [
+    {
+     "t": "Ley 20/2011, de 21 de julio, del Registro Civil (texto consolidado)",
+     "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-12628"
+    },
+    {
+     "t": "Solicitud de certificado de nacimiento presencial o por correo postal",
+     "u": "https://www.mjusticia.gob.es/es/ciudadania/tramites/solicitud-certificado-nacimiento-presencial"
+    },
+    {
+     "t": "Preguntas frecuentes del Registro Civil (sede electrónica)",
+     "u": "https://sede.mjusticia.gob.es/informacion-ayuda/faq-registro-civil"
+    },
+    {
+     "t": "Sede electrónica del Ministerio de Justicia",
+     "u": "https://sede.mjusticia.gob.es/"
+    },
+    {
+     "t": "Reglamento del Registro Civil de 1958 (texto consolidado)",
+     "u": "https://www.boe.es/buscar/act.php?id=BOE-A-1958-18486"
+    }
+   ],
+   "citas": [
+    {
+     "quote": "Las certificaciones podrán ser literales o en extracto. Salvo solicitud expresa en sentido contrario, se expedirá certificación en extracto. Si no constara ningún asiento, la certificación será negativa.",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-12628"
+    },
+    {
+     "quote": "Las certificaciones literales comprenderán la totalidad del contenido del asiento o asientos a que se refieran.",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-12628"
+    },
+    {
+     "quote": "También podrá obtenerse información registral, por los medios de publicidad previstos en los artículos 80 y siguientes de la presente Ley, cuando se refieran a persona distinta del solicitante, siempre que conste la identidad del solicitante y exista un interés legítimo.",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-12628"
+    },
+    {
+     "quote": "Con carácter excepcional y con fines de investigación familiar, histórica o científica, se podrá autorizar el acceso a la información registral en los términos que reglamentariamente se establezcan.",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-12628"
+    },
+    {
+     "quote": "Puede solicitarlo cualquier interesado, pero solo se facilitará en determinados supuestos. El interés en conocer los asientos de los registros civiles se presume en la persona que solicita el certificado",
+     "url": "https://www.mjusticia.gob.es/es/ciudadania/tramites/solicitud-certificado-nacimiento-presencial"
+    },
+    {
+     "quote": "No podrán expedirse certificaciones por este procedimiento cuando los asientos se practicasen antes de 1950 o se hubieran realizado en un registro civil delegado (juzgados de paz) o en un registro consular.",
+     "url": "https://www.mjusticia.gob.es/es/ciudadania/tramites/solicitud-certificado-nacimiento-presencial"
+    },
+    {
+     "quote": "Personas distintas de las anteriores para las que se presume la existencia de interés legítimo, en virtud de su relación de parentesco y del carácter público del RC. Serían: El cónyuge. La pareja de hecho. Los ascendientes y descendientes hasta el segundo grado.",
+     "url": "https://sede.mjusticia.gob.es/informacion-ayuda/faq-registro-civil"
+    },
+    {
+     "quote": "Como criterio básico para valorar la existencia de ese interés legítimo, se establece que la finalidad de la solicitud deberá estar vinculada a la propia naturaleza del Registro Civil y no a otros fines mercantiles o comerciales distintos.",
+     "url": "https://sede.mjusticia.gob.es/informacion-ayuda/faq-registro-civil"
+    },
+    {
+     "quote": "Todas las secretarías de juzgados de paz o las unidades procesales de apoyo directo a juzgados de paz, o bien las oficinas de justicia en el municipio u otras del mismo tipo que se implanten en sustitución de las anteriores o como complemento de las mismas en virtud de ulteriores reformas legislativas, colaborarán con el Registro Civil",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-12628"
+    },
+    {
+     "quote": "c) Expedirán certificaciones de los asientos registrales obrantes en los libros físicos de Registro Civil que estén a su cargo y no puedan certificarse por medios electrónicos.",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-12628"
+    },
+    {
+     "quote": "Son gratuitas: [...] 4.º Las actuaciones señaladas por la Ley con tal carácter y, en general, todas las que no devenguen derechos especialmente señalados en arancel legalmente aprobado.",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1958-18486"
+    }
+   ]
+  },
+  {
+   "titulo": "Antes de 1870: las parroquias y los archivos diocesanos",
+   "texto_es": "Antes de 1870 quien registraba los nacimientos, las bodas y las muertes era el cura. Los libros se llaman de bautismos, de matrimonios y de difuntos, y en muchas parroquias empiezan en el siglo XVI. Una partida de bautismo del XVIII suele dar el nombre del niño, el de los padres, el de los cuatro abuelos, el pueblo de cada uno y a veces el oficio: una generación entera en diez líneas. Es la fuente más rica que existe para esa época.\n\n¿Dónde están? Depende de la diócesis. En unas, los libros antiguos se han concentrado en el Archivo Diocesano; en otras siguen en la parroquia del pueblo. La forma de averiguarlo es escribir al Archivo Diocesano del obispado correspondiente —no a la parroquia directamente— indicando la parroquia, los nombres completos y una fecha aproximada. Pedid \"copia simple\" si solo queréis leer el dato; la \"certificada\" cuesta más y solo hace falta para trámites legales.\n\nLo que se cobra varía mucho de un obispado a otro, y conviene saberlo de antemano para no llevarse sorpresas. Como ejemplo real y publicado, la normativa de los archivos eclesiásticos de la provincia de Mérida-Badajoz dice que \"Las consultas efectuadas en este archivo serán gratuitas\", pero fija aranceles por documento (copia certificada de la primera hoja, 6 euros; a partir de la segunda, 10) y gastos de envío (certificado dentro de España, 8 euros). Y avisa de algo importante: \"Este centro no efectuará trabajos de investigación ni búsquedas genealógicas\". Es la norma general: el archivero busca un dato concreto, no investiga por vosotros. Por eso insisten en que \"habrán de señalarse los datos de forma concreta y precisa, de lo contrario el archivero no podrá realizar la búsqueda solicitada\". Cuanto más afinada vaya la petición (parroquia, año aproximado, nombre y los dos apellidos), más probable es que os contesten.\n\nY ahora la parte dura, que es mejor saber desde el principio: muchísimos libros parroquiales ardieron en 1936. No es una leyenda ni una exageración. Un inventario reciente de la antigua diócesis de Valencia, hecho sobre las respuestas que los propios párrocos dieron por escrito entre 1939 y 1942, cubre 338 archivos parroquiales y concluye que \"solo 19 encontraron refugio en ayuntamientos o juzgados, y otros 17 se salvaron por la cautela de un cura o el arrojo de unos vecinos. La inmensa mayoría se quemó o terminó en las fábricas de papel\". Y tampoco empezó todo en julio del 36: \"La iglesia de Carlet ardió con su archivo en 1931\". Lo decimos por una razón práctica: si os contestan que no se conserva nada anterior a 1936, probablemente sea verdad y no haya que insistir. En ese caso hay que reconstruir por otros caminos —censos, padrones, quintas, protocolos notariales—, que es justo de lo que van las secciones siguientes. Aviso honesto: ese recuento es de una diócesis concreta y lo publica un periódico, no un archivo; sirve para hacerse idea de la magnitud, no como dato de vuestra provincia, que habrá que preguntar.",
+   "enlaces": [
+    {
+     "t": "Normativa y aranceles de los archivos eclesiásticos de la provincia de Mérida-Badajoz (PDF)",
+     "u": "https://archivos.diocesisplasencia.org/plugins/arDatalibB5Plugin/documentos/normativa/normativa_de_funcionamiento_de_los_archivos_eclesiasticos_de_la_provincia_merida_badajoz.pdf"
+    },
+    {
+     "t": "Tarifas de digitalización del Archivo Diocesano de Toledo (PDF)",
+     "u": "https://archivodiocesano.architoledo.org/src/uploads/2025/05/TARIFA-DIGITALIZACION-Y-NORMATIVA.pdf"
+    },
+    {
+     "t": "Reportaje sobre el inventario de archivos parroquiales destruidos en 1936 (diócesis de Valencia)",
+     "u": "https://www.eldebate.com/espana/20260626/archidiocesis-inventario-archivo-archivo-destruccion-registros-parroquiales-agujero-ley-nietos-no-puede-verifica_432784.html"
+    }
+   ],
+   "citas": [
+    {
+     "quote": "Las consultas efectuadas en este archivo serán gratuitas.",
+     "url": "https://archivos.diocesisplasencia.org/plugins/arDatalibB5Plugin/documentos/normativa/normativa_de_funcionamiento_de_los_archivos_eclesiasticos_de_la_provincia_merida_badajoz.pdf"
+    },
+    {
+     "quote": "Este centro no efectuará trabajos de investigación ni búsquedas genealógicas.",
+     "url": "https://archivos.diocesisplasencia.org/plugins/arDatalibB5Plugin/documentos/normativa/normativa_de_funcionamiento_de_los_archivos_eclesiasticos_de_la_provincia_merida_badajoz.pdf"
+    },
+    {
+     "quote": "En caso de requerir copia, simple o certificada, de partida sacramental u otro documento, habrán de señalarse los datos de forma concreta y precisa, de lo contrario el archivero no podrá realizar la búsqueda solicitada.",
+     "url": "https://archivos.diocesisplasencia.org/plugins/arDatalibB5Plugin/documentos/normativa/normativa_de_funcionamiento_de_los_archivos_eclesiasticos_de_la_provincia_merida_badajoz.pdf"
+    },
+    {
+     "quote": "El recuento abarca 338 archivos parroquiales: 210 de la provincia de Valencia, 34 de la capital y su área metropolitana, 82 de Alicante y 12 de Castellón",
+     "url": "https://www.eldebate.com/espana/20260626/archidiocesis-inventario-archivo-archivo-destruccion-registros-parroquiales-agujero-ley-nietos-no-puede-verifica_432784.html"
+    },
+    {
+     "quote": "seis archivos habían sido destruidos antes incluso del 18 de julio de 1936",
+     "url": "https://www.eldebate.com/espana/20260626/archidiocesis-inventario-archivo-archivo-destruccion-registros-parroquiales-agujero-ley-nietos-no-puede-verifica_432784.html"
+    },
+    {
+     "quote": "La iglesia de Carlet ardió con su archivo en 1931.",
+     "url": "https://www.eldebate.com/espana/20260626/archidiocesis-inventario-archivo-archivo-destruccion-registros-parroquiales-agujero-ley-nietos-no-puede-verifica_432784.html"
+    },
+    {
+     "quote": "Uno de los apartados pedía precisar la suerte del archivo parroquial y, en concreto, «los libros de partidas sacramentales destruidos o desaparecidos».",
+     "url": "https://www.eldebate.com/espana/20260626/archidiocesis-inventario-archivo-archivo-destruccion-registros-parroquiales-agujero-ley-nietos-no-puede-verifica_432784.html"
+    }
+   ]
+  },
+  {
+   "titulo": "Lo que ya está en internet y no cuesta nada",
+   "texto_es": "Hay más de lo que parece, y casi todo gratis. Merece la pena dedicar las primeras tardes a esto antes de escribir a ningún archivo, porque a veces el pueblo aparece solo.\n\nPARES, el Portal de Archivos Españoles del Ministerio de Cultura, reúne y digitaliza los fondos de los archivos estatales (Simancas, Indias, Histórico Nacional, Guerra Civil de Salamanca...). Se busca por apellido y es de acceso libre. Aviso honesto: no hemos podido leer su página de presentación para citarla —el servidor devuelve 403 a los accesos automáticos—, así que hay que entrar a mano desde el navegador.\n\nDARA (Documentos y Archivos de Aragón) es el buscador de los archivos aragoneses, con censos electorales de 1890-1955 digitalizados imagen a imagen; es uno de los mejores portales autonómicos que existen. Cada comunidad tiene el suyo: la Xarxa d'Arxius Comarcals y la Memòria Digital de Catalunya en Cataluña, el Arxiu Nacional de Catalunya, los portales de Andalucía, Galicia o Euskadi. Y en cada provincia hay un Archivo Histórico Provincial, que es donde suelen acabar los protocolos notariales (testamentos, capitulaciones, compraventas: oro puro para saber quién era hermano de quién).\n\nLos censos electorales son la joya escondida: listas de vecinos por calle, con edad y oficio, impresas cada pocos años. Sirven para situar a una familia en un pueblo concreto en un año concreto, que es exactamente el problema que tenéis ahora.\n\nLa Gazeta histórica del BOE permite buscar por nombre en los diarios oficiales desde 1661: nombramientos, oposiciones, concesiones, expedientes. Su propia página lo define como \"Disposiciones y noticias publicadas en los diarios oficiales desde 1661 hasta 1959\", y se busca gratis. Para prensa hay la Hemeroteca Digital de la Biblioteca Nacional y la Biblioteca Virtual de Prensa Histórica del Ministerio de Cultura: periódicos locales digitalizados donde salen bodas, esquelas, ferias y listas de mozos. Y la Biblioteca Digital Hispánica para libros y fotografía antigua.\n\nFamilySearch, de la Iglesia mormona, tiene microfilmados libros parroquiales y municipales de media España y es gratuito con una cuenta también gratuita. Es el primer sitio donde mirar si una parroquia está digitalizada. Aviso: su web bloquea los accesos automáticos, así que no hemos podido verificar sus textos; hay que entrar a mano. Geneanet tiene parte gratis y parte de pago, y sus árboles los suben particulares: son pistas, nunca pruebas.\n\nPor último, los padrones municipales de habitantes, que están en el archivo de cada ayuntamiento y de los que habla la sección siguiente. Muchos ayuntamientos grandes los tienen ya en su web.",
+   "enlaces": [
+    {
+     "t": "PARES – Portal de Archivos Españoles",
+     "u": "https://pares.cultura.gob.es/pares/"
+    },
+    {
+     "t": "DARA – Documentos y Archivos de Aragón",
+     "u": "https://dara.aragon.es/opac/app/"
+    },
+    {
+     "t": "Censos electorales digitalizados de Aragón",
+     "u": "https://opacaraimagenes.aragon.es/"
+    },
+    {
+     "t": "Gazeta – Colección histórica del BOE (1661-1959)",
+     "u": "https://www.boe.es/buscar/gazeta.php"
+    },
+    {
+     "t": "Buscador del BOE",
+     "u": "https://www.boe.es/buscar/"
+    },
+    {
+     "t": "Hemeroteca Digital de la Biblioteca Nacional",
+     "u": "https://hemerotecadigital.bne.es/"
+    },
+    {
+     "t": "Biblioteca Virtual de Prensa Histórica",
+     "u": "https://prensahistorica.mcu.es/"
+    },
+    {
+     "t": "Biblioteca Digital Hispánica",
+     "u": "https://bdh.bne.es/"
+    },
+    {
+     "t": "FamilySearch (catálogo y buscador)",
+     "u": "https://www.familysearch.org/es/"
+    },
+    {
+     "t": "Memòria Digital de Catalunya",
+     "u": "https://mdc.csuc.cat/"
+    },
+    {
+     "t": "Arxiu Nacional de Catalunya",
+     "u": "https://anc.gencat.cat/"
+    }
+   ],
+   "citas": [
+    {
+     "quote": "Disposiciones y noticias publicadas en los diarios oficiales desde 1661 hasta 1959.",
+     "url": "https://www.boe.es/buscar/gazeta.php"
+    }
+   ]
+  },
+  {
+   "titulo": "Los padrones y los censos: 1857, 1860, 1877, 1887, 1897, 1910, 1920, 1930, 1940 y 1945-1950",
+   "texto_es": "Conviene distinguir dos cosas que se confunden siempre. El CENSO lo hace el Estado cada diez años y de él se publican resúmenes con números; las hojas con los nombres, cuando se conservan, están en archivos locales o provinciales. El PADRÓN municipal lo hace el ayuntamiento y es nominal por definición: casa por casa, con todos los que viven en ella, su edad, su parentesco con el cabeza de familia, su oficio y muchas veces su pueblo de nacimiento. Para vosotros el padrón vale más que el censo, porque dice de dónde vino cada uno.\n\nEl INE publica digitalizados los resultados de los censos oficiales desde 1857 hasta 1970, y es ahí donde se comprueba cómo se llamaba un municipio en cada fecha y si se fusionó o cambió de nombre (eso evita muchas búsquedas en falso). Pero las hojas nominales de 1857, 1860, 1877, 1887 y 1897 no están en el INE: las que sobreviven están en archivos municipales y en algunos archivos históricos provinciales, y la conservación es muy desigual —de muchos pueblos no queda nada. El INE sí documenta un detalle técnico útil para pedirlas con el nombre correcto: en 1857, 1860 y 1877 la unidad de recogida eran las \"cédulas de inscripción\", y en 1887 y 1897 las \"cédulas recogidas\".\n\nDe 1900 en adelante la cosa mejora mucho, porque los ayuntamientos empezaron a rehacer el padrón cada cinco años y a conservarlo: 1910, 1920, 1930, 1940, 1945 y 1950 son años de padrón en casi toda España. Esa serie es, en la práctica, una película de la familia: se ve nacer a los hijos, morir a los abuelos, llegar a una nuera de otro pueblo. Es la mejor herramienta para pasar de \"creo que eran de por allí\" a \"vivían en esta calle de este pueblo en 1930\".\n\nCómo se consultan: se escribe o se va al Archivo Municipal del ayuntamiento (no al padrón actual de la oficina de estadística, que es otra cosa y tiene datos protegidos de personas vivas), se pide el padrón del año que interese y se busca por calle o por apellido si hay índice. Los padrones de hace más de cien años suelen estar en consulta libre; los recientes, con datos de personas vivas, no. Un truco de lectura, por experiencia: estas tablas hay que leerlas como imagen y contando filas con el dedo, porque el papel se curva y las columnas se desplazan; es facilísimo atribuir a una persona la edad de la fila de arriba.\n\nAviso honesto: de esta sección no traemos cita literal. No hemos podido leer con garantías el texto de las páginas del INE (son aplicaciones que no se dejan copiar sin navegador), así que lo del calendario censal y lo de las \"cédulas de inscripción\" procede de documentación del propio INE pero sin transcripción verificada: comprobadlo al entrar. Y no hemos encontrado una página oficial única que diga en qué archivo está cada padrón y cada censo nominal, porque no existe —depende de cada municipio. Lo que sí sirve es el censo de población del INE para situar el municipio, y luego preguntar directamente al archivo municipal.",
+   "enlaces": [
+    {
+     "t": "INE – Censos de población (publicaciones históricas 1857-1970)",
+     "u": "https://www.ine.es/dyngs/PUB/es/index.htm?cid=1442"
+    },
+    {
+     "t": "INE – Los censos anteriores a 2011",
+     "u": "https://ine.es/censos2011/censos2011_ante_1.htm"
+    },
+    {
+     "t": "INE – Alteraciones de los municipios en los censos (metodología, PDF)",
+     "u": "https://ine.es/alteraciones/alteraciones_municipios_metodologia.pdf"
+    },
+    {
+     "t": "INE Explica – Censos",
+     "u": "https://ine.es/explica/censos/index.html"
+    }
+   ],
+   "citas": []
+  },
+  {
+   "titulo": "Las quintas: el truco que casi nadie usa",
+   "texto_es": "Todos los años, cada ayuntamiento tenía que alistar a los mozos que cumplían la edad y sortear quiénes iban al servicio militar. Eso generaba un expediente por quinta y, dentro, una ficha por mozo. Como había que probar la edad y quién era cada uno, en el alistamiento se anotaba el nombre del mozo, su edad, dónde nació y el nombre de sus padres. Si en vuestra rama hay varones nacidos entre 1850 y 1950 —y los hay: los abuelos, sus hermanos, sus padres—, las quintas os dan la filiación de cada uno sin pasar por la parroquia. Es la vía de escape cuando los libros de bautismos ardieron.\n\nEstán en los archivos municipales, y suelen conservarse bien porque eran papel administrativo que nadie quemó por motivos ideológicos. Un estudio de la Universidad Complutense lo resume: \"Los expedientes de Quintas llenan las estanterías de los archivos municipales españoles\". Las fechas varían mucho según el pueblo: hay ayuntamientos con series desde el siglo XVIII y otros solo desde finales del XIX. FamilySearch tiene parte microfilmada; por ejemplo, el fondo \"Quintas, 1863-1920\" del Archivo Histórico Municipal de Cartagena.\n\nCómo pedirlo: al Archivo Municipal del pueblo, indicando el nombre del mozo, los dos apellidos y el año aproximado de nacimiento (el alistamiento es el año en que cumplía 19 o 20, según la época). Si no tenéis el año, pedid el índice de alistamientos de la década. Para los soldados del siglo XX existe además el Archivo General Militar de Guadalajara, con expedientes personales de tropa.\n\nAviso honesto: que el alistamiento recoja el nombre de los padres es lo habitual y así figura en los inventarios que hemos visto, pero no hemos encontrado una página oficial que lo diga con esas palabras exactas; lo damos como práctica general, no como cita. Al escribir al archivo, preguntadlo expresamente: \"¿la ficha de alistamiento recoge la filiación del mozo?\".",
+   "enlaces": [
+    {
+     "t": "Estudio sobre los expedientes de quintas en los archivos municipales (UCM)",
+     "u": "https://revistas.ucm.es/index.php/DOCU/article/view/38055"
+    },
+    {
+     "t": "FamilySearch – Quintas, 1863-1920 (Archivo Histórico Municipal de Cartagena)",
+     "u": "https://www.familysearch.org/search/catalog/985236"
+    },
+    {
+     "t": "Censo-guía de archivos de España e Iberoamérica (para localizar el archivo municipal)",
+     "u": "https://censoarchivos.mcu.es/CensoGuia/portada.htm"
+    }
+   ],
+   "citas": [
+    {
+     "quote": "Los expedientes de Quintas llenan las estanterías de los archivos municipales españoles",
+     "url": "https://revistas.ucm.es/index.php/DOCU/article/view/38055"
+    }
+   ]
+  },
+  {
+   "titulo": "Entrevistar a los mayores: lo que no está en ningún archivo",
+   "texto_es": "Esto es lo más urgente de todo y lo único que no se puede recuperar después. Un archivo seguirá ahí dentro de diez años; una persona de ochenta y cinco, no. Si hay que elegir entre una tarde de internet y una tarde con la abuela, siempre la abuela.\n\nPreparadlo un poco. Llevad una libreta y grabad con el móvil (pedid permiso antes: \"¿te importa que lo grabe para no olvidarme?\"). No hagáis un interrogatorio de dos horas: mejor tres ratos de cuarenta minutos que uno de tres horas. Llevad fotos antiguas encima; las fotos abren la memoria mucho mejor que las preguntas, y de paso se aprovecha para anotar al dorso quién es quién antes de que no lo sepa nadie.\n\nLas preguntas que de verdad sacan pueblos, apodos, oficios y fechas son concretas y cotidianas, no genealógicas:\n— ¿Dónde naciste tú? ¿Y tu madre? ¿Y tu padre? ¿Nacieron en el mismo sitio?\n— ¿Cómo se llamaba tu abuela, la madre de tu madre? ¿La llegaste a conocer? ¿Dónde vivía?\n— ¿De qué trabajaba tu padre? ¿Y antes de eso?\n— ¿Cómo os llamaban en el pueblo? ¿Teníais mote? (En los pueblos, la casa tiene nombre y el apodo identifica mejor que el apellido; en el archivo preguntad por \"los de casa tal\" y os entenderán.)\n— ¿Cuándo os vinisteis a la ciudad? ¿Quién vino primero? ¿Por qué?\n— ¿Cuántos hermanos erais? ¿Alguno se murió de pequeño? ¿Alguno se fue fuera?\n— ¿En qué iglesia os casasteis? ¿Y tus padres?\n— ¿Hiciste la mili? ¿Dónde?\n— ¿Guardas papeles, cartas, fotos, el Libro de Familia? ¿Puedo hacerles una foto?\n\nDos reglas de oro. Primera: anotad las palabras exactas, no vuestro resumen; \"mi madre decía que veníamos de un pueblo de Teruel con un nombre raro\" vale más que \"origen aragonés\". Segunda: no corrijáis ni discutáis fechas en el momento. Si dice que su madre murió en el 52 y el certificado dice 1954, apuntad las dos cosas; el error también es información (a veces el certificado es el que está mal). Y si una historia incomoda —una guerra, un hijo que no se nombra, una muerte temprana—, no se insiste y no se publica: eso se guarda aparte y se decide en familia qué se cuenta.",
+   "enlaces": [],
+   "citas": []
+  },
+  {
+   "titulo": "Los test de ADN: qué prueban, qué no, y qué cuestan en privacidad",
+   "texto_es": "Un test de ADN de los comerciales (MyHeritage, Ancestry, 23andMe, FamilyTreeDNA) hace dos cosas. Una es el mapa de porcentajes por regiones, que es la parte más vistosa y la menos fiable: se calcula comparándoos con paneles de referencia que cada empresa arma a su manera, cambia cuando la empresa actualiza su panel, y a escala española distingue mal entre regiones vecinas. No sirve para decir de qué pueblo venís. La otra es la lista de personas con las que compartís ADN, y esa sí es útil: un primo segundo desconocido que resulta tener un árbol con un pueblo puede resolver de un golpe lo que no resuelven diez cartas a archivos.\n\nLo que un test prueba es un parentesco biológico aproximado. Lo que no prueba, nunca, es una genealogía concreta: el ADN dice \"compartís material genético compatible con primos terceros\", no \"desciendes de Fulano\". El papel es lo que nombra a las personas; el ADN solo confirma o descarta una hipótesis que ya tenéis. Usadlo así: primero el árbol documental, después el test para comprobar un salto dudoso.\n\nY el precio real, que no es el del kit. Los datos genéticos son categoría especial en el reglamento europeo de protección de datos: su artículo 9.1 dice que \"Quedan prohibidos el tratamiento de datos personales que revelen el origen étnico o racial, las opiniones políticas, las convicciones religiosas o filosóficas, o la afiliación sindical, y el tratamiento de datos genéticos\" salvo en los supuestos que el propio artículo tasa, y el consentimiento es uno de ellos: al firmar las condiciones estáis levantando esa prohibición. Vuestro ADN no es solo vuestro: identifica también a vuestros hermanos, a vuestros padres y a primos que no han dado su permiso y que pueden aparecer en la lista de coincidencias de un desconocido. Puede revelar paternidades que la familia no esperaba, y eso ha roto familias enteras.\n\nQue la empresa prometa cuidarlos no basta, porque las empresas cambian de dueño. En marzo de 2025, 23andMe se declaró en concurso en Estados Unidos y el ADN de unos quince millones de clientes pasó a formar parte de lo que se vendía; varios fiscales estatales recomendaron a sus ciudadanos pedir el borrado de sus datos. La propia política de la empresa contemplaba que en una quiebra o venta la información personal puede ser consultada, vendida o transferida como parte de la operación. Si aun así queréis hacerlo —es una decisión razonable, mucha gente la toma—, hacedlo sabiendo esto: usad un correo que no sea el principal, no subáis el archivo en bruto a webs de terceros que lo analizan gratis, desactivad la participación en investigación si no la queréis, y guardad una copia del archivo de datos crudos para no depender de que la empresa siga existiendo.",
+   "enlaces": [
+    {
+     "t": "Reglamento General de Protección de Datos, artículo 9 (texto en el BOE)",
+     "u": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807"
+    },
+    {
+     "t": "Cobertura del concurso de 23andMe y la venta de datos genéticos (NBC News)",
+     "u": "https://www.nbcnews.com/tech/security/23andme-goes-bankrupt-millions-peoples-dna-data-sale-rcna197874"
+    },
+    {
+     "t": "Qué significa para tus datos el concurso de 23andMe (Axios)",
+     "u": "https://www.axios.com/2025/03/24/23andme-bankruptcy-what-does-that-mean-data"
+    }
+   ],
+   "citas": [
+    {
+     "quote": "Quedan prohibidos el tratamiento de datos personales que revelen el origen étnico o racial, las opiniones políticas, las convicciones religiosas o filosóficas, o la afiliación sindical, y el tratamiento de datos genéticos, datos biométricos dirigidos a identificar de manera unívoca a una persona física, datos relativos a la salud o datos relativos a la vida sexual o las orientación sexuales de una persona física.",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807"
+    },
+    {
+     "quote": "Debe entenderse por datos genéticos los datos personales relacionados con características genéticas",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807"
+    }
+   ]
+  }
+ ],
+ "people": [],
+ "places": [],
+ "facts": [
+  {
+   "year": 1870,
+   "text_es": "El Registro Civil español empieza en 1870; para los nacidos antes hay que ir a los libros parroquiales.",
+   "quote": "Arts. 15, 80, 81 y 82 de la Ley 20/2011, de 21 de julio, del Registro Civil",
+   "url": "https://www.mjusticia.gob.es/es/ciudadania/tramites/solicitud-certificado-nacimiento-presencial",
+   "page": "Normativa",
+   "confidence": "PROBADO (el inicio en 1870 es dato histórico estándar; la normativa citada es la vigente, no la fundacional)"
+  },
+  {
+   "year": 1950,
+   "text_es": "Las certificaciones electrónicas automáticas solo cubren asientos practicados desde el 1 de enero de 1950; lo anterior hay que pedirlo al registro del municipio.",
+   "quote": "No podrán expedirse certificaciones por este procedimiento cuando los asientos se practicasen antes de 1950 o se hubieran realizado en un registro civil delegado (juzgados de paz) o en un registro consular.",
+   "url": "https://www.mjusticia.gob.es/es/ciudadania/tramites/solicitud-certificado-nacimiento-presencial",
+   "page": "¿Quién puede solicitarlo?",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2011,
+   "text_es": "Si no se pide expresamente la certificación literal, el Registro Civil expide solo un extracto.",
+   "quote": "Salvo solicitud expresa en sentido contrario, se expedirá certificación en extracto.",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-12628",
+   "page": "Artículo 82.1",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2011,
+   "text_es": "La ley contempla expresamente el acceso al Registro Civil con fines de investigación familiar.",
+   "quote": "Con carácter excepcional y con fines de investigación familiar, histórica o científica, se podrá autorizar el acceso a la información registral en los términos que reglamentariamente se establezcan.",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-12628",
+   "page": "Artículo 80.4",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2025,
+   "text_es": "Las Oficinas de Justicia en el municipio (antiguos juzgados de paz) son oficina colaboradora del Registro Civil y pueden certificar de los libros físicos que custodian.",
+   "quote": "c) Expedirán certificaciones de los asientos registrales obrantes en los libros físicos de Registro Civil que estén a su cargo y no puedan certificarse por medios electrónicos.",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-12628",
+   "page": "Disposición adicional quinta",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1936,
+   "text_es": "En la antigua diócesis de Valencia, de 338 archivos parroquiales inventariados solo 19 se salvaron refugiados en ayuntamientos o juzgados y 17 por iniciativa de particulares; la mayoría se quemó.",
+   "quote": "solo 19 encontraron refugio en ayuntamientos o juzgados, y otros 17 se salvaron por la cautela de un cura o el arrojo de unos vecinos. La inmensa mayoría se quemó o terminó en las fábricas de papel.",
+   "url": "https://www.eldebate.com/espana/20260626/archidiocesis-inventario-archivo-archivo-destruccion-registros-parroquiales-agujero-ley-nietos-no-puede-verifica_432784.html",
+   "page": "Trescientos treinta y ocho archivos",
+   "confidence": "PROBABLE (fuente periodística sobre una diócesis concreta, no dato estatal)"
+  },
+  {
+   "year": 1661,
+   "text_es": "La Gazeta del BOE permite buscar nombres en los diarios oficiales desde 1661 hasta 1959, gratis.",
+   "quote": "Disposiciones y noticias publicadas en los diarios oficiales desde 1661 hasta 1959.",
+   "url": "https://www.boe.es/buscar/gazeta.php",
+   "page": "Gazeta: Colección Histórica",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1958,
+   "text_es": "El Reglamento del Registro Civil declara gratuitas todas las actuaciones que no tengan derechos fijados en arancel legalmente aprobado; en la práctica las certificaciones no se cobran.",
+   "quote": "4.º Las actuaciones señaladas por la Ley con tal carácter y, en general, todas las que no devenguen derechos especialmente señalados en arancel legalmente aprobado.",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1958-18486",
+   "page": "Art. 370",
+   "confidence": "PROBABLE (ninguna página oficial afirma literalmente que el certificado sea gratuito)"
+  }
+ ],
+ "photos": [],
+ "sensitive": [],
+ "dead_ends": [
+  {
+   "url": "https://pares.cultura.gob.es/pares/",
+   "why": "Devuelve 403 Forbidden a cualquier acceso automático (curl y WebFetch). No se ha podido citar su texto de presentación; hay que entrar a mano con navegador."
+  },
+  {
+   "url": "https://www.familysearch.org/es/",
+   "why": "Protegido por Incapsula: responde 'Request unsuccessful' a accesos no humanos. No se han podido verificar sus textos; se describe por conocimiento general y se marca como no verificado."
+  },
+  {
+   "url": "https://dara.aragon.es/opac/app/home/",
+   "why": "En el momento de la consulta devolvía aviso de mantenimiento ('Inténtelo nuevamente pasados unos minutos'). No se ha podido citar su descripción."
+  },
+  {
+   "url": "https://www.mjusticia.gob.es/es/ciudadania/tramites/certificado-nacimiento",
+   "why": "URL rota: devuelve 'Ha habido un error, contacte con el administrador'. La buena es /es/ciudadania/tramites/certificadocertificacion."
+  },
+  {
+   "url": "https://www.mjusticia.gob.es/es/ciudadania/tramites/oficinas-justicia-municipio",
+   "why": "URL inexistente (página de error). La información sobre las Oficinas de Justicia se ha tomado de la disposición adicional quinta de la Ley 20/2011 en el BOE."
+  },
+  {
+   "url": "https://juntadeandalucia.es/export/drupaljda/61eeeadb1cdc2-DM0617.pdf",
+   "why": "Guía de fuentes genealógicas del Archivo Histórico Provincial de Cádiz: el PDF supera el límite de descarga de la herramienta. Merece una visita manual, parece muy útil."
+  },
+  {
+   "url": "https://sede.mjusticia.gob.es/informacion-ayuda/faq-registro-civil",
+   "why": "No dice nada sobre el precio de las certificaciones; la pregunta de si son gratuitas queda sin respuesta oficial expresa."
+  },
+  {
+   "url": "(general)",
+   "why": "No se ha localizado ninguna página oficial que afirme literalmente que la ficha de alistamiento de quintas recoge el nombre de los padres del mozo. Se presenta como práctica general y se recomienda preguntarlo al archivo municipal."
+  }
+ ],
+ "manual_visits": [
+  {
+   "url": "https://pares.cultura.gob.es/pares/",
+   "why": "Buscar los cuatro apellidos; es el portal estatal y bloquea el acceso automático."
+  },
+  {
+   "url": "https://www.familysearch.org/es/search/catalog",
+   "why": "Comprobar qué parroquias y archivos municipales de las provincias candidatas están microfilmados. Requiere cuenta gratuita y navegador."
+  },
+  {
+   "url": "https://censoarchivos.mcu.es/CensoGuia/portada.htm",
+   "why": "Localizar el archivo municipal y el diocesano de cada pueblo, con dirección y correo, una vez se sepa el pueblo."
+  },
+  {
+   "url": "https://juntadeandalucia.es/export/drupaljda/61eeeadb1cdc2-DM0617.pdf",
+   "why": "Guía de fuentes para la genealogía del Archivo Histórico Provincial de Cádiz; no se ha podido descargar aquí."
+  },
+  {
+   "url": "https://dara.aragon.es/opac/app/",
+   "why": "Censos electorales de Aragón 1890-1955 digitalizados; el portal estaba en mantenimiento."
+  }
+ ]
+}

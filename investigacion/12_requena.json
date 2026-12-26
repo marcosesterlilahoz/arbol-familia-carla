@@ -1,0 +1,147 @@
+{
+ "question": "¿Hay ARÚS y CANGAS en REQUENA (Valencia)? ¿Y matrimonios CASTILLO-CERVERA, NAVARRO-CANGAS o GÓMEZ-MARTÍNEZ allí entre 1880 y 1945? ¿Cómo de corrientes son los ocho apellidos en Requena?",
+ "answer": "NO se ha podido situar ninguna rama en Requena. Lo más importante es un resultado negativo muy fuerte y uno positivo inesperado. NEGATIVO: ARÚS y CANGAS no existen hoy en Requena, y tampoco en NINGUNO de los 266 municipios de la provincia de Valencia (INE, padrón 2024, consulta 'Apellidos por municipio de residencia' con los 266 municipios a la vez: 'No existen habitantes con el apellido consultado'). En toda la provincia solo hay unos 5 Arús (todos como segundo apellido) y unos 19 Cangas. Por tanto, las ramas ARÚS-RODRÍGUEZ y NAVARRO-CANGAS casi con seguridad NO vienen de Requena. POSITIVO: al cruzar las tasas de CASTILLO y CERVERA municipio a municipio, el pueblo donde la pareja CASTILLO + CERVERA es más probable de toda la provincia es CHERA, un pueblecito de la propia comarca de Requena-Utiel (Castillo 15,8 por mil como primer apellido y Cervera 29,6 por mil como segundo), seguido de BENAGUASIL (9,8 y 16,1). En Requena esa combinación es unas 85 veces menos probable que en Chera. GÓMEZ, MARTÍNEZ y NAVARRO sí son muy de Requena (el doble que la media de la provincia), así que la pareja GÓMEZ-MARTÍNEZ encaja bien allí, pero encaja igual de bien en decenas de pueblos castellanohablantes: por sí sola no prueba nada. No se ha localizado ningún documento nominal (padrón, censo electoral, partida) de Requena: el Archivo Municipal está siendo digitalizado por FamilySearch pero no es consultable en abierto.",
+ "people": [],
+ "places": [
+  {
+   "place": "Requena",
+   "province": "Valencia (hasta 1851, provincia y obispado de Cuenca)",
+   "branch": "ninguna confirmada",
+   "label": "HIPÓTESIS (sin apoyo)",
+   "evidence": "La familia dice 'creo que de Requena'. GÓMEZ (20,8 por mil), MARTÍNEZ (46,8) y NAVARRO (18,5) son allí el doble de frecuentes que en la media de la provincia de Valencia, así que una rama GÓMEZ-MARTÍNEZ o NAVARRO sería perfectamente normal en Requena.",
+   "against": "ARÚS y CANGAS no aparecen en Requena (frecuencia inferior a 5, INE 2024) ni como residentes ni como nacidos allí. CASTILLO (2,3 por mil) y CERVERA (2,2 por mil) están muy por debajo de los pueblos vecinos donde ese par abunda. No se ha encontrado ni un solo documento con nombres de Requena."
+  },
+  {
+   "place": "Chera",
+   "province": "Valencia, comarca de Requena-Utiel",
+   "branch": "posible rama CASTILLO-CERVERA",
+   "label": "HIPÓTESIS (pista fuerte, sin documento)",
+   "evidence": "Es el municipio de toda la provincia de Valencia donde es más probable el par CASTILLO (primer apellido) + CERVERA (segundo): 15,779 por mil y 29,586 por mil (INE, padrón 2024, apellidos por municipio de residencia). Índice 467 frente a 5,5 en Requena y 157 en Benaguasil.",
+   "against": "Es solo estadística de población viva en 2024, no un documento. Chera es un pueblo de unos 500 habitantes, así que las tasas por mil se disparan con muy pocas personas. Ningún papel une todavía a Concepción CASTILLO CERVERA con Chera."
+  },
+  {
+   "place": "Benaguasil",
+   "province": "Valencia, Camp de Túria",
+   "branch": "posible rama CASTILLO-CERVERA",
+   "label": "HIPÓTESIS (pista fuerte)",
+   "evidence": "CERVERA: 187 personas como primer apellido (14,7 por mil) y 205 como segundo (16,1 por mil); CASTILLO: 9,8 y 10,9 por mil. Segundo municipio de la provincia por probabilidad del par CASTILLO+CERVERA.",
+   "against": "También es solo padrón de 2024. Falta documento nominal."
+  }
+ ],
+ "facts": [
+  {
+   "year": 2024,
+   "text_es": "En Requena no vive hoy ninguna persona apellidada ARÚS (ni como primer ni como segundo apellido): el INE devuelve que la frecuencia es inferior a 5. Lo mismo ocurre con los nacidos en Requena.",
+   "quote": "No existen habitantes con el apellido consultado o su frecuencia es inferior a 5 para el total nacional o para la provincia seleccionada",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=5",
+   "page": "Apellidos por municipio de residencia, municipio 46213 Requena, apellido ARUS",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2024,
+   "text_es": "En Requena tampoco vive hoy ninguna persona apellidada CANGAS; el INE devuelve el mismo aviso de frecuencia inferior a 5.",
+   "quote": "No existen habitantes con el apellido consultado o su frecuencia es inferior a 5 para el total nacional o para la provincia seleccionada",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=5",
+   "page": "Apellidos por municipio de residencia, municipio 46213 Requena, apellido CANGAS",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2024,
+   "text_es": "Consultando de una sola vez los 266 municipios de la provincia de Valencia, el apellido ARÚS no aparece en ninguno, y el apellido CANGAS tampoco. En toda la provincia solo constan 5 personas con ARÚS como segundo apellido, y 6 con CANGAS como primero y 13 como segundo.",
+   "quote": "ARUS Valencia/València . . 5 0,002 . .   |   CANGAS Valencia/València 6 0,002 13 0,005 . .",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=1",
+   "page": "Apellidos por provincia de residencia, provincia 46 Valencia",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2024,
+   "text_es": "Los seis apellidos corrientes en el padrón de Requena (21.053 habitantes aprox.), como primer apellido y por mil habitantes: MARTÍNEZ 986 (46,8), GÓMEZ 438 (20,8), NAVARRO 389 (18,5), RODRÍGUEZ 188 (8,9), CASTILLO 49 (2,3), CERVERA 46 (2,2).",
+   "quote": "Requena | 986 | 46,841 | 1.024 | 48,646 | 63 | 2,993 (MARTINEZ)",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=5",
+   "page": "Apellidos por municipio de residencia, municipio 46213 Requena",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2024,
+   "text_es": "Comparando con la media de la provincia de Valencia, en Requena MARTÍNEZ es 1,9 veces más frecuente, GÓMEZ 2,2 veces y NAVARRO 2,2 veces. RODRÍGUEZ está igual que la media, y CASTILLO y CERVERA solo un poco por encima.",
+   "quote": "Valencia/València: MARTINEZ 68.718 (24,862); GOMEZ 25.816 (9,340); NAVARRO 23.008 (8,324); RODRIGUEZ 24.192 (8,753); CASTILLO 5.358 (1,938); CERVERA 4.846 (1,753)",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=1",
+   "page": "Apellidos por provincia de residencia, provincia 46 Valencia",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2024,
+   "text_es": "El apellido CERVERA tiene su nido valenciano en la Serranía y el Camp de Túria, no en Requena: Chulilla 84,3 por mil, Loriguilla 62,3, Bugarra 54,6, Gestalgar 37,4, Alfarb 33,4, Losa del Obispo 32,1, Chera 23,7, Pedralba 23,7, Villar del Arzobispo 19,4, Benaguasil 14,7, Vilamarxant 13,3. Requena solo 2,2.",
+   "quote": "Chulilla | 60 | 84,270 | 50 | 70,225   ···   Requena | 46 | 2,185 | 50 | 2,375",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=5",
+   "page": "Apellidos por municipio de residencia, los 266 municipios de Valencia, apellido CERVERA",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2024,
+   "text_es": "Cruzando las tasas de CASTILLO (primer apellido) y CERVERA (segundo apellido) pueblo a pueblo, el lugar más probable de la provincia para un matrimonio CASTILLO-CERVERA es CHERA (comarca de Requena-Utiel), y el segundo BENAGUASIL. Requena queda 85 veces por debajo de Chera.",
+   "quote": "Chera Castillo1º 15,779 por mil, Cervera2º 29,586 por mil; Benaguasil 9,758 y 16,133; Requena 2,328 y 2,375",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=5",
+   "page": "cruce propio de dos consultas del INE (266 municipios, CASTILLO y CERVERA)",
+   "confidence": "PROBABLE"
+  },
+  {
+   "year": 2006,
+   "text_es": "El Archivo Municipal de Requena se está digitalizando con FamilySearch desde 2006 (actas del Pleno desde 1520, libros de cuentas desde 1570), pero esas imágenes no se pueden consultar libremente por internet y la nota no menciona padrones ni censos electorales.",
+   "quote": "Ayuntamiento de Requena y FamilySearch International firman convenio para la digitalización de imágenes del Archivo Municipal",
+   "url": "https://www.elperiodic.com/requena/ayuntamiento-requena-familysearch-international-firman-convenio-para-digitalizacion-imagenes-archivo-municipal_208569",
+   "page": "noticia",
+   "confidence": "PROBADO"
+  }
+ ],
+ "photos": [],
+ "sensitive": [],
+ "dead_ends": [
+  {
+   "fuente": "boe.es (Gazeta histórica 1661-1959), búsqueda a texto completo de 'Arús'+'Requena' y 'Cangas'+'Requena'",
+   "motivo": "El proxy cortó repetidamente la conexión con www.boe.es (ws_closed_mid_exchange, decenas de intentos). No se pudo completar ni una sola búsqueda. Pendiente de reintentar."
+  },
+  {
+   "fuente": "forebears.io/surnames/arus y /cangas",
+   "motivo": "HTTP 403. No se rodea."
+  },
+  {
+   "fuente": "es.geneanet.org/apellidos/ARUS",
+   "motivo": "HTTP 403. No se rodea."
+  },
+  {
+   "fuente": "FamilySearch, catálogo y búsqueda de registros",
+   "motivo": "HTTP 401: hace falta cuenta. No se ha podido comprobar qué fondos de Requena hay digitalizados."
+  },
+  {
+   "fuente": "raicesreinovalencia.com",
+   "motivo": "Tiene secciones de censos y padrones (1510, 1603, 1646, 1667, 1857, 1860) e índices sacramentales, pero no se vio ninguna página de Requena y buena parte es solo para socios. Merece una visita a mano."
+  },
+  {
+   "fuente": "Revista Oleana (Centro de Estudios Requenenses)",
+   "motivo": "No se encontró índice ni texto en abierto en el tiempo disponible."
+  }
+ ],
+ "manual_visits": [
+  {
+   "url": "https://www.familysearch.org/search/collection/2015367",
+   "why": "Colección 'Spain, Valencia, Municipal Records, 1611-1935' (censos y padrones municipales de la provincia). Con cuenta gratuita se puede buscar ARÚS y CANGAS en Requena y Chera y zanjar la pregunta."
+  },
+  {
+   "url": "https://www.requena.es/es/pagina/archivo-municipal",
+   "why": "Archivo Municipal de Requena: pedir por correo si hay padrones o censos electorales de 1880-1945 y si consta algún ARÚS o CANGAS."
+  },
+  {
+   "url": "https://www.raicesreinovalencia.com/index.php/indices",
+   "why": "Índices sacramentales; comprobar si hay Chera, Benaguasil o Requena."
+  },
+  {
+   "url": "https://bivaldi.gva.es/",
+   "why": "Biblioteca Valenciana Digital: prensa comarcal de Requena-Utiel; buscar 'Arús' y 'Cangas'."
+  },
+  {
+   "url": "https://www.boe.es/buscar/gazeta.php",
+   "why": "Gazeta 1661-1959 a texto completo: repetir 'Arús'+'Requena' y 'Cangas'+'Requena' cuando el proxy lo permita."
+  }
+ ]
+}

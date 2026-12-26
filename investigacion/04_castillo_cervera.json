@@ -1,0 +1,242 @@
+{
+ "question": "¿De dónde vienen las hermanas CASTILLO CERVERA (Concepción, abuela paterna de Carla, y su hermana Lina), nacidas probablemente entre 1925 y 1945?",
+ "answer": "No se ha encontrado ningún papel con el nombre de Concepción ni de Lina Castillo Cervera: NO ENCONTRADO en documentos. Pero la geografía de los dos apellidos apunta con mucha fuerza a un sitio concreto, y además es uno de los dos pueblos que ha dicho la familia: BENAGUASIL (Valencia, Camp de Túria). Es el único municipio de toda la zona donde los dos apellidos son a la vez propios del pueblo y abundantes: entre los nacidos en Benaguasil hay 136 personas con CASTILLO de primer apellido (16,37 por mil, ocho veces y media la media de España) y 207 con CERVERA (24,91 por mil, noventa y una veces la media de España). CERVERA es, de hecho, un apellido del valle del Turia: su núcleo está en Chulilla, Bugarra, Loriguilla, Gestalgar, Losa del Obispo, Pedralba, Chera y Villar del Arzobispo, y Benaguasil está justo a la salida de ese valle. CASTILLO, que en España es un apellido corriente y sobre todo andaluz y manchego, en esta comarca solo se concentra de verdad en Benaguasil y, algo menos, en Vilamarxant. Que un Castillo y una Cervera se casaran en Benaguasil era lo más normal del mundo. En cambio REQUENA, el otro pueblo que ha dicho la familia, encaja mal con esta pareja de apellidos: allí CASTILLO está en 2,31 por mil y CERVERA en 2,84 por mil, apenas por encima de la media. Eso hace pensar que Requena es de otra rama de la familia, no de los Castillo Cervera. Es una PROBABILIDAD basada en estadística de apellidos de hoy, no una prueba: hace falta mirar los libros de la parroquia de Benaguasil.",
+ "people": [
+  {
+   "name": "Concepción Castillo Cervera",
+   "birth": "hacia 1925-1950 (sin confirmar)",
+   "place": "probablemente Benaguasil (Valencia)",
+   "trade": "",
+   "relation_to": "Carla Arús Gómez",
+   "relation": "abuela paterna",
+   "label": "FAMILIA (el nombre) / HIPÓTESIS (el pueblo)",
+   "evidence": "El nombre lo ha dado la familia. El pueblo es una hipótesis: en Benaguasil los dos apellidos son nativos y muy frecuentes (CASTILLO 16,37 por mil y CERVERA 24,91 por mil entre los nacidos allí). Además, 'Concepción' era uno de los nombres de mujer más puestos en la provincia de Valencia justo en esos años: 36,44 por mil de las nacidas en los años 30 y 31,29 por mil de las nacidas en los años 40.",
+   "against": "No aparece en ningún documento consultado. Puede estar viva, así que no se la ha buscado más allá de los apellidos. Vilamarxant, Chera y la propia ciudad de València encajarían casi igual de bien.",
+   "quote": "Benaguasil | 136 | 16,366 | 149 | 17,930",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=6",
+   "page": "Apellidos por municipio de nacimiento, apellido CASTILLO",
+   "crop": ""
+  },
+  {
+   "name": "Lina Castillo Cervera",
+   "birth": "hacia 1925-1950 (sin confirmar)",
+   "place": "probablemente Benaguasil (Valencia)",
+   "trade": "",
+   "relation_to": "Concepción Castillo Cervera",
+   "relation": "hermana",
+   "label": "FAMILIA (el nombre) / HIPÓTESIS (el pueblo)",
+   "evidence": "'Lina' casi seguro no es el nombre del registro, sino el nombre de casa. En la provincia de Valencia solo 8 mujeres nacidas en los años 30, 7 en los 40 y 5 en los 50 se llaman LINA de verdad (0,24 por mil en los años 30): es rarísimo. Lo normal es que 'Lina' venga de Angelina, Evangelina, Paulina, Catalina, Pascualina, Adelina o Carolina. EVANGELINA sí aparece en Valencia: 5 nacidas en los años 40 y 10 en los 50.",
+   "against": "Sin documento ninguno. El nombre real de pila sigue sin saberse, y eso hace muy difícil buscarla en índices.",
+   "quote": "Valencia/València Total | . | 8 | 7 | 5 | 24   (nombre LINA, mujeres, por década de nacimiento)",
+   "url": "https://www.ine.es/tnombres/formGeneral.do?vista=3",
+   "page": "Nombres por provincia y década de nacimiento, nombre LINA, Valencia",
+   "crop": ""
+  },
+  {
+   "name": "(sin nombre) Castillo",
+   "birth": "hacia 1890-1920",
+   "place": "probablemente Benaguasil (Valencia)",
+   "trade": "",
+   "relation_to": "Concepción Castillo Cervera",
+   "relation": "padre",
+   "label": "FAMILIA (que existió) / HIPÓTESIS (el pueblo)",
+   "evidence": "Se deduce de los apellidos de su hija. El pueblo, por la concentración de CASTILLO en Benaguasil.",
+   "against": "No se ha encontrado nada con nombre y apellidos.",
+   "quote": "",
+   "url": "",
+   "page": "",
+   "crop": ""
+  },
+  {
+   "name": "(sin nombre) Cervera",
+   "birth": "hacia 1890-1920",
+   "place": "probablemente Benaguasil o el valle del Turia (Valencia)",
+   "trade": "",
+   "relation_to": "Concepción Castillo Cervera",
+   "relation": "madre",
+   "label": "FAMILIA (que existió) / HIPÓTESIS (el pueblo)",
+   "evidence": "Se deduce de los apellidos de su hija. CERVERA es un apellido del valle del Turia con su núcleo en Chulilla, Bugarra, Loriguilla y Gestalgar, y muy fuerte en Benaguasil.",
+   "against": "No se ha encontrado nada con nombre y apellidos.",
+   "quote": "",
+   "url": "",
+   "page": "",
+   "crop": ""
+  }
+ ],
+ "places": [
+  {
+   "place": "Benaguasil",
+   "province": "Valencia (Camp de Túria)",
+   "branch": "Castillo Cervera",
+   "label": "PROBABLE (55%)",
+   "evidence": "Único municipio de la comarca con los dos apellidos a la vez nativos y numerosos. Nacidos en Benaguasil: CASTILLO 136 personas, 16,366 por mil (media de España 1,916 por mil); CERVERA 207 personas, 24,910 por mil (media de España 0,274 por mil). Residentes: CASTILLO 124 (9,758 por mil) y CERVERA 187 (14,716 por mil). Encaja además con lo que ha dicho la familia, que nombró Benaguasil sin saber nada de estas cifras.",
+   "against": "Son datos del padrón de 2025, no de 1925. Benaguasil ha recibido gente de fuera en el siglo XX. No hay ningún documento con el nombre de las hermanas."
+  },
+  {
+   "place": "Vilamarxant",
+   "province": "Valencia (Camp de Túria)",
+   "branch": "Castillo Cervera",
+   "label": "HIPÓTESIS (12%)",
+   "evidence": "Pueblo vecino de Benaguasil, al otro lado del río. Nacidos allí: CASTILLO 44 (8,489 por mil) y CERVERA 158 (30,484 por mil). Es el segundo sitio donde coinciden los dos.",
+   "against": "Menos Castillo en términos absolutos que Benaguasil, y la familia no lo ha nombrado."
+  },
+  {
+   "place": "Valle del Turia: Chulilla, Bugarra, Gestalgar, Pedralba, Losa del Obispo, Chera, Sot de Chera, Domeño, Loriguilla, Villar del Arzobispo",
+   "province": "Valencia (Serranos / Camp de Túria)",
+   "branch": "Cervera",
+   "label": "PROBADO como cuna del apellido CERVERA (15% para esta familia en concreto)",
+   "evidence": "Entre los nacidos en cada pueblo, CERVERA de primer apellido: Loriguilla 136,865 por mil; Chulilla 133,545; Bugarra 83,958; Losa del Obispo 79,096; Gestalgar 54,475; Chera 43,860; Pedralba 43,791; Domeño 30,905; Villar del Arzobispo 27,865. Son cifras de 100 a 500 veces la media de España. Aquí nació el apellido.",
+   "against": "En casi todos esos pueblos CASTILLO no aparece o es testimonial, así que la pareja Castillo+Cervera no se forma allí; haría falta que un Castillo hubiera entrado por matrimonio. Loriguilla además es un caso raro: el pueblo viejo quedó bajo el pantano y la gente fue trasladada en los años 50, así que su porcentaje describe una comunidad pequeña y desplazada."
+  },
+  {
+   "place": "València capital",
+   "province": "Valencia",
+   "branch": "Castillo Cervera",
+   "label": "HIPÓTESIS (10%)",
+   "evidence": "En números absolutos es donde más hay de los dos: 1.598 CASTILLO y 1.230 CERVERA residentes. Mucha gente de Benaguasil y del valle del Turia bajó a la capital en el siglo XX, así que la boda pudo celebrarse allí aunque las familias fueran del pueblo.",
+   "against": "Las tasas son bajas (1,899 y 1,462 por mil): en la capital la coincidencia es casualidad de ciudad grande, no señal de origen."
+  },
+  {
+   "place": "Requena",
+   "province": "Valencia (Plana de Utiel-Requena)",
+   "branch": "Castillo Cervera",
+   "label": "POCO PROBABLE para esta rama (5%)",
+   "evidence": "La familia ha nombrado Requena como uno de los dos pueblos, y algo de los dos apellidos hay: nacidos en Requena, CASTILLO 48 (2,313 por mil) y CERVERA 59 (2,844 por mil).",
+   "against": "Las dos cifras están apenas por encima de la media nacional de CASTILLO y muy por debajo de lo que se ve en Benaguasil. Para esta pareja de apellidos Requena no destaca en nada. Lo más razonable es que Requena sea de OTRA rama de la familia (quizá Gómez Martínez o Navarro Cangas) y Benaguasil la de los Castillo Cervera."
+  },
+  {
+   "place": "Fuera de la provincia de Valencia (Castellón, Barcelona, Andalucía, Aragón)",
+   "province": "varias",
+   "branch": "Castillo Cervera",
+   "label": "POCO PROBABLE (3%)",
+   "evidence": "CERVERA también es frecuente en Castellón (1,072 por mil), Granada (0,688) y Teruel (0,580); CASTILLO es muy fuerte en Granada (5,059), Albacete (5,026) y Jaén (4,960).",
+   "against": "En DARA, el buscador de los archivos de Aragón, 'Castillo Cervera' da 0 resultados, mientras que 'Cervera' solo da 985: Aragón queda descartado en la práctica. Y ninguna otra provincia junta las dos concentraciones como Valencia."
+  }
+ ],
+ "facts": [
+  {
+   "year": 2025,
+   "text_es": "CERVERA es ante todo un apellido de la provincia de Valencia: 4.846 personas lo llevan de primer apellido, 1,753 por mil, la tasa más alta de España con diferencia. Le siguen Castellón (1,072 por mil) y Granada (0,688). En toda España son unas 13.477 personas, 0,274 por mil.",
+   "quote": "Valencia/València | 4.846 | 1,753 | 4.927 | 1,783",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=1",
+   "page": "INE, Apellidos por provincia de residencia, apellido CERVERA",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2025,
+   "text_es": "CASTILLO es un apellido corriente en toda España (94.139 personas, 1,916 por mil) y sus tierras propias son Granada (5,059 por mil), Albacete (5,026) y Jaén (4,960). En la provincia de Valencia está por debajo de la media (1,938 por mil, casi igual que la media).",
+   "quote": "Granada | 4.785 | 5,059 ... Albacete | 1.964 | 5,026 ... Valencia/València | 5.358 | 1,938",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=1",
+   "page": "INE, Apellidos por provincia de residencia, apellido CASTILLO",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2025,
+   "text_es": "La cuna del apellido CERVERA es el valle del Turia, en los Serranos y el Camp de Túria. Entre los nacidos en cada pueblo: Loriguilla 136,9 por mil, Chulilla 133,5, Bugarra 84,0, Losa del Obispo 79,1, Gestalgar 54,5, Chera 43,9, Pedralba 43,8, Domeño 30,9, Vilamarxant 30,5, Villar del Arzobispo 27,9 y Benaguasil 24,9. La media de España es 0,274 por mil.",
+   "quote": "Chulilla | 84 | 133,545 | 62 | 98,569",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=6",
+   "page": "INE, Apellidos por municipio de nacimiento, apellido CERVERA",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2025,
+   "text_es": "En la comarca, CASTILLO solo es un apellido de la casa en Benaguasil: 136 nacidos allí lo llevan de primer apellido, 16,366 por mil, ocho veces y media la media de España. En Vilamarxant son 44 (8,489 por mil) y en el resto de pueblos del valle casi no aparece.",
+   "quote": "Benaguasil | 136 | 16,366 | 149 | 17,930",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=6",
+   "page": "INE, Apellidos por municipio de nacimiento, apellido CASTILLO",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2025,
+   "text_es": "Benaguasil es el único pueblo de la zona donde los dos apellidos coinciden siendo los dos del pueblo y numerosos. Por eso una boda Castillo con Cervera allí no necesita explicación: era lo esperable.",
+   "quote": "Benaguasil | 124 | 9,758 (CASTILLO residentes) ; Benaguasil | 187 | 14,716 (CERVERA residentes)",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=5",
+   "page": "INE, Apellidos por municipio de residencia",
+   "confidence": "PROBADO (el dato) / PROBABLE (la conclusión)"
+  },
+  {
+   "year": 1930,
+   "text_es": "Concepción era, en la provincia de Valencia, uno de los nombres de mujer más puestos justo cuando nacieron las hermanas: 36,4 por mil de las nacidas antes de 1940, 31,3 por mil de las de los años 40 y 24,7 por mil de las de los años 50. Lina, en cambio, casi no existe como nombre de registro (0,24 por mil en los años 30): será el nombre de casa de una Angelina, Evangelina, Paulina o Catalina.",
+   "quote": "Valencia/València Por mil (‰) | 36,014 | 36,444 | 31,291 | 24,702 | 13,845",
+   "url": "https://www.ine.es/tnombres/formGeneral.do?vista=3",
+   "page": "INE, Nombres por provincia y década de nacimiento, nombre CONCEPCION, Valencia",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1611,
+   "text_es": "Benaguasil fue pueblo morisco hasta la expulsión de 1609, y hasta allí llegó la revuelta de aquel año. Se repobló con cartas de población: la primera el 9 de octubre de 1611, la segunda el 13 de abril de 1613, y en abril de 1614 se dieron poderes para repoblar Benaguasil, Paterna y la Pobla. Los apellidos de las familias de hoy, Castillo y Cervera incluidos, vienen muy probablemente de esos nuevos pobladores cristianos, llegados sobre todo del valle del Turia y de Aragón.",
+   "quote": "1613, abril 13. Segona de Benaguasil. / 1614, abril 24. Poders per a repoblar Benaguasil, Paterna, la Pobla de Be-",
+   "url": "https://puv.uv.es/documents/get/document/id/6528/62c._cartes_de_poblament_iii_cm.pdf",
+   "page": "Catálogo de cartas de poblament, Universitat de València",
+   "confidence": "PROBADO (las cartas) / HIPÓTESIS (que de ahí vengan estos dos apellidos)"
+  },
+  {
+   "year": 2025,
+   "text_es": "Comprobación hecha con los 266 municipios de la provincia de Valencia a la vez, mirando dónde NACIÓ la gente. Si se ordenan los pueblos por el más flojo de los dos apellidos (es decir, dónde hacen falta los dos a la vez), Benaguasil sale el primero de toda la provincia: CASTILLO 136 personas (16,37 por mil) y CERVERA 207 (24,91 por mil). Detrás van Chera (6 y 20 personas; es un pueblo de 500 vecinos), Vilamarxant (44 y 158), la Pobla de Vallbona (47 y 73) y Llíria (44 y 43). Requena queda el octavo y sin destacar (48 y 59 personas, 2,31 y 2,84 por mil). Benaguasil es además el que más gente tiene de los dos apellidos en números redondos, por detrás solo de la ciudad de València.",
+   "quote": "Benaguasil 136 / 16.37 (CASTILLO) | 207 / 24.91 (CERVERA) | min 16.37  —  Requena 48 / 2.31 | 59 / 2.84 | min 2.31",
+   "url": "https://www.ine.es/apellidos/formGeneral.do?vista=6",
+   "page": "INE, Apellidos por municipio de nacimiento; los 266 municipios de la provincia de Valencia (cmb8), apellidos CASTILLO y CERVERA (cmb6)",
+   "confidence": "PROBADO (el dato estadístico)"
+  }
+ ],
+ "photos": [
+  {
+   "file": "photos/n04/benaguasil_vista.jpg",
+   "title": "Benaguasil visto desde la Pobla de Vallbona",
+   "caption_es": "Benaguasil al atardecer, visto desde los campos de la Pobla de Vallbona. Es el pueblo del Camp de Túria donde, por los apellidos, lo más probable es que naciera Concepción Castillo Cervera, la abuela paterna de Carla, y su hermana Lina. Delante, la huerta de naranjos; detrás, el cerro con la ermita y las montañas por donde baja el río Turia.",
+   "year": "2017",
+   "place": "Benaguasil (Valencia, Camp de Túria)",
+   "author": "Enrique Íñiguez Rodríguez (Qoan)",
+   "license": "CC BY-SA 3.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Benaguasil._Vista_des_de_la_Pobla_de_Vallbona.jpg",
+   "quote": "Benaguasil. Vista des de la Pobla de Vallbona",
+   "note": "Foto de hoy, no de la familia. Sirve para enseñar el pueblo. Hay que citar al autor y la licencia."
+  }
+ ],
+ "sensitive": "(retirado de la copia pública: podía nombrar a personas vivas)",
+ "dead_ends": [
+  "DARA (archivos de Aragón, https://dara.aragon.es/opac/app/results/?q=%22Castillo+Cervera%22): 0 resultados. Control con 'Cervera' solo: 985 resultados, así que el buscador funciona y la ausencia es real.",
+  "BOE y Gaceta (www.boe.es): el proxy corta la conexión (ws_closed_mid_exchange) y el formulario de búsqueda contesta 'Los valores de búsqueda enviados son incorrectos'. No se ha podido buscar. Queda pendiente.",
+  "PARES, Portal de Archivos Españoles (pares.cultura.gob.es): 403. No se ha rodeado.",
+  "Biblioteca Virtual de Prensa Histórica (prensahistorica.mcu.es): 403.",
+  "Hemeroteca Digital de la BNE (hemerotecadigital.bne.es): 403.",
+  "Hemeroteca de La Vanguardia (hemeroteca.lavanguardia.com): 403.",
+  "Geneanet (es.geneanet.org) y Forebears (forebears.io): 403.",
+  "FamilySearch (www.familysearch.org): 403.",
+  "Biblioteca Valenciana Digital (bivaldi.gva.es): no responde.",
+  "raicesreinovalencia.com sí responde, pero sus bases de datos e índices parroquiales piden ser socio. Lo que se ve sin entrar no cubre Benaguasil.",
+  "Búsquedas abiertas de 'Castillo Cervera', 'Concepción Castillo Cervera' y 'Lina Castillo Cervera': ningún resultado pertinente. NO ENCONTRADO.",
+  "El catalogo de cartes de poblament de la Universitat de Valencia (volumen III) solo da la lista de cartas, con fecha y lugar; NO trae los nombres de los pobladores de Benaguasil. Buscando 'Cervera' y 'Castillo' en todo el PDF: 0 resultados. Asi que lo de que estos dos apellidos vengan de la repoblacion de 1611-1614 es solo una hipotesis razonable, no un dato.",
+  "Wikimedia Commons limita las descargas (429) cuando se piden varias seguidas; solo se ha podido bajar una foto de Benaguasil. En Category:Benaguasil hay mas (el Monument al Llaurador, el escudo, las Fallas de 2023)."
+ ],
+ "manual_visits": [
+  {
+   "url": "https://www.benaguasil.es/",
+   "why": "Arxiu Municipal de Benaguasil: padrones municipales de 1920-1950 y quintas. Ahí deberían salir las familias Castillo y Cervera casa por casa. Es lo primero que hay que pedir."
+  },
+  {
+   "url": "https://www.archivalencia.org/",
+   "why": "Archivo Diocesano de Valencia: guarda o cataloga los quinque libri (bautismos, matrimonios, defunciones) de la parroquia de Nuestra Señora de la Asunción de Benaguasil. Es donde estaría la partida de bautismo de Concepción y de Lina y la boda de sus padres, un Castillo con una Cervera."
+  },
+  {
+   "url": "https://www.familysearch.org/search/catalog/results?q.text=Benaguasil",
+   "why": "Catálogo de FamilySearch para Benaguasil: dice qué libros parroquiales están microfilmados y hasta qué año. Desde aquí da 403; hay que abrirlo a mano con cuenta propia."
+  },
+  {
+   "url": "https://www.boe.es/buscar/gazeta.php",
+   "why": "Buscar 'Castillo Cervera' en la Gaceta de Madrid y en el BOE (listas de maestros, oposiciones, indultos, pensiones). No se ha podido hacer desde aquí."
+  },
+  {
+   "url": "https://raicesreinovalencia.com/index.php/parroquias",
+   "why": "Raíces Reino de Valencia: índices parroquiales valencianos hechos por la asociación. Hace falta ser socio."
+  },
+  {
+   "url": "https://www.ine.es/apellidos/",
+   "why": "Para rehacer y comprobar las cifras: vista 'Apellidos por municipio de nacimiento', campo cmb6 = apellido, cmb8 = código de municipio (Benaguasil 46051, Requena 46213, Vilamarxant 46256)."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Category:Benaguasil",
+   "why": "Mas fotos libres de Benaguasil para la pagina: el Monument al Llaurador, el escudo del pueblo, las Fallas. No se han podido bajar todas por limite de descargas."
+  }
+ ]
+}

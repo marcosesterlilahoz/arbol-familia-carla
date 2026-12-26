@@ -1,0 +1,298 @@
+{
+ "question": "Origen, significado y geografia del apellido ARUS (tambien escrito Arus, Aruz, Aruss): de donde viene, que quiere decir y donde se concentra.",
+ "answer": "ARUS es un apellido catalan, raro y muy concentrado. En toda Espana lo llevan 255 personas como primer apellido y 259 como segundo (INE, censo anual). De esas 255, 206 estan en Cataluna (81%) y, dentro de Cataluna, 192 en la provincia de Barcelona: o sea, tres de cada cuatro Arus de Espana viven en la provincia de Barcelona. La comarca donde mas pesa el apellido es el VALLES OCCIDENTAL (79 personas, 0,08 por mil, posicion 1.560, el doble de densidad que la media catalana), seguida del Barcelones (41), el Baix Llobregat (26), el Maresme (18) y el Valles Oriental (14). SIGNIFICADO: la unica explicacion academica que hemos encontrado es la del Diccionari catala-valencia-balear (Alcover-Moll), que lo deriva 'probablement del cognom llati o barbar Arusius... o del cognom llati Aurusius'. Es decir, es un apellido que viene de un NOMBRE DE PERSONA antiguo, no de un pueblo ni de un oficio. Esto encaja con una comprobacion que hemos hecho: el Onomasticon Cataloniae de Coromines, que recoge los topónimos de todo el dominio catalan, NO tiene entrada 'Arus' (del vol. II pasa de ARROS a ARS); no hay, pues, ningun pueblo ni lugar llamado Arus del que pudiera salir el apellido. EN CONTRA DE UN ORIGEN ARAGONES: hemos revisado el listado completo de cabezas de casa del fogaje del Reino de Aragon de 1495 (52.710 vecinos, 1.414 localidades, 12 sobrecullidas) y no hay NI UN Arus; lo mas parecido son unos Guaruz/Garuz en Ribagorza, que es otro apellido distinto. LO QUE NO SABEMOS: no hemos encontrado ningun censo, fogatge ni padron de entre 1500 y 1900 que nombre familias Arus concretas, asi que no podemos decir de que pueblo salen los Arus de Carla. Las dos unicas pistas documentales con fecha son Ca n'Arus de Sant Quirze del Valles y los dos homonimos publicos (Rossend Arus i Arderiu, de Barcelona, y Joan Arus i Colomer, de Castellar del Valles), y ninguna es prueba de parentesco. ATENCION AL RESTO DEL EQUIPO: la geografia apunta con fuerza a la provincia de Barcelona, sobre todo Valles Occidental, Barcelones y Baix Llobregat; es ahi donde conviene buscar primero a Francisco ARUS RODRIGUEZ y a su padre.",
+ "text_es": "El apellido Arus es catalan y poco corriente: en toda Espana lo llevan solo unas 255 personas como primer apellido, y 206 de ellas viven en Cataluna, casi todas en la provincia de Barcelona. Donde mas pesa es en el Valles Occidental -el diccionario Alcover-Moll ya lo situaba hace casi un siglo en Castellar del Valles y en Barbera-, y despues en Barcelona ciudad, en el Baix Llobregat (Cornella, l'Hospitalet, Molins de Rei, el Papiol, Martorell) y en Mataro. De su significado, lo unico serio que se ha escrito es que probablemente venga de un nombre de persona latino, Arusius o Aurusius: no es el nombre de un pueblo ni de un oficio, sino el nombre de un antepasado lejanisimo que se quedo pegado a la familia. Lo hemos comprobado tambien por el otro lado: en el recuento de casas del Reino de Aragon de 1495, con 52.710 hogares de 1.414 pueblos, no hay ni un solo Arus, asi que el apellido no viene de alli. Lo que todavia no sabemos, y hay que decirlo claro, es de que pueblo salieron los Arus de Carla: eso no lo dicen las estadisticas, lo diran las partidas de bautismo, y es lo primero que habria que buscar.",
+ "people": [
+  {
+   "name": "Rossend Arus i Arderiu",
+   "birth": "Barcelona, 1844 (bpa.es) o 16-07-1845 (Gran Enciclopedia Catalana)",
+   "place": "Barcelona",
+   "trade": "Periodista y dramaturgo; gran maestre de la masoneria catalana (1886); fundador por testamento de la Biblioteca Publica Arus",
+   "relation_to": "",
+   "relation": "HOMONIMO - ningun parentesco conocido con la familia de Carla",
+   "label": "HOMONIMO",
+   "evidence": "Ficha de la Gran Enciclopedia Catalana y web oficial de la Biblioteca Publica Arus",
+   "against": "No hay absolutamente nada que lo relacione con los Arus de Carla; se incluye solo porque es el Arus mas conocido y alguien lo buscara",
+   "quote": "born in Barcelona in 1844 and died in 1891 ... he dictated [his will] in 1887, asking his heirs to 'found a public library in Barcelona'",
+   "url": "https://bpa.es/en/the-history-of-the-library/",
+   "page": "The history of the library",
+   "crop": ""
+  },
+  {
+   "name": "Joan Arus i Colomer",
+   "birth": "01-01-1891",
+   "place": "Castellar del Valles (Valles Occidental)",
+   "trade": "Poeta y ensayista",
+   "relation_to": "",
+   "relation": "HOMONIMO - ningun parentesco conocido con la familia de Carla",
+   "label": "HOMONIMO",
+   "evidence": "Gran Enciclopedia Catalana: nacido 1-1-1891 y muerto 17-5-1982 en Castellar del Valles; obras 'Cancons al vent' (1914), 'El llibre de les donzelles' (1917), 'Benaurança' (1926), 'Evolucio de la poesia catalana' (1922)",
+   "against": "Ningun vinculo probado con la familia de Carla. Lo unico interesante es que confirma que habia Arus en Castellar del Valles ya en el siglo XIX, que es la comarca donde el apellido mas pesa",
+   "quote": "Poeta i assagista. Castellar del Valles 1-1-1891 / Castellar del Valles 17-5-1982",
+   "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/joan-arus-i-colomer",
+   "page": "ficha GEC Joan Arus i Colomer",
+   "crop": ""
+  },
+  {
+   "name": "Valenti Almirall i Llozer y Antoni Farnes",
+   "birth": "",
+   "place": "Barcelona",
+   "trade": "Albaceas y herederos de confianza de Rossend Arus",
+   "relation_to": "Rossend Arus i Arderiu",
+   "relation": "albaceas (contexto del homonimo, no de la familia)",
+   "label": "PROBADO",
+   "evidence": "Web oficial de la Biblioteca Publica Arus",
+   "against": "",
+   "quote": "Valenti Almirall and Antoni Farnes were named his heirs and executors",
+   "url": "https://bpa.es/en/the-history-of-the-library/",
+   "page": "The history of the library",
+   "crop": ""
+  }
+ ],
+ "places": [
+  {
+   "place": "Provincia de Barcelona (conjunto)",
+   "province": "Barcelona",
+   "branch": "ARUS",
+   "label": "PROBADO",
+   "evidence": "Idescat 2025 (a partir del Censo anual de poblacion del INE): 192 personas con ARUS como primer apellido y 196 como segundo en la provincia de Barcelona, de un total catalan de 206 y 223. Es el 93% de los Arus catalanes y el 75% de los 255 de toda Espana",
+   "against": "Es dato de HOY, no de 1800: la industrializacion llevo gente a Barcelona desde toda Cataluna y Espana, asi que la concentracion actual puede exagerar el nucleo historico"
+  },
+  {
+   "place": "Valles Occidental (Castellar del Valles, Sant Quirze del Valles, Barbera, Sabadell, Terrassa...)",
+   "province": "Barcelona",
+   "branch": "ARUS",
+   "label": "PROBABLE (nucleo del apellido)",
+   "evidence": "Idescat 2025 por comarcas: Valles Occidental 79 personas, 0,08 por mil, posicion 1.560 del ranking comarcal: es la comarca donde el apellido es mas denso, mas del doble que la media catalana (0,03 por mil). Coincide con el DCVB, que ya hacia un siglo citaba 'St. Esteve de Castellar' (= Castellar del Valles) y 'Barbara', y con el poeta Joan Arus i Colomer, nacido en Castellar del Valles en 1891",
+   "against": "Idescat solo da la comarca, no el pueblo, y solo publica comarcas con 4 o mas personas; no hemos encontrado ningun padron historico que lo confirme pueblo a pueblo"
+  },
+  {
+   "place": "Barcelona ciudad / Barcelones",
+   "province": "Barcelona",
+   "branch": "ARUS",
+   "label": "PROBADO (presencia)",
+   "evidence": "Idescat 2025: Barcelones 41 primer apellido, 54 segundo. El DCVB abre su lista de localidades con 'Barc.' (Barcelona). Rossend Arus i Arderiu nacio en Barcelona en 1844",
+   "against": "La densidad en el Barcelones (0,02 por mil) es la MAS BAJA de las comarcas que lo tienen: hay muchos Arus en Barcelona porque hay mucha gente, no porque el apellido sea de alli"
+  },
+  {
+   "place": "Baix Llobregat (Cornella, l'Hospitalet, Molins de Rei, el Papiol, Martorell)",
+   "province": "Barcelona",
+   "branch": "ARUS",
+   "label": "PROBADO (presencia antigua)",
+   "evidence": "El DCVB cita expresamente Cornella, Hospitalet, Martorell, Molins de Rei y el Papiol. Idescat 2025: Baix Llobregat 26 primer apellido, 22 segundo (0,03 por mil). Existe ademas una casa llamada Ca n'Arus en l'Hospitalet de Llobregat, edificio de 1851",
+   "against": "El DCVB no fecha nada: su lista refleja donde habia Arus cuando se redacto (hacia 1930), no en el siglo XVI"
+  },
+  {
+   "place": "Mataro y el Maresme",
+   "province": "Barcelona",
+   "branch": "ARUS",
+   "label": "PROBADO (presencia)",
+   "evidence": "El DCVB cita 'Mataro'. Idescat 2025: Maresme 18 primer apellido (0,04 por mil), la segunda densidad mas alta tras el Valles Occidental",
+   "against": "Sin documentacion historica localizada"
+  },
+  {
+   "place": "La Vit / Lavit (Torrelavit) y el Alt Penedes",
+   "province": "Barcelona",
+   "branch": "ARUS",
+   "label": "PROBADO (presencia)",
+   "evidence": "El DCVB cita 'La Vit'. Idescat 2025: Alt Penedes 6 personas pero con 0,05 por mil, la tercera densidad mas alta de Cataluna, y el ambito Penedes aparece en posicion 3.937",
+   "against": "Son numeros muy pequenos: con 6 personas cualquier familia desplaza la estadistica"
+  },
+  {
+   "place": "Sant Feliu de Guixols",
+   "province": "Girona",
+   "branch": "ARUS",
+   "label": "PROBADO (presencia antigua)",
+   "evidence": "El DCVB cita 'St. Feliu de G.'. Idescat 2025 da Girona con solo 5 primer apellido y 13 segundo, y el Girones con 6 como segundo apellido",
+   "against": "Hoy el apellido casi ha desaparecido de Girona; parece una rama menor o emigrada"
+  },
+  {
+   "place": "Ca n'Arus, Sant Quirze del Valles",
+   "province": "Barcelona",
+   "branch": "topónimo con el apellido",
+   "label": "PROBABLE (la casa es antigua; el nombre Arus es moderno)",
+   "evidence": "Inventario del Patrimoni Cultural de la Diputacio de Barcelona: 'Casa documentada des de l'any 1483, es una de les masies mes antigues del municipi' y 'a partir de 1876 s'anomena Casa Vallhonrat o Arus'",
+   "against": "MUY IMPORTANTE: la casa es de 1483 pero solo se llama Arus DESDE 1876. No es, por tanto, una masia medieval de los Arus: el apellido llego a la casa en el siglo XIX, probablemente por matrimonio o compra. No sirve para decir que el apellido nace alli. Ademas no hemos podido abrir la ficha directamente (el servidor de la Diputacio respondio 503 / sin respuesta): el texto citado procede del extracto de buscador de esa misma URL y conviene confirmarlo a mano"
+  },
+  {
+   "place": "Reino de Aragon (descartado)",
+   "province": "Zaragoza, Huesca, Teruel",
+   "branch": "ARUS",
+   "label": "PROBADO EN NEGATIVO",
+   "evidence": "Revisado el listado integro de cabezas de casa del fogaje de 1495 (12 sobrecullidas: Zaragoza, Alcaniz, Montalban, Teruel-Albarracin, Daroca, Calatayud, Ainsa, Tarazona, Barbastro, Huesca, Jaca, Ribagorza), 1.414 localidades y 52.710 vecinos: cero coincidencias de 'Arus'",
+   "against": "El fogaje solo recoge al cabeza de casa, no a toda la poblacion, y muchos nombres van como 'Johan de X' o apodos ('La Ripola'), asi que un apellido muy raro podria esconderse. Aun asi, cero de 52.710 es un resultado muy claro"
+  }
+ ],
+ "facts": [
+  {
+   "year": 2025,
+   "text_es": "ARUS es un apellido raro: en toda Espana solo 255 personas lo llevan como primer apellido y 259 como segundo.",
+   "quote": "{\"Apellido\":\"ARUS\",\"Total1\":255.0,\"Porcentaje1\":0.005,\"Total2\":259.0,\"Porcentaje2\":0.005}",
+   "url": "https://www.ine.es/apellidos/widget?apellido=ARUS",
+   "page": "widget de apellidos del INE",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2025,
+   "text_es": "De esas 255 personas, 206 viven en Cataluna: el 81% de todos los Arus de Espana. En Cataluna ocupa el puesto 3.923 del ranking de apellidos.",
+   "quote": "Primer apellido: 206 personas, 0,03 por mil. Posicion: 3.923. Segundo apellido: 223 personas, 0,03 por mil",
+   "url": "https://www.idescat.cat/cognoms/?id=82765&lang=es",
+   "page": "ficha Idescat del cognom ARUS, 2025",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2025,
+   "text_es": "Dentro de Cataluna el apellido es casi solo de la provincia de Barcelona: 192 de los 206. En Girona hay 5, en Lleida 4 y en Tarragona 5.",
+   "quote": "Barcelona 3.223 | 192 | 0,03 | 196 | 0,03 ; Girona 8.147 | 5 ; Lleida 7.193 | 4 ; Tarragona 11.508 | 5 ; Total 3.923 | 206",
+   "url": "https://www.idescat.cat/cognoms/?geo=1&id=82765&lang=es",
+   "page": "Idescat, desglose por provincias (geo=1)",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2025,
+   "text_es": "La comarca donde el apellido Arus pesa mas es el Valles Occidental: 79 personas y 0,08 por mil, mas del doble de la media catalana. Luego van el Barcelones (41), el Baix Llobregat (26), el Maresme (18), el Valles Oriental (14), el Alt Penedes (6) y el Garraf (5).",
+   "quote": "Valles Occidental 1.560 | 79 | 0,08 | 69 | 0,07 ; Barcelones 4.786 | 41 ; Baix Llobregat 3.487 | 26 ; Maresme 3.252 | 18 ; Valles Oriental 3.008 | 14 ; Alt Penedes 2.699 | 6 ; Garraf 4.141 | 5",
+   "url": "https://www.idescat.cat/cognoms/?geo=3&id=82765&lang=es",
+   "page": "Idescat, desglose por comarcas (geo=3). Solo se muestran comarcas con 4 o mas personas",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1930,
+   "text_es": "El diccionario de referencia de la lengua catalana, el Alcover-Moll, recoge Arus como linaje existente en Barcelona, Barbera, Sant Esteve de Castellar (hoy Castellar del Valles), Cornella, l'Hospitalet, La Vit, Martorell, Mataro, Molins de Rei, el Papiol y Sant Feliu de Guixols.",
+   "quote": "ARUS Llin. existent a Barc., Barbara, St. Esteve de Castellar, Cornella, Hospitalet, La Vit, Martorell, Mataro, Molins de Rei, Papiol, St. Feliu de G., etc.",
+   "url": "https://dcvb.iec.cat/results.asp?Word=arus",
+   "page": "entrada ARUS del Diccionari catala-valencia-balear (Alcover-Moll)",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1930,
+   "text_es": "Sobre el significado, el Alcover-Moll dice que Arus viene probablemente de un nombre de persona latino: Arusius o Aurusius. Es decir, el apellido guarda el nombre de un antepasado lejanisimo, no el de un pueblo ni el de un oficio.",
+   "quote": "Etim.: probablement del cognom llati o barbar Arusius (cfr. Th. Ling. Lat. ii, 647) o del cognom llati Aurusius (cfr. ibid. 1520).",
+   "url": "https://dcvb.iec.cat/results.asp?Word=arus",
+   "page": "entrada ARUS, apartado Etim.",
+   "confidence": "PROBADO (es la hipotesis academica, prudente y bien fundada, pero sigue siendo una hipotesis etimologica)"
+  },
+  {
+   "year": 1997,
+   "text_es": "El Onomasticon Cataloniae de Joan Coromines, el gran repertorio de nombres de lugar catalanes, no tiene ninguna entrada 'Arus': del volumen II se pasa de ARROS a ARS y ARSEGUEL. No existe, pues, ningun pueblo ni paraje llamado Arus que explique el apellido.",
+   "quote": "Encabezados consecutivos de las paginas revisadas del vol. II: p251-252 ARROS, p253 ARS, p254 ARSEGUEL, p255 ARTANA. Ninguna mencion de 'Arus' en las paginas 248 a 268",
+   "url": "https://oncat.iec.cat/documents/II/253.pdf",
+   "page": "Onomasticon Cataloniae vol. II, paginas 248-268 (revisadas una a una)",
+   "confidence": "PROBADO EN NEGATIVO"
+  },
+  {
+   "year": 1495,
+   "text_es": "El apellido no viene de Aragon: en el fogaje del Reino de Aragon de 1495, que lista a los 52.710 cabezas de casa de 1.414 pueblos, no aparece ni un solo Arus.",
+   "quote": "Busqueda sobre el listado integro: 0 coincidencias de 'arus'. Lo mas cercano, 8 'Guaruz'/'Garuz' en Ribagorza (Besaurri, Buyelgas, Castellon de Sos, Chia, Graus), que es otro apellido",
+   "url": "https://sobrecullidas.com/data-grouped.json",
+   "page": "transcripcion completa del fogaje de 1495 publicada en sobrecullidas.com (datos.gob.es); edicion de referencia: A. Serrano Montalvo, 'La poblacion de Aragon segun el fogaje de 1495', Institucion Fernando el Catolico",
+   "confidence": "PROBADO EN NEGATIVO"
+  },
+  {
+   "year": 1876,
+   "text_es": "En Sant Quirze del Valles hay una masia llamada Ca n'Arus, documentada desde 1483 como casa, pero que solo se llama Arus a partir de 1876. Es un indicio bonito, no una prueba: el apellido llego a esa casa en el siglo XIX.",
+   "quote": "Casa documentada des de l'any 1483, es una de les masies mes antigues del municipi ... a partir de 1876 s'anomena Casa Vallhonrat o Arus",
+   "url": "https://patrimonicultural.diba.cat/print/pdf/node/99114",
+   "page": "Inventari del Patrimoni Cultural, Diputacio de Barcelona, ficha de Ca n'Arus (Sant Quirze del Valles)",
+   "confidence": "PROBABLE - la cita procede del extracto de buscador de esa URL; el servidor de la Diputacio no respondio y hay que confirmarla a mano"
+  },
+  {
+   "year": 1895,
+   "text_es": "Homonimo famoso, sin parentesco: Rossend Arus i Arderiu (Barcelona, 1844-1891), periodista y autor de teatro, dejo su fortuna para fundar una biblioteca publica. La Biblioteca Publica Arus abrio el 24 de marzo de 1895 y sigue abierta en el Passeig de Sant Joan, 26, de Barcelona.",
+   "quote": "the Arus Public Library opened on 24 March 1895 ... Passeig de Sant Joan, 26, 08010 Barcelona",
+   "url": "https://bpa.es/en/the-history-of-the-library/",
+   "page": "Biblioteca Publica Arus, 'The history of the library'",
+   "confidence": "PROBADO (como hecho publico). NO hay ningun parentesco demostrado con la familia de Carla"
+  },
+  {
+   "year": 1891,
+   "text_es": "Otro homonimo: el poeta Joan Arus i Colomer, nacido y muerto en Castellar del Valles (1891-1982). Tampoco consta parentesco, pero confirma que habia Arus en el Valles Occidental en el siglo XIX.",
+   "quote": "Joan Arus i Colomer. Poeta i assagista. Castellar del Valles, 1-1-1891 - Castellar del Valles, 17-5-1982",
+   "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/joan-arus-i-colomer",
+   "page": "Gran Enciclopedia Catalana",
+   "confidence": "PROBADO (como hecho publico). NO hay ningun parentesco demostrado"
+  },
+  {
+   "year": 0,
+   "text_es": "AVISO sobre las tiendas de heraldica: varias webs venden 'el escudo de armas del apellido Arus' con una historia inventada. Ni el Alcover-Moll ni el Onomasticon de Coromines, que son las fuentes serias, dan escudo ni casa solar a este apellido. No pagueis por un escudo.",
+   "quote": "",
+   "url": "",
+   "page": "",
+   "confidence": "ADVERTENCIA METODOLOGICA"
+  },
+  {
+   "year": 0,
+   "text_es": "TEXTO CORTO SOBRE LOS HOMONIMOS, por si se quiere poner en la pagina: Si buscais 'Arus' en internet os saldran dos personas: Rossend Arus, que dejo su dinero para abrir una biblioteca en Barcelona en 1895 y que sigue abierta con su nombre, y el poeta Joan Arus, de Castellar del Valles. No son parientes vuestros que sepamos; son simplemente los Arus que se hicieron un nombre. Os los contamos para que, cuando los encontreis, sepais que ya los hemos mirado.",
+   "quote": "",
+   "url": "",
+   "page": "",
+   "confidence": "REDACCION PARA LA PAGINA"
+  },
+  {
+   "year": 0,
+   "text_es": "El apellido Arus es catalan y poco corriente: en toda Espana lo llevan solo unas 255 personas como primer apellido, y 206 de ellas viven en Cataluna, casi todas en la provincia de Barcelona. Donde mas pesa es en el Valles Occidental -el diccionario Alcover-Moll ya lo situaba hace casi un siglo en Castellar del Valles y Barbera-, y despues en Barcelona ciudad, en el Baix Llobregat (Cornella, l'Hospitalet, Molins de Rei, el Papiol, Martorell) y en Mataro. De su significado, lo unico serio que se ha escrito es que probablemente venga de un nombre de persona latino, Arusius o Aurusius: no es el nombre de un pueblo ni de un oficio, sino el nombre de un antepasado lejanisimo que se quedo pegado a la familia. Lo hemos comprobado tambien por el otro lado: en el recuento de casas del Reino de Aragon de 1495, con 52.710 hogares de 1.414 pueblos, no hay ni un solo Arus, asi que el apellido no viene de alli. Lo que todavia no sabemos, y hay que decirlo claro, es de que pueblo salieron los Arus de Carla: eso no lo dicen las estadisticas, lo diran las partidas de bautismo, y es lo primero que habria que buscar.",
+   "quote": "",
+   "url": "",
+   "page": "",
+   "confidence": "TEXTO PARA LA PAGINA 'De donde venimos'"
+  }
+ ],
+ "photos": [],
+ "sensitive": [],
+ "dead_ends": [
+  {
+   "que": "INE, desglose por provincia de nacimiento y de residencia",
+   "detalle": "El widget https://www.ine.es/apellidos/widget?apellido=ARUS solo devuelve el total nacional (255/259) y no acepta parametros de provincia (&provincia=08, &prov=08, &tipo=... devuelven siempre lo mismo). El endpoint /apellidos/widgetProvincia da 404. El desglose provincial del INE solo se ve en la aplicacion interactiva. Resuelto por otra via: Idescat da el desglose por provincia, comarca y ambito de Cataluna, que es donde esta el 81% del apellido"
+  },
+  {
+   "que": "Inventari del Patrimoni Cultural de la Diputacio de Barcelona (Ca n'Arus)",
+   "detalle": "https://patrimonicultural.diba.cat/print/pdf/node/99114 y /element/ca-n-arus devolvieron 503 Service Unavailable y despues ninguna respuesta (HTTP 000). No se ha insistido. Las citas de esa ficha proceden del extracto del buscador y hay que verificarlas a mano"
+  },
+  {
+   "que": "Geneanet, ficha del apellido ARUS",
+   "detalle": "https://es.geneanet.org/apellidos/ARUS devolvio 403 Forbidden. Respetado, no se ha rodeado. Tampoco seria fuente academica: es contenido de usuarios"
+  },
+  {
+   "que": "Buscador del Onomasticon Cataloniae",
+   "detalle": "https://oncat.iec.cat/oncat.asp?txtEntrada=Arus devuelve 404; el sitio actual es un WordPress sin buscador accesible. Resuelto descargando y leyendo una a una las paginas 248-268 del volumen II en PDF (si tienen capa de texto), que cubren el tramo alfabetico ARO-ATALITX"
+  },
+  {
+   "que": "Fogatges catalanes de 1497 y 1553",
+   "detalle": "NO existe, hasta donde hemos visto, ninguna base de datos publica y consultable de los fogatges catalanes equivalente a la del fogaje aragones de 1495. Hay estudios que los explotan estadisticamente (Valls Figols; Jorda Sanchez, Valls Figols y Pujadas-Mora, 'Apellidos y migraciones. Estudio a traves de los fogatges catalanes de 1497 y 1553', ddd.uab.cat/record/166318) pero no publican el listado nominal. La edicion de referencia es la de Josep Iglesies, en papel. NO hemos podido comprobar si hay Arus en 1497 ni en 1553: queda pendiente"
+  },
+  {
+   "que": "Familias Arus documentadas entre 1500 y 1900",
+   "detalle": "RESULTADO NEGATIVO HONESTO: no hemos encontrado ningun censo, padron o fogatge de ese periodo que nombre a una familia Arus concreta. Las unicas referencias con fecha son Ca n'Arus de Sant Quirze (nombre desde 1876), Rossend Arus (Barcelona, 1844) y Joan Arus (Castellar del Valles, 1891). La lista del Alcover-Moll refleja donde habia Arus hacia 1930, no antes"
+  },
+  {
+   "que": "Variantes Aruz, Aruss, Arrus",
+   "detalle": "No hemos encontrado ninguna fuente que documente estas grafias como variantes historicas reales del apellido. En el fogaje aragones de 1495 'Aruz' solo aparece dentro de Guaruz/Garuz, que es otro apellido. Conviene no dar por hecho que son variantes de Arus"
+  }
+ ],
+ "manual_visits": [
+  {
+   "url": "https://www.ine.es/apellidos/",
+   "why": "Para ver el mapa de ARUS por provincia de NACIMIENTO y de RESIDENCIA, que es lo que mas nos interesa (la provincia de nacimiento desenreda la emigracion a Barcelona). La aplicacion interactiva lo da, pero el widget que se puede consultar por programa no. Son dos clics"
+  },
+  {
+   "url": "https://patrimonicultural.diba.cat/print/pdf/node/99114",
+   "why": "Ficha de Ca n'Arus, Sant Quirze del Valles. El servidor no nos respondio (503). Hay que confirmar a mano la frase clave: 'Casa documentada des de l'any 1483' y 'a partir de 1876 s'anomena Casa Vallhonrat o Arus'"
+  },
+  {
+   "url": "https://ddd.uab.cat/record/166318",
+   "why": "'Apellidos y migraciones. Estudio a traves de los fogatges catalanes de 1497 y 1553' (Jorda Sanchez, Valls Figols, Pujadas-Mora). Merece una lectura por si sus tablas o mapas nombran Arus; es la unica via razonable a los fogatges catalanes sin ir al archivo"
+  },
+  {
+   "url": "https://arxiusenlinia.cultura.gencat.cat/",
+   "why": "Arxius en Linia de la Generalitat: buscar 'Arus' en los fondos del Arxiu Comarcal del Valles Occidental (Sabadell) y del Arxiu Historic de Protocols de Barcelona, con las grafias Arus, Arrus y Aruc. Es el paso siguiente natural para datar el apellido antes de 1800"
+  },
+  {
+   "url": "https://www.castellarvalles.cat/",
+   "why": "El Arxiu Municipal de Castellar del Valles amplio su fondo con documentos demograficos del siglo XIV a la primera mitad del XIX. Castellar es el pueblo que mas veces aparece en nuestras pistas (Alcover-Moll + el poeta Joan Arus): es donde mas probabilidades hay de encontrar Arus antiguos"
+  },
+  {
+   "url": "https://bpa.es/",
+   "why": "Biblioteca Publica Arus, Passeig de Sant Joan 26, Barcelona. Solo por gusto: si algun dia Carla pasa por Barcelona, es la biblioteca que lleva su apellido. No hay parentesco, pero la foto en la puerta vale la pena"
+  }
+ ]
+}
