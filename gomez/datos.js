@@ -4689,42 +4689,6 @@ const F={
    "k": "La España de entonces"
   },
   {
-   "f": "e17",
-   "t": "Un vaquero junto a dos bueyes",
-   "c": "Un vaquero extremeño, con el zurrón al hombro, junto a su pareja de bueyes. Provincia de Cáceres, primer tercio del siglo XX.",
-   "y": "entre 1900 y 1930",
-   "a": "Antonio González Martín-Gamero (1880-1949)",
-   "u": "https://www.europeana.eu/es/item/1041/https___hispana_mcu_es_lod_oai_archivos_dip_caceres_es_00113321_ent0",
-   "k": "La España de entonces"
-  },
-  {
-   "f": "e18",
-   "t": "Un herrador toca la dulzaina",
-   "c": "Un herrador deja un momento el trabajo y toca la dulzaina en el campo, con una vaca detrás. Provincia de Cáceres, primer tercio del siglo XX.",
-   "y": "entre 1900 y 1930",
-   "a": "Antonio González Martín-Gamero (1880-1949)",
-   "u": "https://www.europeana.eu/es/item/1041/https___hispana_mcu_es_lod_oai_archivos_dip_caceres_es_00113406_ent0",
-   "k": "La España de entonces"
-  },
-  {
-   "f": "e19",
-   "t": "Mujeres con cántaros cerca",
-   "c": "Una mujer y una niña descansan con los cántaros sobre el pretil, cerca del pozo. Provincia de Cáceres, primer tercio del siglo XX.",
-   "y": "entre 1900 y 1930",
-   "a": "Antonio González Martín-Gamero (1880-1949)",
-   "u": "https://www.europeana.eu/es/item/1041/https___hispana_mcu_es_lod_oai_archivos_dip_caceres_es_00113295_ent0",
-   "k": "La España de entonces"
-  },
-  {
-   "f": "e20",
-   "t": "Dos pastores junto a un macho",
-   "c": "Dos pastores jóvenes, con la cayada y el zurrón, junto a un macho cabrío. Provincia de Cáceres, primer tercio del siglo XX.",
-   "y": "entre 1900 y 1930",
-   "a": "Antonio González Martín-Gamero (1880-1949)",
-   "u": "https://www.europeana.eu/es/item/1041/https___hispana_mcu_es_lod_oai_archivos_dip_caceres_es_00113455_ent0",
-   "k": "La España de entonces"
-  },
-  {
    "f": "e21",
    "t": "Sant Mateu. Bodega Cooperativa",
    "c": "Carros tirados por mulas esperan su turno, cargados de uva, a la puerta de la bodega cooperativa de Sant Mateu (Castellón) en tiempo de vendimia.",
@@ -4882,7 +4846,7 @@ const F={
    "t": "Barracas en la Huerta, Ruzafa",
    "c": "Postal coloreada de una barraca de la huerta de Ruzafa, en Valencia, bajo un árbol grande. De las que se mandaban por correo a los parientes.",
    "y": "[entre 1900 y 1950?]",
-   "a": "sin autor en la ficha (postal editada en Valencia), dominio",
+   "a": "Dominio público",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=12424",
    "k": "La huerta"
   },
@@ -4909,7 +4873,7 @@ const F={
    "t": "Tribunal de las Aguas : Valencia",
    "c": "El Tribunal de las Aguas reunido a la puerta de los Apóstoles de la catedral de Valencia. Allí se juzgaban, de palabra y en valenciano, los pleitos por los turnos de riego de las acequias de la huerta.",
    "y": "Sin fecha",
-   "a": "sin autor en la ficha (postal núm. 38), dominio",
+   "a": "Dominio público",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=9166",
    "k": "La huerta"
   },
@@ -4927,7 +4891,7 @@ const F={
    "t": "Requena, Benaguacil y la raya de Castilla, en el mapa de Tomas Lopez",
    "c": "Una franja del gran mapa del Reyno de Valencia que grabo Tomas Lopez en 1788. A la izquierda, fuera del reino, Utiel y Requena; a la derecha, dentro, Benaguacil y la Puebla de Benaguacil, Liria y Valencia con su Albufera. Y en medio, escrito con letra fina sobre el camino de Madrid, el detalle que lo explica todo: 'Mojon divisorio de Castilla y Valencia'.",
    "y": "1788",
-   "a": "«Public domain» (plantillas PD-old-100-expired y CC-PD-Mark",
+   "a": "Dominio público",
    "u": "https://commons.wikimedia.org/wiki/File:(Composite_map)_Mapa_geografico_del_reyno_de_Valencia_-_dividido_en_sus_trece_Gobernaciones_o_Partidos_..._Por_Don_Thomas_(IA_dr_composite-map-mapa-geografico-del-reyno-de-valencia-dividido-en-sus-tre-11510110).jpg",
    "k": "Mapas antiguos"
   },
@@ -4936,7 +4900,7 @@ const F={
    "t": "El Reyno de Valencia dividido en sus dos goviernos, 1752 (segun",
    "c": "Un mapa de 1752 que mira al oeste en vez de al norte, asi que la costa queda abajo y el mar a los pies. En la cartela hay dos galeones, una serpiente marina y un triton con tridente. Si se busca despacio aparecen los dos pueblos: 'Requena' bajo la palabra CASTILLA, y 'Benaguacil' en la huerta, al lado de Benisanos y de Liria.",
    "y": "1752",
-   "a": "«Public domain» (PD-old-100-expired y PD-scan en la ficha",
+   "a": "Dominio público",
    "u": "https://commons.wikimedia.org/wiki/File:El_reyno_de_Valencia_dividido_en_sus_dos_goviernos_(1752).jpg",
    "k": "Mapas antiguos"
   },
@@ -4954,7 +4918,7 @@ const F={
    "t": "Requena en la primera edicion del Mapa Topografico Nacional 1:50.000",
    "c": "Requena vista desde arriba a mitad del siglo XX. En verde, la huerta larga y estrecha que va siguiendo el rio; en rojo, el caserio y la carretera de Madrid a Valencia que pasa por debajo del pueblo; y alrededor, nombres que llevan siglos ahi: Fuencaliente, El Regajo, la Fuente de Flores, el Capote, San Blas, Casa Blanca.",
    "y": "1951 (hoja 720 'Requena'; hay",
-   "a": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN')",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "",
    "k": "Mapas antiguos"
   },
@@ -4963,7 +4927,7 @@ const F={
    "t": "Minuta cartografica de la hoja 695 (Liria)",
    "c": "La minuta: el borrador dibujado a mano del que luego salio el mapa impreso. Esta en tinta sepia y verde, sin colores chillones, y se lee todavia mejor: 'Acequia de Benaguacil', 'Marjal', 'Montiel', 'Villamarchante', 'Els Cremants'. Tiene el aire de un cuaderno de campo.",
    "y": "1950 (ano de edicion de la min",
-   "a": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN'",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "",
    "k": "Mapas antiguos"
   },
@@ -4972,7 +4936,7 @@ const F={
    "t": "Minuta cartografica de la hoja 720",
    "c": "La version a mano de la hoja de Requena, en sepia y verde. Los mismos caminos y las mismas casas que el mapa impreso, pero con letra de pluma.",
    "y": "1950 (ano de edicion de la min",
-   "a": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN'",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "",
    "k": "Mapas antiguos"
   },
@@ -4981,7 +4945,7 @@ const F={
    "t": "Mapa geografico del Reyno de Valencia, dividido en sus trece",
    "c": "El mapa entero de Tomas Lopez, de 1788, coloreado a mano: el reino en vertical con el Mediterraneo a un lado, una cartela con lazos y guirnaldas, un mapa pequeno de la huerta de Valencia en una esquina y, a la derecha, la lista impresa de todos los curas y conventos del reino.",
    "y": "1788",
-   "a": "«Public domain» (PD-old-100-expired, CC-PD-Mark)",
+   "a": "Dominio público",
    "u": "https://commons.wikimedia.org/wiki/File:(Composite_map)_Mapa_geografico_del_reyno_de_Valencia_-_dividido_en_sus_trece_Gobernaciones_o_Partidos_..._Por_Don_Thomas_(IA_dr_composite-map-mapa-geografico-del-reyno-de-valencia-dividido-en-sus-tre-11510110).jpg",
    "k": "Mapas antiguos"
   },
@@ -5202,29 +5166,11 @@ const F={
    "k": "El vino y la vendimia"
   },
   {
-   "f": "bv15",
-   "t": "Grup de gent al portal de l'esglesia gòtica de Requena, 31.12.1955",
-   "c": "Un grupo de personas posando en la portada gótica de la iglesia de El Salvador de Requena, el último día de 1955. Se ve entera la piedra labrada con sus santos.",
-   "y": "1955 (31 de diciembre de 1955 en la ficha del primero)",
-   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
-   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/pauvila/id/176",
-   "k": "Desde el aire, 1956"
-  },
-  {
-   "f": "bv16",
-   "t": "Grup de gent davant del castell",
-   "c": "Gente delante del castillo de Requena en 1955, con el paredón y las almenas de la fortaleza por encima.",
-   "y": "1955 (31 de diciembre de 1955 en la ficha del primero)",
-   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
-   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/pauvila/id/703",
-   "k": "Desde el aire, 1956"
-  },
-  {
    "f": "bv22",
    "t": "Utiel desde el aire, 1956-57",
    "c": "Utiel en 1956, con la plaza, la iglesia y las bodegas, y las viñas empezando nada más salir del pueblo.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -5233,7 +5179,7 @@ const F={
    "t": "Requena desde el aire, vuelo americano de 1956-57",
    "c": "Requena en 1956: se distingue La Villa, el barrio antiguo en alto, y el ensanche nuevo alrededor, con la carretera de Madrid cruzando el pueblo.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -5242,7 +5188,7 @@ const F={
    "t": "Camporrobles desde el aire, 1956-57",
    "c": "Camporrobles en 1956, un pueblo de viña en medio de la llanura, con la vía del tren pasando al lado.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -5251,7 +5197,7 @@ const F={
    "t": "Venta del Moro desde el aire, 1956-57",
    "c": "Venta del Moro en 1956, con sus casas blancas y los bancales trabajados hasta el borde del barranco.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -5260,7 +5206,7 @@ const F={
    "t": "Villar del Arzobispo desde el aire, 1956-57",
    "c": "El Villar del Arzobispo en 1956, en la Serranía, con el pueblo recogido y los campos en terrazas.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -5269,7 +5215,7 @@ const F={
    "t": "Chera desde el aire, 1956-57",
    "c": "Chera en 1956, metida en el valle entre montes, junto al río.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -5278,7 +5224,7 @@ const F={
    "t": "Siete Aguas desde el aire, 1956-57",
    "c": "Siete Aguas en 1956, en el paso de la carretera de Madrid a Valencia, con los bancales subiendo por la ladera.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -5287,7 +5233,7 @@ const F={
    "t": "Bétera desde el aire, 1956-57",
    "c": "Bétera en 1956, con su castillo-palacio y el pueblo rodeado de naranjos.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -5296,7 +5242,7 @@ const F={
    "t": "Los viñedos de Requena desde el aire, 1956-57",
    "c": "El campo de Requena en 1956: kilómetros de viña en líneas, con alguna casa de labor suelta. De aquí salía el vino que daba de comer al pueblo.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -5305,7 +5251,7 @@ const F={
    "t": "Requena en el primer Mapa Topográfico Nacional 1:50.000",
    "c": "El término de Requena en el mapa antiguo del Instituto Geográfico: el pueblo en rojo y, alrededor, los nombres de todas las casas, aldeas y parajes, escritos a mano. Sirve para situar los apellidos que salen en los padrones.",
    "y": "primera edición del mapa (hoja levantada entre finales del siglo XIX y mediados del XX)",
-   "a": "CC BY 4.0 ign.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://www.ign.es/wms/primera-edicion-mtn",
    "k": "Desde el aire, 1956"
   },
@@ -5314,7 +5260,7 @@ const F={
    "t": "Utiel en el primer Mapa Topográfico Nacional 1:50.000",
    "c": "Utiel en el mapa antiguo, con la vía del tren, las bodegas y las partidas de viña nombradas una a una.",
    "y": "primera edición del mapa (hoja levantada entre finales del siglo XIX y mediados del XX)",
-   "a": "CC BY 4.0 ign.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://www.ign.es/wms/primera-edicion-mtn",
    "k": "Desde el aire, 1956"
   },
@@ -5323,7 +5269,7 @@ const F={
    "t": "Requena, hoja 1:25.000 de la primera",
    "c": "El pueblo de Requena con mucho detalle: las calles de La Villa, el ensanche, la estación y las casas de campo de alrededor.",
    "y": "primera edición del mapa (hoja levantada entre finales del siglo XIX y mediados del XX)",
-   "a": "CC BY 4.0 ign.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://www.ign.es/wms/primera-edicion-mtn",
    "k": "Desde el aire, 1956"
   },
@@ -5332,7 +5278,7 @@ const F={
    "t": "Campo Arcís desde el aire, 1956-57",
    "c": "Campo Arcís, la aldea más grande de Requena, en 1956: una sola calle larga con las casas a los lados y la viña empezando en la última puerta.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -5341,7 +5287,7 @@ const F={
    "t": "El Rebollar desde el aire, 1956-57",
    "c": "El Rebollar, aldea de Requena, en 1956, con la vía del tren pasando por detrás de las casas.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -5350,7 +5296,7 @@ const F={
    "t": "San Antonio de Requena desde el aire, 1956-57",
    "c": "San Antonio, aldea de Requena, en 1956, rodeada de huertos y de viña.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -5359,7 +5305,7 @@ const F={
    "t": "Hortunas desde el aire, 1956-57",
    "c": "Hortunas, en el valle del río Magro, en 1956: casas sueltas y bancales estrechos pegados al río.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -5368,7 +5314,7 @@ const F={
    "t": "Fuente Podrida y la hoz del Cabriel desde el aire, 1956-57",
    "c": "La hoz del río Cabriel en Fuente Podrida, en 1956, con el balneario junto al agua. Es el mismo sitio que sale en las seis postales antiguas del balneario que hay en la Biblioteca Valenciana.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -5377,7 +5323,7 @@ const F={
    "t": "Casas del Río desde el aire, 1956-57",
    "c": "Casas del Río, la aldea de Requena a la orilla del Cabriel, en 1956, con sus huertecillos verdes contra el monte pelado.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -5386,7 +5332,7 @@ const F={
    "t": "Utiel, hoja 1:25.000 de la primera",
    "c": "Utiel en el mapa antiguo, con la estación, las bodegas y los caminos de las viñas.",
    "y": "primera edición del Mapa Topográfico",
-   "a": "CC BY 4.0 ign.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://www.ign.es/wms/primera-edicion-mtn",
    "k": "Desde el aire, 1956"
   },
@@ -5395,7 +5341,7 @@ const F={
    "t": "Las aldeas de Requena en el MTN 1:50.000",
    "c": "El sur del término de Requena en el mapa antiguo: Campo Arcís, San Antonio, Hortunas y decenas de casas de labor con su nombre. Un mapa así sirve para seguir dónde vivía cada casa.",
    "y": "primera edición del Mapa Topográfico",
-   "a": "CC BY 4.0 ign.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://www.ign.es/wms/primera-edicion-mtn",
    "k": "Desde el aire, 1956"
   },
@@ -5413,7 +5359,7 @@ const F={
    "t": "La Portera desde el aire, 1956-57",
    "c": "La Portera, aldea de Requena, en 1956: la calle principal, la iglesia y los campos de viña y cereal alrededor.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -5422,7 +5368,7 @@ const F={
    "t": "Los Duques desde el aire, 1956-57",
    "c": "Los Duques, aldea de Requena, en 1956, un puñado de casas en medio de los bancales.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -5431,7 +5377,7 @@ const F={
    "t": "Los Isidros desde el aire, 1956-57",
    "c": "Los Isidros, aldea de Requena, en 1956, junto a la rambla y con la viña hasta la puerta.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   }

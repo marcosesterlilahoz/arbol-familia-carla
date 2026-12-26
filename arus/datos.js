@@ -3673,42 +3673,6 @@ const F={
    "k": "La España de entonces"
   },
   {
-   "f": "e17",
-   "t": "Un vaquero junto a dos bueyes",
-   "c": "Un vaquero extremeño, con el zurrón al hombro, junto a su pareja de bueyes. Provincia de Cáceres, primer tercio del siglo XX.",
-   "y": "entre 1900 y 1930",
-   "a": "Antonio González Martín-Gamero (1880-1949)",
-   "u": "https://www.europeana.eu/es/item/1041/https___hispana_mcu_es_lod_oai_archivos_dip_caceres_es_00113321_ent0",
-   "k": "La España de entonces"
-  },
-  {
-   "f": "e18",
-   "t": "Un herrador toca la dulzaina",
-   "c": "Un herrador deja un momento el trabajo y toca la dulzaina en el campo, con una vaca detrás. Provincia de Cáceres, primer tercio del siglo XX.",
-   "y": "entre 1900 y 1930",
-   "a": "Antonio González Martín-Gamero (1880-1949)",
-   "u": "https://www.europeana.eu/es/item/1041/https___hispana_mcu_es_lod_oai_archivos_dip_caceres_es_00113406_ent0",
-   "k": "La España de entonces"
-  },
-  {
-   "f": "e19",
-   "t": "Mujeres con cántaros cerca",
-   "c": "Una mujer y una niña descansan con los cántaros sobre el pretil, cerca del pozo. Provincia de Cáceres, primer tercio del siglo XX.",
-   "y": "entre 1900 y 1930",
-   "a": "Antonio González Martín-Gamero (1880-1949)",
-   "u": "https://www.europeana.eu/es/item/1041/https___hispana_mcu_es_lod_oai_archivos_dip_caceres_es_00113295_ent0",
-   "k": "La España de entonces"
-  },
-  {
-   "f": "e20",
-   "t": "Dos pastores junto a un macho",
-   "c": "Dos pastores jóvenes, con la cayada y el zurrón, junto a un macho cabrío. Provincia de Cáceres, primer tercio del siglo XX.",
-   "y": "entre 1900 y 1930",
-   "a": "Antonio González Martín-Gamero (1880-1949)",
-   "u": "https://www.europeana.eu/es/item/1041/https___hispana_mcu_es_lod_oai_archivos_dip_caceres_es_00113455_ent0",
-   "k": "La España de entonces"
-  },
-  {
    "f": "e23",
    "t": "[Romería]",
    "c": "Una fila de romeros sube por el camino de la montaña hacia la ermita encajada en la roca. Provincia de Castellón, años cincuenta.",
@@ -3947,7 +3911,7 @@ const F={
    "t": "Barracas en la Huerta, Ruzafa",
    "c": "Postal coloreada de una barraca de la huerta de Ruzafa, en Valencia, bajo un árbol grande. De las que se mandaban por correo a los parientes.",
    "y": "[entre 1900 y 1950?]",
-   "a": "sin autor en la ficha (postal editada en Valencia), dominio",
+   "a": "Dominio público",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=12424",
    "k": "La huerta"
   },
@@ -3974,7 +3938,7 @@ const F={
    "t": "Tribunal de las Aguas : Valencia",
    "c": "El Tribunal de las Aguas reunido a la puerta de los Apóstoles de la catedral de Valencia. Allí se juzgaban, de palabra y en valenciano, los pleitos por los turnos de riego de las acequias de la huerta.",
    "y": "Sin fecha",
-   "a": "sin autor en la ficha (postal núm. 38), dominio",
+   "a": "Dominio público",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=9166",
    "k": "La huerta"
   },
@@ -3983,7 +3947,7 @@ const F={
    "t": "Façana de l'Hostal d'en Roca amb",
    "c": "La plaza del Hostal d'en Roca en Molins de Rei, hacia 1928. Un hombre con gorra cruza la plaza vacía a media mañana; al fondo, la montaña. Así era el centro del pueblo cuando los Arús eran muchos en esta comarca.",
    "y": "[hacia 1928]",
-   "a": "Gallardo i Garriga, Antoni, 1889-1943",
+   "a": "Gallardo i Garriga, Antoni, 1889-1943. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/afcecemc/id/4059",
    "k": "El Vallès y el Llobregat"
   },
@@ -3992,7 +3956,7 @@ const F={
    "t": "Algunes persones participants d'una processó davant d'un porxo guarnit",
    "c": "Fiesta mayor en Sant Bartomeu de la Quadra, el barrio de montaña de Molins de Rei, en 1908. La calle está adornada con guirnaldas y palmas, y la gente ha salido con la ropa de los domingos; una niña con abrigo largo mira a la cámara.",
    "y": "1908",
-   "a": "Bordas i Altarriba, Frederic",
+   "a": "Bordas i Altarriba, Frederic. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/afceccf/id/12257",
    "k": "El Vallès y el Llobregat"
   },
@@ -4001,35 +3965,8 @@ const F={
    "t": "Pont de Molins de Rei",
    "c": "El puente de Molins de Rei sobre el Llobregat, en 1917. Un puente largo y bajo de piedra, con el río casi seco y los cantos rodados al descubierto: así se cruzaba el Llobregat para ir al Vallès.",
    "y": "1917",
-   "a": "Salvany i Blanch, Josep, 1866-1929",
+   "a": "Salvany i Blanch, Josep, 1866-1929. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/bcsalvany/id/4250",
-   "k": "El Vallès y el Llobregat"
-  },
-  {
-   "f": "vl04",
-   "t": "El Pont de Carles III de Molins de Rei, construït entre 1763 i 1767",
-   "c": "El puente de Carlos III de Molins de Rei, el de los quince arcos. Se levantó entre 1763 y 1767 y lo derribaron en 1971, así que esta imagen enseña algo que ya no existe.",
-   "y": "[entre 1915 y 1936]",
-   "a": "Estasen i Pla, Lluís, 1890-1947",
-   "u": "https://mdc.csuc.cat/digital/collection/afcecag/id/39342",
-   "k": "El Vallès y el Llobregat"
-  },
-  {
-   "f": "vl05",
-   "t": "Un home estampant teles a la fàbrica d'estampació tèxtil",
-   "c": "Dentro de la fábrica de estampados de Ripollet, en 1922: las mesas largas donde se estampaban las telas a mano, la luz entrando por las ventanas y la viguería de madera. Una nave de trabajo de las de antes.",
-   "y": "1922",
-   "a": "Flaquer i Barrera, Rossend, 1873-1947",
-   "u": "https://mdc.csuc.cat/digital/collection/afcecag/id/6573",
-   "k": "El Vallès y el Llobregat"
-  },
-  {
-   "f": "vl06",
-   "t": "Pati de la fàbrica d'estampació tèxtil",
-   "c": "El patio de la fábrica de estampados de Ripollet en 1922, con las telas recién teñidas puestas a secar en hileras al sol.",
-   "y": "1922",
-   "a": "Flaquer i Barrera, Rossend, 1873-1947",
-   "u": "https://mdc.csuc.cat/digital/collection/afcecag/id/6647",
    "k": "El Vallès y el Llobregat"
   },
   {
@@ -4037,17 +3974,8 @@ const F={
    "t": "Pont i església de Ripollet",
    "c": "El puente de Ripollet en 1912, con tres personas asomadas al pretil y el campanario de la iglesia detrás.",
    "y": "1912",
-   "a": "Salvany i Blanch, Josep, 1866-1929",
+   "a": "Salvany i Blanch, Josep, 1866-1929. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/bcsalvany/id/542",
-   "k": "El Vallès y el Llobregat"
-  },
-  {
-   "f": "vl08",
-   "t": "Visita a la nau de la fàbrica Uralita a Cerdanyola",
-   "c": "La nave de la fábrica Uralita de Cerdanyola del Vallès el 2 de marzo de 1919, llena de máquinas y de hombres trabajando bajo los ventanales. Era la gran fábrica del pueblo.",
-   "y": "1919-03-02",
-   "a": "Izard i Llonch, Arnau, 1897-1993",
-   "u": "https://mdc.csuc.cat/digital/collection/afceccf/id/24894",
    "k": "El Vallès y el Llobregat"
   },
   {
@@ -4055,7 +3983,7 @@ const F={
    "t": "Dona portant galledes entrant",
    "c": "Una mujer entrando por el portal de una masía de Cerdanyola con un cubo en cada mano. La foto está hecha desde dentro, a contraluz, y se ven la silla y la escoba del zaguán.",
    "y": "[entre 1914 y 1936]",
-   "a": "Ricart i Baguer, Narcís",
+   "a": "Ricart i Baguer, Narcís. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/afcecemc/id/1905",
    "k": "El Vallès y el Llobregat"
   },
@@ -4064,7 +3992,7 @@ const F={
    "t": "Filant al molí de Can Calopa",
    "c": "Hilando en el molino de Can Calopa, en Rubí, en 1919. Una mujer mayor con pañuelo en la cabeza sostiene la rueca, y a sus pies un gato se estira al sol.",
    "y": "1919",
-   "a": "Salvany i Blanch, Josep, 1866-1929",
+   "a": "Salvany i Blanch, Josep, 1866-1929. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/bcsalvany/id/5786",
    "k": "El Vallès y el Llobregat"
   },
@@ -4073,7 +4001,7 @@ const F={
    "t": "Nois al pont de les Fonts de Rubí",
    "c": "Tres jóvenes en el lecho seco de la riera, bajo el puente de les Fonts de Rubí, en 1922.",
    "y": "1922",
-   "a": "Salvany i Blanch, Josep, 1866-1929",
+   "a": "Salvany i Blanch, Josep, 1866-1929. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/bcsalvany/id/7106",
    "k": "El Vallès y el Llobregat"
   },
@@ -4082,7 +4010,7 @@ const F={
    "t": "Pati interior de Can Pi de Vilaroch amb un carro i dos",
    "c": "El patio de la masía de Can Pi de Vilaroc, en Rubí: dos hombres con boina y faja, el carro recogido bajo los arcos y la galería de arcadas encalada.",
    "y": "[entre 1912 y 1928]",
-   "a": "Gallardo i Garriga, Antoni, 1889-1943",
+   "a": "Gallardo i Garriga, Antoni, 1889-1943. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/afcecemc/id/1614",
    "k": "El Vallès y el Llobregat"
   },
@@ -4091,7 +4019,7 @@ const F={
    "t": "Infants amb càntirs a la mina",
    "c": "Niños y niñas con sus cántaros en la mina de agua de Martorell, en 1911, esperando turno sentados en el suelo. Una de las imágenes más bonitas del fondo Salvany.",
    "y": "1911",
-   "a": "Salvany i Blanch, Josep, 1866-1929",
+   "a": "Salvany i Blanch, Josep, 1866-1929. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/bcsalvany/id/108",
    "k": "El Vallès y el Llobregat"
   },
@@ -4100,7 +4028,7 @@ const F={
    "t": "Grup de persones esperant per omplir els càntirs a la font de la Mina",
    "c": "La fuente de la Mina de Martorell entre 1922 y 1934: mujeres y chicas esperando con los cántaros de barro, charlando mientras se llena el agua.",
    "y": "[entre 1922 y 1934]",
-   "a": "Domènech i Sàbat, Josep, 1892-1943",
+   "a": "Domènech i Sàbat, Josep, 1892-1943. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/afcecag/id/24482",
    "k": "El Vallès y el Llobregat"
   },
@@ -4109,7 +4037,7 @@ const F={
    "t": "Ball de bastons i públic davant de la rectoria",
    "c": "El ball de bastons de Martorell delante de la rectoría, con los bailadores de camisa blanca, faja y enaguas, los palos en alto y el pueblo mirando.",
    "y": "[entre 1922 y 1934]",
-   "a": "Domènech i Sàbat, Josep, 1892-1943",
+   "a": "Domènech i Sàbat, Josep, 1892-1943. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/afcecag/id/23616",
    "k": "El Vallès y el Llobregat"
   },
@@ -4118,7 +4046,7 @@ const F={
    "t": "Arribada d'una cursa de bicicletes",
    "c": "Llegada de una carrera de bicicletas a Martorell: el primero entra levantando polvo por la calle de tierra y los vecinos se echan encima para verlo pasar.",
    "y": "[entre 1922 y 1934]",
-   "a": "Domènech i Sàbat, Josep, 1892-1943",
+   "a": "Domènech i Sàbat, Josep, 1892-1943. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/afcecag/id/24562",
    "k": "El Vallès y el Llobregat"
   },
@@ -4127,7 +4055,7 @@ const F={
    "t": "Nova vista dels Tres Tombs a la plaça de l'església",
    "c": "Los Tres Tombs en la plaza de la iglesia de Martorell, en 1921. La gente apretada delante del portal adornado y los caballos en medio.",
    "y": "1921",
-   "a": "Salvany i Blanch, Josep, 1866-1929",
+   "a": "Salvany i Blanch, Josep, 1866-1929. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/bcsalvany/id/6544",
    "k": "El Vallès y el Llobregat"
   },
@@ -4136,7 +4064,7 @@ const F={
    "t": "Pont del Diable de Martorell sobre el riu",
    "c": "El Pont del Diable de Martorell sobre el Llobregat, en 1911, y en color: una placa de las primeras que se hicieron en color en Cataluña. El arco apuntado y, detrás, las casas del pueblo asomadas al río.",
    "y": "1911",
-   "a": "Solà i Andreu, Bonaventura",
+   "a": "Solà i Andreu, Bonaventura. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/afceccf/id/9965",
    "k": "El Vallès y el Llobregat"
   },
@@ -4145,7 +4073,7 @@ const F={
    "t": "Pont vell de Castellar del Vallès",
    "c": "El puente viejo de Castellar del Vallès en 1918, de arcos de piedra, sobre las rocas del torrente.",
    "y": "1918",
-   "a": "Salvany i Blanch, Josep, 1866-1929",
+   "a": "Salvany i Blanch, Josep, 1866-1929. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/bcsalvany/id/5042",
    "k": "El Vallès y el Llobregat"
   },
@@ -4154,26 +4082,8 @@ const F={
    "t": "Camí d'entrada al poble de Sant Esteve de Castellar, actualment Castellar",
    "c": "El camino de entrada a Sant Esteve de Castellar, hoy Castellar del Vallès, antes de 1912. En el centro, los edificios de la fábrica junto al río Ripoll: la industria textil que llenó estos pueblos de trabajo y de gente venida de fuera.",
    "y": "[entre 1880 y 1912]",
-   "a": "Vidal, Lluís Marià, 1842-1922",
+   "a": "Vidal, Lluís Marià, 1842-1922. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/afceccf/id/20883",
-   "k": "El Vallès y el Llobregat"
-  },
-  {
-   "f": "vl21",
-   "t": "Retrat familiar a la carretera de Castellar",
-   "c": "Retrato de una familia en la carretera de Castellar del Vallès, el 17 de julio de 1916, con el perro delante y los plátanos recién plantados detrás. No son familia nuestra: es una foto de cómo se retrataba la gente de estos pueblos.",
-   "y": "1916-07-17",
-   "a": "Izard i Llonch, Arnau, 1897-1993",
-   "u": "https://mdc.csuc.cat/digital/collection/afceccf/id/25014",
-   "k": "El Vallès y el Llobregat"
-  },
-  {
-   "f": "vl22",
-   "t": "Dones rentant roba a la vora d'un rierol voltat",
-   "c": "Mujeres lavando la ropa en el riachuelo de Sant Quirze del Vallès, arrodilladas sobre las tablas, entre la alameda. Era el lavadero de verdad, al aire libre.",
-   "y": "[entre 1909 y 1925]",
-   "a": "Co i de Triola, Josep Maria, 1884-1965",
-   "u": "https://mdc.csuc.cat/digital/collection/afcecag/id/12449",
    "k": "El Vallès y el Llobregat"
   },
   {
@@ -4181,7 +4091,7 @@ const F={
    "t": "Dos nens davant l'església de Sant Pau de Sant Quirze",
    "c": "Dos niños delante de la iglesia románica de Sant Pau de Riu-sec, en Sant Quirze del Vallès, en 1901.",
    "y": "1901",
-   "a": "Armengol i Bas, Josep Maria",
+   "a": "Armengol i Bas, Josep Maria. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/afcecag/id/10361",
    "k": "El Vallès y el Llobregat"
   },
@@ -4190,7 +4100,7 @@ const F={
    "t": "Dona cuinant amb foc a terra i dues nenes a la cuina de Can",
    "c": "La cocina de la masía de Can Rossell, en Sant Quirze del Vallès, en 1901: el fuego en el suelo con la olla colgada, una mujer atizando y, al otro lado, otra mujer con dos niñas. Es, de todo lo que hemos encontrado, la foto que más te mete dentro de una casa del Vallès.",
    "y": "1901",
-   "a": "Armengol i Bas, Josep Maria",
+   "a": "Armengol i Bas, Josep Maria. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/afcecemc/id/2682",
    "k": "El Vallès y el Llobregat"
   },
@@ -4199,7 +4109,7 @@ const F={
    "t": "Homes jugant a cartes a l'entrada de Can Canals, sobre la taula pa i",
    "c": "Cuatro hombres jugando a cartas a la entrada de Can Canals, en Sant Quirze del Vallès. Sobre la mesa, el pan y el porrón; en la pared, el sombrero de paja colgado.",
    "y": "[entre 1899 y 1905]",
-   "a": "Armengol i Bas, Josep Maria",
+   "a": "Armengol i Bas, Josep Maria. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/afcecemc/id/2709",
    "k": "El Vallès y el Llobregat"
   },
@@ -4208,7 +4118,7 @@ const F={
    "t": "Tres nenes de Can Vinyals davant d'un",
    "c": "Tres niñas de Can Vinyals, en Sant Quirze del Vallès, en 1901, descalzas en el ribazo: la mayor lleva en brazos a la pequeña. Can Vinyals es la masía vecina de Ca n'Arús, la casa que lleva el apellido en este mismo pueblo.",
    "y": "1901",
-   "a": "Armengol i Bas, Josep Maria",
+   "a": "Armengol i Bas, Josep Maria. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/afcecemc/id/2712",
    "k": "El Vallès y el Llobregat"
   },
@@ -4217,7 +4127,7 @@ const F={
    "t": "Entrada i façana de Can Rossell amb",
    "c": "La entrada de Can Rossell, en Sant Quirze del Vallès, en 1901: mujeres y niños subiendo los escalones de piedra hacia la casa, y una gallina picoteando en la sombra.",
    "y": "1901",
-   "a": "Armengol i Bas, Josep Maria",
+   "a": "Armengol i Bas, Josep Maria. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/afcecemc/id/2684",
    "k": "El Vallès y el Llobregat"
   },
@@ -4226,7 +4136,7 @@ const F={
    "t": "Vista de Ripollet",
    "c": "Ripollet en 1919, visto desde una viña. Las cepas en primer término y el pueblo con su campanario al fondo.",
    "y": "1919",
-   "a": "Salvany i Blanch, Josep, 1866-1929",
+   "a": "Salvany i Blanch, Josep, 1866-1929. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/bcsalvany/id/5893",
    "k": "El Vallès y el Llobregat"
   },
@@ -4235,7 +4145,7 @@ const F={
    "t": "Vista de Castellar del Vallès",
    "c": "Castellar del Vallès en 1918, visto desde una viña de la otra ladera, con el campanario asomando sobre los tejados.",
    "y": "1918",
-   "a": "Salvany i Blanch, Josep, 1866-1929",
+   "a": "Salvany i Blanch, Josep, 1866-1929. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
    "u": "https://mdc.csuc.cat/digital/collection/bcsalvany/id/5089",
    "k": "El Vallès y el Llobregat"
   },
@@ -4253,7 +4163,7 @@ const F={
    "t": "Benaguasil en la primera edicion del Mapa Topografico Nacional 1:50.000",
    "c": "Benaguasil a mitad del siglo XX, con su casco apretado en rojo, la estacion del trenet al lado, el cerro de Montiel a poniente y toda la huerta cruzada de acequias azules. Alrededor, los nombres de siempre: Picador, BenialI, El Campes, El Fondo, Els Cremants, la Nahora.",
    "y": "1951 (hoja 695 'Liria'; hay ta",
-   "a": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN')",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "",
    "k": "Mapas antiguos"
   },
@@ -4262,7 +4172,7 @@ const F={
    "t": "Minuta cartografica de la hoja 695 (Liria)",
    "c": "La minuta: el borrador dibujado a mano del que luego salio el mapa impreso. Esta en tinta sepia y verde, sin colores chillones, y se lee todavia mejor: 'Acequia de Benaguacil', 'Marjal', 'Montiel', 'Villamarchante', 'Els Cremants'. Tiene el aire de un cuaderno de campo.",
    "y": "1950 (ano de edicion de la min",
-   "a": "«CC BY 4.0 ign.es» (AccessConstraints del WMS 'Primera edicion MTN'",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "",
    "k": "Mapas antiguos"
   },
@@ -4280,142 +4190,16 @@ const F={
    "t": "Mapa geografico del Reyno de Valencia, dividido en sus trece",
    "c": "El mapa entero de Tomas Lopez, de 1788, coloreado a mano: el reino en vertical con el Mediterraneo a un lado, una cartela con lazos y guirnaldas, un mapa pequeno de la huerta de Valencia en una esquina y, a la derecha, la lista impresa de todos los curas y conventos del reino.",
    "y": "1788",
-   "a": "«Public domain» (PD-old-100-expired, CC-PD-Mark)",
+   "a": "Dominio público",
    "u": "https://commons.wikimedia.org/wiki/File:(Composite_map)_Mapa_geografico_del_reyno_de_Valencia_-_dividido_en_sus_trece_Gobernaciones_o_Partidos_..._Por_Don_Thomas_(IA_dr_composite-map-mapa-geografico-del-reyno-de-valencia-dividido-en-sus-tre-11510110).jpg",
    "k": "Mapas antiguos"
-  },
-  {
-   "f": "bv01",
-   "t": "Paisaje [Benaguasil]",
-   "c": "Los campos de Benaguasil con el pueblo al fondo: se ven la torre de la iglesia y, detrás, el cerro. En el camino, dos labradores con una caballería. Es la única fotografía antigua de Benaguasil que he encontrado en un archivo público.",
-   "y": "Sin fecha",
-   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
-   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/980",
-   "k": "Desde el aire, 1956"
-  },
-  {
-   "f": "bv02",
-   "t": "Vista general [Benissanó]",
-   "c": "Un camino de tierra lleno de rodadas sale del pueblo de Benissanó, que se ve a lo lejos entre los campos. Benissanó está pegado a Benaguasil, a dos kilómetros.",
-   "y": "Sin fecha",
-   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
-   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/1054",
-   "k": "Desde el aire, 1956"
-  },
-  {
-   "f": "bv03",
-   "t": "El castell [Benissanó]",
-   "c": "El castillo de Benissanó visto desde los campos de labor, con su torre cuadrada asomando por encima de las almenas.",
-   "y": "Sin fecha",
-   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
-   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/1055",
-   "k": "Desde el aire, 1956"
-  },
-  {
-   "f": "bv04",
-   "t": "Entrada al castell [Benissanó]",
-   "c": "La entrada del castillo de Benissanó desde la calle del pueblo, con la torre del homenaje, las casas encaladas al lado y los árboles pelados del invierno.",
-   "y": "Sin fecha",
-   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
-   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/1056",
-   "k": "Desde el aire, 1956"
-  },
-  {
-   "f": "bv05",
-   "t": "Portal de les muralles [Benissanó]",
-   "c": "Un torreón de la muralla de Benissanó, con el pino asomando por encima de la tapia.",
-   "y": "Sin fecha",
-   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
-   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/1057",
-   "k": "Desde el aire, 1956"
-  },
-  {
-   "f": "bv06",
-   "t": "Portal de les muralles [Benissanó]",
-   "c": "El portal almenado de la muralla de Benissanó visto desde dentro del pueblo: una calle de tierra, casas blancas y un carro parado a la izquierda.",
-   "y": "Sin fecha",
-   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
-   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/1058",
-   "k": "Desde el aire, 1956"
-  },
-  {
-   "f": "bv07",
-   "t": "Casa de la Ciutat [Llíria]",
-   "c": "La Casa de la Vila de Llíria, de piedra, con sus dos portadas y los árboles podados delante.",
-   "y": "Sin fecha",
-   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
-   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/5120",
-   "k": "Desde el aire, 1956"
-  },
-  {
-   "f": "bv08",
-   "t": "Plaça Major i Arxiprestal de Santa Maria [Llíria]",
-   "c": "La plaza Mayor de Llíria con la iglesia arciprestal de Santa María al fondo y las casas con balcones alrededor.",
-   "y": "Sin fecha",
-   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
-   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/5121",
-   "k": "Desde el aire, 1956"
-  },
-  {
-   "f": "bv09",
-   "t": "Plaça Major i Arxiprestal de Santa Maria [Llíria]",
-   "c": "La fachada barroca de la arciprestal de Santa María de Llíria, con unos vecinos parados delante que miran a la cámara.",
-   "y": "Sin fecha",
-   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
-   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/5122",
-   "k": "Desde el aire, 1956"
-  },
-  {
-   "f": "bv10",
-   "t": "El Puig de Sant Miquel [Llíria]",
-   "c": "El cerro pelado del Puig de Sant Miquel de Llíria, con el camino subiendo en zigzag hasta el santuario de arriba.",
-   "y": "Sin fecha",
-   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
-   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/5123",
-   "k": "Desde el aire, 1956"
-  },
-  {
-   "f": "bv11",
-   "t": "Santuario de Sant Miquel [Llíria]",
-   "c": "El interior del santuario de Sant Miquel de Llíria: el altar mayor, los bancos de madera y el suelo de baldosa.",
-   "y": "Sin fecha",
-   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
-   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/5124",
-   "k": "Desde el aire, 1956"
-  },
-  {
-   "f": "bv12",
-   "t": "Església de la Santísima Sang [Llíria]",
-   "c": "Una calle en cuesta de Llíria, con casas encaladas y el campanario de la iglesia de la Sang al fondo. Por la calle sube una mujer con un niño de la mano.",
-   "y": "Sin fecha",
-   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
-   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/5125",
-   "k": "Desde el aire, 1956"
-  },
-  {
-   "f": "bv13",
-   "t": "Església de la Santísima Sang [Llíria]",
-   "c": "La portada de piedra de la iglesia de la Santísima Sangre de Llíria, con sus arquivoltas y los escalones gastados.",
-   "y": "Sin fecha",
-   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
-   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/5126",
-   "k": "Desde el aire, 1956"
-  },
-  {
-   "f": "bv14",
-   "t": "Un racó típic [Llíria]",
-   "c": "Un rincón del casco viejo de Llíria: casas blancas apiñadas, una escalera exterior y la calle en cuesta.",
-   "y": "Sin fecha",
-   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
-   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/5127",
-   "k": "Desde el aire, 1956"
   },
   {
    "f": "bv17",
    "t": "Llíria desde el aire, vuelo americano de 1956-57",
    "c": "Llíria vista desde un avión en 1956: el casco viejo apretado en el centro, la huerta con sus bancales a la derecha y el secano con olivos y algarrobos a la izquierda. Así era el pueblo cuando vivían allí los abuelos.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -4424,7 +4208,7 @@ const F={
    "t": "Vilamarxant desde el aire, 1956-57",
    "c": "Vilamarxant en 1956, con el pueblo rodeado de campos y el río Turia pasando cerca.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -4433,7 +4217,7 @@ const F={
    "t": "Riba-roja de Túria desde el aire, 1956-57",
    "c": "Riba-roja de Túria en 1956: el pueblo sobre la terraza del río y los campos de alrededor.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -4442,7 +4226,7 @@ const F={
    "t": "La Pobla de Vallbona desde el aire, 1956-57",
    "c": "La Pobla de Vallbona en 1956, estirada a lo largo del camino, con la huerta a un lado y los naranjos al otro.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -4451,7 +4235,7 @@ const F={
    "t": "Benissanó desde el aire, 1956-57",
    "c": "Benissanó en 1956: un pueblo pequeño con su castillo, pegado a Benaguasil, en medio de la huerta.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -4460,7 +4244,7 @@ const F={
    "t": "Benaguasil desde el aire, vuelo americano de 1956-57",
    "c": "Benaguasil en 1956 visto desde arriba: el pueblo en el centro, a la izquierda el secano con algarrobos y a la derecha la huerta regada, cuadrada en bancales pequeños. Esta es la tierra de la rama Castillo-Cervera.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -4469,7 +4253,7 @@ const F={
    "t": "Villar del Arzobispo desde el aire, 1956-57",
    "c": "El Villar del Arzobispo en 1956, en la Serranía, con el pueblo recogido y los campos en terrazas.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -4478,7 +4262,7 @@ const F={
    "t": "Chera desde el aire, 1956-57",
    "c": "Chera en 1956, metida en el valle entre montes, junto al río.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -4487,7 +4271,7 @@ const F={
    "t": "Bétera desde el aire, 1956-57",
    "c": "Bétera en 1956, con su castillo-palacio y el pueblo rodeado de naranjos.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -4496,7 +4280,7 @@ const F={
    "t": "El Camp de Túria desde el aire: Llíria, Benissanó, Benaguasil y la Pobla, 1956-57",
    "c": "Vista ancha del Camp de Túria en 1956: arriba a la izquierda Llíria, en el centro Benissanó, abajo Benaguasil y la Pobla de Vallbona, y entre todos ellos la huerta partida en mil bancales. Los cuatro pueblos de la comarca de la abuela Concepción, en una sola imagen.",
    "y": "1956-1957",
-   "a": "CC BY 4.0 scne.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
   },
@@ -4505,7 +4289,7 @@ const F={
    "t": "Benaguasil, Benisanó, Llíria y la Puebla de Vallbona en el MTN 1:50.000",
    "c": "Los cuatro pueblos juntos en el mapa antiguo: Liria arriba, Benisanó en medio, Benaguacil y la Puebla de Vallbona abajo, con las acequias, los caminos y los nombres de las partidas de la huerta.",
    "y": "primera edición del mapa (hoja levantada entre finales del siglo XIX y mediados del XX)",
-   "a": "CC BY 4.0 ign.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://www.ign.es/wms/primera-edicion-mtn",
    "k": "Desde el aire, 1956"
   },
@@ -4514,7 +4298,7 @@ const F={
    "t": "Benaguasil, hoja 1:25.000 de la primera",
    "c": "Benaguasil calle a calle en el mapa antiguo, con la huerta cuadriculada por las acequias y los caminos que van a Benisanó y a la Pobla.",
    "y": "primera edición del mapa (hoja levantada entre finales del siglo XIX y mediados del XX)",
-   "a": "CC BY 4.0 ign.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://www.ign.es/wms/primera-edicion-mtn",
    "k": "Desde el aire, 1956"
   },
@@ -4523,7 +4307,7 @@ const F={
    "t": "Llíria, hoja 1:25.000 de la primera",
    "c": "Llíria calle a calle en el mapa antiguo, con el Puig de Sant Miquel y los caminos que bajan a Benissanó y Benaguasil.",
    "y": "primera edición del Mapa Topográfico",
-   "a": "CC BY 4.0 ign.es",
+   "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://www.ign.es/wms/primera-edicion-mtn",
    "k": "Desde el aire, 1956"
   }
