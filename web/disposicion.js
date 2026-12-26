@@ -12,14 +12,14 @@ const hoja=()=>{const pos={},z=k=>[pos[k][0]-W(k)/2,pos[k][0]+W(k)/2];
 { // RAMA DEL PADRE: Arús y Castillo
 const o=hoja(),r=[480,900,1340,1780];
 o.fila(r[0],['bis1','~','bis2',240,'bis3','~','bis4'],{i:60});
-o.fila(r[1],['aurelio','anaMaria','abuelo1','~','abuela1','lina'],{m:['abuelo1','abuela1'],x:(o.med('bis1','bis2')+o.med('bis3','bis4'))/2});
+o.fila(r[1],['luisA','aurelio','anaMaria','abuelo1','~','abuela1','lina'],{m:['abuelo1','abuela1'],x:(o.med('bis1','bis2')+o.med('bis3','bis4'))/2});
 o.fila(r[2],['monica','david','javier','~','anaM'],{k:['monica','david','javier'],x:o.cen(['abuelo1','abuela1'])});
 o.fila(r[3],['carla','pablo'],{x:o.med('javier','anaM')});
 A.pos=o.pos;A.mundo=[Math.round(o.der(['bis3','bis4'])+320),r[3]+560];
 A.eras=[[r[0]-20,'Los bisabuelos'],[r[1]-20,'Los abuelos'],[r[2]-20,'Los padres'],[r[3]-20,'Carla y Pablo']];
 A.grupos=[[o.med('bis1','bis2'),r[0]-96,'Los Arús',PL],[o.med('bis3','bis4'),r[0]-96,'Los Castillo',AZ]];
 A.panel=[[['bis1','bis2'],PL,'Los padres de Francisco'],[['bis3','bis4'],AZ,'Los padres de Concepción'],
- [['aurelio','anaMaria','abuelo1'],PL,'Los hermanos Arús Rodríguez'],[['abuela1','lina'],AZ,'Las hermanas Castillo Cervera'],
+ [['luisA','aurelio','anaMaria','abuelo1'],PL,'Los hermanos Arús Rodríguez'],[['abuela1','lina'],AZ,'Las hermanas Castillo Cervera'],
  [['monica','david','javier'],PL,'Los hermanos Arús Castillo'],[['carla','pablo'],PL,'']];
 A.col={};for(const [ks,q] of A.panel)ks.forEach(k=>A.col[k]??=q);A.col.anaM=VE;
 A.lin=[['bis1+bis2','abuelo1',1],['bis1+bis2','aurelio',1],['bis1+bis2','anaMaria',1],['bis3+bis4','abuela1',1],['bis3+bis4','lina',1],
