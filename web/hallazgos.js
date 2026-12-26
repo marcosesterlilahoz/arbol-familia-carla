@@ -8,7 +8,7 @@ A.fuentes.push('terrassa57','ineMun');
 P.luisA={n:'Luis Arús Rodríguez',rel:'¿Un cuarto hermano?',cer:'hip',y:'Sale en 1957',
  d:[['Dónde','Terrassa, Barcelona'],['Cuándo','13 de junio de 1957'],['Trabajo','Textil, por la lista en que aparece']],
  p:['Es la única persona en toda la prensa catalana digitalizada que lleva los dos apellidos juntos, Arús Rodríguez. Sale en una lista sindical de un periódico de Terrassa, en 1957.','Por los apellidos y por la época podría ser un cuarto hermano de Francisco, Aurelio y Ana María. O podría no tener nada que ver: no hay ni un papel que los una.','Si la familia recuerda un tío Luis, esto deja de ser una casualidad y pasa a ser el hilo del que tirar.'],
- s:['terrassa57'],r:[['¿Hermanos?','abuelo1'],['¿Hermanos?','aurelio'],['¿Hermanos?','anaMaria']]};
+ fem:0,s:['terrassa57'],r:[['¿Hermanos?','abuelo1'],['¿Hermanos?','aurelio'],['¿Hermanos?','anaMaria']]};
 for(const k of ['abuelo1','aurelio','anaMaria'])P[k].r.push(['¿Hermanos?','luisA']);
 
 A.origen.ap[0].mapa=[['Cerdanyola del Vallès',13],['Molins de Rei',12],['Ripollet',11],['Rubí',10],['Martorell',6],['Sabadell',28]];

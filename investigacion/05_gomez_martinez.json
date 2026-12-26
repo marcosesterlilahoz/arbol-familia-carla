@@ -1,11 +1,155 @@
 {
- "question": "¿De dónde vienen los hermanos Felipe y Dionisio GÓMEZ MARTÍNEZ (abuelo materno de Carla y su hermano)?",
- "answer": "EN CURSO — pista fuerte hacia REQUENA (Valencia). Un Dionisio Gómez Martínez (difunto) y una María Ángeles Navarro Cangas tienen tierras en el mismo término municipal de Requena según anuncios oficiales del BOE.",
- "people": [],
- "places": [],
- "facts": [],
+ "question": "¿De dónde son los hermanos Felipe y Dionisio GÓMEZ MARTÍNEZ (abuelo materno de Carla y su hermano)? Pueblo, fecha aproximada y nombres de sus padres.",
+ "answer": "No está PROBADO, pero hay una pista fuerte y concreta: REQUENA (Valencia), en la meseta de Utiel-Requena. En dos anuncios oficiales del BOE (2023 y 2024) aparece un «Gómez Martínez, Dionisio (Herederos de)» con tierras en el término municipal de Requena, polígono 35; y en un tercer anuncio (2024) aparece una «Navarro Cangas María Ángeles» con una viña de secano en el mismo término municipal de Requena, polígono 57. Los dos pares de apellidos del matrimonio de los abuelos maternos (GÓMEZ MARTÍNEZ y NAVARRO CANGAS) caen así en el mismo pueblo. CANGAS es un apellido rarísimo: sólo 398 personas en toda España lo llevan como segundo apellido (INE), y este es el único «Navarro Cangas» que aparece en todo el BOE moderno. Aun así NO hemos encontrado a ningún Felipe Gómez Martínez en ningún documento, y Gómez Martínez es de los apellidos más corrientes de España, así que la pista no basta para darlo por bueno. Probabilidad estimada: 60%. Se confirma con una sola pregunta a la familia, o con el padrón municipal de Requena, como se explica en manual_visits.",
+ "people": [
+  {
+   "name": "Dionisio GÓMEZ MARTÍNEZ",
+   "birth": "desconocida; ya fallecido en 2023 (el BOE le llama «Herederos de»)",
+   "place": "Requena (Valencia) — tiene tierras allí; no sabemos si nació allí",
+   "trade": "propietario de tierras de secano",
+   "relation_to": "Felipe Gómez Martínez",
+   "relation": "posible hermano (es el nombre y los apellidos que ha dado la familia)",
+   "label": "HIPÓTESIS (60%)",
+   "evidence": "Aparece dos veces, en dos anuncios distintos de expropiación de ADIF para la renovación de la línea Buñol-Utiel, siempre en la misma finca del término municipal de Requena (polígono 35, parcela 51). Dionisio es un nombre de pila poco frecuente, y es el único Dionisio Gómez Martínez que aparece en todo el texto del BOE.",
+   "against": "No hay ningún papel que lo una a la familia de Carla. Gómez y Martínez son dos de los apellidos más corrientes de España. El anuncio no dice ni su fecha de nacimiento ni los nombres de sus padres. Sus herederos figuran con domicilio en la ciudad de Valencia, no en Requena. Y en el BOE no aparece ningún Felipe Gómez Martínez, ni en Requena ni en ninguna parte, así que falta la mitad de la prueba.",
+   "quote": "Gómez Martínez, Dionisio (Herederos de) ... 35 51",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2023-9287",
+   "page": "BOE núm. 76, de 30/03/2023, Sección V, ref. BOE-B-2023-9287, tabla «TÉRMINO MUNICIPAL DE REQUENA», finca Y-46.2135-0069",
+   "crop": ""
+  },
+  {
+   "name": "María Ángeles NAVARRO CANGAS",
+   "birth": "desconocida; viva en 2024 (figura como propietaria, sin «herederos de»)",
+   "place": "Requena (Valencia)",
+   "trade": "propietaria de una viña de secano",
+   "relation_to": "Ángeles Navarro Cangas (abuela materna de Carla)",
+   "relation": "podría ser ella misma (muchas «Ángeles» se llaman en realidad «María Ángeles») o una hermana suya",
+   "label": "HIPÓTESIS (60%)",
+   "evidence": "Único «Navarro Cangas» en todo el BOE moderno. Figura con una viña de secano en el término municipal de Requena (Valencia), polígono 57, en el anuncio de información pública de la línea eléctrica de 400 kV Platea-Requena. CANGAS lo llevan sólo 430 personas en España como primer apellido y 398 como segundo (INE), así que no es un apellido que se repita por casualidad.",
+   "against": "El anuncio no da ni edad ni padres ni parentesco con nadie. «María Ángeles» no tiene por qué ser la abuela de Carla: podría ser una hermana, una prima o alguien sin ninguna relación. Nada en el documento la une a un Gómez Martínez. Además CANGAS es de origen asturiano-gallego, no valenciano, así que su madre Cangas pudo llegar a Requena de fuera, o el apellido pudo escribirse mal en algún registro.",
+   "quote": "371 Navarro Cangas Maria Angeles ... 57 141 ... Viña secano",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-39399",
+   "page": "BOE núm. 263, de 31/10/2024, Sección V, ref. BOE-B-2024-39399, tabla «Término municipal Requena (Valencia/València)», finca nº 371",
+   "crop": ""
+  },
+  {
+   "name": "Felipe GÓMEZ MARTÍNEZ",
+   "birth": "probablemente entre 1920 y 1945 (deducido de la edad de su hija)",
+   "place": "NO ENCONTRADO",
+   "trade": "",
+   "relation_to": "Carla Arús Gómez",
+   "relation": "abuelo materno (lo dice la familia)",
+   "label": "FAMILIA (sólo el nombre)",
+   "evidence": "Sólo lo que ha contado la familia.",
+   "against": "No aparece absolutamente en ninguna fuente consultada: ni en el texto completo del BOE (1960-hoy), ni en la Gaceta de Madrid (1661-1959), ni en ninguna lista oficial. Buscamos «Gómez Martínez, Felipe» y «Gómez Martínez Felipe»: cero resultados en los dos casos.",
+   "quote": "",
+   "url": "https://www.boe.es/buscar/boe.php",
+   "page": "búsqueda a texto completo, campo «Texto»: 0 documentos",
+   "crop": ""
+  }
+ ],
+ "places": [
+  {
+   "place": "Requena",
+   "province": "Valencia",
+   "branch": "Gómez Martínez / Navarro Cangas (rama materna de Carla)",
+   "label": "HIPÓTESIS (60%)",
+   "evidence": "Los dos pares de apellidos del matrimonio de los abuelos maternos aparecen como propietarios de tierras en este mismo término municipal, en anuncios oficiales independientes. Requena es, además, un pueblo castellanohablante del interior de Valencia donde Gómez, Martínez y Navarro son apellidos de toda la vida; y «Gómez Navarro», los apellidos de la madre de Carla, encaja perfectamente con esa comarca.",
+   "against": "Los dos anuncios son de obras que precisamente atraviesan la meseta de Utiel-Requena, así que encontrar allí a los dos puede deberse en parte a que no hay listas publicadas de otros pueblos. Y falta Felipe. Ojo también: puede que la familia no sea de Requena capital sino de una de sus aldeas (San Antonio, El Rebollar, Campo Arcís, Los Isidros, Hortunas, La Portera, Casas de Eufemia...) o del vecino Utiel."
+  },
+  {
+   "place": "Utiel, Siete Aguas, Buñol, Camporrobles",
+   "province": "Valencia",
+   "branch": "Gómez Martínez",
+   "label": "HIPÓTESIS débil",
+   "evidence": "Pueblos vecinos que salen en los mismos anuncios; si la familia es de la comarca, podría ser de cualquiera de ellos.",
+   "against": "En ninguno de ellos aparece ni un Gómez Martínez ni un Navarro Cangas."
+  }
+ ],
+ "facts": [
+  {
+   "year": 2023,
+   "text_es": "Un Dionisio Gómez Martínez, ya fallecido, tenía tierras en el término municipal de Requena (Valencia). Lo dice el anuncio de expropiación de ADIF para renovar la vía del tren entre Buñol y Utiel.",
+   "quote": "Gómez Martínez, Dionisio (Herederos de)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2023-9287",
+   "page": "BOE 76, 30/03/2023, BOE-B-2023-9287",
+   "confidence": "PROBADO que existe ese señor en Requena; HIPÓTESIS que sea el hermano del abuelo de Carla"
+  },
+  {
+   "year": 2024,
+   "text_es": "El mismo Dionisio Gómez Martínez vuelve a salir, en la misma finca de Requena, en el anuncio de levantamiento de actas previas de 2024. Confirma que no fue una errata.",
+   "quote": "Gómez Martínez, Dionisio (Herederos de)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-27997",
+   "page": "BOE 185, 01/08/2024, BOE-B-2024-27997, «Término Municipal de Requena»",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2024,
+   "text_es": "Una María Ángeles Navarro Cangas tiene una viña de secano en el término municipal de Requena (Valencia), según el anuncio de la línea eléctrica de 400 kV Platea-Requena.",
+   "quote": "Navarro Cangas Maria Angeles ... Viña secano",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-39399",
+   "page": "BOE 263, 31/10/2024, BOE-B-2024-39399, «Término municipal Requena (Valencia/València)»",
+   "confidence": "PROBADO que existe; HIPÓTESIS que sea la abuela de Carla o su hermana"
+  },
+  {
+   "year": 2024,
+   "text_es": "CANGAS es un apellido muy poco frecuente en España: 430 personas lo llevan de primer apellido y 398 de segundo (menos del 0,01% de la población). Por eso un «Navarro Cangas» vale mucho más como pista que cien «Gómez Martínez».",
+   "quote": "\"Apellido\" : \"CANGAS\", \"Total1\" : 430.0, \"Porcentaje1\" : 0.009, \"Total2\" : 398.0",
+   "url": "https://www.ine.es/apellidos/widget?apellido=CANGAS",
+   "page": "INE, Apellidos y nombres más frecuentes",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2024,
+   "text_es": "En cambio GÓMEZ lo llevan casi medio millón de personas de primer apellido (10,1%) y NAVARRO 176.842 (3,6%). Por eso un Gómez Martínez suelto no demuestra nada.",
+   "quote": "\"Apellido\" : \"GOMEZ\", \"Total1\" : 496272.0, \"Porcentaje1\" : 10.102",
+   "url": "https://www.ine.es/apellidos/widget?apellido=GOMEZ",
+   "page": "INE, Apellidos y nombres más frecuentes",
+   "confidence": "PROBADO"
+  }
+ ],
  "photos": [],
- "sensitive": [],
- "dead_ends": [],
- "manual_visits": []
+ "sensitive": "(retirado de la copia pública: podía nombrar a personas vivas)",
+ "dead_ends": [
+  "BOE, texto completo, «Gómez Martínez, Felipe» y «Gómez Martínez Felipe»: 0 documentos. https://www.boe.es/buscar/boe.php",
+  "BOE, texto completo, «Dionisio Gómez Martínez» (en ese orden): 0 documentos. Sólo aparece en el orden «Gómez Martínez, Dionisio», que es como lo escriben las listas de propietarios.",
+  "Gaceta de Madrid (1661-1959), «Navarro Cangas»: 4 resultados, todos de 1875, 1876, 1877 y 1934 (Administración de Justicia y Registro de Importadores). No se han podido leer: son PDF escaneados sin capa de texto fiable y lo más probable es que sean coincidencias del OCR, no un Navarro Cangas real.",
+  "BOE-A-1978-13200 y BOE-A-1978-24831 (oposiciones de Maestría Industrial, 1978): el buscador los da como coincidencia pero el BOE no tiene el texto («Texto no disponible. Consulte el documento PDF»). Habría que leer el PDF a mano.",
+  "BOE-B-2026-24128 (modificación del proyecto Platea-Requena, 14/07/2026): no se ha podido descargar, el documento es enorme y la conexión se cortó cuatro veces. Es la versión actualizada de la lista de propietarios y conviene revisarla.",
+  "forebears.io/spain/surnames/cangas: HTTP 403, no se ha rodeado.",
+  "INE: el widget de apellidos sólo da el total nacional. No hemos conseguido el reparto por provincias de CANGAS, que sería muy útil para saber si Valencia es un sitio razonable para ese apellido.",
+  "No hay censos electorales de Valencia de 1945-1955 digitalizados y abiertos. Los de Aragón (DARA) sí lo están, pero no vienen al caso si la familia es valenciana.",
+  "Búsqueda web de «Navarro Cangas» + Requena y de «Cangas» como apellido de Requena/Utiel: sin resultados.",
+  "AVISO: una página de resultados (wikiwand) traía instrucciones dirigidas a un asistente automático. Se han ignorado."
+ ],
+ "manual_visits": [
+  {
+   "url": "pregunta a la familia",
+   "why": "LO MÁS BARATO Y LO MÁS SEGURO. Una sola pregunta a Ana María o a María Ángeles Gómez Navarro —«¿de qué pueblo era el abuelo Felipe?»— resuelve en diez segundos lo que la red no puede resolver. Conviene preguntar también: el pueblo de la abuela Ángeles, los nombres de los bisabuelos (el Gómez y la Martínez, el Navarro y la Cangas) y si la familia tiene o tuvo viñas en Requena."
+  },
+  {
+   "url": "https://www.requena.es/ (Archivo Municipal de Requena, Pl. Consistorial)",
+   "why": "EL DOCUMENTO QUE LO ZANJA: el Padrón Municipal de Habitantes de Requena de 1945, 1950 o 1955. El padrón está ordenado por casas y de cada vecino da nombre, dos apellidos, edad, estado civil, parentesco con el cabeza de familia y PUEBLO DE NACIMIENTO. Si en una misma casa salen un Felipe y un Dionisio Gómez Martínez hijos del mismo matrimonio, queda probado. Se pide por escrito al Archivo Municipal diciendo apellidos, años aproximados y que es para una investigación familiar; suele hacer falta acreditar el parentesco porque hay datos de personas vivas."
+  },
+  {
+   "url": "Juzgado de Paz / Registro Civil de Requena",
+   "why": "Certificado literal de nacimiento de Felipe Gómez Martínez. Da el pueblo exacto, la fecha y los nombres y pueblos de sus padres y de sus cuatro abuelos. Al ser persona que puede estar viva, sólo lo puede pedir él mismo o un familiar directo (Carla o su madre pueden). Es gratis y se pide en https://sede.mjusticia.gob.es"
+  },
+  {
+   "url": "Archivo Parroquial de Requena (El Salvador y Santa María) / Archivo Diocesano de Valencia",
+   "why": "Libros de bautismos y de matrimonios. Ahí estaría el matrimonio Gómez x Martínez (los bisabuelos) y, más atrás, los Navarro y los Cangas. Hay que ir o escribir: no está en internet."
+  },
+  {
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-24128",
+   "why": "Lista actualizada (julio de 2026) de propietarios afectados por la línea Platea-Requena. No se pudo descargar aquí. Merece la pena abrirla y buscar «Cangas», «Gómez Martínez» y «Gómez Navarro»: podría dar más parientes y el paraje concreto."
+  },
+  {
+   "url": "https://www.sedecatastro.gob.es",
+   "why": "Con la referencia catastral que aparece en el BOE se puede ver en el mapa el paraje exacto de Requena donde están esas tierras, y así saber de qué aldea es la familia. No da nombres de propietarios (eso es dato protegido), sólo el sitio."
+  },
+  {
+   "url": "Centro de Estudios Requenenses / revista «Oleana»",
+   "why": "Historia local de Requena. Útil para fotos antiguas del pueblo y de las viñas, y para saber en qué aldeas vivían los Gómez y los Navarro."
+  }
+ ]
 }

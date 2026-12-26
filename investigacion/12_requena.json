@@ -94,7 +94,20 @@
    "confidence": "PROBADO"
   }
  ],
- "photos": [],
+ "photos": [
+  {
+   "file": "photos/n12/ine_requena_apellidos_2024.png",
+   "title": "Los ocho apellidos en el padrón de Requena (INE 2024)",
+   "caption_es": "Tabla hecha con los datos del INE: en Requena hay 986 Martínez, 438 Gómez y 389 Navarro como primer apellido, pero ni un solo Arús ni Cangas.",
+   "year": 2024,
+   "place": "Requena (Valencia)",
+   "author": "elaboración propia con datos del INE",
+   "license": "datos del INE, reutilización permitida con cita",
+   "page_url": "https://www.ine.es/apellidos/formGeneral.do?vista=5",
+   "quote": "Requena | 986 | 46,841 | 1.024 | 48,646 | 63 | 2,993",
+   "note": "Tabla de elaboración propia, no es un documento histórico."
+  }
+ ],
  "sensitive": [],
  "dead_ends": [
   {

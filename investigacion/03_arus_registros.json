@@ -1,21 +1,141 @@
 {
- "question": "¿Qué ARÚS nacidos antes de 1920 aparecen en registros históricos abiertos, y de qué pueblos son? ¿Hay algún Arús casado con una Rodríguez, o algún Francisco o Aurelio Arús de 1880-1920 que pudiera ser el padre de Francisco Arús Rodríguez?",
- "answer": "EN CURSO. Lo primero y más sólido: ARÚS es un apellido rarísimo y casi exclusivamente catalán. En toda España hay 255 personas con Arús de primer apellido y 259 de segundo (INE, 2024). De ellas, 206+223 viven en Cataluña y 192+196 solo en la provincia de Barcelona: es decir, unas tres de cada cuatro personas Arús de España están en la provincia de Barcelona. Dentro de Cataluña la concentración relativa más alta con diferencia está en el VALLÈS OCCIDENTAL (Sabadell, Terrassa, Castellar del Vallès): 79 primeros + 69 segundos, 0,08 y 0,07 por mil, más del doble de la media catalana. Le siguen en proporción el Alt Penedès (0,05) y el Maresme y el Vallès Oriental (0,03-0,04). El Barcelonès tiene números altos en bruto (41+54) pero por debajo de la media en proporción, lo que encaja con gente que llegó a la capital, no con un foco antiguo. CONTRA: el Vallès Occidental fue también destino de muchísima inmigración en el siglo XX, así que la densidad de hoy no prueba por sí sola que el apellido naciera allí. En Aragón el apellido es practicamente inexistente: en DARA, todo el buscador de archivos aragoneses da UN solo registro con Arús. En la Gaceta de Madrid y el BOE (1661-1959) la frase exacta 'Arús Rodríguez' NO aparece ni una vez.",
+ "question": "¿Qué ARÚS nacidos antes de 1920 aparecen en registros históricos abiertos, agrupados por pueblo y generación? ¿Hay algún Arús casado con una Rodríguez, o algún Francisco o Aurelio Arús de 1880-1920 que pudiera ser el padre de Francisco Arús Rodríguez?",
+ "answer": "Dos resultados grandes. PRIMERO, el mapa del apellido: ARÚS es rarísimo y casi solo catalán. En toda España hay 255 personas con Arús de primer apellido y 259 de segundo (INE); de ellas 192 y 196 viven en la provincia de Barcelona, o sea tres de cada cuatro Arús de España. Dentro de Cataluña la concentración relativa más alta con mucha diferencia es el VALLÈS OCCIDENTAL (Sabadell, Terrassa, Castellar del Vallès): 0,08 y 0,07 por mil, más del doble de la media catalana; después el Alt Penedès, el Maresme y el Vallès Oriental. En Aragón el apellido casi no existe: todo el buscador DARA de los archivos aragoneses da un solo registro. SEGUNDO, y es lo más interesante: en la Gaceta de Madrid y el BOE hay un grupo de SEIS hermanos ARÚS MISSIEGO que salen en oposiciones y escalafones entre 1932 y 1959, y entre ellos hay un FRANCISCO y un AURELIO, los dos mismos nombres que la familia de Carla da para el abuelo y su hermano. Son Francisco, Julio, César, Aurelio, Amparo y Laura Arús Missiego. Por las fechas de las oposiciones todos nacieron antes de 1920 aproximadamente. OJO: no hay ningún papel que los una a la familia de Carla, y la frase exacta 'Arús Rodríguez' NO sale ni una sola vez en toda la Gaceta y el BOE de 1661 a 1959. Y además el apellido Missiego/Misiego no es catalán, así que esta rama vivía probablemente en Madrid o en Castilla. Es una pista buena, no una prueba.",
  "people": [
   {
    "name": "Francisco ARÚS MISSIEGO",
-   "birth": "aprox. 1910-1920 (deducido: ingresó en la Policía Armada hacia 1940 y se retiró en 1959)",
-   "place": "no consta en los documentos",
-   "trade": "Policía Armada y de Tráfico: brigada, luego alférez (1950) y teniente (1959)",
+   "birth": "antes de 1916 (deducido: era opositor en 1932)",
+   "place": "no consta en los documentos; por el tipo de oposiciones, muy probablemente residía en Madrid",
+   "trade": "opositor a Auxiliar de Administración Civil (1932); Policía Armada y de Tráfico: brigada, alférez en 1950, teniente al retirarse en 1959",
+   "relation_to": "hermano de Julio, César, Aurelio, Amparo y Laura Arús Missiego",
+   "relation": "hermanos (mismos dos apellidos, mismas convocatorias)",
+   "label": "PROBADO que existió y lo que hizo. HIPÓTESIS, sin ninguna prueba, que tenga algo que ver con los Arús de Carla",
+   "evidence": "Sale con nombre y dos apellidos en cuatro documentos oficiales distintos: la lista de opositores de 1932 (nº 549), el ascenso a alférez de 1 de junio de 1950 (nº 7), la rectificación de escalafón de 28 de junio de 1950 que lo nombra en el propio título, y su retiro como teniente en 1959.",
+   "against": "Su segundo apellido es MISSIEGO, no Rodríguez. Nada lo ata a Cataluña. Que coincidan el nombre y el primer apellido no es parentesco.",
+   "quote": "549 D. Francisco Arus Missiego.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1932/313/A00945-00952.pdf",
+   "page": "Gaceta de Madrid núm. 313, 8-XI-1932, pp. 945-952",
+   "crop": "photos/n03/1932_gaceta313_arus_missiego_p3_1.png"
+  },
+  {
+   "name": "Julio ARÚS MISSIEGO",
+   "birth": "antes de 1916 (deducido: era opositor en 1932)",
+   "place": "no consta",
+   "trade": "opositor a Auxiliar de Administración Civil (1932)",
+   "relation_to": "hermano de Francisco, César, Aurelio, Amparo y Laura Arús Missiego",
+   "relation": "hermanos",
+   "label": "PROBADO que existió",
+   "evidence": "Figura con el número 452 en la misma lista de opositores de 1932 en la que sale su hermano Francisco con el 549.",
+   "against": "Nada lo relaciona con la familia de Carla.",
+   "quote": "452 D. Julio Arus Missiego.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1932/313/A00945-00952.pdf",
+   "page": "Gaceta de Madrid núm. 313, 8-XI-1932, pp. 945-952",
+   "crop": "photos/n03/1932_gaceta313_arus_missiego_p3_0.png"
+  },
+  {
+   "name": "César ARÚS MISSIEGO",
+   "birth": "antes de 1920 aprox. (deducido: se examinó para la Policía Armada en 1940)",
+   "place": "no consta",
+   "trade": "opositor a la Policía Armada y de Tráfico (examen de 1940)",
+   "relation_to": "hermano de Francisco, Julio, Aurelio, Amparo y Laura Arús Missiego",
+   "relation": "hermanos",
+   "label": "PROBADO que existió",
+   "evidence": "Aparece con el número 185 en la lista de personal examinado para ingreso en la Policía Armada y de Tráfico, suplemento del BOE de 25 de mayo de 1940.",
+   "against": "Nada lo relaciona con la familia de Carla.",
+   "quote": "185.—D. César Arus Missiego.",
+   "url": "https://www.boe.es/datos/pdfs/BOE/1940/146/D00001-00072.pdf",
+   "page": "BOE núm. 146, 25-V-1940, suplemento",
+   "crop": "photos/n03/1940_boe146sup_arus_missiego_p3_0.png"
+  },
+  {
+   "name": "Aurelio ARÚS MISSIEGO",
+   "birth": "antes de 1920 aprox. (deducido: se examinó para la Policía Armada en 1940)",
+   "place": "no consta",
+   "trade": "opositor a la Policía Armada y de Tráfico (examen de 1940)",
+   "relation_to": "hermano de Francisco, Julio, César, Amparo y Laura Arús Missiego",
+   "relation": "hermanos",
+   "label": "PROBADO que existió",
+   "evidence": "Aparece con el número 202 en la misma lista de 1940, diecisiete sitios por detrás de su hermano César.",
+   "against": "Nada lo relaciona con la familia de Carla. Aurelio es el nombre del hermano del abuelo de Carla, pero eso solo es una coincidencia de nombre.",
+   "quote": "202.—D. Aurelio Arus Missiego.",
+   "url": "https://www.boe.es/datos/pdfs/BOE/1940/146/D00001-00072.pdf",
+   "page": "BOE núm. 146, 25-V-1940, suplemento",
+   "crop": "photos/n03/1940_boe146sup_arus_missiego_p3_1.png"
+  },
+  {
+   "name": "Amparo ARÚS MISSIEGO",
+   "birth": "antes de 1924 aprox. (deducido: era opositora en 1942)",
+   "place": "no consta",
+   "trade": "opositora a Auxiliar Taquimecanógrafa del Instituto Nacional de Colonización (1942)",
+   "relation_to": "hermana de Francisco, Julio, César, Aurelio y Laura Arús Missiego",
+   "relation": "hermanos",
+   "label": "PROBADO que existió",
+   "evidence": "Número 146 de la lista de opositoras admitidas, justo delante de su hermana Laura.",
+   "against": "Nada la relaciona con la familia de Carla.",
+   "quote": "» 146. Señorita Amparo Arus Missiego.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1942/309/A08958-08959.pdf",
+   "page": "BOE núm. 309, 5-XI-1942, p. 8958",
+   "crop": "photos/n03/1942_boe309_amparo_laura_arus_missiego_p2_0.png"
+  },
+  {
+   "name": "Laura ARÚS MISSIEGO",
+   "birth": "antes de 1924 aprox. (deducido: era opositora en 1942)",
+   "place": "no consta",
+   "trade": "opositora a Auxiliar Taquimecanógrafa del Instituto Nacional de Colonización (1942)",
+   "relation_to": "hermana de Francisco, Julio, César, Aurelio y Amparo Arús Missiego",
+   "relation": "hermanos",
+   "label": "PROBADO que existió",
+   "evidence": "Número 147 de la misma lista, inmediatamente después de Amparo.",
+   "against": "Nada la relaciona con la familia de Carla.",
+   "quote": "» 147. Señorita Laura Arus Missiego.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1942/309/A08958-08959.pdf",
+   "page": "BOE núm. 309, 5-XI-1942, p. 8958",
+   "crop": "photos/n03/1942_boe309_amparo_laura_arus_missiego_p2_0.png"
+  },
+  {
+   "name": "El padre de los seis hermanos Arús Missiego (nombre desconocido)",
+   "birth": "hacia 1880-1890, deducido",
+   "place": "desconocido",
+   "trade": "desconocido",
+   "relation_to": "padre de Francisco, Julio, César, Aurelio, Amparo y Laura Arús Missiego",
+   "relation": "padre, deducido del sistema español de apellidos",
+   "label": "PROBABLE que existiera (los seis hijos comparten los dos apellidos); su nombre, NO ENCONTRADO",
+   "evidence": "Seis personas con los apellidos Arús Missiego en las mismas convocatorias entre 1932 y 1942 solo se explican como hermanos, y entonces su padre era un Arús y su madre una Missiego.",
+   "against": "No he encontrado ningún documento que lo nombre. No es el padre de Francisco Arús Rodríguez: eso no lo dice nada.",
+   "quote": "",
+   "url": "",
+   "page": "",
+   "crop": ""
+  },
+  {
+   "name": "Rossend ARÚS i ARDERIU",
+   "birth": "Barcelona, 1845 — Barcelona, 1891",
+   "place": "Barcelona",
+   "trade": "dramaturgo, periodista y masón; fundó la Biblioteca Arús de Barcelona",
    "relation_to": "",
-   "relation": "ningún documento lo relaciona con la familia de Carla",
-   "label": "PROBADO (que existió y lo que hizo); HIPÓTESIS sin ninguna prueba que tenga que ver con los Arús de Carla",
-   "evidence": "Aparece con nombre y dos apellidos en tres disposiciones oficiales: el ascenso a alférez de 1 de junio de 1950, la rectificación de su puesto en el escalafón de 28 de junio de 1950 (que lo cita en el propio título) y su retiro como teniente en 1959.",
-   "against": "Su segundo apellido es MISSIEGO, no Rodríguez. Nada lo ata a Cataluña ni a ningún Arús de la familia de Carla. Que se llame Francisco Arús es una coincidencia de nombre y apellido, y eso no es parentesco.",
-   "quote": "7.—D. Francisco Arus Missiego.",
-   "url": "https://www.boe.es/datos/pdfs/BOE//1950/155/A02439-02440.pdf",
-   "page": "BOE núm. 155, de 4 de junio de 1950, página 2440",
-   "crop": "photos/n03/1950_boe155_arus_missiego_alferez_p2_0.png"
+   "relation": "ninguna relación conocida con la familia de Carla",
+   "label": "PROBADO que existió",
+   "evidence": "Es el Arús mejor documentado del siglo XIX. Nació en Barcelona en 1845 en una familia de comerciantes y dejó su biblioteca a la ciudad; la Biblioteca Pública Arús sigue abierta en el paseo de Sant Joan.",
+   "against": "Nada lo relaciona con la familia de Carla. Solo sirve para confirmar que el apellido es viejo en Barcelona.",
+   "quote": "su fundador, Rossend Arús i Arderiu, nacido en 1845 en una familia de comerciantes",
+   "url": "https://core.ac.uk/download/39159902.pdf",
+   "page": "guía de la Biblioteca Arús",
+   "crop": ""
+  },
+  {
+   "name": "Joan ARÚS i COLOMER",
+   "birth": "Castellar del Vallès, 1 de enero de 1891 — Castellar del Vallès, 17 de mayo de 1982",
+   "place": "Castellar del Vallès (Vallès Occidental, Barcelona)",
+   "trade": "poeta y ensayista; vivió y trabajó casi toda su vida en Sabadell",
+   "relation_to": "",
+   "relation": "ninguna relación conocida con la familia de Carla",
+   "label": "PROBADO que existió",
+   "evidence": "La Gran Enciclopèdia Catalana da su nacimiento y su muerte en Castellar del Vallès con esas fechas. Su casa natal lleva una placa y su archivo personal está en el Arxiu d'Història de Castellar.",
+   "against": "Nada lo relaciona con la familia de Carla. Pero es el Arús nacido antes de 1920 mejor documentado del Vallès Occidental, justo la comarca donde el apellido pesa más.",
+   "quote": "(Castellar del Vallès, Vallès Occidental, 1 de gener de 1891 — Castellar del Vallès, Vallès Occidental, 17 de maig de 1982) Poeta i assagista.",
+   "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/joan-arus-i-colomer",
+   "page": "Gran Enciclopèdia Catalana",
+   "crop": ""
   },
   {
    "name": "Francisco ARÚS BARBIER",
@@ -23,10 +143,10 @@
    "place": "Fraga (Huesca)",
    "trade": "no consta",
    "relation_to": "",
-   "relation": "ningún documento lo relaciona con la familia de Carla",
-   "label": "PROBADO (que existió); sin relación probada con la familia",
-   "evidence": "Único registro con el apellido Arús en todo DARA, el buscador de los archivos de Aragón: un pleito civil del Archivo Histórico Provincial de Zaragoza, signatura J/016630/000004, localizado en Fraga.",
-   "against": "No sabemos la fecha. Fraga está en la Franja, pegada a Lleida, así que no contradice el origen catalán del apellido, pero tampoco lo conecta con la familia de Carla.",
+   "relation": "ninguna relación conocida con la familia de Carla",
+   "label": "PROBADO que existió",
+   "evidence": "Es el único registro con el apellido Arús en todo DARA, el buscador de los archivos de Aragón: un expediente del Archivo Histórico Provincial de Zaragoza, signatura J/016630/000004, localizado en Fraga.",
+   "against": "No sabemos la fecha ni nada más. Fraga está pegada a Lleida, así que no contradice el origen catalán, pero no lo conecta con Carla.",
    "quote": "Apelación de don Francisco Arús Barbier contra doña Lucía Vidal Pueyo, sobre deshaucio. (Fraga).",
    "url": "https://dara.aragon.es/opac/app/results/?q=Ar%C3%BAs&vm=nv",
    "page": "ES/AHPZ - J/016630/000004",
@@ -39,24 +159,40 @@
    "province": "Barcelona",
    "branch": "ARÚS",
    "label": "PROBABLE como foco del apellido",
-   "evidence": "Es la comarca con la concentración relativa más alta de Arús de toda Cataluña: 79 primeros apellidos y 69 segundos, 0,08 y 0,07 por mil, más del doble de la media catalana (Idescat, Cens de població 2025).",
-   "against": "El Vallès Occidental recibió muchísima inmigración en el siglo XX; una densidad alta hoy puede venir de gente que llegó, no de un linaje antiguo del lugar."
+   "evidence": "Es la comarca con la concentración relativa más alta de Arús de toda Cataluña: 79 personas con Arús de primer apellido y 69 de segundo, 0,08 y 0,07 por mil, más del doble de la media catalana (Idescat, 2025). Encaja con que el Arús nacido antes de 1920 mejor documentado, el poeta Joan Arús i Colomer, naciera en Castellar del Vallès en 1891.",
+   "against": "El Vallès Occidental fue uno de los grandes destinos de la inmigración del siglo XX; una densidad alta hoy puede venir de gente que llegó, no de un linaje antiguo del lugar."
   },
   {
-   "place": "Provincia de Barcelona",
+   "place": "Barcelona ciudad",
    "province": "Barcelona",
    "branch": "ARÚS",
-   "label": "PROBADO como zona del apellido hoy",
-   "evidence": "192 personas con Arús de primer apellido y 196 de segundo viven en la provincia de Barcelona, sobre 255 y 259 en toda España.",
-   "against": "Es la foto de hoy, no la del siglo XIX."
+   "label": "PROBADO que el apellido es antiguo allí",
+   "evidence": "Rossend Arús i Arderiu nació en Barcelona en 1845 en una familia de comerciantes. Hoy el Barcelonès tiene 41+54 Arús, pero en proporción (0,02 por mil) está por debajo de la media catalana.",
+   "against": "Una proporción por debajo de la media apunta más a gente que llegó a la capital que a un foco originario."
   },
   {
-   "place": "Aragón",
-   "province": "Huesca/Zaragoza/Teruel",
+   "place": "Alt Penedès",
+   "province": "Barcelona",
+   "branch": "ARÚS",
+   "label": "PROBABLE foco secundario",
+   "evidence": "6 primeros apellidos y 4 segundos, pero con 0,05 y 0,03 por mil: el segundo peso relativo más alto de Cataluña después del Vallès Occidental.",
+   "against": "Son números muy pequeños; con seis personas el azar pesa mucho."
+  },
+  {
+   "place": "Aragón (Huesca, Zaragoza, Teruel)",
+   "province": "Aragón",
    "branch": "ARÚS",
    "label": "DESCARTADO como foco",
-   "evidence": "Todo el buscador DARA de los archivos aragoneses devuelve un único registro con el apellido Arús.",
+   "evidence": "Todo el buscador DARA de los archivos aragoneses devuelve un único registro con el apellido Arús, y es de Fraga, en la frontera con Lleida.",
    "against": "DARA no lo tiene todo digitalizado; la ausencia no es prueba absoluta."
+  },
+  {
+   "place": "Madrid o Castilla",
+   "province": "—",
+   "branch": "ARÚS MISSIEGO",
+   "label": "PROBABLE para la rama Arús Missiego",
+   "evidence": "Los seis hermanos se presentan a oposiciones de ministerios con sede en Madrid entre 1932 y 1942, y el apellido materno Misiego/Missiego apenas existe en Cataluña (6 primeros y 5 segundos en todo el país catalán) frente a 220 y 139 en toda España.",
+   "against": "Presentarse a una oposición en Madrid no prueba vivir allí; en 1932 y 1940 la gente viajaba a examinarse."
   }
  ],
  "facts": [
@@ -70,39 +206,235 @@
   },
   {
    "year": 2025,
-   "text_es": "Tres de cada cuatro Arús de España viven en la provincia de Barcelona, y la comarca donde más pesa el apellido es el Vallès Occidental.",
+   "text_es": "Tres de cada cuatro Arús de España viven en la provincia de Barcelona: 192 de primer apellido y 196 de segundo.",
+   "quote": "Coincidència exacta (1) ARUS 192 0,03 196 0,03",
+   "url": "https://www.idescat.cat/cognoms/?q=Arus&res=b1",
+   "page": "Idescat, Cognoms de la població, província de Barcelona, 2025",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 2025,
+   "text_es": "La comarca donde el apellido Arús pesa más es el Vallès Occidental, con más del doble de la media catalana.",
    "quote": "Coincidència exacta (1) ARUS 79 0,08 69 0,07",
    "url": "https://www.idescat.cat/cognoms/?q=Arus&res=d40",
-   "page": "Idescat, Cognoms de la població, Vallès Occidental, 2025",
+   "page": "Idescat, Vallès Occidental, 2025",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1932,
+   "text_es": "En noviembre de 1932, en el sorteo de opositores a Auxiliares de Administración Civil, salen dos hermanos juntos: Julio Arús Missiego con el número 452 y Francisco Arús Missiego con el 549.",
+   "quote": "452 D. Julio Arus Missiego. ... 549 D. Francisco Arus Missiego.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1932/313/A00945-00952.pdf",
+   "page": "Gaceta de Madrid núm. 313, 8-XI-1932, pp. 945-952",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1940,
+   "text_es": "En mayo de 1940, en la lista de los examinados para entrar en la Policía Armada y de Tráfico, aparecen otros dos hermanos: César Arús Missiego con el número 185 y Aurelio Arús Missiego con el 202.",
+   "quote": "185.—D. César Arus Missiego. ... 202.—D. Aurelio Arus Missiego.",
+   "url": "https://www.boe.es/datos/pdfs/BOE/1940/146/D00001-00072.pdf",
+   "page": "BOE núm. 146, 25-V-1940, suplemento",
+   "confidence": "PROBADO"
+  },
+  {
+   "year": 1942,
+   "text_es": "En noviembre de 1942 se presentan a taquimecanógrafas del Instituto Nacional de Colonización dos hermanas, una detrás de otra en la lista: Amparo Arús Missiego, número 146, y Laura Arús Missiego, número 147.",
+   "quote": "» 146. Señorita Amparo Arus Missiego. » 147. Señorita Laura Arus Missiego.",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1942/309/A08958-08959.pdf",
+   "page": "BOE núm. 309, 5-XI-1942, p. 8958",
    "confidence": "PROBADO"
   },
   {
    "year": 1950,
-   "text_es": "El 1 de junio de 1950 ascendió a alférez de la Policía Armada y de Tráfico un Francisco Arús Missiego. Es el Arús que más veces sale en el BOE con los dos apellidos.",
+   "text_es": "El 1 de junio de 1950 Francisco Arús Missiego ascendió a alférez de la Policía Armada y de Tráfico, el séptimo de una lista de nueve.",
    "quote": "7.—D. Francisco Arus Missiego.",
    "url": "https://www.boe.es/datos/pdfs/BOE//1950/155/A02439-02440.pdf",
    "page": "BOE núm. 155, 4-VI-1950, p. 2440",
    "confidence": "PROBADO"
   },
   {
-   "year": 1959,
-   "text_es": "En 1959 el mismo Francisco Arús Missiego, ya teniente, pasó a la situación de retirado.",
-   "quote": "del Teniente del Cuerpo de Policia Armada y de Tráfico don Francisco Arus Missledo",
-   "url": "https://www.boe.es/datos/pdfs/BOE//1959/162/A09561-09561.pdf",
-   "page": "BOE núm. 162, 8-VII-1959, p. 9561",
-   "confidence": "PROBADO (el apellido sale mal escaneado como 'Missledo')"
+   "year": 1950,
+   "text_es": "Un mes después, el BOE le dedicó una orden entera solo para colocarlo bien en el escalafón, entre Félix González García y Luis Navarro Barrera. Su nombre está hasta en el título de la disposición.",
+   "quote": "el Alférez don Francisco Arus Missiego queda intercalado entre los de dicho empleo don Félix González García y don Luis Navarro Barrera",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1950/187/A02946-02946.pdf",
+   "page": "BOE núm. 187, 6-VII-1950, p. 2946",
+   "confidence": "PROBADO"
   },
   {
    "year": 1959,
-   "text_es": "Buscando la frase exacta 'Arús Rodríguez' en toda la Gaceta de Madrid y el BOE desde 1661 hasta 1959 no sale absolutamente nada. Es un resultado útil: los Arús Rodríguez no aparecen en ningún anuncio oficial de esos tres siglos.",
+   "text_es": "En julio de 1959, ya teniente, Francisco Arús Missiego pasó a la situación de retirado. Es la última vez que un Arús Missiego sale en el BOE.",
+   "quote": "del Teniente del Cuerpo de Policia Armada y de Tráfico don Francisco Arus Missledo",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1959/162/A09561-09561.pdf",
+   "page": "BOE núm. 162, 8-VII-1959, p. 9561",
+   "confidence": "PROBADO (el escaneo lee mal el apellido como 'Missledo')"
+  },
+  {
+   "year": 1959,
+   "text_es": "Buscando la frase exacta 'Arús Rodríguez' a texto completo en toda la Gaceta de Madrid y el BOE, de 1661 a 1959, no sale absolutamente nada. Es un resultado útil: los Arús Rodríguez no asomaron en ningún anuncio oficial en tres siglos.",
    "quote": "0 resultados para \"Arús Rodríguez\"",
    "url": "https://www.boe.es/buscar/gazeta.php",
-   "page": "Gazeta: Colección Histórica, búsqueda a texto completo",
+   "page": "Gazeta: Colección Histórica, campo de texto completo",
    "confidence": "PROBADO (ausencia)"
+  },
+  {
+   "year": 1891,
+   "text_es": "El Arús nacido antes de 1920 mejor documentado del Vallès es el poeta Joan Arús i Colomer, nacido en Castellar del Vallès el 1 de enero de 1891 y muerto allí mismo en 1982, aunque vivió casi toda su vida en Sabadell.",
+   "quote": "(Castellar del Vallès, Vallès Occidental, 1 de gener de 1891 — Castellar del Vallès, Vallès Occidental, 17 de maig de 1982) Poeta i assagista.",
+   "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/joan-arus-i-colomer",
+   "page": "Gran Enciclopèdia Catalana",
+   "confidence": "PROBADO"
   }
  ],
- "photos": [],
- "sensitive": "(retirado de la copia pública: podía nombrar a personas vivas)",
- "dead_ends": [],
- "manual_visits": []
+ "photos": [
+  {
+   "file": "photos/n03/1932_gaceta313_arus_missiego_p3_0.png",
+   "title": "Julio Arús Missiego en el sorteo de opositores de 1932",
+   "caption_es": "Recorte de la lista de opositores a Auxiliares de Administración Civil publicada en la Gaceta de Madrid. En la columna de la derecha, el número 452: «D. Julio Arus Missiego».",
+   "year": 1932,
+   "place": "Madrid",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público (publicación oficial española anterior a 1960)",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1932/313/A00945-00952.pdf",
+   "quote": "452 D. Julio Arus Missiego.",
+   "note": "Contado fila a fila sobre la imagen: va entre el 451 Francisco Laliga Biosca y el 453 Sarah González Figueiras."
+  },
+  {
+   "file": "photos/n03/1932_gaceta313_arus_missiego_p3_1.png",
+   "title": "Francisco Arús Missiego en el sorteo de opositores de 1932",
+   "caption_es": "Mismo listado, más abajo: el número 549 es «D. Francisco Arus Missiego», entre Enrique Salas Villar y Gabriel Callejón y Carrillo.",
+   "year": 1932,
+   "place": "Madrid",
+   "author": "Gaceta de Madrid",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1932/313/A00945-00952.pdf",
+   "quote": "549 D. Francisco Arus Missiego.",
+   "note": "Contado fila a fila sobre la imagen."
+  },
+  {
+   "file": "photos/n03/1940_boe146sup_arus_missiego_p3_0.png",
+   "title": "César Arús Missiego en el examen de la Policía Armada de 1940",
+   "caption_es": "Recorte del suplemento del BOE de 25 de mayo de 1940 con el personal examinado para la Policía Armada y de Tráfico. El número 185 es «D. César Arus Missiego».",
+   "year": 1940,
+   "place": "Madrid",
+   "author": "Boletín Oficial del Estado",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE/1940/146/D00001-00072.pdf",
+   "quote": "185.—D. César Arus Missiego.",
+   "note": "Contado fila a fila: entre el 184 Julio Pereira Otero y el 186 Francisco del Águila Arcos."
+  },
+  {
+   "file": "photos/n03/1940_boe146sup_arus_missiego_p3_1.png",
+   "title": "Aurelio Arús Missiego en el examen de la Policía Armada de 1940",
+   "caption_es": "Misma lista, diecisiete nombres más abajo: el número 202 es «D. Aurelio Arus Missiego».",
+   "year": 1940,
+   "place": "Madrid",
+   "author": "Boletín Oficial del Estado",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE/1940/146/D00001-00072.pdf",
+   "quote": "202.—D. Aurelio Arus Missiego.",
+   "note": "Contado fila a fila: entre el 201 Tiburcio Recas Aguado y el 203 José Martínez Vázquez."
+  },
+  {
+   "file": "photos/n03/1942_boe309_amparo_laura_arus_missiego_p2_0.png",
+   "title": "Amparo y Laura Arús Missiego, opositoras en 1942",
+   "caption_es": "Las dos hermanas, una detrás de otra, en la lista de admitidas a taquimecanógrafas del Instituto Nacional de Colonización: 146 Amparo y 147 Laura.",
+   "year": 1942,
+   "place": "Madrid",
+   "author": "Boletín Oficial del Estado",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1942/309/A08958-08959.pdf",
+   "quote": "» 146. Señorita Amparo Arus Missiego. » 147. Señorita Laura Arus Missiego.",
+   "note": "Contado fila a fila: después de la 145 Renée Rus Muñoz y antes de la 148 Mª del Carmen Ávila Velasco."
+  },
+  {
+   "file": "photos/n03/1950_boe155_arus_missiego_alferez_p2_0.png",
+   "title": "Francisco Arús Missiego asciende a alférez, 1950",
+   "caption_es": "Recorte de la página 2440 del BOE de 4 de junio de 1950: el número 7 de los nuevos alféreces de la Policía Armada es «D. Francisco Arus Missiego». Firmado en Madrid el 1 de junio de 1950.",
+   "year": 1950,
+   "place": "Madrid",
+   "author": "Boletín Oficial del Estado",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1950/155/A02439-02440.pdf",
+   "quote": "7.—D. Francisco Arus Missiego.",
+   "note": "Lista corta de nueve nombres, contados sobre la imagen."
+  },
+  {
+   "file": "photos/n03/1950_boe187_arus_missiego_rectificacion.png",
+   "title": "El BOE rectifica el escalafón de Francisco Arús Missiego, 1950",
+   "caption_es": "Un mes después el BOE le dedica una orden entera para colocarlo en su sitio del escalafón, entre González García y Navarro Barrera.",
+   "year": 1950,
+   "place": "Madrid",
+   "author": "Boletín Oficial del Estado",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1950/187/A02946-02946.pdf",
+   "quote": "el Alférez don Francisco Arus Missiego queda intercalado entre los de dicho empleo don Félix González García y don Luis Navarro Barrera",
+   "note": ""
+  },
+  {
+   "file": "photos/n03/1959_boe162_arus_missiego_retiro_p1_0.png",
+   "title": "Retiro del teniente Francisco Arús Missiego, 1959",
+   "caption_es": "Última vez que un Arús Missiego sale en el BOE: su pase a retirado como teniente de la Policía Armada y de Tráfico.",
+   "year": 1959,
+   "place": "Madrid",
+   "author": "Boletín Oficial del Estado",
+   "license": "Dominio público",
+   "page_url": "https://www.boe.es/datos/pdfs/BOE//1959/162/A09561-09561.pdf",
+   "quote": "del Teniente del Cuerpo de Policia Armada y de Tráfico don Francisco Arus Missledo",
+   "note": "El escaneo lee mal el apellido: pone 'Missledo' donde el papel dice Missiego. Mirar antes de usarlo en la página: menciona el motivo del retiro, que es un dato personal y no debe salir."
+  }
+ ],
+ "sensitive": "(retirado de la copia pública)",
+ "dead_ends": [
+  {
+   "what": "Frase exacta 'Arús Rodríguez' en la Gaceta de Madrid y el BOE, 1661-1959",
+   "result": "0 resultados. También 0 para 'Arús y Rodríguez'.",
+   "url": "https://www.boe.es/buscar/gazeta.php"
+  },
+  {
+   "what": "DARA, archivos de Aragón, búsqueda 'Arús'",
+   "result": "Un solo registro en todo el buscador (Francisco Arús Barbier, Fraga). Aragón queda descartado como foco del apellido.",
+   "url": "https://dara.aragon.es/opac/app/results/?q=Ar%C3%BAs&vm=nv"
+  },
+  {
+   "what": "Barrido de nombres de pila + Arús en la Gaceta/BOE a texto completo",
+   "result": "Cero resultados para Pablo, Salvador, Felipe, Isidro, Narciso, Manuel, Joaquín, Teresa y María Arús. Con resultados: Francisco (16), Rosendo (17), Pedro (7), Jaime (6), César (6), José (4), Juan (3), Luis (3), Miguel (2), Ramón (1), Antonio (1), Aurelio (1).",
+   "url": "https://www.boe.es/buscar/gazeta.php"
+  },
+  {
+   "what": "Buidatge de nacimientos, matrimonios y defunciones del Archivo Municipal del Masnou (PDF abierto)",
+   "result": "La descarga falló por la red de este entorno, no por el servidor. Queda pendiente: es un índice nominal abierto y vale la pena mirarlo.",
+   "url": "https://xam.diba.cat/sites/xam.diba.cat/files/buidatge_naixements_matrimonis_defuncions_arxiu_municipal_del_masnou.pdf"
+  },
+  {
+   "what": "Censos electorales catalanes 1890-1955 en abierto",
+   "result": "No encontré un buscador abierto equivalente al de Aragón (opacaraimagenes.aragon.es) para Barcelona, Lleida, Tarragona o Girona dentro del tiempo de esta tanda. Pendiente.",
+   "url": ""
+  }
+ ],
+ "manual_visits": [
+  {
+   "url": "https://arxiusenlinia.cultura.gencat.cat/",
+   "why": "Buscador de los archivos catalanes. Buscar 'Arús' en padrones y registros del Vallès Occidental (Sabadell, Terrassa, Castellar del Vallès), que es donde el apellido pesa más."
+  },
+  {
+   "url": "https://www.castellarvalles.cat/arxiu",
+   "why": "Arxiu d'Història de Castellar del Vallès: guarda el fondo personal de Joan Arús i Colomer (1891-1982) y seguramente los libros de la familia Arús del pueblo."
+  },
+  {
+   "url": "https://www.bparus.cat/",
+   "why": "Biblioteca Pública Arús de Barcelona, fundada por Rossend Arús i Arderiu (1845-1891). Tiene documentación sobre la familia Arús barcelonesa del XIX."
+  },
+  {
+   "url": "https://mdc.csuc.cat/",
+   "why": "Memòria Digital de Catalunya: prensa local de Sabadell, Terrassa y Castellar donde pueden salir Arús con fecha y pueblo."
+  },
+  {
+   "url": "https://xam.diba.cat/sites/xam.diba.cat/files/buidatge_naixements_matrimonis_defuncions_arxiu_municipal_del_masnou.pdf",
+   "why": "Índice nominal abierto de nacimientos, matrimonios y defunciones del Masnou. No pude descargarlo aquí; hay que buscar 'Arús' dentro."
+  },
+  {
+   "url": "https://www.boe.es/datos/pdfs/BOE//1932/38/A00996-01000.pdf",
+   "why": "Lista de opositores a carteros urbanos de febrero de 1932: es la aparición MÁS ANTIGUA de un Arús Missiego y debería dar un séptimo nombre de la familia. No conseguí resolver su URL de PDF en esta tanda."
+  }
+ ]
 }
