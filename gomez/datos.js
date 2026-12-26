@@ -3487,6 +3487,7 @@ const F={
     "Pero eso no se sostiene, y conviene decirlo. Se ha buscado «Cangas» en los inventarios de ciento sesenta y dos pueblos de la diócesis de Mérida-Badajoz, unas ciento ochenta mil líneas, y en el catálogo de la Orden de Santiago desde 1528. Aparece una sola vez: Severino Cangas Cordero, casado en Arroyo en 1889.",
     "O sea que allí el apellido tampoco es antiguo: entra en el siglo XIX y luego se multiplica, como pasa cuando llega una familia y echa raíces.",
     "Y en Valencia pasa lo mismo, y en las mismas fechas. Los Cangas que hemos encontrado aquí, Ángeles, Nunila y Juan, llevan todos el segundo apellido Larrinúa, y Nunila nació en Vizcaya.",
+    "Los números lo confirman. En Valencia no consta ni una sola persona nacida con el apellido Cangas, y sin embargo viven aquí seis que lo llevan de primero y trece de segundo. Es decir: llegaron de fuera, y el apellido se transmite sobre todo por vía de madre. Que es exactamente el caso de la abuela, Ángeles Navarro Cangas.",
     "Así que el apellido es del norte, de Asturias y del País Vasco, y en el siglo XIX baja por dos caminos distintos: uno hacia Extremadura y otro hacia Valencia. El de esta familia es el segundo."
    ],
    "s": [
@@ -4790,6 +4791,240 @@ const F={
    "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=10972",
    "k": "El vino y la vendimia"
+  },
+  {
+   "f": "bv15",
+   "t": "Grup de gent al portal de l'esglesia gòtica de Requena, 31.12.1955",
+   "c": "Un grupo de personas posando en la portada gótica de la iglesia de El Salvador de Requena, el último día de 1955. Se ve entera la piedra labrada con sus santos.",
+   "y": "1955 (31 de diciembre de 1955 en la ficha del primero)",
+   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/pauvila/id/176",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv16",
+   "t": "Grup de gent davant del castell",
+   "c": "Gente delante del castillo de Requena en 1955, con el paredón y las almenas de la fortaleza por encima.",
+   "y": "1955 (31 de diciembre de 1955 en la ficha del primero)",
+   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/pauvila/id/703",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv22",
+   "t": "Utiel desde el aire, 1956-57",
+   "c": "Utiel en 1956, con la plaza, la iglesia y las bodegas, y las viñas empezando nada más salir del pueblo.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv24",
+   "t": "Requena desde el aire, vuelo americano de 1956-57",
+   "c": "Requena en 1956: se distingue La Villa, el barrio antiguo en alto, y el ensanche nuevo alrededor, con la carretera de Madrid cruzando el pueblo.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv25",
+   "t": "Camporrobles desde el aire, 1956-57",
+   "c": "Camporrobles en 1956, un pueblo de viña en medio de la llanura, con la vía del tren pasando al lado.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv26",
+   "t": "Venta del Moro desde el aire, 1956-57",
+   "c": "Venta del Moro en 1956, con sus casas blancas y los bancales trabajados hasta el borde del barranco.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv27",
+   "t": "Villar del Arzobispo desde el aire, 1956-57",
+   "c": "El Villar del Arzobispo en 1956, en la Serranía, con el pueblo recogido y los campos en terrazas.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv28",
+   "t": "Chera desde el aire, 1956-57",
+   "c": "Chera en 1956, metida en el valle entre montes, junto al río.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv29",
+   "t": "Siete Aguas desde el aire, 1956-57",
+   "c": "Siete Aguas en 1956, en el paso de la carretera de Madrid a Valencia, con los bancales subiendo por la ladera.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv30",
+   "t": "Bétera desde el aire, 1956-57",
+   "c": "Bétera en 1956, con su castillo-palacio y el pueblo rodeado de naranjos.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv32",
+   "t": "Los viñedos de Requena desde el aire, 1956-57",
+   "c": "El campo de Requena en 1956: kilómetros de viña en líneas, con alguna casa de labor suelta. De aquí salía el vino que daba de comer al pueblo.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv33",
+   "t": "Requena en el primer Mapa Topográfico Nacional 1:50.000",
+   "c": "El término de Requena en el mapa antiguo del Instituto Geográfico: el pueblo en rojo y, alrededor, los nombres de todas las casas, aldeas y parajes, escritos a mano. Sirve para situar los apellidos que salen en los padrones.",
+   "y": "primera edición del mapa (hoja levantada entre finales del siglo XIX y mediados del XX)",
+   "a": "CC BY 4.0 ign.es",
+   "u": "https://www.ign.es/wms/primera-edicion-mtn",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv35",
+   "t": "Utiel en el primer Mapa Topográfico Nacional 1:50.000",
+   "c": "Utiel en el mapa antiguo, con la vía del tren, las bodegas y las partidas de viña nombradas una a una.",
+   "y": "primera edición del mapa (hoja levantada entre finales del siglo XIX y mediados del XX)",
+   "a": "CC BY 4.0 ign.es",
+   "u": "https://www.ign.es/wms/primera-edicion-mtn",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv36",
+   "t": "Requena, hoja 1:25.000 de la primera",
+   "c": "El pueblo de Requena con mucho detalle: las calles de La Villa, el ensanche, la estación y las casas de campo de alrededor.",
+   "y": "primera edición del mapa (hoja levantada entre finales del siglo XIX y mediados del XX)",
+   "a": "CC BY 4.0 ign.es",
+   "u": "https://www.ign.es/wms/primera-edicion-mtn",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv38",
+   "t": "Campo Arcís desde el aire, 1956-57",
+   "c": "Campo Arcís, la aldea más grande de Requena, en 1956: una sola calle larga con las casas a los lados y la viña empezando en la última puerta.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv39",
+   "t": "El Rebollar desde el aire, 1956-57",
+   "c": "El Rebollar, aldea de Requena, en 1956, con la vía del tren pasando por detrás de las casas.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv40",
+   "t": "San Antonio de Requena desde el aire, 1956-57",
+   "c": "San Antonio, aldea de Requena, en 1956, rodeada de huertos y de viña.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv41",
+   "t": "Hortunas desde el aire, 1956-57",
+   "c": "Hortunas, en el valle del río Magro, en 1956: casas sueltas y bancales estrechos pegados al río.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv42",
+   "t": "Fuente Podrida y la hoz del Cabriel desde el aire, 1956-57",
+   "c": "La hoz del río Cabriel en Fuente Podrida, en 1956, con el balneario junto al agua. Es el mismo sitio que sale en las seis postales antiguas del balneario que hay en la Biblioteca Valenciana.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv43",
+   "t": "Casas del Río desde el aire, 1956-57",
+   "c": "Casas del Río, la aldea de Requena a la orilla del Cabriel, en 1956, con sus huertecillos verdes contra el monte pelado.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv45",
+   "t": "Utiel, hoja 1:25.000 de la primera",
+   "c": "Utiel en el mapa antiguo, con la estación, las bodegas y los caminos de las viñas.",
+   "y": "primera edición del Mapa Topográfico",
+   "a": "CC BY 4.0 ign.es",
+   "u": "https://www.ign.es/wms/primera-edicion-mtn",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv46",
+   "t": "Las aldeas de Requena en el MTN 1:50.000",
+   "c": "El sur del término de Requena en el mapa antiguo: Campo Arcís, San Antonio, Hortunas y decenas de casas de labor con su nombre. Un mapa así sirve para seguir dónde vivía cada casa.",
+   "y": "primera edición del Mapa Topográfico",
+   "a": "CC BY 4.0 ign.es",
+   "u": "https://www.ign.es/wms/primera-edicion-mtn",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv47",
+   "t": "1904-11-27, El Gráfico, \"La recolección del azafrán\" (página 1)",
+   "c": "Página entera de la revista El Gráfico del 27 de noviembre de 1904 dedicada a la recolección del azafrán en tierras de Requena: mujeres y niños desbrizando la rosa, los serones, la casa de labor. Es de las fotografías más antiguas que hay de gente trabajando en la comarca.",
+   "y": "1904",
+   "a": "Dominio público",
+   "u": "https://commons.wikimedia.org/wiki/File:1904-11-27,_El_Gr%C3%A1fico,_La_recolecci%C3%B3n_del_azafr%C3%A1n,01.jpg",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv54",
+   "t": "La Portera desde el aire, 1956-57",
+   "c": "La Portera, aldea de Requena, en 1956: la calle principal, la iglesia y los campos de viña y cereal alrededor.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv55",
+   "t": "Los Duques desde el aire, 1956-57",
+   "c": "Los Duques, aldea de Requena, en 1956, un puñado de casas en medio de los bancales.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv56",
+   "t": "Los Isidros desde el aire, 1956-57",
+   "c": "Los Isidros, aldea de Requena, en 1956, junto a la rambla y con la viña hasta la puerta.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
   }
  ],
  "fuentes": [

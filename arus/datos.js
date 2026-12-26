@@ -4221,6 +4221,249 @@ const F={
    "a": "«Public domain» (PD-old-100-expired, CC-PD-Mark)",
    "u": "https://commons.wikimedia.org/wiki/File:(Composite_map)_Mapa_geografico_del_reyno_de_Valencia_-_dividido_en_sus_trece_Gobernaciones_o_Partidos_..._Por_Don_Thomas_(IA_dr_composite-map-mapa-geografico-del-reyno-de-valencia-dividido-en-sus-tre-11510110).jpg",
    "k": "Mapas antiguos"
+  },
+  {
+   "f": "bv01",
+   "t": "Paisaje [Benaguasil]",
+   "c": "Los campos de Benaguasil con el pueblo al fondo: se ven la torre de la iglesia y, detrás, el cerro. En el camino, dos labradores con una caballería. Es la única fotografía antigua de Benaguasil que he encontrado en un archivo público.",
+   "y": "Sin fecha",
+   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/980",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv02",
+   "t": "Vista general [Benissanó]",
+   "c": "Un camino de tierra lleno de rodadas sale del pueblo de Benissanó, que se ve a lo lejos entre los campos. Benissanó está pegado a Benaguasil, a dos kilómetros.",
+   "y": "Sin fecha",
+   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/1054",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv03",
+   "t": "El castell [Benissanó]",
+   "c": "El castillo de Benissanó visto desde los campos de labor, con su torre cuadrada asomando por encima de las almenas.",
+   "y": "Sin fecha",
+   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/1055",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv04",
+   "t": "Entrada al castell [Benissanó]",
+   "c": "La entrada del castillo de Benissanó desde la calle del pueblo, con la torre del homenaje, las casas encaladas al lado y los árboles pelados del invierno.",
+   "y": "Sin fecha",
+   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/1056",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv05",
+   "t": "Portal de les muralles [Benissanó]",
+   "c": "Un torreón de la muralla de Benissanó, con el pino asomando por encima de la tapia.",
+   "y": "Sin fecha",
+   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/1057",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv06",
+   "t": "Portal de les muralles [Benissanó]",
+   "c": "El portal almenado de la muralla de Benissanó visto desde dentro del pueblo: una calle de tierra, casas blancas y un carro parado a la izquierda.",
+   "y": "Sin fecha",
+   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/1058",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv07",
+   "t": "Casa de la Ciutat [Llíria]",
+   "c": "La Casa de la Vila de Llíria, de piedra, con sus dos portadas y los árboles podados delante.",
+   "y": "Sin fecha",
+   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/5120",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv08",
+   "t": "Plaça Major i Arxiprestal de Santa Maria [Llíria]",
+   "c": "La plaza Mayor de Llíria con la iglesia arciprestal de Santa María al fondo y las casas con balcones alrededor.",
+   "y": "Sin fecha",
+   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/5121",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv09",
+   "t": "Plaça Major i Arxiprestal de Santa Maria [Llíria]",
+   "c": "La fachada barroca de la arciprestal de Santa María de Llíria, con unos vecinos parados delante que miran a la cámara.",
+   "y": "Sin fecha",
+   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/5122",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv10",
+   "t": "El Puig de Sant Miquel [Llíria]",
+   "c": "El cerro pelado del Puig de Sant Miquel de Llíria, con el camino subiendo en zigzag hasta el santuario de arriba.",
+   "y": "Sin fecha",
+   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/5123",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv11",
+   "t": "Santuario de Sant Miquel [Llíria]",
+   "c": "El interior del santuario de Sant Miquel de Llíria: el altar mayor, los bancos de madera y el suelo de baldosa.",
+   "y": "Sin fecha",
+   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/5124",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv12",
+   "t": "Església de la Santísima Sang [Llíria]",
+   "c": "Una calle en cuesta de Llíria, con casas encaladas y el campanario de la iglesia de la Sang al fondo. Por la calle sube una mujer con un niño de la mano.",
+   "y": "Sin fecha",
+   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/5125",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv13",
+   "t": "Església de la Santísima Sang [Llíria]",
+   "c": "La portada de piedra de la iglesia de la Santísima Sangre de Llíria, con sus arquivoltas y los escalones gastados.",
+   "y": "Sin fecha",
+   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/5126",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv14",
+   "t": "Un racó típic [Llíria]",
+   "c": "Un rincón del casco viejo de Llíria: casas blancas apiñadas, una escalera exterior y la calle en cuesta.",
+   "y": "Sin fecha",
+   "a": "drets: \"http://rightsstatements.org/vocab/InC/1.0/\" (In Copyright)",
+   "u": "https://cdm21055.contentdm.oclc.org/digital/collection/cuyas/id/5127",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv17",
+   "t": "Llíria desde el aire, vuelo americano de 1956-57",
+   "c": "Llíria vista desde un avión en 1956: el casco viejo apretado en el centro, la huerta con sus bancales a la derecha y el secano con olivos y algarrobos a la izquierda. Así era el pueblo cuando vivían allí los abuelos.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv18",
+   "t": "Vilamarxant desde el aire, 1956-57",
+   "c": "Vilamarxant en 1956, con el pueblo rodeado de campos y el río Turia pasando cerca.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv19",
+   "t": "Riba-roja de Túria desde el aire, 1956-57",
+   "c": "Riba-roja de Túria en 1956: el pueblo sobre la terraza del río y los campos de alrededor.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv20",
+   "t": "La Pobla de Vallbona desde el aire, 1956-57",
+   "c": "La Pobla de Vallbona en 1956, estirada a lo largo del camino, con la huerta a un lado y los naranjos al otro.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv21",
+   "t": "Benissanó desde el aire, 1956-57",
+   "c": "Benissanó en 1956: un pueblo pequeño con su castillo, pegado a Benaguasil, en medio de la huerta.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv23",
+   "t": "Benaguasil desde el aire, vuelo americano de 1956-57",
+   "c": "Benaguasil en 1956 visto desde arriba: el pueblo en el centro, a la izquierda el secano con algarrobos y a la derecha la huerta regada, cuadrada en bancales pequeños. Esta es la tierra de la rama Castillo-Cervera.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv27",
+   "t": "Villar del Arzobispo desde el aire, 1956-57",
+   "c": "El Villar del Arzobispo en 1956, en la Serranía, con el pueblo recogido y los campos en terrazas.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv28",
+   "t": "Chera desde el aire, 1956-57",
+   "c": "Chera en 1956, metida en el valle entre montes, junto al río.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv30",
+   "t": "Bétera desde el aire, 1956-57",
+   "c": "Bétera en 1956, con su castillo-palacio y el pueblo rodeado de naranjos.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv31",
+   "t": "El Camp de Túria desde el aire: Llíria, Benissanó, Benaguasil y la Pobla, 1956-57",
+   "c": "Vista ancha del Camp de Túria en 1956: arriba a la izquierda Llíria, en el centro Benissanó, abajo Benaguasil y la Pobla de Vallbona, y entre todos ellos la huerta partida en mil bancales. Los cuatro pueblos de la comarca de la abuela Concepción, en una sola imagen.",
+   "y": "1956-1957",
+   "a": "CC BY 4.0 scne.es",
+   "u": "https://fototeca.cnig.es/",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv34",
+   "t": "Benaguasil, Benisanó, Llíria y la Puebla de Vallbona en el MTN 1:50.000",
+   "c": "Los cuatro pueblos juntos en el mapa antiguo: Liria arriba, Benisanó en medio, Benaguacil y la Puebla de Vallbona abajo, con las acequias, los caminos y los nombres de las partidas de la huerta.",
+   "y": "primera edición del mapa (hoja levantada entre finales del siglo XIX y mediados del XX)",
+   "a": "CC BY 4.0 ign.es",
+   "u": "https://www.ign.es/wms/primera-edicion-mtn",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv37",
+   "t": "Benaguasil, hoja 1:25.000 de la primera",
+   "c": "Benaguasil calle a calle en el mapa antiguo, con la huerta cuadriculada por las acequias y los caminos que van a Benisanó y a la Pobla.",
+   "y": "primera edición del mapa (hoja levantada entre finales del siglo XIX y mediados del XX)",
+   "a": "CC BY 4.0 ign.es",
+   "u": "https://www.ign.es/wms/primera-edicion-mtn",
+   "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "bv44",
+   "t": "Llíria, hoja 1:25.000 de la primera",
+   "c": "Llíria calle a calle en el mapa antiguo, con el Puig de Sant Miquel y los caminos que bajan a Benissanó y Benaguasil.",
+   "y": "primera edición del Mapa Topográfico",
+   "a": "CC BY 4.0 ign.es",
+   "u": "https://www.ign.es/wms/primera-edicion-mtn",
+   "k": "Desde el aire, 1956"
   }
  ],
  "fuentes": [
