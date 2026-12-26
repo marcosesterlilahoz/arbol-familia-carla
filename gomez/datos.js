@@ -1066,25 +1066,18 @@ const SRC={
   "u": "https://dle.rae.es/canga"
  },
  "boeReq": {
-  "t": "Tierras en Requena a nombre de un Gómez Martínez y de una Navarro Cangas",
-  "c": "dos anuncios del BOE",
-  "d": "Boletín Oficial del Estado, 2023 y 2024. Anuncios de fincas en el término de Requena",
-  "q": "Gómez Martínez, Dionisio (Herederos de) — polígono 35, Requena · Navarro Cangas — viña de secano, polígono 57, Requena",
-  "u": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-39399"
+  "t": "Dos apellidos de la familia, en tierras de Requena",
+  "c": "dos expedientes del BOE",
+  "d": "Boletín Oficial del Estado. Expedientes de una línea eléctrica que cruza el término de Requena, con la relación de fincas afectadas (2023 y 2024)",
+  "q": "Gómez Martinez, Dionisio (Herederos de) — en el mismo listado que vecinos de Requena · Navarro Cangas — viña de secano, término de Requena",
+  "u": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2023-9287"
  },
  "ineReq": {
   "t": "Los apellidos de Requena",
   "c": "el INE, en Requena",
-  "d": "Instituto Nacional de Estadística, censo de 2024",
+  "d": "Instituto Nacional de Estadística, censo de 2024, por municipio de nacimiento",
   "q": "Requena: Martínez 986 (46,8 por mil) · Gómez 438 (20,8) · Navarro 389 (18,5)",
   "u": "https://www.ine.es/apellidos/"
- },
- "maestra": {
-  "t": "Una maestra apellidada Cangas, en Valencia",
-  "c": "el escalafón de maestros",
-  "d": "Gaceta de Madrid, 18 de octubre de 1932, y BOE de 1945",
-  "q": "Doña María Ángeles Cangas Fernández-Larrínaga, Valencia",
-  "u": "https://www.boe.es/datos/pdfs/BOE//1945/224/A01101-01102.pdf"
  },
  "padron1857": {
   "t": "El padrón de Requena de 1857",
@@ -1110,48 +1103,14 @@ const F={
    "h": "Requena, y esta vez con papeles",
    "p": [
     "La familia habla de Requena. Para la rama de la madre, los papeles le dan la razón.",
-    "En el Boletín Oficial del Estado hay anuncios de fincas en el término de Requena. En uno aparecen los herederos de un Dionisio Gómez Martínez, con tierras en el polígono 35. En otro, una Navarro Cangas, con una viña de secano en el polígono 57.",
-    "Dionisio es justo el nombre del hermano del abuelo Felipe. Y Navarro Cangas es un apellido rarísimo: de hecho, es el único «Navarro Cangas» que aparece en todo el BOE.",
-    "Que los dos pares de apellidos de los abuelos maternos caigan en el mismo pueblo es demasiada casualidad. No es una prueba todavía, porque ningún papel los une con la familia, pero es el hilo más gordo que tenemos.",
-    "Requena es además tierra de estos apellidos: Martínez, Gómez y Navarro son allí el doble de frecuentes que en el resto de la provincia.",
-    "Hay otro hilo suelto. En las listas de maestros nacionales aparece, ya en 1932 y otra vez en 1945, una María Ángeles Cangas destinada en la provincia de Valencia. Es la única mujer con ese apellido en aquellos años, y se llama igual que la abuela. No sabemos si tiene algo que ver, pero el apellido es tan raro que conviene no perderla de vista."
+    "El Estado publica, cuando se hace una obra, la lista de las fincas que atraviesa. En dos de esas listas, de 2023 y 2024, hay tierras en el término de Requena a nombre de los herederos de un Dionisio Gómez Martínez y de una persona apellidada Navarro Cangas. No ponemos aquí ni los nombres completos ni dónde está cada finca, porque puede tratarse de gente viva; quien quiera comprobarlo tiene el enlace.",
+    "Lo que importa es esto: Dionisio es justo el nombre del hermano del abuelo Felipe. Y Navarro Cangas es un apellido rarísimo, de los pocos que hay en toda España.",
+    "Que los dos pares de apellidos de los abuelos maternos caigan en el mismo pueblo es mucha casualidad. No es una prueba, porque ningún papel los une con la familia, pero es el hilo más gordo que tenemos.",
+    "Requena es además tierra de estos apellidos: Martínez, Gómez y Navarro son allí más del doble de frecuentes que en el resto de la provincia."
    ],
    "s": [
     "boeReq",
-    "ineReq",
-    "maestra"
-   ]
-  },
-  {
-   "h": "Lo que sabemos hoy",
-   "p": [
-    "Esta página empieza por el final: Carla y Pablo, sus padres y sus cuatro abuelos. Todo eso lo ha contado la familia y es seguro.",
-    "De ahí para atrás, el árbol se abre en ocho bisabuelos de los que sabemos que existieron, porque sus apellidos llegaron hasta aquí, pero todavía no sabemos ni sus nombres ni de qué pueblo eran.",
-    "Eso es lo que hay que averiguar, y se empieza preguntando en casa."
-   ],
-   "s": [
-    "familia"
-   ]
-  },
-  {
-   "h": "Por qué llevamos dos apellidos",
-   "p": [
-    "En España cada persona lleva el primer apellido de su padre y el primero de su madre. Eso tiene una ventaja enorme para buscar: el apellido de una mujer no se pierde al casarse, como pasa en otros países.",
-    "Por eso, aunque no sepamos sus nombres, sabemos seguro que el padre de Francisco se apellidaba Arús y su madre Rodríguez. Cada nombre del árbol es, en realidad, una pregunta con respuesta posible."
-   ],
-   "s": [
-    "familia"
-   ]
-  },
-  {
-   "h": "Un apellido que es una pista",
-   "p": [
-    "Arús lo llevan unas 255 personas en toda España como primer apellido. Es tan raro que, cuando aparezca uno en un papel antiguo, será casi seguro de la familia.",
-    "Cangas, el de la otra rama, lo llevan unas 430. También es una buena pista.",
-    "Los otros seis (Castillo, Cervera, Gómez, Martínez, Navarro y Rodríguez) son de los más corrientes de España: con ellos, un nombre suelto no demuestra nada."
-   ],
-   "s": [
-    "ine"
+    "ineReq"
    ]
   },
   {
@@ -1165,6 +1124,48 @@ const F={
     "ineNac",
     "rae"
    ]
+  },
+  {
+   "h": "Lo que sabemos hoy",
+   "p": [
+    "Esta página empieza por el final: Carla y Pablo, su madre Ana María y sus abuelos maternos, Felipe Gómez Martínez y Ángeles Navarro Cangas. Todo eso lo ha contado la familia y es seguro.",
+    "De ahí para atrás se abren cuatro bisabuelos de los que sabemos que existieron, porque sus apellidos llegaron hasta aquí, pero no sabemos ni sus nombres ni de qué pueblo eran.",
+    "La otra mitad de la familia, los Arús y los Castillo, tiene su propia página.",
+    "Esta página es la familia de la madre de Carla: los Gómez y los Navarro. La del padre, los Arús y los Castillo, va aparte."
+   ],
+   "s": [
+    "familia"
+   ]
+  },
+  {
+   "h": "Por qué llevamos dos apellidos",
+   "p": [
+    "En España cada persona lleva el primer apellido de su padre y el primero de su madre. Para buscar es una suerte enorme: el apellido de una mujer no se pierde al casarse, como pasa en casi toda Europa.",
+    "Por eso, aunque no sepamos sus nombres, sabemos seguro que el padre de Felipe se apellidaba Gómez y su madre Martínez, y que el padre de Ángeles se apellidaba Navarro y su madre Cangas. Cada hueco del árbol es una pregunta con respuesta posible."
+   ],
+   "s": [
+    "familia"
+   ]
+  },
+  {
+   "h": "Un apellido raro y tres de los más corrientes",
+   "p": [
+    "Cangas lo llevan unas 430 personas en toda España. Es tan raro que, cuando aparezca uno en un papel antiguo, será casi seguro de la familia.",
+    "Gómez, Martínez y Navarro son justo lo contrario: entre los tres suman más de un millón y medio de personas. Con ellos, un nombre suelto no demuestra nada; hace falta además el pueblo, la casa o la edad.",
+    "Por eso toda la esperanza de esta rama está en el apellido Cangas."
+   ],
+   "s": [
+    "ine"
+   ]
+  },
+  {
+   "h": "Un aviso para quien vaya a buscar",
+   "p": [
+    "Requena pasó de la provincia de Cuenca a la de Valencia en 1851. Pero sus parroquias siguieron dependiendo del obispado de Cuenca hasta mediados del siglo XX.",
+    "Eso importa mucho a la hora de buscar: los papeles civiles antiguos pueden estar en Cuenca, y los libros de bautismos siguieron rigiéndose desde allí durante otro siglo. El propio archivo de Requena dice que su archivo arciprestal está hoy en la iglesia del Carmen del pueblo.",
+    "Es el tipo de detalle que ahorra un viaje en balde."
+   ],
+   "s": []
   }
  ],
  "tiempo": [
@@ -1555,7 +1556,7 @@ const F={
    "t": "Requena, la parte antigua",
    "c": "Requena vista desde el campo: todo el caserío de La Villa apiñado en lo alto, con las torres y la cúpula de sus iglesias asomando por encima de los tejados. Postal antigua, sin fecha, anterior a la Guerra Civil.",
    "y": "probablemente 1900-1930",
-   "a": "Biblioteca Valenciana Digital, dominio público",
+   "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=11081",
    "k": "Requena y su campo"
   },
@@ -1563,8 +1564,8 @@ const F={
    "f": "p02",
    "t": "Vista general",
    "c": "Panorámica plegable de Requena: una postal larguísima (9 x 40,5 cm) en la que el pueblo entero se recorta al fondo sobre los campos.",
-   "y": "probablemente primer tercio del siglo XX",
-   "a": "Biblioteca Valenciana Digital, dominio público",
+   "y": "probablemente primer tercio del siglo",
+   "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=9920",
    "k": "Requena y su campo"
   },
@@ -1573,7 +1574,7 @@ const F={
    "t": "Plaza del portal de Madrid",
    "c": "Día de mercado en la plaza del Portal de Madrid de Requena: la plaza llena de gente, puestos, caballerías y carros, y las casas con balcones alrededor.",
    "y": "probablemente 1900-1930",
-   "a": "Biblioteca Valenciana Digital, dominio público",
+   "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=10982",
    "k": "Requena y su campo"
   },
@@ -1582,7 +1583,7 @@ const F={
    "t": "Vista general del barrio obrero",
    "c": "El barrio obrero de Requena, una calle ancha y nueva con sus casas bajas alineadas y unos pocos vecinos al fondo.",
    "y": "probablemente 1900-1930",
-   "a": "Biblioteca Valenciana Digital, dominio público",
+   "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=10701",
    "k": "Requena y su campo"
   },
@@ -1591,7 +1592,7 @@ const F={
    "t": "Plaza de Toros",
    "c": "La plaza de toros de Requena recién hecha, sola en medio de los sembrados, con sus dos pisos de arcos.",
    "y": "probablemente 1900-1930",
-   "a": "Biblioteca Valenciana Digital, dominio público",
+   "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=11319",
    "k": "Requena y su campo"
   },
@@ -1600,16 +1601,16 @@ const F={
    "t": "Río Magro. Requena",
    "c": "El río Magro a su paso por Requena, entre juncos y peñascos. Fotografía antigua de 13 x 17,5 cm.",
    "y": "",
-   "a": "Biblioteca Valenciana Digital, dominio público",
+   "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=8906",
    "k": "Requena y su campo"
   },
   {
    "f": "p07",
-   "t": "Puente sobre el río Cabriel en la carretera de Requena a Cofrentes",
+   "t": "Puente sobre el río Cabriel en la carretera de Requena a",
    "c": "El puente de hierro sobre el río Cabriel, en la carretera que sale de Requena hacia Cofrentes, encajado entre los cortados del barranco.",
    "y": "probablemente 1900-1930",
-   "a": "Biblioteca Valenciana Digital, dominio público",
+   "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=10436",
    "k": "Requena y su campo"
   },
@@ -1618,7 +1619,7 @@ const F={
    "t": "Bodegas de Oria de Rueda: Vista general: Casa Nueva: Requena (Valencia)",
    "c": "Las bodegas de Oria de Rueda en Casa Nueva, Requena, vistas desde lejos: un edificio larguísimo con su chimenea, rodeado de viñas hasta donde alcanza la vista.",
    "y": "1909",
-   "a": "Biblioteca Valenciana Digital, dominio público",
+   "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=10241",
    "k": "Requena y su campo"
   },
@@ -1627,7 +1628,7 @@ const F={
    "t": "Bodegas de Oria de Rueda: Fachada principal: Casa Nueva: Requena (Valencia)",
    "c": "La fachada principal de las bodegas de Oria de Rueda, en Casa Nueva (Requena), con sus torrecillas y miradores, y unos hombres posando en la puerta.",
    "y": "1909",
-   "a": "Biblioteca Valenciana Digital, dominio público",
+   "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=10700",
    "k": "Requena y su campo"
   },
@@ -1636,7 +1637,7 @@ const F={
    "t": "Bodegas de Oria de Rueda: Bodegas de elaboración: Casa Nueva: Requena (Valencia)",
    "c": "Dentro de la bodega de elaboración de Casa Nueva (Requena): la gran nave de columnas de hierro, la prensa en el centro y los depósitos de vino en fila.",
    "y": "1909",
-   "a": "Biblioteca Valenciana Digital, dominio público",
+   "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=10699",
    "k": "Requena y su campo"
   },
@@ -1645,7 +1646,7 @@ const F={
    "t": "Bodegas de Oria de Rueda: Bodega de elaboración: Casa Nueva: Requena (Valencia)",
    "c": "Otra vista de la nave de elaboración de las bodegas de Casa Nueva, en Requena, con la hilera de columnas perdiéndose al fondo.",
    "y": "1909",
-   "a": "Biblioteca Valenciana Digital, dominio público",
+   "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=11072",
    "k": "Requena y su campo"
   },
@@ -1654,7 +1655,7 @@ const F={
    "t": "Bodegas de Oria de Rueda: Bodega de conservación: Casa Nueva: Requena (Valencia)",
    "c": "La bodega de conservación de Casa Nueva (Requena): una bóveda larga y fresca con dos filas de toneles a un lado y a otro.",
    "y": "1909",
-   "a": "Biblioteca Valenciana Digital, dominio público",
+   "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=11327",
    "k": "Requena y su campo"
   },
@@ -1663,7 +1664,7 @@ const F={
    "t": "Fachada del Balneario: Fuente Podrida (Requena)",
    "c": "La fachada del balneario de Fuente Podrida, en el término de Requena, con los bañistas y el jardincillo delante.",
    "y": "1911",
-   "a": "Biblioteca Valenciana Digital, dominio público",
+   "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=10386",
    "k": "Requena y su campo"
   },
@@ -1672,7 +1673,7 @@ const F={
    "t": "Vista posterior del Balneario: Fuente Podrida (Requena)",
    "c": "El balneario de Fuente Podrida (Requena) por detrás, con una viña recién plantada en primer término y los montes al fondo.",
    "y": "1911",
-   "a": "Biblioteca Valenciana Digital, dominio público",
+   "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=10972",
    "k": "Requena y su campo"
   },
@@ -1681,7 +1682,7 @@ const F={
    "t": "La Hospedería: Fuente Podrida (Requena)",
    "c": "La hospedería de Fuente Podrida, en el campo de Requena, donde se alojaban los que venían a tomar las aguas.",
    "y": "1911",
-   "a": "Biblioteca Valenciana Digital, dominio público",
+   "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=11005",
    "k": "Requena y su campo"
   },
@@ -1690,7 +1691,7 @@ const F={
    "t": "Llegada del Automóvil: Fuente Podrida (Requena)",
    "c": "Llega el automóvil a Fuente Podrida (Requena) y todo el mundo sale al patio a verlo: señoras de luto, niños y el coche con el capó abierto.",
    "y": "hacia 1911-1921",
-   "a": "Biblioteca Valenciana Digital, dominio público",
+   "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=10141",
    "k": "Requena y su campo"
   },
@@ -1699,7 +1700,7 @@ const F={
    "t": "Paseo de la fuente: Fuente Podrida (Requena)",
    "c": "El paseo de la fuente en Fuente Podrida (Requena), a la sombra de los árboles, con la gente sentada en los bancos de piedra.",
    "y": "1921",
-   "a": "Biblioteca Valenciana Digital, dominio público",
+   "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=10296",
    "k": "Requena y su campo"
   },
@@ -1708,31 +1709,31 @@ const F={
    "t": "Orillas del río: Fuente Podrida (Requena)",
    "c": "Las orillas del río en Fuente Podrida, en el término de Requena: la chopera, el agua quieta y los montes detrás.",
    "y": "1911",
-   "a": "Biblioteca Valenciana Digital, dominio público",
+   "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=11199",
    "k": "Requena y su campo"
   },
   {
    "f": "p20",
-   "t": "Environs de Requena, Royaume de Valence",
+   "t": "Environs de Requena, Royaume de",
    "c": "Los alrededores de Requena en una litografía francesa de 1824: un camino entre peñas, con dos figuras y unas casas colgadas de la roca.",
    "y": "1824",
-   "a": "Biblioteca Valenciana Digital, dominio público",
+   "a": "Biblioteca Valenciana Digital, dominio",
    "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=8014",
    "k": "Requena y su campo"
   },
   {
    "f": "p21",
-   "t": "Rondalla de Mayos hacia 1925 - La Villa de Requena, Arco de Paniagua",
+   "t": "Rondalla de Mayos hacia 1925 - La Villa de Requena, Arco de",
    "c": "La rondalla de los Mayos de Requena, hacia 1925, apretada bajo el arco medieval del callejón de Paniagua, en La Villa: guitarras, bandurrias, un clarinete y las boinas y gorras de todo el pueblo joven.",
    "y": "hacia 1925",
-   "a": "Archivo Municipal de Requena, CC BY-SA",
+   "a": "Archivo Municipal de Requena, CC",
    "u": "https://commons.wikimedia.org/wiki/File:Rondalla_de_Mayos_hacia_1925_La_Villa_Arco_de_Paniagua.jpg",
    "k": "Requena y su campo"
   },
   {
    "f": "p25",
-   "t": "Requena desde el aire, vuelo americano Serie B (1956-1957): La Villa",
+   "t": "Requena desde el aire, vuelo americano Serie B (1956-1957): La",
    "c": "Requena vista desde un avión en 1956: se distingue perfectamente el ovillo de callejas de La Villa sobre su cerro, la plaza de toros redonda y las manzanas rectas del ensanche.",
    "y": "1956-1957",
    "a": "Instituto Geográfico Nacional, CC BY 4.0",
@@ -1780,16 +1781,16 @@ const F={
    "t": "Las Casas: la trilla",
    "c": "La trilla junto a la iglesia, en Las Casas del Conde (Salamanca), en 1911. Mujeres, niños y caballerías comparten la era de la plaza.",
    "y": "1911",
-   "a": "Venancio Gombau (1861-1929), en «Por la España desconocida», de M. R. ",
+   "a": "Venancio Gombau (1861-1929), en «Por la España desconocida», de M. R.",
    "u": "https://bibliotecadigital.jcyl.es/es/consulta/registro.do?id=11727",
    "k": "La España de entonces"
   },
   {
    "f": "e03",
-   "t": "Niños de la escuela de Fragosa en un día de exámenes",
+   "t": "Niños de la escuela de Fragosa en un día",
    "c": "Los niños de la escuela de Fragosa, en Las Hurdes (Cáceres), posan en el día de los exámenes, en 1911.",
    "y": "1911",
-   "a": "Venancio Gombau (1861-1929), en «Por la España desconocida», de M. R. ",
+   "a": "Venancio Gombau (1861-1929), en «Por la España desconocida», de M. R.",
    "u": "https://bibliotecadigital.jcyl.es/es/consulta/registro.do?id=11939",
    "k": "La España de entonces"
   },
@@ -1798,7 +1799,7 @@ const F={
    "t": "Las Mestas: el caserío",
    "c": "Casas de pizarra apiñadas en Las Mestas, en Las Hurdes (Cáceres), con vecinos a la puerta, en 1911.",
    "y": "1911",
-   "a": "Venancio Gombau (1861-1929), en «Por la España desconocida», de M. R. ",
+   "a": "Venancio Gombau (1861-1929), en «Por la España desconocida», de M. R.",
    "u": "https://bibliotecadigital.jcyl.es/es/consulta/registro.do?id=11728",
    "k": "La España de entonces"
   },
@@ -1825,7 +1826,7 @@ const F={
    "t": "[Calle Mayor en Alcalá de Henares]",
    "c": "La calle Mayor de Alcalá de Henares (Madrid) en 1902, con sus soportales y dos borricos cargados en medio del empedrado.",
    "y": "hacia 1902",
-   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional de Madrid",
+   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional",
    "u": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/consulta/registro.do?id=11759",
    "k": "La España de entonces"
   },
@@ -1834,7 +1835,7 @@ const F={
    "t": "[Carruaje de bueyes]",
    "c": "Un carro tirado por bueyes por una calle de Madrid, hacia 1901.",
    "y": "hacia 1901",
-   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional de Madrid",
+   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional",
    "u": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/consulta/registro.do?id=11709",
    "k": "La España de entonces"
   },
@@ -1843,7 +1844,7 @@ const F={
    "t": "[Rebaño de ovejas]",
    "c": "Un grupo de personas, entre ellas dos niños, siguen a un rebaño de ovejas camino de las afueras. Madrid, hacia 1902.",
    "y": "hacia 1902",
-   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional de Madrid",
+   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional",
    "u": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/consulta/registro.do?id=11767",
    "k": "La España de entonces"
   },
@@ -1852,7 +1853,7 @@ const F={
    "t": "[Romería]: [columpios]",
    "c": "Columpios de feria en una romería madrileña, hacia 1900: la gente hace cola para subirse.",
    "y": "hacia 1900",
-   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional de Madrid",
+   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional",
    "u": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/consulta/registro.do?id=11729",
    "k": "La España de entonces"
   },
@@ -1861,7 +1862,7 @@ const F={
    "t": "[Romería]: [baile]",
    "c": "Hombres y mujeres bailando en una romería de los alrededores de Madrid, hacia 1900.",
    "y": "hacia 1900",
-   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional de Madrid",
+   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional",
    "u": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/consulta/registro.do?id=11731",
    "k": "La España de entonces"
   },
@@ -1870,16 +1871,16 @@ const F={
    "t": "[Romería]: [puestos de comida]",
    "c": "Mujeres y niños ante los puestos de comida de una romería, cerca de Madrid, hacia 1900.",
    "y": "hacia 1900",
-   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional de Madrid",
+   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional",
    "u": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/consulta/registro.do?id=11736",
    "k": "La España de entonces"
   },
   {
    "f": "e13",
-   "t": "Mercado en la Plaza Mayor de Plasencia",
+   "t": "Mercado en la Plaza Mayor de",
    "c": "Día de mercado en la Plaza Mayor de Plasencia (Cáceres): los cántaros y las cazuelas de barro puestos en el suelo, y la gente regateando.",
    "y": "entre 1950 y 1960",
-   "a": "No consta. Archivo de la Diputación Provincial de Cáceres",
+   "a": "No consta. Archivo de la Diputación Provincial",
    "u": "https://www.europeana.eu/es/item/1041/https___hispana_mcu_es_lod_oai_archivos_dip_caceres_es_00092302_ent0",
    "k": "La España de entonces"
   },
@@ -1888,16 +1889,16 @@ const F={
    "t": "Feria de ganado en Trujillo",
    "c": "La feria de ganado de Trujillo (Cáceres) a principios del siglo XX: bueyes echados a la sombra y carros hasta donde alcanza la vista.",
    "y": "hacia 1900-1920",
-   "a": "No consta. Colección Diputación Provincial de Cáceres / El Periódico E",
+   "a": "Colección de la Diputación Provincial de",
    "u": "https://www.europeana.eu/es/item/1041/https___hispana_mcu_es_lod_oai_archivos_dip_caceres_es_00113932_ent0",
    "k": "La España de entonces"
   },
   {
    "f": "e15",
-   "t": "Mercado de ganado en el Real de la Feria de Cáceres",
+   "t": "Mercado de ganado en el Real de la Feria",
    "c": "El mercado de ganado en el Real de la Feria de Cáceres hacia 1900: burros, mulas y tratantes en campo abierto.",
    "y": "hacia 1900",
-   "a": "No consta. Colección de Juan Ramón Marchena Pérez (1918-2001), Archivo",
+   "a": "Colección de Juan Ramón Marchena Pérez, Archivo de la Diputación de Cáceres",
    "u": "https://www.europeana.eu/es/item/1041/https___hispana_mcu_es_lod_oai_archivos_dip_caceres_es_00092553_ent0",
    "k": "La España de entonces"
   },
@@ -1906,7 +1907,7 @@ const F={
    "t": "Niños en la escuela",
    "c": "Una clase de pueblo en la provincia de Cáceres, con los pupitres de madera y el retrato colgado en la pared.",
    "y": "entre 1940 y 1960",
-   "a": "No consta. Archivo de la Diputación Provincial de Cáceres",
+   "a": "No consta. Archivo de la Diputación Provincial",
    "u": "https://www.europeana.eu/es/item/1041/https___hispana_mcu_es_lod_oai_archivos_dip_caceres_es_00093695_ent0",
    "k": "La España de entonces"
   },
@@ -1930,7 +1931,7 @@ const F={
   },
   {
    "f": "e19",
-   "t": "Mujeres con cántaros cerca de un pozo",
+   "t": "Mujeres con cántaros cerca de un",
    "c": "Una mujer y una niña descansan con los cántaros sobre el pretil, cerca del pozo. Provincia de Cáceres, primer tercio del siglo XX.",
    "y": "entre 1900 y 1930",
    "a": "Antonio González Martín-Gamero (1880-1949)",
@@ -1939,7 +1940,7 @@ const F={
   },
   {
    "f": "e20",
-   "t": "Dos pastores junto a un macho cabrío",
+   "t": "Dos pastores junto a un macho",
    "c": "Dos pastores jóvenes, con la cayada y el zurrón, junto a un macho cabrío. Provincia de Cáceres, primer tercio del siglo XX.",
    "y": "entre 1900 y 1930",
    "a": "Antonio González Martín-Gamero (1880-1949)",
@@ -1948,10 +1949,10 @@ const F={
   },
   {
    "f": "e21",
-   "t": "Sant Mateu. Bodega Cooperativa en la vendimia",
+   "t": "Sant Mateu. Bodega Cooperativa en",
    "c": "Carros tirados por mulas esperan su turno, cargados de uva, a la puerta de la bodega cooperativa de Sant Mateu (Castellón) en tiempo de vendimia.",
-   "y": "sin fecha en la ficha (parece mediados d",
-   "a": "No consta. Archivo de la Diputación Provincial de Castellón",
+   "y": "Sin fecha",
+   "a": "No consta. Archivo de la Diputación Provincial",
    "u": "https://www.europeana.eu/es/item/544/https___hispana_mcu_es_lod_oai_archivo_dipcas_odilo_es_00170758_ent0",
    "k": "La España de entonces"
   },
@@ -1960,7 +1961,7 @@ const F={
    "t": "[Romería]",
    "c": "Una fila de romeros sube por el camino de la montaña hacia la ermita encajada en la roca. Provincia de Castellón, años cincuenta.",
    "y": "años 50 ([195?])",
-   "a": "Muñoz (fotógrafo). Archivo de la Diputación Provincial de Castellón",
+   "a": "Muñoz (fotógrafo). Archivo de la Diputación Provincial",
    "u": "https://www.europeana.eu/es/item/544/https___hispana_mcu_es_lod_oai_archivo_dipcas_odilo_es_00174284_ent0",
    "k": "La España de entonces"
   },
@@ -2023,7 +2024,7 @@ const F={
    "t": "6 - Camprodón. Feynes del camp",
    "c": "Cinco mujeres con rastrillos volteando la hierba segada en un prado de Camprodón (Girona).",
    "y": "entre 1910 y 1925",
-   "a": "Desconocido. Ajuntament de Girona (CRDI), col·lecció Joan Cortés",
+   "a": "Desconocido. Ajuntament de Girona (CRDI), col·lecció",
    "u": "https://www.europeana.eu/es/item/2024914/photography_ProvidedCHO_Ajuntament_de_Girona_339043",
    "k": "La España de entonces"
   },
@@ -2032,7 +2033,7 @@ const F={
    "t": "Camprodón. Carregant herba",
    "c": "Un carro de bueyes cargado de hierba hasta arriba, en los prados de Camprodón (Girona).",
    "y": "entre 1900 y 1910",
-   "a": "Desconocido. Ajuntament de Girona (CRDI), col·lecció Joan Cortés",
+   "a": "Desconocido. Ajuntament de Girona (CRDI), col·lecció",
    "u": "https://www.europeana.eu/es/item/2024914/photography_ProvidedCHO_Ajuntament_de_Girona_339186",
    "k": "La España de entonces"
   },
@@ -2059,9 +2060,90 @@ const F={
    "t": "SALDES - Pasturant el ramat",
    "c": "Un pastor y su perro llevan el rebaño por los prados de Saldes, al pie del Pedraforca (Barcelona).",
    "y": "entre 1930 y 1935",
-   "a": "Desconocido. Postal de Huecograbado Mumbrú (Barcelona). Ajuntament de ",
+   "a": "Desconocido. Postal de Huecograbado Mumbrú (Barcelona).",
    "u": "https://www.europeana.eu/es/item/2024914/photography_ProvidedCHO_Ajuntament_de_Girona_350816",
    "k": "La España de entonces"
+  },
+  {
+   "f": "dc03",
+   "t": "Gozos a San Cayetano, venerado en la villa de Requena (siglo XVIII)",
+   "c": "Una hoja suelta impresa en Requena hace unos doscientos cincuenta años, de las que se repartían el día de la fiesta para cantarlas en la iglesia. En el centro, un grabado en madera del santo entre ángeles, con dos jarrones de flores a los lados y una orla de hojas alrededor de toda la hoja. Arriba, alguien escribió a mano con tinta: 'Día 7 de Agosto, su Fiesta'. La última estrofa es para el pueblo entero.",
+   "y": "entre 1750 y 1830 (así lo data la",
+   "a": "Universitat de València, CC BY-NC 3.0",
+   "u": "https://roderic.uv.es/uv_go_i19742666",
+   "k": "Papeles antiguos"
+  },
+  {
+   "f": "dc05",
+   "t": "Madoz, 1849: Requena, partido judicial de la provincia de",
+   "c": "La página donde empieza el artículo de Requena en el gran diccionario de Pascual Madoz. Lo primero que dice es lo que más sorprende hoy: que Requena era de la PROVINCIA Y EL OBISPADO DE CUENCA. No pasó a Valencia hasta 1851. Por eso los papeles viejos de Requena hay que buscarlos en Cuenca.",
+   "y": "1849 (tomo XIII)",
+   "a": "Dominio público",
+   "u": "https://archive.org/details/diccionariogeogr13mado/page/n422",
+   "k": "Papeles antiguos"
+  },
+  {
+   "f": "dc06",
+   "t": "Madoz, 1849: la tabla de distancias del partido de Requena y el comienzo de la",
+   "c": "Una página preciosa de ver: arriba, un cuadro triangular de leguas que dice cuánto hay de cada pueblo a cada pueblo del partido de Requena (Camporrobles, Caudete, Enguídanos, Fuenterrobles, Minglanilla, Pesquera, Puebla del Salvador, Utiel, Venta del Moro, Villargordo de Cabriel, Villarpardo, Villarta) y de todos ellos a Cuenca, a Albacete y a Madrid: 41 leguas hasta la Corte. Debajo empieza la descripción de la ciudad, con sus tres barrios: la Villa, las Peñas y el Arrabal.",
+   "y": "1849 (tomo XIII)",
+   "a": "Dominio público",
+   "u": "https://archive.org/details/diccionariogeogr13mado/page/n424",
+   "k": "Papeles antiguos"
+  },
+  {
+   "f": "dc07",
+   "t": "Madoz, 1849: la seda de Requena",
+   "c": "Esta es la página que explica de qué vivía Requena antes del vino. La ciudad tenía 46 fabricantes de seda con 550 telares de tafetanes, grós y sargas, 36 máquinas de jacquard, tintes y tornos, y en ese oficio trabajaban 665 hombres y 813 mujeres y niños: casi mil quinientas personas de un pueblo de poco más de diez mil. Si alguien de la familia era de Requena en el siglo XIX, lo más probable es que tuviera las manos metidas en la seda o en la viña.",
+   "y": "1849 (tomo XIII)",
+   "a": "Dominio público",
+   "u": "https://archive.org/details/diccionariogeogr13mado/page/n426",
+   "k": "Papeles antiguos"
+  },
+  {
+   "f": "dc15",
+   "t": "Lámina de Cavanilles: el Turia se lleva el Puente del Mar, 5 de noviembre de 1776",
+   "c": "Un grabado al cobre de 1795, dibujado por el propio Cavanilles, que muestra el Puente del Mar de Valencia roto por una riada del Turia la noche del 5 de noviembre de 1776. No es de Benaguasil, pero es el mismo río que riega su huerta, el que trae el agua de la acequia y el que de vez en cuando se lo lleva todo. Es la estampa más bonita del libro y queda muy bien como fondo.",
+   "y": "1795 (la riada es de 1776)",
+   "a": "Dominio público",
+   "u": "https://archive.org/details/observaciones-sobre-la-historia-natural-del-reyno-de-valencia/page/n180",
+   "k": "Papeles antiguos"
+  },
+  {
+   "f": "hu16",
+   "t": "Barracas en la Huerta, Ruzafa :",
+   "c": "Postal coloreada de una barraca de la huerta de Ruzafa, en Valencia, bajo un árbol grande. De las que se mandaban por correo a los parientes.",
+   "y": "[entre 1900 y 1950?]",
+   "a": "sin autor en la ficha (postal editada en Valencia), dominio",
+   "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=12424",
+   "k": "La huerta"
+  },
+  {
+   "f": "hu17",
+   "t": "Recolección de la naranja :",
+   "c": "La recolección de la naranja en la huerta de Valencia: los hombres y los chiquillos se llevan al hombro los capazos llenos por el camino del naranjal. Es la postal número 123 del fotógrafo Durá.",
+   "y": "1936",
+   "a": "Durá (editor de la postal), dominio",
+   "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=11064",
+   "k": "La huerta"
+  },
+  {
+   "f": "hu18",
+   "t": "Cooperativa naranjera \"La Paz\" :",
+   "c": "Etiqueta de caja de naranjas de la Cooperativa Naranjera \"La Paz\" de Guadasuar: una valenciana con el ramo de azahar y naranjas y, detrás, una barraca y el campo. Con etiquetas así viajaban las naranjas valencianas a media Europa.",
+   "y": "entre 1919 y 1928",
+   "a": "Litografía A. Ruiz, Valencia, dominio",
+   "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=9629",
+   "k": "La huerta"
+  },
+  {
+   "f": "hu20",
+   "t": "Tribunal de las Aguas : Valencia",
+   "c": "El Tribunal de las Aguas reunido a la puerta de los Apóstoles de la catedral de Valencia. Allí se juzgaban, de palabra y en valenciano, los pleitos por los turnos de riego de las acequias de la huerta.",
+   "y": "Sin fecha",
+   "a": "sin autor en la ficha (postal núm. 38), dominio",
+   "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=9166",
+   "k": "La huerta"
   }
  ],
  "fuentes": [
@@ -2073,13 +2155,11 @@ const F={
   "rae",
   "boeReq",
   "ineReq",
-  "maestra",
   "padron1857",
   "requena1859"
  ],
  "preg": [
   "¿Los abuelos Felipe y Ángeles eran de Requena? ¿Hay o hubo tierras o una viña de la familia por allí?",
-  "¿Hubo alguna maestra en la familia de la abuela Ángeles? En las listas de maestros de Valencia de 1932 y 1945 sale una María Ángeles Cangas.",
   "¿De qué pueblo era cada uno de los cuatro abuelos? Es lo primero y lo más importante: con el pueblo se puede buscar en los archivos; sin él, casi nada.",
   "El apellido Cangas también es raro, unas 430 personas. Es asturiano y gallego de origen. ¿Se sabe cómo llegó a la familia?",
   "¿Cómo se llamaban los padres de cada abuelo? Es decir, los ocho bisabuelos, con sus dos apellidos si se saben.",
@@ -2240,19 +2320,19 @@ const F={
     "n": "Navarro",
     "m": "«El que vino de Navarra»",
     "cifra": 176842,
-    "t": "Hay unos cuatrocientos Navarro por cada Cangas. En Requena es el doble de frecuente que en el resto de la provincia. Nació cuando alguien llegaba de Navarra a un sitio donde eso llamaba la atención, y el mote se le quedó a la familia. Es especialmente valenciano, murciano y aragonés. Coincidir en él no significa nada: hace falta además el pueblo, la casa o la edad.",
+    "t": "Hay unos cuatrocientos Navarro por cada Cangas. En Requena es más del doble de frecuente que en el resto de la provincia: 18,5 de cada mil nacidos allí, frente a 3,6 en el conjunto de España. Nació cuando alguien llegaba de Navarra a un sitio donde eso llamaba la atención, y el mote se le quedó a la familia. Es especialmente valenciano, murciano y aragonés. Coincidir en él no significa nada: hace falta además el pueblo, la casa o la edad.",
     "mapa": [
      [
-      "Requena",
-      389
+      "En Requena",
+      18.5
      ],
      [
-      "Albacete",
-      "mucho"
+      "Provincia de Valencia",
+      8.3
      ],
      [
-      "Valencia",
-      "mucho"
+      "Media de España",
+      3.6
      ]
     ],
     "s": "El INE",
@@ -2271,7 +2351,7 @@ const F={
     "n": "Martínez",
     "m": "«Hijo de Martín»",
     "cifra": 832396,
-    "t": "El tercero más frecuente de España, y el más corriente de los ocho. San Martín era un santo popularísimo, así que hubo Martines por todas partes y, detrás, Martínez. Coincidir en él no significa nada: hace falta además el pueblo, la casa o la edad.",
+    "t": "El sexto apellido más frecuente de España, y el más corriente de los ocho. San Martín era un santo popularísimo, así que hubo Martines por todas partes y, detrás, Martínez. Coincidir en él no significa nada: hace falta además el pueblo, la casa o la edad.",
     "mapa": null,
     "s": "El INE",
     "u": "https://www.ine.es/apellidos/"
@@ -2311,7 +2391,7 @@ const F={
   ]
  },
  "linaje": null,
- "limite": "Todavía no sabemos de qué pueblos viene la familia. Es lo primero que hay que averiguar, y está explicado en «Para preguntar».",
+ "limite": "De la familia misma sabemos hasta los abuelos. De los bisabuelos solo conocemos el apellido. Lo que sale debajo del árbol son vecinos de los pueblos con nuestros apellidos: gente real, pero sin ningún papel que los una a la familia. Lo siguiente está en «Para preguntar».",
  "pueblo": "los Gómez",
  "cabeza": "Los Gómez y los Navarro",
  "foto": "p01",

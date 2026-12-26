@@ -285,6 +285,171 @@ const P={
   ],
   "r": []
  },
+ "c_juanb": {
+  "n": "Juan Bautista Cervera Arrué",
+  "fem": 0,
+  "rel": "alcalde de Benaguasil",
+  "cer": "prob",
+  "y": "Nacido hacia 1865",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1865"
+   ],
+   [
+    "Trabajo",
+    "alcalde de Benaguasil"
+   ]
+  ],
+  "p": [
+   "Fue alcalde constitucional de Benaguasil. El 24 de octubre de 1905 firmó tres edictos que salieron en la Gaceta de Madrid.",
+   "Si la abuela Concepción era de Benaguasil, este hombre pudo ser tío abuelo suyo, o nada. Pero mandaba en el pueblo de sus apellidos."
+  ],
+  "s": [
+   "gaceta05"
+  ],
+  "r": []
+ },
+ "c_miguel": {
+  "n": "Miguel Cervera Durá",
+  "fem": 0,
+  "rel": "concejal de Benaguasil",
+  "cer": "prob",
+  "y": "Nacido hacia 1860",
+  "mote": "",
+  "d": [
+   [
+    "Nació",
+    "hacia 1860"
+   ],
+   [
+    "Trabajo",
+    "concejal de Benaguasil"
+   ]
+  ],
+  "p": [
+   "En noviembre de 1896 lo suspendieron del cargo de concejal junto con otros seis del Ayuntamiento. Era un pulso político de los de entonces, y por eso quedó escrito en la Gaceta de Madrid."
+  ],
+  "s": [
+   "gaceta97"
+  ],
+  "r": []
+ },
+ "c_bautistaC": {
+  "n": "Bautista Cervera",
+  "fem": 0,
+  "rel": "labrador",
+  "cer": "prob",
+  "y": "Nacido hacia 1860",
+  "mote": "Casilla 24, en el campo",
+  "d": [
+   [
+    "Nació",
+    "hacia 1860"
+   ],
+   [
+    "Trabajo",
+    "labrador"
+   ],
+   [
+    "Vivía en",
+    "Casilla 24, en el campo"
+   ]
+  ],
+  "p": [
+   "La 24. Entre los tres tenían tres de las cuarenta y tres casas del campo de Benaguasil."
+  ],
+  "s": [
+   "mapa1905"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "c_vicenteC"
+   ],
+   [
+    "¿Hermanos?",
+    "c_miguelC"
+   ]
+  ]
+ },
+ "c_miguelC": {
+  "n": "Miguel Cervera",
+  "fem": 0,
+  "rel": "labrador",
+  "cer": "prob",
+  "y": "Nacido hacia 1860",
+  "mote": "Casilla 23, en el campo",
+  "d": [
+   [
+    "Nació",
+    "hacia 1860"
+   ],
+   [
+    "Trabajo",
+    "labrador"
+   ],
+   [
+    "Vivía en",
+    "Casilla 23, en el campo"
+   ]
+  ],
+  "p": [
+   "La casilla de al lado, la 23. Tres Cervera seguidos en el mapa: 22, 23 y 24. O eran hermanos, o padre e hijos."
+  ],
+  "s": [
+   "mapa1905"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "c_vicenteC"
+   ],
+   [
+    "¿Hermanos?",
+    "c_bautistaC"
+   ]
+  ]
+ },
+ "c_vicenteC": {
+  "n": "Vicente Cervera",
+  "fem": 0,
+  "rel": "labrador",
+  "cer": "prob",
+  "y": "Nacido hacia 1860",
+  "mote": "Casilla 22, en el campo",
+  "d": [
+   [
+    "Nació",
+    "hacia 1860"
+   ],
+   [
+    "Trabajo",
+    "labrador"
+   ],
+   [
+    "Vivía en",
+    "Casilla 22, en el campo"
+   ]
+  ],
+  "p": [
+   "El plano del término de 1905 numeró las cuarenta y tres casas del campo y apuntó el apellido del dueño de cada una. La 22 era suya."
+  ],
+  "s": [
+   "mapa1905"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "c_miguelC"
+   ],
+   [
+    "¿Hermanos?",
+    "c_bautistaC"
+   ]
+  ]
+ },
  "a_isidoro": {
   "n": "Isidoro Arús Jube",
   "fem": 0,
@@ -846,10 +1011,6 @@ const P={
    [
     "Hermanos",
     "anaMaria"
-   ],
-   [
-    "¿Hermanos?",
-    "luisA"
    ]
   ]
  },
@@ -878,10 +1039,6 @@ const P={
    [
     "Hermanos",
     "aurelio"
-   ],
-   [
-    "¿Hermanos?",
-    "luisA"
    ]
   ]
  },
@@ -909,53 +1066,6 @@ const P={
    ],
    [
     "Hermanos",
-    "anaMaria"
-   ],
-   [
-    "¿Hermanos?",
-    "luisA"
-   ]
-  ]
- },
- "luisA": {
-  "n": "Luis Arús Rodríguez",
-  "rel": "¿Un cuarto hermano?",
-  "cer": "hip",
-  "y": "Sale en 1957",
-  "d": [
-   [
-    "Dónde",
-    "Terrassa, Barcelona"
-   ],
-   [
-    "Cuándo",
-    "13 de junio de 1957"
-   ],
-   [
-    "Trabajo",
-    "Textil, por la lista en que aparece"
-   ]
-  ],
-  "p": [
-   "Es la única persona en toda la prensa catalana digitalizada que lleva los dos apellidos juntos, Arús Rodríguez. Sale en una lista sindical de un periódico de Terrassa, en 1957.",
-   "Por los apellidos y por la época podría ser un cuarto hermano de Francisco, Aurelio y Ana María. O podría no tener nada que ver: no hay ni un papel que los una.",
-   "Si la familia recuerda un tío Luis, esto deja de ser una casualidad y pasa a ser el hilo del que tirar."
-  ],
-  "fem": 0,
-  "s": [
-   "terrassa57"
-  ],
-  "r": [
-   [
-    "¿Hermanos?",
-    "abuelo1"
-   ],
-   [
-    "¿Hermanos?",
-    "aurelio"
-   ],
-   [
-    "¿Hermanos?",
     "anaMaria"
    ]
   ]
@@ -1173,6 +1283,35 @@ const SRC={
   "q": "Joan Arús i Colomer. Poeta i assagista. Castellar del Vallès, 1-1-1891",
   "u": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/joan-arus-i-colomer"
  },
+ "ine266": {
+  "t": "Ni un Arús en los 266 pueblos de Valencia",
+  "c": "el INE, pueblo a pueblo",
+  "d": "Instituto Nacional de Estadística, censo de 2025. Consultados los 266 municipios de Valencia, y los de Castellón, Alicante y Murcia",
+  "q": "Ningún municipio de la provincia de Valencia alcanza los cinco habitantes con el apellido Arús",
+  "u": "https://www.ine.es/apellidos/"
+ },
+ "mapa1905": {
+  "t": "El plano de Benaguasil de 1905, con el nombre de cada casa del campo",
+  "c": "el plano de 1905",
+  "img": null,
+  "d": "Instituto Geográfico y Estadístico, 1:25.000. Universitat de València, CC BY-NC 3.0",
+  "q": "Casilla 22, de Vicente Cervera · Casilla 23, de Miguel Cervera · Casilla 24, de Bautista Cervera",
+  "u": "https://roderic.uv.es/uv_ma_i17968902"
+ },
+ "gaceta97": {
+  "t": "Los concejales de Benaguasil, 1896",
+  "c": "la Gaceta de 1897",
+  "d": "Gaceta de Madrid, nº 6 de 6 de enero de 1897, página 91",
+  "q": "Suspender de los cargos de Concejales […] D. Miguel Cervera Durá",
+  "u": "https://www.boe.es/datos/pdfs/BOE//1897/006/A00090-00091.pdf"
+ },
+ "gaceta05": {
+  "t": "El alcalde de Benaguasil, 1905",
+  "c": "la Gaceta de 1905",
+  "d": "Gaceta de Madrid, nº 301 de 28 de octubre de 1905, página 350",
+  "q": "Juan Bautista Cervera Arrué, Alcalde constitucional de Benaguasil",
+  "u": "https://www.boe.es/datos/pdfs/BOE//1905/301/A00350-00350.pdf"
+ },
  "liria1882": {
   "t": "La lista de electores de Llíria, 1882",
   "c": "la lista de 1882",
@@ -1204,7 +1343,7 @@ const F={
    "h": "Benaguasil: la pista que sí encaja",
    "p": [
     "La familia cree que son de Requena y de Benaguasil. Hemos mirado los 266 pueblos de la provincia de Valencia, uno a uno, a ver dónde pesan más los apellidos Castillo y Cervera a la vez. Y sale Benaguasil el primero, de calle.",
-    "Allí nacieron 207 personas con el apellido Cervera: en proporción, noventa y una veces más que en la media de España. Y 136 con Castillo, ocho veces y media más de lo normal. En ningún otro pueblo de la provincia coinciden así los dos.",
+    "Allí nacieron 207 personas con el apellido Cervera: en proporción, noventa y una veces más que en la media de España. Y 136 con Castillo, ocho veces y media más de lo normal. Sumando los dos apellidos, ningún pueblo de la provincia se le acerca, aunque en Vilamarxant, que está al lado, hay todavía más Cervera en proporción: es el segundo sitio donde habría que mirar.",
     "Así que la abuela Concepción Castillo Cervera casi con seguridad era de Benaguasil, o de allí venía su familia. Es lo más sólido que ha salido en toda la búsqueda, y vino de una frase dicha de memoria.",
     "Requena, en cambio, no destaca para estos dos apellidos. Si la familia también es de Requena, será por la otra rama: los Gómez o los Navarro."
    ],
@@ -1218,8 +1357,9 @@ const F={
    "h": "Lo que sabemos hoy",
    "p": [
     "Esta página empieza por el final: Carla y Pablo, sus padres y sus cuatro abuelos. Todo eso lo ha contado la familia y es seguro.",
-    "De ahí para atrás, el árbol se abre en ocho bisabuelos de los que sabemos que existieron, porque sus apellidos llegaron hasta aquí, pero todavía no sabemos ni sus nombres ni de qué pueblo eran.",
-    "Eso es lo que hay que averiguar, y se empieza preguntando en casa."
+    "De ahí para atrás se abren cuatro bisabuelos de los que sabemos que existieron, porque sus apellidos llegaron hasta aquí, pero todavía no sabemos ni sus nombres ni de qué pueblo eran.",
+    "Eso es lo que hay que averiguar, y se empieza preguntando en casa.",
+    "Esta página es la familia del padre de Carla: los Arús y los Castillo. La de la madre, los Gómez y los Navarro, va aparte."
    ],
    "s": [
     "familia"
@@ -1274,7 +1414,7 @@ const F={
    "p": [
     "Hemos buscado los dos apellidos juntos, Arús Rodríguez, en toda la prensa catalana que está digitalizada. Sale una sola vez.",
     "Es un Luis Arús Rodríguez, en el periódico Tarrasa Información del 13 de junio de 1957, en una lista del sindicato textil.",
-    "No sabemos si es de la familia. Pero el apellido es tan raro y la época cuadra tan bien que, si alguien en casa recuerda un tío Luis, aquí hay un hilo del que tirar."
+    "No sabemos si es de la familia, y por eso no lo hemos dibujado en el árbol. Pero el apellido es tan raro y la época cuadra tan bien que, si alguien en casa recuerda un tío Luis, aquí hay un hilo del que tirar."
    ],
    "s": [
     "terrassa57"
@@ -1289,6 +1429,32 @@ const F={
    ],
    "s": [
     "gaceta33"
+   ]
+  },
+  {
+   "h": "Los Arús bajaron tarde, y eso se puede medir",
+   "p": [
+    "Hemos preguntado al censo pueblo por pueblo: los 266 de Valencia, y también los de Castellón, Alicante y Murcia. En ninguno hay cinco personas apellidadas Arús. En la provincia de Barcelona, en cambio, salen tablas enteras.",
+    "Eso dice algo importante. Si los Arús llevaran en Requena o en Benaguasil desde el siglo XIX, hoy habría decenas, como pasa con los Cervera en Benaguasil. No hay ninguno.",
+    "Así que lo más probable, con bastante diferencia, es que los Arús llegaran a Valencia hace poco, en el siglo XX, y que lo valenciano de la familia venga por el otro lado: por los Castillo y los Cervera de Benaguasil, y por los Gómez y los Navarro de Requena.",
+    "Es un buen ejemplo de que a veces no encontrar nada también es una respuesta."
+   ],
+   "s": [
+    "ine266",
+    "idescat"
+   ]
+  },
+  {
+   "h": "Tres casillas seguidas en el mapa",
+   "p": [
+    "En 1905 el Instituto Geográfico levantó el plano del término de Benaguasil y, en un cuadro al margen, numeró las cuarenta y tres casas que había repartidas por el campo, con el apellido del dueño de cada una.",
+    "Tres van seguidas y son Cervera: la 22 de Vicente, la 23 de Miguel y la 24 de Bautista. Casas pegadas y mismo apellido: o eran hermanos, o un padre y sus hijos.",
+    "No sabemos si la abuela Concepción venía de esa casa. Pero es lo más cerca que hemos estado de ver, sobre un mapa, dónde dormía gente que se apellidaba como ella."
+   ],
+   "img": "mapa1905",
+   "pie": "El plano del término de Benaguasil, 1905. Instituto Geográfico y Estadístico, Universitat de València, CC BY-NC 3.0.",
+   "s": [
+    "mapa1905"
    ]
   }
  ],
@@ -1656,7 +1822,7 @@ const F={
  "album": [
   {
    "f": "benaguasil",
-   "t": "Benaguasil, desde la Pobla de Vallbona",
+   "t": "Benaguasil, desde la Pobla de",
    "c": "El pueblo al atardecer. No es una foto antigua, pero es el sitio donde todo apunta que vivieron los Castillo y los Cervera.",
    "y": "2016",
    "a": "Enrique Íñiguez Rodríguez (Qoan), CC BY-SA 3.0",
@@ -1665,7 +1831,7 @@ const F={
   },
   {
    "f": "p29",
-   "t": "Benaguasil desde el aire, vuelo americano Serie B (1956-1957): el casco urbano",
+   "t": "Benaguasil desde el aire, vuelo americano Serie B (1956-1957): el casco",
    "c": "Benaguasil en 1956 visto desde el avión: el casco viejo apretado en el centro, las calles nuevas abriéndose en abanico y la huerta empezando justo donde acaban las casas.",
    "y": "1956-1957",
    "a": "Instituto Geográfico Nacional, CC BY 4.0",
@@ -1713,16 +1879,16 @@ const F={
    "t": "Las Casas: la trilla",
    "c": "La trilla junto a la iglesia, en Las Casas del Conde (Salamanca), en 1911. Mujeres, niños y caballerías comparten la era de la plaza.",
    "y": "1911",
-   "a": "Venancio Gombau (1861-1929), en «Por la España desconocida», de M. R. ",
+   "a": "Venancio Gombau (1861-1929), en «Por la España desconocida», de M. R.",
    "u": "https://bibliotecadigital.jcyl.es/es/consulta/registro.do?id=11727",
    "k": "La España de entonces"
   },
   {
    "f": "e03",
-   "t": "Niños de la escuela de Fragosa en un día de exámenes",
+   "t": "Niños de la escuela de Fragosa en un día",
    "c": "Los niños de la escuela de Fragosa, en Las Hurdes (Cáceres), posan en el día de los exámenes, en 1911.",
    "y": "1911",
-   "a": "Venancio Gombau (1861-1929), en «Por la España desconocida», de M. R. ",
+   "a": "Venancio Gombau (1861-1929), en «Por la España desconocida», de M. R.",
    "u": "https://bibliotecadigital.jcyl.es/es/consulta/registro.do?id=11939",
    "k": "La España de entonces"
   },
@@ -1731,7 +1897,7 @@ const F={
    "t": "Las Mestas: el caserío",
    "c": "Casas de pizarra apiñadas en Las Mestas, en Las Hurdes (Cáceres), con vecinos a la puerta, en 1911.",
    "y": "1911",
-   "a": "Venancio Gombau (1861-1929), en «Por la España desconocida», de M. R. ",
+   "a": "Venancio Gombau (1861-1929), en «Por la España desconocida», de M. R.",
    "u": "https://bibliotecadigital.jcyl.es/es/consulta/registro.do?id=11728",
    "k": "La España de entonces"
   },
@@ -1758,7 +1924,7 @@ const F={
    "t": "[Calle Mayor en Alcalá de Henares]",
    "c": "La calle Mayor de Alcalá de Henares (Madrid) en 1902, con sus soportales y dos borricos cargados en medio del empedrado.",
    "y": "hacia 1902",
-   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional de Madrid",
+   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional",
    "u": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/consulta/registro.do?id=11759",
    "k": "La España de entonces"
   },
@@ -1767,7 +1933,7 @@ const F={
    "t": "[Carruaje de bueyes]",
    "c": "Un carro tirado por bueyes por una calle de Madrid, hacia 1901.",
    "y": "hacia 1901",
-   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional de Madrid",
+   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional",
    "u": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/consulta/registro.do?id=11709",
    "k": "La España de entonces"
   },
@@ -1776,7 +1942,7 @@ const F={
    "t": "[Rebaño de ovejas]",
    "c": "Un grupo de personas, entre ellas dos niños, siguen a un rebaño de ovejas camino de las afueras. Madrid, hacia 1902.",
    "y": "hacia 1902",
-   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional de Madrid",
+   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional",
    "u": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/consulta/registro.do?id=11767",
    "k": "La España de entonces"
   },
@@ -1785,7 +1951,7 @@ const F={
    "t": "[Romería]: [columpios]",
    "c": "Columpios de feria en una romería madrileña, hacia 1900: la gente hace cola para subirse.",
    "y": "hacia 1900",
-   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional de Madrid",
+   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional",
    "u": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/consulta/registro.do?id=11729",
    "k": "La España de entonces"
   },
@@ -1794,7 +1960,7 @@ const F={
    "t": "[Romería]: [baile]",
    "c": "Hombres y mujeres bailando en una romería de los alrededores de Madrid, hacia 1900.",
    "y": "hacia 1900",
-   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional de Madrid",
+   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional",
    "u": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/consulta/registro.do?id=11731",
    "k": "La España de entonces"
   },
@@ -1803,16 +1969,16 @@ const F={
    "t": "[Romería]: [puestos de comida]",
    "c": "Mujeres y niños ante los puestos de comida de una romería, cerca de Madrid, hacia 1900.",
    "y": "hacia 1900",
-   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional de Madrid",
+   "a": "Anónimo, s. XIX. Colección Ripollés, Biblioteca Regional",
    "u": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/consulta/registro.do?id=11736",
    "k": "La España de entonces"
   },
   {
    "f": "e13",
-   "t": "Mercado en la Plaza Mayor de Plasencia",
+   "t": "Mercado en la Plaza Mayor de",
    "c": "Día de mercado en la Plaza Mayor de Plasencia (Cáceres): los cántaros y las cazuelas de barro puestos en el suelo, y la gente regateando.",
    "y": "entre 1950 y 1960",
-   "a": "No consta. Archivo de la Diputación Provincial de Cáceres",
+   "a": "No consta. Archivo de la Diputación Provincial",
    "u": "https://www.europeana.eu/es/item/1041/https___hispana_mcu_es_lod_oai_archivos_dip_caceres_es_00092302_ent0",
    "k": "La España de entonces"
   },
@@ -1821,16 +1987,16 @@ const F={
    "t": "Feria de ganado en Trujillo",
    "c": "La feria de ganado de Trujillo (Cáceres) a principios del siglo XX: bueyes echados a la sombra y carros hasta donde alcanza la vista.",
    "y": "hacia 1900-1920",
-   "a": "No consta. Colección Diputación Provincial de Cáceres / El Periódico E",
+   "a": "Colección de la Diputación Provincial de",
    "u": "https://www.europeana.eu/es/item/1041/https___hispana_mcu_es_lod_oai_archivos_dip_caceres_es_00113932_ent0",
    "k": "La España de entonces"
   },
   {
    "f": "e15",
-   "t": "Mercado de ganado en el Real de la Feria de Cáceres",
+   "t": "Mercado de ganado en el Real de la Feria",
    "c": "El mercado de ganado en el Real de la Feria de Cáceres hacia 1900: burros, mulas y tratantes en campo abierto.",
    "y": "hacia 1900",
-   "a": "No consta. Colección de Juan Ramón Marchena Pérez (1918-2001), Archivo",
+   "a": "Colección de Juan Ramón Marchena Pérez, Archivo de la Diputación de Cáceres",
    "u": "https://www.europeana.eu/es/item/1041/https___hispana_mcu_es_lod_oai_archivos_dip_caceres_es_00092553_ent0",
    "k": "La España de entonces"
   },
@@ -1839,7 +2005,7 @@ const F={
    "t": "Niños en la escuela",
    "c": "Una clase de pueblo en la provincia de Cáceres, con los pupitres de madera y el retrato colgado en la pared.",
    "y": "entre 1940 y 1960",
-   "a": "No consta. Archivo de la Diputación Provincial de Cáceres",
+   "a": "No consta. Archivo de la Diputación Provincial",
    "u": "https://www.europeana.eu/es/item/1041/https___hispana_mcu_es_lod_oai_archivos_dip_caceres_es_00093695_ent0",
    "k": "La España de entonces"
   },
@@ -1863,7 +2029,7 @@ const F={
   },
   {
    "f": "e19",
-   "t": "Mujeres con cántaros cerca de un pozo",
+   "t": "Mujeres con cántaros cerca de un",
    "c": "Una mujer y una niña descansan con los cántaros sobre el pretil, cerca del pozo. Provincia de Cáceres, primer tercio del siglo XX.",
    "y": "entre 1900 y 1930",
    "a": "Antonio González Martín-Gamero (1880-1949)",
@@ -1872,7 +2038,7 @@ const F={
   },
   {
    "f": "e20",
-   "t": "Dos pastores junto a un macho cabrío",
+   "t": "Dos pastores junto a un macho",
    "c": "Dos pastores jóvenes, con la cayada y el zurrón, junto a un macho cabrío. Provincia de Cáceres, primer tercio del siglo XX.",
    "y": "entre 1900 y 1930",
    "a": "Antonio González Martín-Gamero (1880-1949)",
@@ -1881,10 +2047,10 @@ const F={
   },
   {
    "f": "e21",
-   "t": "Sant Mateu. Bodega Cooperativa en la vendimia",
+   "t": "Sant Mateu. Bodega Cooperativa en",
    "c": "Carros tirados por mulas esperan su turno, cargados de uva, a la puerta de la bodega cooperativa de Sant Mateu (Castellón) en tiempo de vendimia.",
-   "y": "sin fecha en la ficha (parece mediados d",
-   "a": "No consta. Archivo de la Diputación Provincial de Castellón",
+   "y": "Sin fecha",
+   "a": "No consta. Archivo de la Diputación Provincial",
    "u": "https://www.europeana.eu/es/item/544/https___hispana_mcu_es_lod_oai_archivo_dipcas_odilo_es_00170758_ent0",
    "k": "La España de entonces"
   },
@@ -1893,7 +2059,7 @@ const F={
    "t": "[Romería]",
    "c": "Una fila de romeros sube por el camino de la montaña hacia la ermita encajada en la roca. Provincia de Castellón, años cincuenta.",
    "y": "años 50 ([195?])",
-   "a": "Muñoz (fotógrafo). Archivo de la Diputación Provincial de Castellón",
+   "a": "Muñoz (fotógrafo). Archivo de la Diputación Provincial",
    "u": "https://www.europeana.eu/es/item/544/https___hispana_mcu_es_lod_oai_archivo_dipcas_odilo_es_00174284_ent0",
    "k": "La España de entonces"
   },
@@ -1956,7 +2122,7 @@ const F={
    "t": "6 - Camprodón. Feynes del camp",
    "c": "Cinco mujeres con rastrillos volteando la hierba segada en un prado de Camprodón (Girona).",
    "y": "entre 1910 y 1925",
-   "a": "Desconocido. Ajuntament de Girona (CRDI), col·lecció Joan Cortés",
+   "a": "Desconocido. Ajuntament de Girona (CRDI), col·lecció",
    "u": "https://www.europeana.eu/es/item/2024914/photography_ProvidedCHO_Ajuntament_de_Girona_339043",
    "k": "La España de entonces"
   },
@@ -1965,7 +2131,7 @@ const F={
    "t": "Camprodón. Carregant herba",
    "c": "Un carro de bueyes cargado de hierba hasta arriba, en los prados de Camprodón (Girona).",
    "y": "entre 1900 y 1910",
-   "a": "Desconocido. Ajuntament de Girona (CRDI), col·lecció Joan Cortés",
+   "a": "Desconocido. Ajuntament de Girona (CRDI), col·lecció",
    "u": "https://www.europeana.eu/es/item/2024914/photography_ProvidedCHO_Ajuntament_de_Girona_339186",
    "k": "La España de entonces"
   },
@@ -1992,16 +2158,16 @@ const F={
    "t": "SALDES - Pasturant el ramat",
    "c": "Un pastor y su perro llevan el rebaño por los prados de Saldes, al pie del Pedraforca (Barcelona).",
    "y": "entre 1930 y 1935",
-   "a": "Desconocido. Postal de Huecograbado Mumbrú (Barcelona). Ajuntament de ",
+   "a": "Desconocido. Postal de Huecograbado Mumbrú (Barcelona).",
    "u": "https://www.europeana.eu/es/item/2024914/photography_ProvidedCHO_Ajuntament_de_Girona_350816",
    "k": "La España de entonces"
   },
   {
    "f": "bg01",
-   "t": "Benaguasil, el casco viejo desde el aire (vuelo Americano Serie B, 5 d",
+   "t": "Benaguasil, el casco viejo desde el aire",
    "c": "Benaguasil en 1956, visto desde arriba. Se distinguen muy bien las manzanas apretadas del pueblo viejo, el paseo ancho con su jardín que lo cruza de lado a lado, la plaza grande junto a la iglesia y, abajo a la izquierda, un redondel que aún hoy la gente mayor sabría nombrar. Alrededor, el secano con sus garroferas antes de que el pueblo creciera.",
    "y": "1956 (fotogramas del 5 de mayo de 1956)",
-   "a": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geog",
+   "a": "Army Map Service de Estados Unidos. Publicada por el Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
    "k": "Benaguasil"
   },
@@ -2010,7 +2176,7 @@ const F={
    "t": "El borde norte de Benaguasil y la huerta, 1956",
    "c": "El filo del pueblo de Benaguasil en 1956, por donde salían los caminos y la vía del tren hacia la Pobla de Vallbona y Llíria. A la izquierda, el secano claro con los árboles plantados a tresbolillo; a la derecha, la huerta hecha un damero de bancales pequeñísimos, cada uno de una familia. En una sola foto se ve de qué vivía el pueblo.",
    "y": "1956 (fotogramas del 5 de mayo de 1956)",
-   "a": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geog",
+   "a": "Army Map Service de Estados Unidos. Publicada por el Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
    "k": "Benaguasil"
   },
@@ -2019,7 +2185,7 @@ const F={
    "t": "El secano y los bancales de Montiel, al oeste de Benaguasil, 1956",
    "c": "El campo de secano al oeste de Benaguasil en 1956, por la parte de Montiel. Son laderas enteras escalonadas a mano, bancal sobre bancal, con algarrobos y almendros plantados en hilera, y una cantera blanca abierta en la loma. Es el paisaje de los que iban a pie o en carro desde el pueblo a trabajar el monte.",
    "y": "1956 (fotogramas del 5 de mayo de 1956)",
-   "a": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geog",
+   "a": "Army Map Service de Estados Unidos. Publicada por el Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
    "k": "Benaguasil"
   },
@@ -2028,7 +2194,7 @@ const F={
    "t": "Benaguasil y la Pobla de Vallbona con la huerta en medio, 1956",
    "c": "Los dos pueblos vecinos en 1956: Benaguasil a la izquierda y la Pobla de Vallbona a la derecha, y entre los dos, cosida de caminos y acequias, la huerta hecha un mosaico de cientos de bancales. Si alguien quiere entender de un vistazo cómo era vivir aquí antes del cemento, es esta foto.",
    "y": "1956 (fotogramas del 5 de mayo de 1956)",
-   "a": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geog",
+   "a": "Army Map Service de Estados Unidos. Publicada por el Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
    "k": "Benaguasil"
   },
@@ -2037,7 +2203,7 @@ const F={
    "t": "El río Turia entre Benaguasil y Vilamarxant, 1956",
    "c": "El Turia en 1956, a su paso entre Benaguasil y Vilamarxant: un cauce ancho de grava clara que serpentea y, pegada a él, la huerta que vive de su agua. Abajo a la izquierda se ve el pueblo de Vilamarxant. De este río salía, por los azudes y las acequias, el agua que regaba los naranjos de toda la comarca.",
    "y": "1956 (fotogramas del 5 de mayo de 1956)",
-   "a": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geog",
+   "a": "Army Map Service de Estados Unidos. Publicada por el Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
    "k": "Benaguasil"
   },
@@ -2046,7 +2212,7 @@ const F={
    "t": "Vilamarxant desde el aire, 1956",
    "c": "Vilamarxant en 1956, el pueblo vecino de Benaguasil al otro lado del Turia. Se ven las calles largas y rectas del ensanche, el núcleo viejo apretado a la derecha y, detrás, la huerta en bancales. Abajo, el río y el secano con sus olivos.",
    "y": "1956 (fotogramas del 5 de mayo de 1956)",
-   "a": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geog",
+   "a": "Army Map Service de Estados Unidos. Publicada por el Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
    "k": "Benaguasil"
   },
@@ -2055,9 +2221,378 @@ const F={
    "t": "Llíria desde el aire, 1956",
    "c": "Llíria en 1956, la capital del Camp de Túria y el pueblo grande al que se iba al mercado y al médico desde Benaguasil. Se ve el casco antiguo subiendo por la ladera, muy denso, el barranco por abajo, la huerta a la derecha y la vía del tren cruzando el campo. Es la ciudad de las dos bandas de música.",
    "y": "1956 (fotogramas del 5 de mayo de 1956)",
-   "a": "Army Map Service de los Estados Unidos; ortofoto publicada por el Instituto Geog",
+   "a": "Army Map Service de Estados Unidos. Publicada por el Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://www.ign.es/wms/pnoa-historico?service=WMS&request=GetCapabilities&version=1.3.0",
    "k": "Benaguasil"
+  },
+  {
+   "f": "dc01",
+   "t": "Plano del término municipal de Benaguasil, 1905",
+   "c": "El pueblo entero dibujado a mano hace ciento veinte años. Lo levantó el Instituto Geográfico y Estadístico en 1905, a escala 1:25.000, y marca cada camino, cada acequia, cada casa de campo y cada partida con su nombre: la Ermita de Montiel, el Racó de la Horteta, el Brazal dels Chopets, el molino del alto y el de abajo. En el recuadro de abajo a la izquierda, bajo la palabra 'Notas', están los nombres de los dueños de las 43 casillas del campo. Si la familia andaba por allí en 1905, andaba por este papel.",
+   "y": "1905",
+   "a": "Universitat de València, CC BY-NC 3.0",
+   "u": "https://roderic.uv.es/uv_ma_i17968902",
+   "k": "Papeles antiguos"
+  },
+  {
+   "f": "dc02",
+   "t": "Las 'Notas' del plano de 1905: los nombres de las casas del campo de",
+   "c": "Este es el trocito que hay que mirar despacio. Es el cuadro de notas del plano de 1905, escrito con una letra inglesa finísima, y es la lista de quién vivía en cada casa de campo de Benaguasil: la casilla de Segarra, la de Soriano, la de la viuda de Barrina, la de Faus, la de Belloc, la de Mauricio Ibáñez... y cuatro del apellido CERVERA, tres de ellas con nombre y todo: Vicente Cervera, Miguel Cervera y Bautista Cervera, con las casas seguidas una detrás de otra. No está probado que sean familia de la abuela Concepción Castillo Cervera, pero son los Cervera que labraban el campo de Benaguasil en 1905.",
+   "y": "1905",
+   "a": "Universitat de València, CC BY-NC 3.0",
+   "u": "https://roderic.uv.es/uv_ma_i17968902",
+   "k": "Papeles antiguos"
+  },
+  {
+   "f": "dc09",
+   "t": "Madoz, 1846: Benaguacil",
+   "c": "La página del diccionario de Madoz dedicada a Benaguasil, escrita cuando el pueblo tenía 800 casas y 23 calles. Cuenta que la cárcel estaba dentro del castillo viejo y que en la fachada había empotrada una lápida romana, con su texto en latín y su traducción: una mujer, Cecilia Artemis, que enterró a su hija de 28 años y a su marido de 70. Esa piedra lleva ahí casi dos mil años.",
+   "y": "1846 (tomo IV)",
+   "a": "Dominio público",
+   "u": "https://archive.org/details/diccionariogeogr04mado/page/n175",
+   "k": "Papeles antiguos"
+  },
+  {
+   "f": "dc11",
+   "t": "Madoz, 1846: la historia de Benaguacil, con la rebelión de 1526",
+   "c": "La segunda página del artículo, la de la historia. Aquí se cuenta que el pueblo fue de don Artal de Luna y luego de los duques de Medinaceli, y el momento más duro: en 1526 los moros de Benaguasil se negaron a elegir entre el bautismo y marcharse a África, se hicieron fuertes en el pueblo, los sitiaron y tuvieron que rendirse y pagar doce mil ducados. En 1609 los expulsaron a todos y hubo que repoblar el pueblo con gente de fuera: de ahí vienen los apellidos de hoy.",
+   "y": "1846 (tomo IV)",
+   "a": "Dominio público",
+   "u": "https://archive.org/details/diccionariogeogr04mado/page/n176",
+   "k": "Papeles antiguos"
+  },
+  {
+   "f": "dc12",
+   "t": "Cavanilles, 1795: Benaguasil visto por un botánico a",
+   "c": "Antonio José Cavanilles recorrió el reino de Valencia pueblo por pueblo a finales del siglo XVIII y lo fue anotando todo. En el párrafo 72 de esta página llega a Benaguasil: dice que en 1769 tenía solo 400 vecinos y que ahora tiene 700, y describe el montecito de la Ermita y la huerta. Es papel de 1795, de imprenta buena, con márgenes anchos; da gusto mirarlo.",
+   "y": "1795",
+   "a": "Dominio público",
+   "u": "https://archive.org/details/observaciones-sobre-la-historia-natural-del-reyno-de-valencia/page/n184",
+   "k": "Papeles antiguos"
+  },
+  {
+   "f": "dc13",
+   "t": "Cavanilles, 1795: las moreras y el agua del",
+   "c": "La continuación: los campos de riego plantados de moreras, el agua que se toma del Turia hora y media más arriba de Vilamarxant, y la cosecha del pueblo contada fruto por fruto: seda, trigo, maíz, judías, vino y algarrobas. Así era Benaguasil cuando todavía se criaban gusanos de seda en las casas.",
+   "y": "1795",
+   "a": "Dominio público",
+   "u": "https://archive.org/details/observaciones-sobre-la-historia-natural-del-reyno-de-valencia/page/n185",
+   "k": "Papeles antiguos"
+  },
+  {
+   "f": "dc15",
+   "t": "Lámina de Cavanilles: el Turia se lleva el Puente del Mar, 5 de noviembre de 1776",
+   "c": "Un grabado al cobre de 1795, dibujado por el propio Cavanilles, que muestra el Puente del Mar de Valencia roto por una riada del Turia la noche del 5 de noviembre de 1776. No es de Benaguasil, pero es el mismo río que riega su huerta, el que trae el agua de la acequia y el que de vez en cuando se lo lleva todo. Es la estampa más bonita del libro y queda muy bien como fondo.",
+   "y": "1795 (la riada es de 1776)",
+   "a": "Dominio público",
+   "u": "https://archive.org/details/observaciones-sobre-la-historia-natural-del-reyno-de-valencia/page/n180",
+   "k": "Papeles antiguos"
+  },
+  {
+   "f": "hu16",
+   "t": "Barracas en la Huerta, Ruzafa :",
+   "c": "Postal coloreada de una barraca de la huerta de Ruzafa, en Valencia, bajo un árbol grande. De las que se mandaban por correo a los parientes.",
+   "y": "[entre 1900 y 1950?]",
+   "a": "sin autor en la ficha (postal editada en Valencia), dominio",
+   "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=12424",
+   "k": "La huerta"
+  },
+  {
+   "f": "hu17",
+   "t": "Recolección de la naranja :",
+   "c": "La recolección de la naranja en la huerta de Valencia: los hombres y los chiquillos se llevan al hombro los capazos llenos por el camino del naranjal. Es la postal número 123 del fotógrafo Durá.",
+   "y": "1936",
+   "a": "Durá (editor de la postal), dominio",
+   "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=11064",
+   "k": "La huerta"
+  },
+  {
+   "f": "hu18",
+   "t": "Cooperativa naranjera \"La Paz\" :",
+   "c": "Etiqueta de caja de naranjas de la Cooperativa Naranjera \"La Paz\" de Guadasuar: una valenciana con el ramo de azahar y naranjas y, detrás, una barraca y el campo. Con etiquetas así viajaban las naranjas valencianas a media Europa.",
+   "y": "entre 1919 y 1928",
+   "a": "Litografía A. Ruiz, Valencia, dominio",
+   "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=9629",
+   "k": "La huerta"
+  },
+  {
+   "f": "hu20",
+   "t": "Tribunal de las Aguas : Valencia",
+   "c": "El Tribunal de las Aguas reunido a la puerta de los Apóstoles de la catedral de Valencia. Allí se juzgaban, de palabra y en valenciano, los pleitos por los turnos de riego de las acequias de la huerta.",
+   "y": "Sin fecha",
+   "a": "sin autor en la ficha (postal núm. 38), dominio",
+   "u": "https://bivaldi.gva.es/es/consulta/registro.do?id=9166",
+   "k": "La huerta"
+  },
+  {
+   "f": "vl01",
+   "t": "Façana de l'Hostal d'en Roca amb",
+   "c": "La plaza del Hostal d'en Roca en Molins de Rei, hacia 1928. Un hombre con gorra cruza la plaza vacía a media mañana; al fondo, la montaña. Así era el centro del pueblo cuando los Arús eran muchos en esta comarca.",
+   "y": "[hacia 1928]",
+   "a": "Gallardo i Garriga, Antoni, 1889-1943",
+   "u": "https://mdc.csuc.cat/digital/collection/afcecemc/id/4059",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl02",
+   "t": "Algunes persones participants d'una processó davant d'un porxo guarnit a",
+   "c": "Fiesta mayor en Sant Bartomeu de la Quadra, el barrio de montaña de Molins de Rei, en 1908. La calle está adornada con guirnaldas y palmas, y la gente ha salido con la ropa de los domingos; una niña con abrigo largo mira a la cámara.",
+   "y": "1908",
+   "a": "Bordas i Altarriba, Frederic",
+   "u": "https://mdc.csuc.cat/digital/collection/afceccf/id/12257",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl03",
+   "t": "Pont de Molins de Rei",
+   "c": "El puente de Molins de Rei sobre el Llobregat, en 1917. Un puente largo y bajo de piedra, con el río casi seco y los cantos rodados al descubierto: así se cruzaba el Llobregat para ir al Vallès.",
+   "y": "1917",
+   "a": "Salvany i Blanch, Josep, 1866-1929",
+   "u": "https://mdc.csuc.cat/digital/collection/bcsalvany/id/4250",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl04",
+   "t": "El Pont de Carles III de Molins de Rei, construït entre 1763 i 1767",
+   "c": "El puente de Carlos III de Molins de Rei, el de los quince arcos. Se levantó entre 1763 y 1767 y lo derribaron en 1971, así que esta imagen enseña algo que ya no existe.",
+   "y": "[entre 1915 y 1936]",
+   "a": "Estasen i Pla, Lluís, 1890-1947",
+   "u": "https://mdc.csuc.cat/digital/collection/afcecag/id/39342",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl05",
+   "t": "Un home estampant teles a la fàbrica d'estampació tèxtil de",
+   "c": "Dentro de la fábrica de estampados de Ripollet, en 1922: las mesas largas donde se estampaban las telas a mano, la luz entrando por las ventanas y la viguería de madera. Una nave de trabajo de las de antes.",
+   "y": "1922",
+   "a": "Flaquer i Barrera, Rossend, 1873-1947",
+   "u": "https://mdc.csuc.cat/digital/collection/afcecag/id/6573",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl06",
+   "t": "Pati de la fàbrica d'estampació tèxtil de",
+   "c": "El patio de la fábrica de estampados de Ripollet en 1922, con las telas recién teñidas puestas a secar en hileras al sol.",
+   "y": "1922",
+   "a": "Flaquer i Barrera, Rossend, 1873-1947",
+   "u": "https://mdc.csuc.cat/digital/collection/afcecag/id/6647",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl07",
+   "t": "Pont i església de Ripollet",
+   "c": "El puente de Ripollet en 1912, con tres personas asomadas al pretil y el campanario de la iglesia detrás.",
+   "y": "1912",
+   "a": "Salvany i Blanch, Josep, 1866-1929",
+   "u": "https://mdc.csuc.cat/digital/collection/bcsalvany/id/542",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl08",
+   "t": "Visita a la nau de la fàbrica Uralita a Cerdanyola del",
+   "c": "La nave de la fábrica Uralita de Cerdanyola del Vallès el 2 de marzo de 1919, llena de máquinas y de hombres trabajando bajo los ventanales. Era la gran fábrica del pueblo.",
+   "y": "1919-03-02",
+   "a": "Izard i Llonch, Arnau, 1897-1993",
+   "u": "https://mdc.csuc.cat/digital/collection/afceccf/id/24894",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl09",
+   "t": "Dona portant galledes entrant a un",
+   "c": "Una mujer entrando por el portal de una masía de Cerdanyola con un cubo en cada mano. La foto está hecha desde dentro, a contraluz, y se ven la silla y la escoba del zaguán.",
+   "y": "[entre 1914 y 1936]",
+   "a": "Ricart i Baguer, Narcís",
+   "u": "https://mdc.csuc.cat/digital/collection/afcecemc/id/1905",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl10",
+   "t": "Filant al molí de Can Calopa",
+   "c": "Hilando en el molino de Can Calopa, en Rubí, en 1919. Una mujer mayor con pañuelo en la cabeza sostiene la rueca, y a sus pies un gato se estira al sol.",
+   "y": "1919",
+   "a": "Salvany i Blanch, Josep, 1866-1929",
+   "u": "https://mdc.csuc.cat/digital/collection/bcsalvany/id/5786",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl11",
+   "t": "Nois al pont de les Fonts de Rubí",
+   "c": "Tres jóvenes en el lecho seco de la riera, bajo el puente de les Fonts de Rubí, en 1922.",
+   "y": "1922",
+   "a": "Salvany i Blanch, Josep, 1866-1929",
+   "u": "https://mdc.csuc.cat/digital/collection/bcsalvany/id/7106",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl12",
+   "t": "Pati interior de Can Pi de Vilaroch amb un carro i dos",
+   "c": "El patio de la masía de Can Pi de Vilaroc, en Rubí: dos hombres con boina y faja, el carro recogido bajo los arcos y la galería de arcadas encalada.",
+   "y": "[entre 1912 y 1928]",
+   "a": "Gallardo i Garriga, Antoni, 1889-1943",
+   "u": "https://mdc.csuc.cat/digital/collection/afcecemc/id/1614",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl13",
+   "t": "Infants amb càntirs a la mina de",
+   "c": "Niños y niñas con sus cántaros en la mina de agua de Martorell, en 1911, esperando turno sentados en el suelo. Una de las imágenes más bonitas del fondo Salvany.",
+   "y": "1911",
+   "a": "Salvany i Blanch, Josep, 1866-1929",
+   "u": "https://mdc.csuc.cat/digital/collection/bcsalvany/id/108",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl14",
+   "t": "Grup de persones esperant per omplir els càntirs a la font de la Mina",
+   "c": "La fuente de la Mina de Martorell entre 1922 y 1934: mujeres y chicas esperando con los cántaros de barro, charlando mientras se llena el agua.",
+   "y": "[entre 1922 y 1934]",
+   "a": "Domènech i Sàbat, Josep, 1892-1943",
+   "u": "https://mdc.csuc.cat/digital/collection/afcecag/id/24482",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl15",
+   "t": "Ball de bastons i públic davant de la rectoria de",
+   "c": "El ball de bastons de Martorell delante de la rectoría, con los bailadores de camisa blanca, faja y enaguas, los palos en alto y el pueblo mirando.",
+   "y": "[entre 1922 y 1934]",
+   "a": "Domènech i Sàbat, Josep, 1892-1943",
+   "u": "https://mdc.csuc.cat/digital/collection/afcecag/id/23616",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl16",
+   "t": "Arribada d'una cursa de bicicletes a",
+   "c": "Llegada de una carrera de bicicletas a Martorell: el primero entra levantando polvo por la calle de tierra y los vecinos se echan encima para verlo pasar.",
+   "y": "[entre 1922 y 1934]",
+   "a": "Domènech i Sàbat, Josep, 1892-1943",
+   "u": "https://mdc.csuc.cat/digital/collection/afcecag/id/24562",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl17",
+   "t": "Nova vista dels Tres Tombs a la plaça de l'església de",
+   "c": "Los Tres Tombs en la plaza de la iglesia de Martorell, en 1921. La gente apretada delante del portal adornado y los caballos en medio.",
+   "y": "1921",
+   "a": "Salvany i Blanch, Josep, 1866-1929",
+   "u": "https://mdc.csuc.cat/digital/collection/bcsalvany/id/6544",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl18",
+   "t": "Pont del Diable de Martorell sobre el riu",
+   "c": "El Pont del Diable de Martorell sobre el Llobregat, en 1911, y en color: una placa de las primeras que se hicieron en color en Cataluña. El arco apuntado y, detrás, las casas del pueblo asomadas al río.",
+   "y": "1911",
+   "a": "Solà i Andreu, Bonaventura",
+   "u": "https://mdc.csuc.cat/digital/collection/afceccf/id/9965",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl19",
+   "t": "Pont vell de Castellar del Vallès",
+   "c": "El puente viejo de Castellar del Vallès en 1918, de arcos de piedra, sobre las rocas del torrente.",
+   "y": "1918",
+   "a": "Salvany i Blanch, Josep, 1866-1929",
+   "u": "https://mdc.csuc.cat/digital/collection/bcsalvany/id/5042",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl20",
+   "t": "Camí d'entrada al poble de Sant Esteve de Castellar, actualment Castellar",
+   "c": "El camino de entrada a Sant Esteve de Castellar, hoy Castellar del Vallès, antes de 1912. En el centro, los edificios de la fábrica junto al río Ripoll: la industria textil que llenó estos pueblos de trabajo y de gente venida de fuera.",
+   "y": "[entre 1880 y 1912]",
+   "a": "Vidal, Lluís Marià, 1842-1922",
+   "u": "https://mdc.csuc.cat/digital/collection/afceccf/id/20883",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl21",
+   "t": "Retrat familiar a la carretera de Castellar del",
+   "c": "Retrato de una familia en la carretera de Castellar del Vallès, el 17 de julio de 1916, con el perro delante y los plátanos recién plantados detrás. No son familia nuestra: es una foto de cómo se retrataba la gente de estos pueblos.",
+   "y": "1916-07-17",
+   "a": "Izard i Llonch, Arnau, 1897-1993",
+   "u": "https://mdc.csuc.cat/digital/collection/afceccf/id/25014",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl22",
+   "t": "Dones rentant roba a la vora d'un rierol voltat",
+   "c": "Mujeres lavando la ropa en el riachuelo de Sant Quirze del Vallès, arrodilladas sobre las tablas, entre la alameda. Era el lavadero de verdad, al aire libre.",
+   "y": "[entre 1909 y 1925]",
+   "a": "Co i de Triola, Josep Maria, 1884-1965",
+   "u": "https://mdc.csuc.cat/digital/collection/afcecag/id/12449",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl23",
+   "t": "Dos nens davant l'església de Sant Pau de Sant Quirze del",
+   "c": "Dos niños delante de la iglesia románica de Sant Pau de Riu-sec, en Sant Quirze del Vallès, en 1901.",
+   "y": "1901",
+   "a": "Armengol i Bas, Josep Maria",
+   "u": "https://mdc.csuc.cat/digital/collection/afcecag/id/10361",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl24",
+   "t": "Dona cuinant amb foc a terra i dues nenes a la cuina de Can",
+   "c": "La cocina de la masía de Can Rossell, en Sant Quirze del Vallès, en 1901: el fuego en el suelo con la olla colgada, una mujer atizando y, al otro lado, otra mujer con dos niñas. Es, de todo lo que hemos encontrado, la foto que más te mete dentro de una casa del Vallès.",
+   "y": "1901",
+   "a": "Armengol i Bas, Josep Maria",
+   "u": "https://mdc.csuc.cat/digital/collection/afcecemc/id/2682",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl25",
+   "t": "Homes carregant un cistell durant la",
+   "c": "La vendimia en Sant Quirze del Vallès, en 1901: dos hombres levantan a pulso un cesto lleno de uva, con los cubos ya cargados entre las cepas.",
+   "y": "1901",
+   "a": "Armengol i Bas, Josep Maria",
+   "u": "https://mdc.csuc.cat/digital/collection/afcecemc/id/2656",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl26",
+   "t": "Homes jugant a cartes a l'entrada de Can Canals, sobre la taula pa i",
+   "c": "Cuatro hombres jugando a cartas a la entrada de Can Canals, en Sant Quirze del Vallès. Sobre la mesa, el pan y el porrón; en la pared, el sombrero de paja colgado.",
+   "y": "[entre 1899 y 1905]",
+   "a": "Armengol i Bas, Josep Maria",
+   "u": "https://mdc.csuc.cat/digital/collection/afcecemc/id/2709",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl27",
+   "t": "Tres nenes de Can Vinyals davant d'un",
+   "c": "Tres niñas de Can Vinyals, en Sant Quirze del Vallès, en 1901, descalzas en el ribazo: la mayor lleva en brazos a la pequeña. Can Vinyals es la masía vecina de Ca n'Arús, la casa que lleva el apellido en este mismo pueblo.",
+   "y": "1901",
+   "a": "Armengol i Bas, Josep Maria",
+   "u": "https://mdc.csuc.cat/digital/collection/afcecemc/id/2712",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl28",
+   "t": "Entrada i façana de Can Rossell amb",
+   "c": "La entrada de Can Rossell, en Sant Quirze del Vallès, en 1901: mujeres y niños subiendo los escalones de piedra hacia la casa, y una gallina picoteando en la sombra.",
+   "y": "1901",
+   "a": "Armengol i Bas, Josep Maria",
+   "u": "https://mdc.csuc.cat/digital/collection/afcecemc/id/2684",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl29",
+   "t": "Vista de Ripollet",
+   "c": "Ripollet en 1919, visto desde una viña. Las cepas en primer término y el pueblo con su campanario al fondo.",
+   "y": "1919",
+   "a": "Salvany i Blanch, Josep, 1866-1929",
+   "u": "https://mdc.csuc.cat/digital/collection/bcsalvany/id/5893",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "vl30",
+   "t": "Vista de Castellar del Vallès",
+   "c": "Castellar del Vallès en 1918, visto desde una viña de la otra ladera, con el campanario asomando sobre los tejados.",
+   "y": "1918",
+   "a": "Salvany i Blanch, Josep, 1866-1929",
+   "u": "https://mdc.csuc.cat/digital/collection/bcsalvany/id/5089",
+   "k": "El Vallès y el Llobregat"
   }
  ],
  "fuentes": [
@@ -2074,12 +2609,17 @@ const F={
   "cornella58",
   "arusfont",
   "castellar",
+  "ine266",
+  "mapa1905",
+  "gaceta97",
+  "gaceta05",
   "liria1882",
   "liria1911",
   "benag1646"
  ],
  "preg": [
   "La abuela Concepción, ¿era de Benaguasil? Todo apunta a que sí: es el pueblo de España donde más pesan sus dos apellidos juntos.",
+  "¿En qué momento llegó la familia Arús a Valencia, y de dónde vino? Todo apunta a que fue en el siglo XX y desde Barcelona.",
   "¿De qué pueblo era cada uno de los cuatro abuelos? Es lo primero y lo más importante: con el pueblo se puede buscar en los archivos; sin él, casi nada.",
   "El apellido Arús es rarísimo: solo 255 personas lo llevan de primero en toda España. ¿Se ha contado alguna vez de dónde venía?",
   "¿Cómo se llamaban los padres de cada abuelo? Es decir, los ocho bisabuelos, con sus dos apellidos si se saben.",
@@ -2153,6 +2693,11 @@ const F={
    "a_vicenc+a_maria",
    "a_joan",
    1
+  ],
+  [
+   "a_vicenc+a_maria",
+   "a_joan",
+   1
   ]
  ],
  "bodas": [
@@ -2185,6 +2730,11 @@ const F={
    "a_vicenc",
    "a_maria",
    1
+  ],
+  [
+   "a_vicenc",
+   "a_maria",
+   1
   ]
  ],
  "origen": {
@@ -2200,12 +2750,12 @@ const F={
     "t": "El apellido más raro de la casa. En toda España solo 255 personas lo llevan de primero, y 207 de ellas nacieron en la provincia de Barcelona. En Valencia, cinco. Mirando pueblo a pueblo, donde más pesa en proporción es en Molins de Rei, Ripollet, Cerdanyola del Vallès y Rubí: pueblos medianos del cinturón de Barcelona. En Sabadell hay más Arús en número, pero son muchos más vecinos. El Alcover-Moll, que es el diccionario serio del catalán, ya lo situaba allí hace casi un siglo, y dice que viene de un nombre de persona latino, Arusius. No es un pueblo ni un oficio: es el nombre de alguien lejanísimo que se quedó pegado a la familia. Es tan raro que, cuando aparezca uno en un papel antiguo, será casi seguro de la familia.",
     "mapa": [
      [
-      "Cerdanyola del Vallès",
-      13
-     ],
-     [
       "Molins de Rei",
       12
+     ],
+     [
+      "Cerdanyola del Vallès",
+      13
      ],
      [
       "Ripollet",
@@ -2218,10 +2768,6 @@ const F={
      [
       "Martorell",
       6
-     ],
-     [
-      "Sabadell",
-      28
      ]
     ],
     "s": "El INE y el Alcover-Moll",
@@ -2306,7 +2852,7 @@ const F={
   ]
  },
  "linaje": null,
- "limite": "Todavía no sabemos de qué pueblos viene la familia. Es lo primero que hay que averiguar, y está explicado en «Para preguntar».",
+ "limite": "De la familia misma sabemos hasta los abuelos. De los bisabuelos solo conocemos el apellido. Lo que sale debajo del árbol son vecinos de los pueblos con nuestros apellidos: gente real, pero sin ningún papel que los una a la familia. Lo siguiente está en «Para preguntar».",
  "pueblo": "los Arús",
  "cabeza": "Los Arús y los Castillo",
  "foto": "benaguasil",
@@ -2327,10 +2873,6 @@ const F={
   "bis4": [
    1693,
    480
-  ],
-  "luisA": [
-   306,
-   900
   ],
   "aurelio": [
    532,
@@ -2378,92 +2920,112 @@ const F={
   ],
   "a_vicenc": [
    306,
-   4460
+   6780
   ],
   "a_maria": [
    668,
-   4460
+   6780
   ],
   "a_joan": [
    487,
-   4840
+   7160
   ],
   "a_jaime": [
    1010,
-   4460
+   6780
   ],
   "a_francisco": [
    1256,
-   4460
+   6780
   ],
   "a_ramon": [
    306,
-   5370
+   7690
   ],
   "a_juan": [
    552,
-   5370
+   7690
   ],
   "a_miguel": [
    798,
-   5370
+   7690
   ],
   "a_isidoro": [
    1044,
-   5370
+   7690
+  ],
+  "c_vicenteC": [
+   1386,
+   7690
+  ],
+  "c_miguelC": [
+   1632,
+   7690
+  ],
+  "c_bautistaC": [
+   1878,
+   7690
+  ],
+  "c_miguel": [
+   306,
+   8220
+  ],
+  "c_juanb": [
+   552,
+   8220
   ],
   "l_manuel": [
    306,
-   5900
+   8750
   ],
   "l_mauricio": [
    552,
-   5900
+   8750
   ],
   "l_vicente": [
    798,
-   5900
+   8750
   ],
   "l_matias": [
    1044,
-   5900
+   8750
   ],
   "l_gaspar": [
    1290,
-   5900
+   8750
   ],
   "l_matias2": [
    1536,
-   5900
+   8750
   ],
   "l_modesto": [
    306,
-   6430
+   9280
   ],
   "l_ramon": [
    552,
-   6430
+   9280
   ],
   "b_miguel": [
    894,
-   6430
+   9280
   ],
   "b_viuda": [
    1140,
-   6430
+   9280
   ],
   "b_vicent": [
    1386,
-   6430
+   9280
   ],
   "b_gomes": [
    1632,
-   6430
+   9280
   ]
  },
  "mundo": [
-  2399,
-  6980
+  2599,
+  9830
  ],
  "eras": [
   [
@@ -2488,6 +3050,10 @@ const F={
   ],
   [
    4220,
+   "Entre 1851 y 1958"
+  ],
+  [
+   6540,
    "Entre 1646 y 1911"
   ]
  ],
@@ -2513,6 +3079,12 @@ const F={
   [
    1099.5,
    4240,
+   "Los Arús que hemos encontrado",
+   "#7d7169"
+  ],
+  [
+   1199.5,
+   6560,
    "Castillo y Cervera por el Camp de Túria",
    "#7d7169"
   ]
@@ -2536,7 +3108,6 @@ const F={
   ],
   [
    [
-    "luisA",
     "aurelio",
     "anaMaria",
     "abuelo1"
@@ -2625,6 +3196,67 @@ const F={
   ],
   [
    [
+    "c_vicenteC",
+    "c_miguelC",
+    "c_bautistaC"
+   ],
+   "#7d7169",
+   "Los Cervera del campo, en el plano de 1905"
+  ],
+  [
+   [
+    "c_miguel",
+    "c_juanb"
+   ],
+   "#7d7169",
+   "Y dos que mandaron en el pueblo"
+  ],
+  [
+   [
+    "a_vicenc",
+    "a_maria",
+    "a_joan"
+   ],
+   "#7d7169",
+   "La casa de Castellar del Vallès"
+  ],
+  [
+   [
+    "a_jaime",
+    "a_francisco"
+   ],
+   "#7d7169",
+   "Los hermanos Arús Font"
+  ],
+  [
+   [
+    "a_ramon",
+    "a_juan",
+    "a_miguel",
+    "a_isidoro"
+   ],
+   "#7d7169",
+   "Y uno en Valencia"
+  ],
+  [
+   [
+    "c_vicenteC",
+    "c_miguelC",
+    "c_bautistaC"
+   ],
+   "#7d7169",
+   "Los Cervera del campo, en el plano de 1905"
+  ],
+  [
+   [
+    "c_miguel",
+    "c_juanb"
+   ],
+   "#7d7169",
+   "Y dos que mandaron en el pueblo"
+  ],
+  [
+   [
     "l_manuel",
     "l_mauricio",
     "l_vicente",
@@ -2659,7 +3291,6 @@ const F={
   "bis2": "#6d2a45",
   "bis3": "#1d5a78",
   "bis4": "#1d5a78",
-  "luisA": "#6d2a45",
   "aurelio": "#6d2a45",
   "anaMaria": "#6d2a45",
   "abuelo1": "#6d2a45",
@@ -2680,6 +3311,11 @@ const F={
   "a_juan": "#7d7169",
   "a_miguel": "#7d7169",
   "a_isidoro": "#7d7169",
+  "c_vicenteC": "#7d7169",
+  "c_miguelC": "#7d7169",
+  "c_bautistaC": "#7d7169",
+  "c_miguel": "#7d7169",
+  "c_juanb": "#7d7169",
   "l_manuel": "#7d7169",
   "l_mauricio": "#7d7169",
   "l_vicente": "#7d7169",
@@ -2729,13 +3365,18 @@ const F={
    2900
   ],
   [
-   "Las casas del pueblo",
+   "Todos los Arús",
    1099.5,
    4690
+  ],
+  [
+   "Las casas del pueblo",
+   1199.5,
+   7010
   ]
  ],
  "tcasas": "Castillo y Cervera por el Camp de Túria",
  "ecasas": "Entre 1646 y 1911",
  "icasas": "Las casas del pueblo",
- "frente": 4130
+ "frente": 6450
 };
