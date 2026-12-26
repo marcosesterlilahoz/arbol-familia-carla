@@ -693,6 +693,328 @@ const P={
    ]
   ]
  },
+ "pd_juancast": {
+  "n": "Juan Gómez y Castillo",
+  "fem": 0,
+  "rel": "carpintero",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1833",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1833"
+   ],
+   [
+    "Trabajo",
+    "carpintero"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Veinticuatro años en 1857, carpintero. Es de los poquísimos Castillo que hay en todo el padrón: solo cinco en casi seis mil personas."
+  ],
+  "s": [
+   "padron57b"
+  ],
+  "r": []
+ },
+ "pd_dionisio": {
+  "n": "Dionisio Garcés y Gómez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1850",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1850"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Siete años en 1857. Hijo de Tomasa."
+  ],
+  "s": [
+   "padron57b"
+  ],
+  "r": []
+ },
+ "pd_juliana": {
+  "n": "Juliana Gómez y Navarro",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1836",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1836"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Veintiún años en 1857, viviendo con sus padres."
+  ],
+  "s": [
+   "padron57b"
+  ],
+  "r": []
+ },
+ "pd_jose": {
+  "n": "José Gómez y Navarro",
+  "fem": 0,
+  "rel": "tejedor",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1791",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1791"
+   ],
+   [
+    "Trabajo",
+    "tejedor"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Sesenta y seis años en 1857, tejedor. El oficio que más se repite en todo el padrón."
+  ],
+  "s": [
+   "padron57b"
+  ],
+  "r": []
+ },
+ "pd_salvadora": {
+  "n": "Salvadora Cervera y Royo",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1837",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1837"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "padron57b"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "pd_antonio"
+   ],
+   [
+    "¿Hermanos?",
+    "pd_mantonia"
+   ]
+  ]
+ },
+ "pd_mantonia": {
+  "n": "María Antonia Cervera y Royo",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1824",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1824"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Casada con Vicente Cervera y Mauricio, tablajero, y con siete hijos."
+  ],
+  "s": [
+   "padron57b"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "pd_antonio"
+   ],
+   [
+    "¿Hermanos?",
+    "pd_salvadora"
+   ]
+  ]
+ },
+ "pd_antonio": {
+  "n": "Antonio Cervera y Royo",
+  "fem": 0,
+  "rel": "cortador",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1810",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1810"
+   ],
+   [
+    "Trabajo",
+    "cortador"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Cuarenta y siete años en 1857, cortador de carne. Tenía dos hijas, Antonia y Luisa.",
+   "Él y sus dos hermanas probables, María Antonia y Salvadora, son la casa Cervera más clara de Requena."
+  ],
+  "s": [
+   "padron57b"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "pd_mantonia"
+   ],
+   [
+    "¿Hermanos?",
+    "pd_salvadora"
+   ]
+  ]
+ },
+ "pd_hilaria": {
+  "n": "Hilaria, Mariano, Petra y Dolores Gómez y Martínez",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1840",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1840"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Cuatro hermanos con los dos apellidos del abuelo, en la misma casa."
+  ],
+  "s": [
+   "padron57b"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "pd_agustin"
+   ],
+   [
+    "¿Hermanos?",
+    "pd_tomasa"
+   ]
+  ]
+ },
+ "pd_tomasa": {
+  "n": "Tomasa Gómez y Martínez",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1824",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1824"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Treinta y tres años en 1857. Su hijo, de siete, se llamaba Dionisio.",
+   "El hermano del abuelo Felipe también se llama Dionisio. En los pueblos los nombres se heredaban."
+  ],
+  "s": [
+   "padron57b"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "pd_agustin"
+   ],
+   [
+    "¿Hermanos?",
+    "pd_hilaria"
+   ]
+  ]
+ },
+ "pd_agustin": {
+  "n": "Agustín Gómez y Martínez",
+  "fem": 0,
+  "rel": "pastor",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1837",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1837"
+   ],
+   [
+    "Trabajo",
+    "pastor"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Veinte años en 1857, pastor. Es uno de los doce vecinos de Requena que ese año llevaban los dos apellidos del abuelo Felipe."
+  ],
+  "s": [
+   "padron57b"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "pd_tomasa"
+   ],
+   [
+    "¿Hermanos?",
+    "pd_hilaria"
+   ]
+  ]
+ },
  "ca_juan": {
   "n": "Juan Cangas Larrinúa",
   "fem": 0,
@@ -1252,7 +1574,8 @@ const P={
    "Se casó en 1860, y también con una Navarro. Los dos hermanos, con mujeres del mismo apellido: así de cerradas eran las familias de un pueblo."
   ],
   "s": [
-   "rcGN"
+   "rcGN",
+   "padron57b"
   ],
   "r": [
    [
@@ -1290,7 +1613,8 @@ const P={
    "Se casó en 1855, y también con una Navarro."
   ],
   "s": [
-   "rcGN"
+   "rcGN",
+   "padron57b"
   ],
   "r": [
    [
@@ -1308,11 +1632,11 @@ const P={
   ]
  },
  "g_victoriana": {
-  "n": "Victoriana Navarro",
+  "n": "Victoriana Navarro y González",
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Por el papel, de hacia 1805",
+  "y": "En 1857 tenía 55 años",
   "mote": "Requena",
   "d": [
    [
@@ -1328,7 +1652,8 @@ const P={
    "Su mujer."
   ],
   "s": [
-   "rcGN"
+   "rcGN",
+   "padron57b"
   ],
   "r": [
    [
@@ -1346,11 +1671,11 @@ const P={
   ]
  },
  "g_pedro": {
-  "n": "Pedro Gómez",
+  "n": "Pedro Gómez y Calomarde",
   "fem": 0,
   "rel": "Vecino",
   "cer": "prob",
-  "y": "Por el papel, de hacia 1800",
+  "y": "En 1857 tenía 60 años",
   "mote": "Requena",
   "d": [
    [
@@ -1363,10 +1688,13 @@ const P={
    ]
   ],
   "p": [
-   "Casado con Victoriana Navarro. Gómez y Navarro: los dos apellidos de la madre de Carla, juntos en Requena más de un siglo antes."
+   "El padrón de Requena de 1857 lo encuentra con sesenta años, su mujer con cincuenta y cinco y dos hijos en casa.",
+   "Que el libro de matrimonios y el padrón, dos papeles distintos, den la misma pareja es lo que permite fiarse.",
+   "Y otra vez el apellido Calomarde, que ya salía en la boda de 1841 junto a otro Gómez."
   ],
   "s": [
-   "rcGN"
+   "rcGN",
+   "padron57b"
   ],
   "r": [
    [
@@ -3351,6 +3679,13 @@ const SRC={
   "q": "Cangas",
   "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=7669&view=general&lang=es&page=14"
  },
+ "padron57b": {
+  "t": "El padrón de Requena de 1857, casa por casa",
+  "c": "el padrón de 1857",
+  "d": "Diputació de València. 352 páginas manuscritas, sin transcribir. Se han leído 167 y revisado una a una las 5.958 personas que contienen",
+  "q": "Pedro Gómez y Calomarde, 60 años · Victoriana Navarro y González, 55 · Juliana y Salvador Gómez y Navarro",
+  "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es"
+ },
  "padron1857": {
   "t": "El padrón de Requena de 1857",
   "c": "el padrón de 1857",
@@ -3610,6 +3945,18 @@ const F={
    "s": [
     "maestra34",
     "censo36"
+   ]
+  },
+  {
+   "h": "Doce mil veintinueve personas, una noche de mayo",
+   "p": [
+    "El padrón de Requena de 1857 son trescientas cincuenta y dos páginas escritas a mano, sin transcribir. Se han leído ciento sesenta y siete, revisando una a una casi seis mil personas.",
+    "Lo cierra una frase que dice cuánta gente durmió en el pueblo la noche del 21 de mayo de 1857: doce mil veintinueve personas, en dos mil ochocientas noventa y tres casas. El oficio que más se repite en todo el libro es «tejedor».",
+    "De esas seis mil personas, ciento ochenta y ocho se apellidaban Martínez, ciento cincuenta y dos Navarro y noventa y dos Gómez. Doce llevaban juntos Gómez y Martínez, los dos apellidos del abuelo Felipe. Y aparece la casa de Pedro Gómez y Calomarde con Victoriana Navarro y González, la misma que ya habíamos encontrado en el libro de bodas.",
+    "Y dos ausencias que dicen mucho: en esas seis mil personas no hay ni un solo Cangas y ni un solo Arús. Lo que sí hay es Arís, con i, que es otro apellido distinto: se ve el punto sobre la letra al ampliar la página. No lo hemos confundido."
+   ],
+   "s": [
+    "padron57b"
    ]
   }
  ],
@@ -5112,6 +5459,7 @@ const F={
   "rcNac",
   "maestra34",
   "censo36",
+  "padron57b",
   "padron1857",
   "requena1859",
   "bop1992",
@@ -5679,82 +6027,122 @@ const F={
    4242,
    4490
   ],
-  "r_isidro": [
-   5018,
-   4490
-  ],
-  "r_agustina": [
-   5380,
-   4490
-  ],
-  "r_h1": [
+  "pd_agustin": [
    4584,
-   4870
+   4490
   ],
-  "r_h2": [
+  "pd_tomasa": [
    4830,
-   4870
+   4490
   ],
-  "r_h3": [
+  "pd_hilaria": [
    5076,
-   4870
+   4490
   ],
-  "r_h4": [
-   5322,
-   4870
-  ],
-  "r_h5": [
-   5568,
-   4870
-  ],
-  "r_h6": [
-   5814,
-   4870
-  ],
-  "r_antonio": [
+  "pd_antonio": [
    306,
    5780
   ],
+  "pd_mantonia": [
+   552,
+   5780
+  ],
+  "pd_salvadora": [
+   798,
+   5780
+  ],
+  "pd_jose": [
+   1140,
+   5780
+  ],
+  "pd_juliana": [
+   1386,
+   5780
+  ],
+  "pd_dionisio": [
+   1632,
+   5780
+  ],
+  "pd_juancast": [
+   1878,
+   5780
+  ],
+  "r_isidro": [
+   2654,
+   5780
+  ],
+  "r_agustina": [
+   3016,
+   5780
+  ],
+  "r_h1": [
+   2220,
+   6160
+  ],
+  "r_h2": [
+   2466,
+   6160
+  ],
+  "r_h3": [
+   2712,
+   6160
+  ],
+  "r_h4": [
+   2958,
+   6160
+  ],
+  "r_h5": [
+   3204,
+   6160
+  ],
+  "r_h6": [
+   3450,
+   6160
+  ],
+  "r_antonio": [
+   3792,
+   5780
+  ],
   "r_maria": [
-   668,
+   4154,
    5780
   ],
   "r_gines": [
-   1010,
+   4496,
    5780
   ],
   "r_mariag": [
-   1372,
+   4858,
    5780
   ],
   "r_aniceto": [
-   1714,
+   5200,
    5780
   ],
   "r_herme": [
-   1960,
+   5446,
    5780
   ],
   "r_tomas": [
-   2206,
+   5692,
    5780
   ],
   "r_nicolas": [
-   2548,
-   5780
+   306,
+   6690
   ],
   "r_juan": [
-   2794,
-   5780
+   552,
+   6690
   ],
   "r_genaro": [
-   3040,
-   5780
+   798,
+   6690
   ]
  },
  "mundo": [
   6278,
-  6330
+  7240
  ],
  "eras": [
   [
@@ -5985,6 +6373,34 @@ const F={
   ],
   [
    [
+    "pd_agustin",
+    "pd_tomasa",
+    "pd_hilaria"
+   ],
+   "#7d7169",
+   "Los Gómez y Martínez de Requena, 1857"
+  ],
+  [
+   [
+    "pd_antonio",
+    "pd_mantonia",
+    "pd_salvadora"
+   ],
+   "#7d7169",
+   "Los Cervera y Royo"
+  ],
+  [
+   [
+    "pd_jose",
+    "pd_juliana",
+    "pd_dionisio",
+    "pd_juancast"
+   ],
+   "#7d7169",
+   "Otros vecinos de 1857"
+  ],
+  [
+   [
     "r_isidro",
     "r_agustina",
     "r_h1",
@@ -6097,6 +6513,16 @@ const F={
   "ca_angeles": "#7d7169",
   "ca_nunila": "#7d7169",
   "ca_juan": "#7d7169",
+  "pd_agustin": "#7d7169",
+  "pd_tomasa": "#7d7169",
+  "pd_hilaria": "#7d7169",
+  "pd_antonio": "#7d7169",
+  "pd_mantonia": "#7d7169",
+  "pd_salvadora": "#7d7169",
+  "pd_jose": "#7d7169",
+  "pd_juliana": "#7d7169",
+  "pd_dionisio": "#7d7169",
+  "pd_juancast": "#7d7169",
   "r_isidro": "#7d7169",
   "r_agustina": "#7d7169",
   "r_h1": "#7d7169",
