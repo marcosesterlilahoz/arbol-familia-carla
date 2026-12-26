@@ -285,6 +285,36 @@ const P={
   ],
   "r": []
  },
+ "an_jbca": {
+  "n": "Juan Bautista Cervera Arrué",
+  "fem": 0,
+  "rel": "alcalde de Benaguasil",
+  "cer": "prob",
+  "y": "Nacido hacia 1860",
+  "mote": "Benaguasil",
+  "d": [
+   [
+    "Nació",
+    "hacia 1860"
+   ],
+   [
+    "Trabajo",
+    "alcalde de Benaguasil"
+   ],
+   [
+    "Vivía en",
+    "Benaguasil"
+   ]
+  ],
+  "p": [
+   "Fue alcalde de Benaguasil en 1905 y seguía siéndolo en 1908. Lo dicen los anuarios del comercio, que traían las autoridades de cada pueblo.",
+   "De los dieciséis mayores propietarios de Benaguasil, cuatro eran Cervera. Era una de las familias que mandaban en el pueblo."
+  ],
+  "s": [
+   "anuarioBen"
+  ],
+  "r": []
+ },
  "bc_conce": {
   "n": "Concepción Castillo",
   "fem": 1,
@@ -2756,6 +2786,13 @@ const SRC={
   "q": "hijo de Jerónimo Aparici y de Concepción Castillo",
   "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=23012&view=general&lang=es"
  },
+ "anuarioBen": {
+  "t": "Los mayores propietarios de Benaguasil, 1904 y 1908",
+  "c": "los propietarios de Benaguasil",
+  "d": "Anuario-Riera. La lista de los dieciséis mayores propietarios del pueblo, igual en 1904 y en 1908",
+  "q": "Alcalde: D. Juan Bautista Cervera Arrué",
+  "u": "https://bipadi.ub.edu/digital/collection/anuarioriera/id/21206/rec/1"
+ },
  "liria1882": {
   "t": "La lista de electores de Llíria, 1882",
   "c": "la lista de 1882",
@@ -2968,6 +3005,17 @@ const F={
    ],
    "s": [
     "ben1882"
+   ]
+  },
+  {
+   "h": "Cuatro de los dieciséis mayores propietarios eran Cervera",
+   "p": [
+    "Los anuarios del comercio traían también, de cada pueblo, la lista de sus mayores propietarios. La de Benaguasil es la misma en 1904 y en 1908, y de sus dieciséis nombres, cuatro son Cervera.",
+    "Y el alcalde del pueblo en 1905 y 1908 se llamaba Juan Bautista Cervera Arrué.",
+    "No sabemos si la abuela Concepción venía de esa casa o de otra de las muchas Cervera del pueblo. Pero el apellido no era allí un apellido cualquiera."
+   ],
+   "s": [
+    "anuarioBen"
    ]
   },
   {
@@ -4156,6 +4204,7 @@ const F={
   "alcira38",
   "ben1882",
   "ben1926",
+  "anuarioBen",
   "liria1882",
   "liria1911",
   "benag1646",
@@ -4741,52 +4790,56 @@ const F={
    1974,
    4490
   ],
-  "l_manuel": [
+  "an_jbca": [
    2316,
    4490
   ],
+  "l_manuel": [
+   2658,
+   4490
+  ],
   "l_mauricio": [
-   2562,
+   2904,
    4490
   ],
   "l_vicente": [
-   2808,
+   3150,
    4490
   ],
   "l_matias": [
-   3054,
+   3396,
    4490
   ],
   "l_gaspar": [
-   3300,
+   3642,
    4490
   ],
   "l_matias2": [
-   3546,
-   4490
-  ],
-  "l_modesto": [
    3888,
    4490
   ],
-  "l_ramon": [
-   4134,
+  "l_modesto": [
+   4230,
    4490
   ],
-  "b_miguel": [
+  "l_ramon": [
    4476,
    4490
   ],
+  "b_miguel": [
+   4818,
+   4490
+  ],
   "b_viuda": [
-   4722,
+   5064,
    4490
   ],
   "b_vicent": [
-   4968,
+   5310,
    4490
   ],
   "b_gomes": [
-   5214,
+   5556,
    4490
   ]
  },
@@ -5051,6 +5104,13 @@ const F={
   ],
   [
    [
+    "an_jbca"
+   ],
+   "#7d7169",
+   "El alcalde Cervera"
+  ],
+  [
+   [
     "l_manuel",
     "l_mauricio",
     "l_vicente",
@@ -5150,6 +5210,7 @@ const F={
   "bc_estan": "#7d7169",
   "bc_seve": "#7d7169",
   "bc_conce": "#7d7169",
+  "an_jbca": "#7d7169",
   "l_manuel": "#7d7169",
   "l_mauricio": "#7d7169",
   "l_vicente": "#7d7169",

@@ -693,6 +693,404 @@ const P={
    ]
   ]
  },
+ "an_modesto": {
+  "n": "Modesto Gómez",
+  "fem": 0,
+  "rel": "propietario",
+  "cer": "prob",
+  "y": "Nacido hacia 1858",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1858"
+   ],
+   [
+    "Trabajo",
+    "propietario"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "anuario"
+  ],
+  "r": []
+ },
+ "an_mariano": {
+  "n": "Mariano Gómez",
+  "fem": 0,
+  "rel": "propietario",
+  "cer": "prob",
+  "y": "Nacido hacia 1855",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1855"
+   ],
+   [
+    "Trabajo",
+    "propietario"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Entre los mayores propietarios de Requena en 1904, 1905 y 1908."
+  ],
+  "s": [
+   "anuario"
+  ],
+  "r": []
+ },
+ "an_justiniano": {
+  "n": "Justiniano Navarro Cárcel",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1860",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1860"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "En 1910 era uno de los siete mayores contribuyentes de Requena."
+  ],
+  "s": [
+   "anuario"
+  ],
+  "r": []
+ },
+ "an_bonifacio": {
+  "n": "Bonifacio Gómez Navarro",
+  "fem": 0,
+  "rel": "cosechero de vinos",
+  "cer": "prob",
+  "y": "Nacido hacia 1865",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1865"
+   ],
+   [
+    "Trabajo",
+    "cosechero de vinos"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Sale en los anuarios de 1903, 1910 y 1911 como cosechero de vinos de Requena: o sea, tenía viña y hacía vino.",
+   "Gómez Navarro. Los dos apellidos de la madre de Carla, juntos, en Requena, hace ciento veinte años.",
+   "Y se llamaba Bonifacio, como el Bonifacio Gómez que se casó allí en 1841. En los pueblos los nombres volvían de abuelo a nieto, así que bien podría ser de la misma casa."
+  ],
+  "s": [
+   "anuario"
+  ],
+  "r": []
+ },
+ "g_salvador": {
+  "n": "Salvador Gómez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1833",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1833"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Se casó en 1860, y también con una Navarro. Los dos hermanos, con mujeres del mismo apellido: así de cerradas eran las familias de un pueblo."
+  ],
+  "s": [
+   "rcGN"
+  ],
+  "r": [
+   [
+    "Padres",
+    "g_pedro"
+   ],
+   [
+    "Padres",
+    "g_victoriana"
+   ],
+   [
+    "¿Hermanos?",
+    "g_valentin"
+   ]
+  ]
+ },
+ "g_valentin": {
+  "n": "Valentín Gómez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1830",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1830"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Se casó en 1855, y también con una Navarro."
+  ],
+  "s": [
+   "rcGN"
+  ],
+  "r": [
+   [
+    "Padres",
+    "g_pedro"
+   ],
+   [
+    "Padres",
+    "g_victoriana"
+   ],
+   [
+    "¿Hermanos?",
+    "g_salvador"
+   ]
+  ]
+ },
+ "g_victoriana": {
+  "n": "Victoriana Navarro",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1805",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1805"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Su mujer."
+  ],
+  "s": [
+   "rcGN"
+  ],
+  "r": [
+   [
+    "Se casó con",
+    "g_pedro"
+   ],
+   [
+    "Hijos",
+    "g_valentin"
+   ],
+   [
+    "Hijos",
+    "g_salvador"
+   ]
+  ]
+ },
+ "g_pedro": {
+  "n": "Pedro Gómez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1800",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1800"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Casado con Victoriana Navarro. Gómez y Navarro: los dos apellidos de la madre de Carla, juntos en Requena más de un siglo antes."
+  ],
+  "s": [
+   "rcGN"
+  ],
+  "r": [
+   [
+    "Se casó con",
+    "g_victoriana"
+   ],
+   [
+    "Hijos",
+    "g_valentin"
+   ],
+   [
+    "Hijos",
+    "g_salvador"
+   ]
+  ]
+ },
+ "c_angela": {
+  "n": "Ángela Salinas",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1790",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1790"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Su mujer. Que las dos partidas, con tres años de diferencia, den los mismos abuelos maternos es lo que permite fiarse de la lectura."
+  ],
+  "s": [
+   "rc1837"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "c_vicente"
+   ],
+   [
+    "¿Hermanos?",
+    "c_mart"
+   ],
+   [
+    "¿Hermanos?",
+    "c_agustin"
+   ]
+  ]
+ },
+ "c_agustin": {
+  "n": "Agustín Martínez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1785",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1785"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Abuelo materno de las niñas. Lo nombran las dos partidas, la de 1837 y la de 1840, igual las dos veces."
+  ],
+  "s": [
+   "rc1837"
+  ],
+  "r": [
+   [
+    "¿Hermanos?",
+    "c_vicente"
+   ],
+   [
+    "¿Hermanos?",
+    "c_mart"
+   ],
+   [
+    "¿Hermanos?",
+    "c_angela"
+   ]
+  ]
+ },
+ "c_mart": {
+  "n": "¿…? Martínez",
+  "fem": 1,
+  "rel": "Su mujer",
+  "cer": "prob",
+  "mis": 1,
+  "cl": "Existió seguro, falta su nombre",
+  "y": "",
+  "d": [],
+  "p": [
+   "La partida la nombra, pero su nombre se lee mal."
+  ],
+  "s": [],
+  "r": [
+   [
+    "¿Hermanos?",
+    "c_vicente"
+   ],
+   [
+    "¿Hermanos?",
+    "c_agustin"
+   ],
+   [
+    "¿Hermanos?",
+    "c_angela"
+   ]
+  ]
+ },
+ "c_vicente": {
+  "n": "Vicente Cervera",
+  "fem": 0,
+  "rel": "El abuelo paterno",
+  "cer": "prob",
+  "mis": 1,
+  "cl": "Existió seguro, falta su nombre",
+  "y": "",
+  "d": [],
+  "p": [
+   "Lo nombra la partida de nacimiento de su nieta Balvina, en 1840."
+  ],
+  "s": [],
+  "r": [
+   [
+    "¿Hermanos?",
+    "c_mart"
+   ],
+   [
+    "¿Hermanos?",
+    "c_agustin"
+   ],
+   [
+    "¿Hermanos?",
+    "c_angela"
+   ]
+  ]
+ },
  "rc_juanc": {
   "n": "Juan Cervera",
   "fem": 0,
@@ -2775,6 +3173,27 @@ const SRC={
   "q": "Sinforosa Cerbera, 30 años, hija de Fernando Cerbera y María Navarro",
   "u": "https://requena.es/sites/www.requena.es/files/Departamentos/archivo/registrocivil/registros.html"
  },
+ "rc1837": {
+  "t": "La casa Cervera-Martínez de Requena, 1837 a 1860",
+  "c": "los libros de 1837 a 1860",
+  "d": "Registro Civil de Requena, libros de nacimientos y matrimonios. Tres asientos de dos libros distintos que encajan entre sí",
+  "q": "Águeda María Cerbera, nacida el 5 de febrero de 1837, parroquia de El Salvador. Padre, Mariano Cervera; madre, Modesta Martínez",
+  "u": "https://requena.es/sites/www.requena.es/files/Departamentos/archivo/registrocivil/registros.html"
+ },
+ "rcGN": {
+  "t": "Un Gómez casado con una Navarro, Requena",
+  "c": "el libro de matrimonios",
+  "d": "Registro Civil de Requena, libro de matrimonios, 1855 y 1860",
+  "q": "Valentín Gómez, hijo de Pedro Gómez y Victoriana Navarro",
+  "u": "https://requena.es/sites/www.requena.es/files/Departamentos/archivo/registrocivil/registros.html"
+ },
+ "anuario": {
+  "t": "Los anuarios del comercio, de 1903 a 1911",
+  "c": "los anuarios del comercio",
+  "d": "Anuario del comercio de Bailly-Baillière y Anuario-Riera. Listaban, pueblo por pueblo, a los comerciantes, los propietarios y las autoridades, con nombre y dos apellidos. Digitalizados por la Universitat de Barcelona",
+  "q": "Bonifacio Gómez Navarro, cosechero de vinos, Requena",
+  "u": "https://bipadi.ub.edu/digital/collection/anuariocomerc/id/7176/rec/1"
+ },
  "padron1857": {
   "t": "El padrón de Requena de 1857",
   "c": "el padrón de 1857",
@@ -2896,6 +3315,31 @@ const F={
    ],
    "s": [
     "rc1841"
+   ]
+  },
+  {
+   "h": "Los dos apellidos, ya juntos, hace dos siglos",
+   "p": [
+    "Se ha leído entero el libro de matrimonios de Requena, los treinta y cuatro años que van de 1837 a 1870, página a página.",
+    "Y aparecen las dos parejas de apellidos que importan. Un Cervera casado con una Martínez, Mariano y Modesta, con sus tres hijos y los cuatro abuelos de los niños. Y un Gómez casado con una Navarro, Pedro y Victoriana, cuyos dos hijos se casaron a su vez con dos mujeres Navarro.",
+    "Gómez con Navarro, en Requena, hacia 1825. Los mismos dos apellidos que, ciento treinta años después, llevarían los abuelos de Carla.",
+    "Y un resultado que vale tanto como los hallazgos: en esos treinta y cuatro años de bodas no hay ni un solo Cangas, ni un solo Arús, ni un solo Castillo. Esas ramas no estaban en Requena."
+   ],
+   "s": [
+    "rc1837",
+    "rcGN"
+   ]
+  },
+  {
+   "h": "Los anuarios, o quién era quién en cada pueblo",
+   "p": [
+    "Entre finales del XIX y la guerra se publicaban unos tomos enormes que listaban, pueblo por pueblo, a todo el que tenía un negocio o unas tierras: el alcalde, el médico, el herrero, los cosecheros de vino. Con nombre y dos apellidos. Hemos leído los de 1903 a 1911.",
+    "En Requena aparece Bonifacio Gómez Navarro, cosechero de vinos, tres años seguidos. Gómez Navarro: los dos apellidos de la madre de Carla.",
+    "Y aparece también Justiniano Navarro Cárcel, uno de los siete mayores contribuyentes del pueblo en 1910, y los propietarios Mariano y Modesto Gómez.",
+    "Ninguno está probado como pariente. Pero esto es lo que había en Requena cuando los bisabuelos de Carla eran niños."
+   ],
+   "s": [
+    "anuario"
    ]
   },
   {
@@ -4187,6 +4631,9 @@ const F={
   "utiel1883",
   "rc1841",
   "rc1840",
+  "rc1837",
+  "rcGN",
+  "anuario",
   "padron1857",
   "requena1859",
   "bop1992",
@@ -4277,6 +4724,16 @@ const F={
    1
   ],
   [
+   "g_pedro+g_victoriana",
+   "g_valentin",
+   1
+  ],
+  [
+   "g_pedro+g_victoriana",
+   "g_salvador",
+   1
+  ],
+  [
    "r_isidro+r_agustina",
    "r_h1",
    1
@@ -4337,6 +4794,11 @@ const F={
    "rc_fernando",
    "rc_marian",
    0
+  ],
+  [
+   "g_pedro",
+   "g_victoriana",
+   1
   ],
   [
    "r_isidro",
@@ -4667,82 +5129,130 @@ const F={
    4058,
    3580
   ],
-  "r_isidro": [
-   4834,
-   3580
-  ],
-  "r_agustina": [
-   5196,
-   3580
-  ],
-  "r_h1": [
+  "c_vicente": [
    4400,
-   3960
+   3580
   ],
-  "r_h2": [
+  "c_mart": [
    4646,
-   3960
+   3580
   ],
-  "r_h3": [
+  "c_agustin": [
    4892,
-   3960
+   3580
   ],
-  "r_h4": [
+  "c_angela": [
    5138,
+   3580
+  ],
+  "g_pedro": [
+   5480,
+   3580
+  ],
+  "g_victoriana": [
+   5842,
+   3580
+  ],
+  "g_valentin": [
+   5538,
    3960
   ],
-  "r_h5": [
-   5384,
+  "g_salvador": [
+   5784,
    3960
   ],
-  "r_h6": [
-   5630,
-   3960
-  ],
-  "r_antonio": [
+  "an_bonifacio": [
    306,
    4490
   ],
+  "an_justiniano": [
+   552,
+   4490
+  ],
+  "an_mariano": [
+   798,
+   4490
+  ],
+  "an_modesto": [
+   1044,
+   4490
+  ],
+  "r_isidro": [
+   1820,
+   4490
+  ],
+  "r_agustina": [
+   2182,
+   4490
+  ],
+  "r_h1": [
+   1386,
+   4870
+  ],
+  "r_h2": [
+   1632,
+   4870
+  ],
+  "r_h3": [
+   1878,
+   4870
+  ],
+  "r_h4": [
+   2124,
+   4870
+  ],
+  "r_h5": [
+   2370,
+   4870
+  ],
+  "r_h6": [
+   2616,
+   4870
+  ],
+  "r_antonio": [
+   2958,
+   4490
+  ],
   "r_maria": [
-   668,
+   3320,
    4490
   ],
   "r_gines": [
-   1010,
+   3662,
    4490
   ],
   "r_mariag": [
-   1372,
+   4024,
    4490
   ],
   "r_aniceto": [
-   1714,
+   4366,
    4490
   ],
   "r_herme": [
-   1960,
+   4612,
    4490
   ],
   "r_tomas": [
-   2206,
+   4858,
    4490
   ],
   "r_nicolas": [
-   2548,
+   5200,
    4490
   ],
   "r_juan": [
-   2794,
+   5446,
    4490
   ],
   "r_genaro": [
-   3040,
+   5692,
    4490
   ]
  },
  "mundo": [
-  6066,
-  5040
+  6278,
+  5420
  ],
  "eras": [
   [
@@ -4926,6 +5436,36 @@ const F={
   ],
   [
    [
+    "c_vicente",
+    "c_mart",
+    "c_agustin",
+    "c_angela"
+   ],
+   "#7d7169",
+   "Los Cervera Martínez de Requena, cuatro generaciones"
+  ],
+  [
+   [
+    "g_pedro",
+    "g_victoriana",
+    "g_valentin",
+    "g_salvador"
+   ],
+   "#7d7169",
+   "Un Gómez y una Navarro, hacia 1825"
+  ],
+  [
+   [
+    "an_bonifacio",
+    "an_justiniano",
+    "an_mariano",
+    "an_modesto"
+   ],
+   "#7d7169",
+   "En los anuarios de Requena"
+  ],
+  [
+   [
     "r_isidro",
     "r_agustina",
     "r_h1",
@@ -5022,6 +5562,18 @@ const F={
   "rc_marian": "#7d7169",
   "rc_sinforosa": "#7d7169",
   "rc_juanc": "#7d7169",
+  "c_vicente": "#7d7169",
+  "c_mart": "#7d7169",
+  "c_agustin": "#7d7169",
+  "c_angela": "#7d7169",
+  "g_pedro": "#7d7169",
+  "g_victoriana": "#7d7169",
+  "g_valentin": "#7d7169",
+  "g_salvador": "#7d7169",
+  "an_bonifacio": "#7d7169",
+  "an_justiniano": "#7d7169",
+  "an_mariano": "#7d7169",
+  "an_modesto": "#7d7169",
   "r_isidro": "#7d7169",
   "r_agustina": "#7d7169",
   "r_h1": "#7d7169",
