@@ -20,3 +20,4 @@ for(const k in FAM){const F=FAM[k],M=META[k],D=R+'publicado/'+k+'/';fs.rmSync(D,
  fs.copyFileSync(R+'estilo.css',D+'estilo.css');fs.copyFileSync(R+'app.js',D+'app.js');
  fs.writeFileSync(D+'index.html',fs.readFileSync(R+'plantilla.html','utf8').replace(/\{\{(\w+)\}\}/g,(_,x)=>({t:M.t,s:M.s,img:M.img,alt:M.alt,cl:F.clase,p:F.pueblo,fecha:FECHA,otra:M.otra||'../',otrat:M.otrat||'La otra rama'})[x]));
  console.log(k,ps.size,'personas',ss.size,'fuentes',F.album.length,'fotos',fs.readdirSync(D+'img').length+fs.readdirSync(D+'src').length+4,'archivos')}
+fs.copyFileSync(__dirname+'/publicado_index.html',__dirname+'/publicado/index.html');

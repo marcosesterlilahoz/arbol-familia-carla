@@ -187,3 +187,68 @@ if(P.an_jbca&&P.c_juanb){
 const c=A.caps.find(x=>x.h==='Cuatro de los dieciséis mayores propietarios eran Cervera');
 if(c)c.p[1]='Y el alcalde del pueblo en 1905 y 1908 era Juan Bautista Cervera Arrué, uno de cuatro hermanos con esos dos apellidos que ya votaban allí en 1882.';
 }
+{
+// === Segunda revisión: lo grave, arreglado ===
+const {P,SRC,FAM}=globalThis.X;
+const borra=(...ks)=>{for(const k of ks){delete P[k];
+ for(const F of [FAM.arus,FAM.gomez]){
+  delete F.pos[k];delete F.col[k];
+  F.panel=F.panel.filter(p=>{p[0]=p[0].filter(x=>x!==k);return p[0].length});
+  F.lin=F.lin.filter(l=>l[0]!==k&&l[1]!==k&&!String(l[0]).split('+').includes(k));
+  F.bodas=F.bodas.filter(b=>b[0]!==k&&b[1]!==k);
+ }}
+ for(const x in P)if(P[x].r)P[x].r=P[x].r.filter(r=>!ks.includes(r[1]));
+};
+// 1. Dos personas citadas a un papel que no las nombra.
+borra('a_isidoro','a_miguel');
+// 2. Los nombres que salían de papeles de juzgado. No van en la web.
+borra('q_atanasio','q_atanasio2','q_juan','q_emilio','q_nicolasa','q_elisa','q_jose','q_fco','q_carmen');
+// 3. Genaro: el papel dice juez, no escribano.
+if(P.r_genaro){P.r_genaro.rel='juez de primera instancia';
+ P.r_genaro.d=(P.r_genaro.d||[]).filter(x=>x[0]!=='Trabajo').concat([['Trabajo','juez de primera instancia']]);}
+// 4. Los cuatro de 1646 son Gómez y Martínez, de La Pobla de Vallbona: a su página.
+for(const k of ['b_gomes','b_vicent','b_viuda','b_miguel'])if(P[k]){
+ P[k].mote='La Pobla de Vallbona, 1646';
+ P[k].p=['Vecino de La Pobla de Vallbona en el vecindario de 1646, escrito en valenciano. Es la gente más antigua de toda la búsqueda con nombre y apellido.'];}
+// 5. Las fechas estimadas, dichas como lo que son.
+for(const k in P){const p=P[k];
+ if(p.y&&/^Nacid[oa] hacia /.test(p.y)&&!(p.s||[]).includes('familia')){
+  p.y=p.y.replace(/^Nacid[oa] hacia /,'Por el papel, de hacia ');}
+ if(p.d)p.d=p.d.map(x=>x&&x[0]==='Nació'?['Debió de nacer',x[1]]:x);}
+// 6. Lo del obispado de Cuenca: fue hasta 1957, no 1851.
+for(const F of [FAM.arus,FAM.gomez])for(const c of F.caps)if(c.p)c.p=c.p.map(t=>String(t)
+ .replace(/siguieron dependiendo del obispado de \*\*?Cuenca\*\*? hasta mediados del siglo XX/,'siguieron dependiendo del obispado de Cuenca hasta 1957')
+ .replace(/hasta mediados del siglo XX/g,'hasta 1957')
+ .replace(/Está todo en la parroquia y en el archivo del pueblo, no en internet, pero existe\./,
+  'Parte está ya en internet y gratis: el padrón de 1857 y los libros del registro civil de 1837 a 1870. Lo anterior está en la parroquia y en el archivo del pueblo, pero existe.'));
+// 7. Los rótulos de las bandas, que no decían lo que había debajo.
+const rot={arus:['Otras casas con nuestros apellidos','Vecinos de Benaguasil, Llíria y Cataluña, de 1646 a 1935','Las otras casas'],
+ gomez:['Otras casas con nuestros apellidos','Vecinos de Requena y su comarca, de 1837 a 1960','Las otras casas']};
+for(const r in rot){const F=FAM[r],[t,e,i]=rot[r];
+ for(const g of F.grupos)if(g.esCasa)g[2]=t;
+ for(const x of F.eras)if(x.esCasa)x[1]=e;
+ for(const b of F.ir)if(b.esCasa)b[0]=i;}
+}
+{
+// === El álbum: licencias, repetidas y pies cortados ===
+const {FAM}=globalThis.X;
+const COLAS=new Set(['de','del','la','el','los','las','en','y','a','con','por','para','un','una','desde','hacia','que','al','sobre','entre']);
+const limpiaPie=s=>{if(!s)return s;s=String(s).replace(/[\s,;:·-]+$/,'');
+ for(let i=0;i<3;i++){const m=s.match(/\s+([\wáéíóúñü.]+)$/i);
+  if(m&&COLAS.has(m[1].toLowerCase())) s=s.slice(0,m.index).replace(/[\s,;:·-]+$/,''); else break}
+ return s};
+for(const F of [FAM.arus,FAM.gomez]){
+ // fuera las que la licencia no deja reproducir
+ F.album=F.album.filter(p=>!/\bND\b|NoDeriv|sin obra derivada/i.test(p.a||''));
+ // fuera las repetidas
+ const vistas=new Set();
+ F.album=F.album.filter(p=>{if(vistas.has(p.f))return false;vistas.add(p.f);return true});
+ for(const p of F.album){p.t=limpiaPie(p.t);p.a=limpiaPie(p.a);p.c=limpiaPie(p.c);
+  // un enlace que no lleva a la foto no sirve de nada
+  if(/GetCapabilities|\/fototeca\/?$|buscar\?|search\?$/i.test(p.u||''))p.u='';}
+}
+// cada pueblo, con sus fotos
+const fuera=(F,re)=>{F.album=F.album.filter(p=>!re.test((p.t||'')+' '+(p.c||'')+' '+(p.k||'')))};
+fuera(FAM.arus,/Requena|Utiel|vendimia|bobal|Siete Aguas/i);
+fuera(FAM.gomez,/Benaguasil|Camp de Túria|Llíria|Vilamarxant|Terrassa|Sabadell|Molins|Ripollet|Cerdanyola|Vallès/i);
+}
