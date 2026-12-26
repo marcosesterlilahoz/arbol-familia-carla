@@ -693,6 +693,213 @@ const P={
    ]
   ]
  },
+ "gn_federico": {
+  "n": "Federico Gómez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1869",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1869"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Nacido el 11 de agosto de 1869. Hijo de José Gómez y María Martínez, y nieto de José Gómez y Catalina Molina. Otra pareja Gómez y Martínez en Requena."
+  ],
+  "s": [
+   "rcNac"
+  ],
+  "r": []
+ },
+ "gn_zacarias": {
+  "n": "Zacarías Gómez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1864",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1864"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Bisnieto de Nicolás. Con él, esta casa de Requena cubre cuatro generaciones seguidas, de hacia 1775 a 1864."
+  ],
+  "s": [
+   "rcNac"
+  ],
+  "r": [
+   [
+    "Padres",
+    "g_pedro"
+   ],
+   [
+    "¿Hermanos?",
+    "gn_salvadora"
+   ],
+   [
+    "¿Hermanos?",
+    "gn_manuela"
+   ]
+  ]
+ },
+ "gn_manuela": {
+  "n": "Manuela Gómez",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1840",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1840"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "rcNac"
+  ],
+  "r": [
+   [
+    "Padres",
+    "g_pedro"
+   ],
+   [
+    "¿Hermanos?",
+    "gn_salvadora"
+   ],
+   [
+    "¿Hermanos?",
+    "gn_zacarias"
+   ]
+  ]
+ },
+ "gn_salvadora": {
+  "n": "Salvadora Gómez",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1837",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1837"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Nieta de Nicolás y Josefa."
+  ],
+  "s": [
+   "rcNac"
+  ],
+  "r": [
+   [
+    "Padres",
+    "g_pedro"
+   ],
+   [
+    "¿Hermanos?",
+    "gn_manuela"
+   ],
+   [
+    "¿Hermanos?",
+    "gn_zacarias"
+   ]
+  ]
+ },
+ "gn_josefa": {
+  "n": "Josefa Calomarde",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Nacida hacia 1780",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1780"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Su mujer. El apellido Calomarde vuelve a aparecer, con otro Gómez, en la boda de 1841: Tomás Gómez estaba casado con Joaquina Calomarde. Podrían ser hermanas, o la misma casa."
+  ],
+  "s": [
+   "rcNac"
+  ],
+  "r": [
+   [
+    "Se casó con",
+    "gn_nicolas"
+   ],
+   [
+    "Hijos",
+    "g_pedro"
+   ]
+  ]
+ },
+ "gn_nicolas": {
+  "n": "Nicolás Gómez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Nacido hacia 1775",
+  "mote": "Requena",
+  "d": [
+   [
+    "Nació",
+    "hacia 1775"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Los mismos abuelos se repiten en cuatro partidas distintas, con años de diferencia. Eso es lo que permite fiarse de la lectura de un manuscrito."
+  ],
+  "s": [
+   "rcNac"
+  ],
+  "r": [
+   [
+    "Se casó con",
+    "gn_josefa"
+   ],
+   [
+    "Hijos",
+    "g_pedro"
+   ]
+  ]
+ },
  "al_dionisio": {
   "n": "Dionisio Gómez Carrasco",
   "fem": 0,
@@ -1056,6 +1263,26 @@ const P={
    [
     "Hijos",
     "g_salvador"
+   ],
+   [
+    "Hijos",
+    "gn_salvadora"
+   ],
+   [
+    "Hijos",
+    "gn_manuela"
+   ],
+   [
+    "Hijos",
+    "gn_zacarias"
+   ],
+   [
+    "Padres",
+    "gn_nicolas"
+   ],
+   [
+    "Padres",
+    "gn_josefa"
    ]
   ]
  },
@@ -3308,6 +3535,13 @@ const SRC={
   "q": "Agustín Gómez Martínez · Francisco Gómez Navarro · Higinio Gómez Navarro",
   "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=14671&view=general&lang=es&page=73"
  },
+ "rcNac": {
+  "t": "El libro de nacimientos de Requena, 1837-1870",
+  "c": "el libro de nacimientos",
+  "d": "Registro Civil de Requena. No son partidas en prosa, sino una tabla de ocho columnas: el niño, el día y la hora, la parroquia, el padre, la madre con sus apellidos, y los abuelos de los dos lados. Tres generaciones en cada renglón",
+  "q": "Salvadora Gómez, hija de Pedro Gómez y Victorina Navarro; abuelos paternos Nicolás Gómez y Josefa Calomarde",
+  "u": "https://requena.es/sites/www.requena.es/files/Departamentos/archivo/registrocivil/registros.html"
+ },
  "padron1857": {
   "t": "El padrón de Requena de 1857",
   "c": "el padrón de 1857",
@@ -3467,6 +3701,18 @@ const F={
    "s": [
     "madoz",
     "req1877"
+   ]
+  },
+  {
+   "h": "Cómo era un libro de nacimientos de entonces",
+   "p": [
+    "El libro de nacimientos de Requena no son partidas escritas en prosa: es una tabla de ocho columnas. El sexo, el nombre del niño, el día y hasta la hora, la parroquia, el padre, la madre con sus dos apellidos, los abuelos paternos y los abuelos maternos.",
+    "Tres generaciones en cada renglón, y treinta y tres renglones por plana. Hay cuatrocientas sesenta planas, o sea unas doce mil partidas. Se han leído cincuenta.",
+    "Con solo esas cincuenta ya ha salido una casa entera de cuatro generaciones: Nicolás Gómez y Josefa Calomarde, su hijo Pedro casado con Victorina Navarro, sus nietas Salvadora y Manuela, y su bisnieto Zacarías, nacido en 1864.",
+    "Imagina lo que hay en las cuatrocientas diez planas que quedan."
+   ],
+   "s": [
+    "rcNac"
    ]
   },
   {
@@ -4770,6 +5016,7 @@ const F={
   "anuario",
   "madoz",
   "req1877",
+  "rcNac",
   "padron1857",
   "requena1859",
   "bop1992",
@@ -4871,6 +5118,26 @@ const F={
    1
   ],
   [
+   "g_pedro",
+   "gn_salvadora",
+   1
+  ],
+  [
+   "g_pedro",
+   "gn_manuela",
+   1
+  ],
+  [
+   "g_pedro",
+   "gn_zacarias",
+   1
+  ],
+  [
+   "gn_nicolas+gn_josefa",
+   "g_pedro",
+   1
+  ],
+  [
    "r_isidro+r_agustina",
    "r_h1",
    1
@@ -4935,6 +5202,11 @@ const F={
   [
    "g_pedro",
    "g_victoriana",
+   1
+  ],
+  [
+   "gn_nicolas",
+   "gn_josefa",
    1
   ],
   [
@@ -5283,8 +5555,8 @@ const F={
    3580
   ],
   "g_pedro": [
-   5480,
-   3580
+   2712,
+   4870
   ],
   "g_victoriana": [
    5842,
@@ -5330,82 +5602,106 @@ const F={
    2124,
    4490
   ],
+  "gn_nicolas": [
+   2531,
+   4490
+  ],
+  "gn_josefa": [
+   2893,
+   4490
+  ],
+  "gn_salvadora": [
+   2466,
+   5250
+  ],
+  "gn_manuela": [
+   2712,
+   5250
+  ],
+  "gn_zacarias": [
+   2958,
+   5250
+  ],
+  "gn_federico": [
+   3300,
+   4490
+  ],
   "r_isidro": [
-   2900,
+   4076,
    4490
   ],
   "r_agustina": [
-   3262,
+   4438,
    4490
   ],
   "r_h1": [
-   2466,
+   3642,
    4870
   ],
   "r_h2": [
-   2712,
+   3888,
    4870
   ],
   "r_h3": [
-   2958,
+   4134,
    4870
   ],
   "r_h4": [
-   3204,
+   4380,
    4870
   ],
   "r_h5": [
-   3450,
+   4626,
    4870
   ],
   "r_h6": [
-   3696,
+   4872,
    4870
   ],
   "r_antonio": [
-   4038,
+   5214,
    4490
   ],
   "r_maria": [
-   4400,
+   5576,
    4490
   ],
   "r_gines": [
-   4742,
-   4490
+   306,
+   5780
   ],
   "r_mariag": [
-   5104,
-   4490
+   668,
+   5780
   ],
   "r_aniceto": [
-   306,
-   5400
+   1010,
+   5780
   ],
   "r_herme": [
-   552,
-   5400
+   1256,
+   5780
   ],
   "r_tomas": [
-   798,
-   5400
+   1502,
+   5780
   ],
   "r_nicolas": [
-   1140,
-   5400
+   1844,
+   5780
   ],
   "r_juan": [
-   1386,
-   5400
+   2090,
+   5780
   ],
   "r_genaro": [
-   1632,
-   5400
+   2336,
+   5780
   ]
  },
  "mundo": [
   6278,
-  5950
+  6330
  ],
  "eras": [
   [
@@ -5629,6 +5925,25 @@ const F={
   ],
   [
    [
+    "gn_nicolas",
+    "gn_josefa",
+    "g_pedro",
+    "gn_salvadora",
+    "gn_manuela",
+    "gn_zacarias"
+   ],
+   "#7d7169",
+   "Cuatro generaciones de Gómez y Navarro"
+  ],
+  [
+   [
+    "gn_federico"
+   ],
+   "#7d7169",
+   "Y otro Gómez con una Martínez, 1869"
+  ],
+  [
+   [
     "r_isidro",
     "r_agustina",
     "r_h1",
@@ -5741,6 +6056,12 @@ const F={
   "al_fco": "#7d7169",
   "al_higinio": "#7d7169",
   "al_dionisio": "#7d7169",
+  "gn_nicolas": "#7d7169",
+  "gn_josefa": "#7d7169",
+  "gn_salvadora": "#7d7169",
+  "gn_manuela": "#7d7169",
+  "gn_zacarias": "#7d7169",
+  "gn_federico": "#7d7169",
   "r_isidro": "#7d7169",
   "r_agustina": "#7d7169",
   "r_h1": "#7d7169",
