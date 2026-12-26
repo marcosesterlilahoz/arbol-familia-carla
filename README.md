@@ -189,6 +189,20 @@ Necesitan Playwright con Chromium.
 
 ---
 
+## Lo que ya hay dentro
+
+| | Los Arús y los Castillo | Los Gómez y los Navarro |
+|---|---|---|
+| personas en el árbol | 16 | 12 |
+| fotos en el álbum | 38 | 57 |
+| momentos en «Año a año» | 16, de Benaguasil | 19, de Requena |
+| recuerdos en «Así se vivía» | 35 | 35 |
+| capítulos de historia | 7 | 5 |
+
+Las fotos son postales de la Biblioteca Valenciana, vuelos del Instituto Geográfico Nacional
+de 1956 y fotos de pueblos de España de archivos públicos. **Todas con licencia libre**, y cada
+una lleva su autor y su enlace. Ninguna es de la familia todavía: ese hueco lo llenáis vosotros.
+
 ## Lo que se sabe y lo que falta
 
 Lo que ha contado la familia está en el árbol y es seguro. Lo que falta, y es casi todo,
