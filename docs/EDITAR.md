@@ -109,3 +109,43 @@ Y si tienes el servidor montado:
 - **No pongas datos de personas vivas** más allá de su nombre, si ellas no lo han dicho.
 - **No cambies `app.js`** salvo que quieras tocar cómo funciona la página. El contenido no está ahí.
 - **No subas nunca** la clave de subida ni las direcciones secretas al repositorio.
+
+## 7. Añadir las casas del pueblo
+
+Cuando encuentres en un censo o en un padrón a gente del pueblo con vuestros apellidos, puedes
+ponerla debajo del árbol, en su propio apartado, sin mezclarla con la familia. La web deja claro
+que no está probado que sean parientes.
+
+Crea un fichero, por ejemplo `web/casas-benaguasil.js`:
+
+```js
+{
+const {N,X,CASA,arma} = globalThis.X.casas;
+
+// N(clave, nombre, es mujer 1/0, año, oficio, casa, texto, fuentes)
+N('vicente','Vicente Cervera Martí', 0, 1870, 'labrador', 'Calle Mayor, 4',
+  'Sale en el censo de 1906 con 36 años.', ['censo1906']);
+
+// X: existió seguro, pero no sabemos su nombre
+X('mujerV','¿…? Castillo','La mujer de Vicente','Lo sabemos por el apellido de sus hijos.', 1);
+
+N('josefa','Josefa Cervera Castillo', 1, 1900, '', 'Calle Mayor, 4', '', ['censo1930']);
+N('pascual','Pascual Cervera Castillo', 0, 1903, 'labrador', 'Calle Mayor, 4', '', ['censo1930']);
+
+// CASA(rama, { t: rótulo, a: él, b: ella, k: [hijos] })
+// s:1 si el matrimonio está documentado; c:1 en un hijo si la filiación lo está
+CASA('arus', {t:'La casa de la calle Mayor', a:'vicente', b:'mujerV',
+              k:[{a:'josefa'}, {a:'pascual'}]});
+
+// gente suelta, sin parentesco entre sí
+CASA('arus', {t:'Otros Castillo del pueblo', sueltos:1, n:[{a:'tomas'}]});
+
+arma();   // al final, una sola vez por fichero
+}
+```
+
+Y en `web/orden.json`, **el último de la lista**.
+
+El motor coloca solo las fichas, dibuja las líneas y los anillos, agranda el lienzo y añade un
+botón para ir allí. Tú solo describes las casas. `node web/build.js` avisa si falta algo, y
+`node pruebas/ver.js /tmp` comprueba que ninguna ficha se pise con otra.
