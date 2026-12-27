@@ -326,3 +326,12 @@ for(const F of [FAM.arus,FAM.gomez]){
  }
 }
 }
+{
+// De los que sí tienen fecha exacta en el papel, no digamos «debió de nacer».
+const {P}=globalThis.X;
+const exacta={ca_angeles:['12 de agosto de 1906','Nació el 12 de agosto de 1906'],
+ ca_nunila:['28 de marzo de 1893','Nació el 28 de marzo de 1893'],
+ t_antonia:['hacia 1819, y murió en 1912 con 93 años','Nacida hacia 1819']};
+for(const k in exacta){const p=P[k];if(!p)continue;const [d,y]=exacta[k];
+ p.y=y;p.d=(p.d||[]).map(x=>x&&/nacer|Nació/.test(x[0])?['Nació',d]:x);}
+}
