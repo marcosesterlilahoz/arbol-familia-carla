@@ -4312,13 +4312,76 @@ const F={
    "k": "Desde el aire, 1956"
   },
   {
-   "f": "cm01",
+   "f": "cx01",
+   "t": "",
+   "c": "",
+   "y": "",
+   "a": "Dominio público",
+   "u": "",
+   "k": "Benaguasil"
+  },
+  {
+   "f": "cx02",
+   "t": "",
+   "c": "",
+   "y": "",
+   "a": "Dominio público",
+   "u": "",
+   "k": "Benaguasil"
+  },
+  {
+   "f": "cx03",
    "t": "File:Iglesia de la Asunción de Nuestra Señora, Benaguacil",
    "c": "Benaguasil (Valencia). La iglesia de la Asunción de Nuestra Señora vista de cerca, el 13 de marzo de 2023, por Simon Burchell.",
    "y": "2023",
    "a": "Simon Burchell",
    "u": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Asunción_de_Nuestra_Señora,_Benaguacil_01.jpg",
    "k": "Benaguasil"
+  },
+  {
+   "f": "cx04",
+   "t": "",
+   "c": "",
+   "y": "",
+   "a": "Dominio público",
+   "u": "",
+   "k": "Benaguasil"
+  },
+  {
+   "f": "cx05",
+   "t": "",
+   "c": "",
+   "y": "",
+   "a": "Dominio público",
+   "u": "",
+   "k": "Benaguasil"
+  },
+  {
+   "f": "cx06",
+   "t": "",
+   "c": "",
+   "y": "",
+   "a": "Dominio público",
+   "u": "",
+   "k": "Benaguasil"
+  },
+  {
+   "f": "cx07",
+   "t": "",
+   "c": "",
+   "y": "",
+   "a": "Dominio público",
+   "u": "",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "cx14",
+   "t": "",
+   "c": "",
+   "y": "",
+   "a": "Dominio público",
+   "u": "",
+   "k": "El Vallès y el Llobregat"
   }
  ],
  "fuentes": [
