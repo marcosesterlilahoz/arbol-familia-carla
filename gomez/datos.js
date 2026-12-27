@@ -693,6 +693,378 @@ const P={
    ]
   ]
  },
+ "pa_angeles": {
+  "n": "Ángeles Navarro",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1822",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1822"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Treinta y cinco años en 1857. Se llamaba Ángeles Navarro, como la abuela de Carla ciento veinte años después."
+  ],
+  "s": [
+   "padron57a"
+  ],
+  "r": []
+ },
+ "pa_ramon": {
+  "n": "Ramón Gómez y Navarro",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1801",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1801"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Cincuenta y seis años en 1857. Los dos apellidos de la madre de Carla."
+  ],
+  "s": [
+   "padron57a"
+  ],
+  "r": []
+ },
+ "pa_maria": {
+  "n": "María Gómez y Martínez",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1856",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1856"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Un año en 1857."
+  ],
+  "s": [
+   "padron57a"
+  ],
+  "r": [
+   [
+    "Padres",
+    "pa_fco2"
+   ],
+   [
+    "Padres",
+    "pa_josefa"
+   ]
+  ]
+ },
+ "pa_josefa": {
+  "n": "Josefa Martínez Arenas",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1828",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1828"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "padron57a"
+  ],
+  "r": [
+   [
+    "Se casó con",
+    "pa_fco2"
+   ],
+   [
+    "Hijos",
+    "pa_maria"
+   ]
+  ]
+ },
+ "pa_fco2": {
+  "n": "Francisco Gómez y Pérez",
+  "fem": 0,
+  "rel": "pastor",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1825",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1825"
+   ],
+   [
+    "Trabajo",
+    "pastor"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Pastor, casado con Josefa Martínez Arenas. Su niña, de un año, se llamaba María Gómez y Martínez."
+  ],
+  "s": [
+   "padron57a"
+  ],
+  "r": [
+   [
+    "Se casó con",
+    "pa_josefa"
+   ],
+   [
+    "Hijos",
+    "pa_maria"
+   ]
+  ]
+ },
+ "pa_francisco": {
+  "n": "Francisco Gómez y Martínez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1850",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1850"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "padron57a"
+  ],
+  "r": [
+   [
+    "Padres",
+    "pa_perfecta"
+   ],
+   [
+    "¿Hermanos?",
+    "pa_gregoria"
+   ],
+   [
+    "¿Hermanos?",
+    "pa_restituto"
+   ],
+   [
+    "¿Hermanos?",
+    "pa_juanant"
+   ]
+  ]
+ },
+ "pa_juanant": {
+  "n": "Juan Antonio Gómez y Martínez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1841",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1841"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "padron57a"
+  ],
+  "r": [
+   [
+    "Padres",
+    "pa_perfecta"
+   ],
+   [
+    "¿Hermanos?",
+    "pa_gregoria"
+   ],
+   [
+    "¿Hermanos?",
+    "pa_restituto"
+   ],
+   [
+    "¿Hermanos?",
+    "pa_francisco"
+   ]
+  ]
+ },
+ "pa_restituto": {
+  "n": "Restituto Gómez y Martínez",
+  "fem": 0,
+  "rel": "Vecino",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1838",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1838"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "padron57a"
+  ],
+  "r": [
+   [
+    "Padres",
+    "pa_perfecta"
+   ],
+   [
+    "¿Hermanos?",
+    "pa_gregoria"
+   ],
+   [
+    "¿Hermanos?",
+    "pa_juanant"
+   ],
+   [
+    "¿Hermanos?",
+    "pa_francisco"
+   ]
+  ]
+ },
+ "pa_gregoria": {
+  "n": "Gregoria Gómez y Martínez",
+  "fem": 1,
+  "rel": "Vecina",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1837",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1837"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   ""
+  ],
+  "s": [
+   "padron57a"
+  ],
+  "r": [
+   [
+    "Padres",
+    "pa_perfecta"
+   ],
+   [
+    "¿Hermanos?",
+    "pa_restituto"
+   ],
+   [
+    "¿Hermanos?",
+    "pa_juanant"
+   ],
+   [
+    "¿Hermanos?",
+    "pa_francisco"
+   ]
+  ]
+ },
+ "pa_perfecta": {
+  "n": "Perfecta Martínez Luján",
+  "fem": 1,
+  "rel": "labradora",
+  "cer": "prob",
+  "y": "Por el papel, de hacia 1817",
+  "mote": "Requena",
+  "d": [
+   [
+    "Debió de nacer",
+    "hacia 1817"
+   ],
+   [
+    "Trabajo",
+    "labradora"
+   ],
+   [
+    "Vivía en",
+    "Requena"
+   ]
+  ],
+  "p": [
+   "Cuarenta años en 1857, viuda, y el padrón la apunta como labradora: llevaba la tierra ella.",
+   "Vivía con sus cuatro hijos, que se apellidaban Gómez y Martínez, los dos apellidos del abuelo Felipe: Gregoria de veinte años, Restituto de diecinueve, Juan Antonio de dieciséis y Francisco de siete.",
+   "De todas las casas que hemos encontrado, esta es la que más se parece a lo que luego fue esta familia."
+  ],
+  "s": [
+   "padron57a"
+  ],
+  "r": [
+   [
+    "Hijos",
+    "pa_gregoria"
+   ],
+   [
+    "Hijos",
+    "pa_restituto"
+   ],
+   [
+    "Hijos",
+    "pa_juanant"
+   ],
+   [
+    "Hijos",
+    "pa_francisco"
+   ]
+  ]
+ },
  "pd_juancast": {
   "n": "Juan Gómez y Castillo",
   "fem": 0,
@@ -3686,6 +4058,13 @@ const SRC={
   "q": "Pedro Gómez y Calomarde, 60 años · Victoriana Navarro y González, 55 · Juliana y Salvador Gómez y Navarro",
   "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es"
  },
+ "padron57a": {
+  "t": "El padrón de Requena de 1857, primera mitad",
+  "c": "el padrón de 1857",
+  "d": "Diputació de València. Las 176 primeras páginas, asientos 1 a 6.071, leídas a mano una por una",
+  "q": "Perfecta Martínez Luján, 40 años, viuda, labradora",
+  "u": "https://fondosdigitales.dival.es/pandora/viewer.vm?id=69584&view=censos&lang=es"
+ },
  "padron1857": {
   "t": "El padrón de Requena de 1857",
   "c": "el padrón de 1857",
@@ -3957,6 +4336,18 @@ const F={
    ],
    "s": [
     "padron57b"
+   ]
+  },
+  {
+   "h": "Perfecta, viuda y labradora",
+   "p": [
+    "Entre las doce mil personas del padrón de Requena de 1857 hay una casa que se lee sola.",
+    "Perfecta Martínez Luján, cuarenta años, viuda. El escribiente no le puso «sus labores», como a casi todas las mujeres del libro: le puso «labradora». Llevaba la tierra ella.",
+    "Y vivían con ella sus cuatro hijos, apellidados Gómez y Martínez: Gregoria de veinte, Restituto de diecinueve, Juan Antonio de dieciséis y Francisco de siete.",
+    "No sabemos si son familia. Pero son exactamente los dos apellidos del abuelo Felipe, en el mismo pueblo, noventa años antes. Y da una idea de cómo se salía adelante allí."
+   ],
+   "s": [
+    "padron57a"
    ]
   }
  ],
@@ -5469,6 +5860,7 @@ const F={
   "maestra34",
   "censo36",
   "padron57b",
+  "padron57a",
   "padron1857",
   "requena1859",
   "bop1992",
@@ -5572,6 +5964,31 @@ const F={
    1
   ],
   [
+   "pa_perfecta",
+   "pa_gregoria",
+   1
+  ],
+  [
+   "pa_perfecta",
+   "pa_restituto",
+   1
+  ],
+  [
+   "pa_perfecta",
+   "pa_juanant",
+   1
+  ],
+  [
+   "pa_perfecta",
+   "pa_francisco",
+   1
+  ],
+  [
+   "pa_fco2+pa_josefa",
+   "pa_maria",
+   1
+  ],
+  [
    "r_isidro+r_agustina",
    "r_h1",
    1
@@ -5641,6 +6058,11 @@ const F={
   [
    "gn_nicolas",
    "gn_josefa",
+   1
+  ],
+  [
+   "pa_fco2",
+   "pa_josefa",
    1
   ],
   [
@@ -6076,76 +6498,116 @@ const F={
    1878,
    5780
   ],
-  "r_isidro": [
-   2654,
+  "pa_perfecta": [
+   2589,
    5780
   ],
-  "r_agustina": [
-   3016,
-   5780
-  ],
-  "r_h1": [
+  "pa_gregoria": [
    2220,
    6160
   ],
-  "r_h2": [
+  "pa_restituto": [
    2466,
    6160
   ],
-  "r_h3": [
+  "pa_juanant": [
    2712,
    6160
   ],
-  "r_h4": [
+  "pa_francisco": [
    2958,
    6160
   ],
+  "pa_fco2": [
+   3300,
+   5780
+  ],
+  "pa_josefa": [
+   3662,
+   5780
+  ],
+  "pa_maria": [
+   3481,
+   6160
+  ],
+  "pa_ramon": [
+   4004,
+   5780
+  ],
+  "pa_angeles": [
+   4250,
+   5780
+  ],
+  "r_isidro": [
+   5026,
+   5780
+  ],
+  "r_agustina": [
+   5388,
+   5780
+  ],
+  "r_h1": [
+   4592,
+   6160
+  ],
+  "r_h2": [
+   4838,
+   6160
+  ],
+  "r_h3": [
+   5084,
+   6160
+  ],
+  "r_h4": [
+   5330,
+   6160
+  ],
   "r_h5": [
-   3204,
+   5576,
    6160
   ],
   "r_h6": [
-   3450,
+   5822,
    6160
   ],
   "r_antonio": [
-   3792,
-   5780
-  ],
-  "r_maria": [
-   4154,
-   5780
-  ],
-  "r_gines": [
-   4496,
-   5780
-  ],
-  "r_mariag": [
-   4858,
-   5780
-  ],
-  "r_aniceto": [
-   5200,
-   5780
-  ],
-  "r_herme": [
-   5446,
-   5780
-  ],
-  "r_tomas": [
-   5692,
-   5780
-  ],
-  "r_nicolas": [
    306,
    6690
   ],
+  "r_maria": [
+   668,
+   6690
+  ],
+  "r_gines": [
+   1010,
+   6690
+  ],
+  "r_mariag": [
+   1372,
+   6690
+  ],
+  "r_aniceto": [
+   1714,
+   6690
+  ],
+  "r_herme": [
+   1960,
+   6690
+  ],
+  "r_tomas": [
+   2206,
+   6690
+  ],
+  "r_nicolas": [
+   2548,
+   6690
+  ],
   "r_juan": [
-   552,
+   2794,
    6690
   ],
   "r_genaro": [
-   798,
+   3040,
    6690
   ]
  },
@@ -6410,6 +6872,34 @@ const F={
   ],
   [
    [
+    "pa_perfecta",
+    "pa_gregoria",
+    "pa_restituto",
+    "pa_juanant",
+    "pa_francisco"
+   ],
+   "#7d7169",
+   "La casa de Perfecta, la viuda labradora"
+  ],
+  [
+   [
+    "pa_fco2",
+    "pa_josefa",
+    "pa_maria"
+   ],
+   "#7d7169",
+   "El pastor y la niña de un año"
+  ],
+  [
+   [
+    "pa_ramon",
+    "pa_angeles"
+   ],
+   "#7d7169",
+   "Y dos nombres que suenan"
+  ],
+  [
+   [
     "r_isidro",
     "r_agustina",
     "r_h1",
@@ -6532,6 +7022,16 @@ const F={
   "pd_juliana": "#7d7169",
   "pd_dionisio": "#7d7169",
   "pd_juancast": "#7d7169",
+  "pa_perfecta": "#7d7169",
+  "pa_gregoria": "#7d7169",
+  "pa_restituto": "#7d7169",
+  "pa_juanant": "#7d7169",
+  "pa_francisco": "#7d7169",
+  "pa_fco2": "#7d7169",
+  "pa_josefa": "#7d7169",
+  "pa_maria": "#7d7169",
+  "pa_ramon": "#7d7169",
+  "pa_angeles": "#7d7169",
   "r_isidro": "#7d7169",
   "r_agustina": "#7d7169",
   "r_h1": "#7d7169",
