@@ -223,3 +223,23 @@ En `docs/COMO-SEGUIR.md` está explicado, paso a paso, cómo continuar.
 Las fotos antiguas de archivos tienen sus autores y sus licencias, anotadas en cada una.
 Esta web es para la familia. Y en los nombres de personas vivas hemos puesto solo lo que
 hacía falta: ni direcciones, ni fechas, ni nada que no quieran contar ellos mismos.
+
+
+## Dónde está la cosa, a 27 de diciembre de 2026
+
+- **Los Arús y los Castillo:** 83 personas, 34 fuentes, 100 fotos.
+- **Los Gómez y los Navarro:** 92 personas, 30 fuentes, 124 fotos.
+- **31 investigaciones** en `investigacion/`, con sus fuentes y sus callejones sin salida.
+
+Lo que la familia dio: Carla y Pablo, sus padres, sus tíos y sus cuatro abuelos. Todo lo
+demás son vecinos de los pueblos, sacados de documentos, y la web dice en cada ficha que no
+está probado que sean parientes.
+
+**Los tres hallazgos que valen:**
+
+1. Felipe y Dionisio Gómez Martínez, nombrados juntos en un documento del Ayuntamiento de
+   Requena de 1992. Sitúa la rama materna en ese pueblo.
+2. Ángeles Cangas, maestra destinada a dos aldeas de Requena en 1934, nacida en 1906. Podría
+   ser la bisabuela: el apellido Cangas lo llevan 430 personas en toda España.
+3. Los dos apellidos de la abuela paterna, Castillo y Cervera, están juntos en Benaguasil,
+   Llíria y Vilamarxant, y en ninguno más. Sin decidir cuál de los tres.

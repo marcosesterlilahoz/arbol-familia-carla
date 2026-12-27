@@ -22,17 +22,24 @@ que hay que hacer en casa.
 
 **Lo que ha salido**
 
-- Lo de Requena y Benaguasil era verdad, y cada pueblo es de una rama. En **Benaguasil** el
-  apellido Cervera es noventa y una veces más frecuente que en la media de España: tu abuela
-  Concepción casi seguro venía de allí o de un pueblo pegado. Y en **Requena** hay tierras a
-  nombre de un Gómez Martínez y de una Navarro Cangas, los dos apellidos de tus abuelos
-  maternos, en el mismo término.
+- **Lo de Requena era verdad, y hay un papel.** En 1992 el Ayuntamiento de Requena publicó los
+  lindes de un camino con los nombres de los vecinos de alrededor, y dice: «José Gómez Asensio
+  i **Dionisio i Felipe Gómez Martínez**». Tu abuelo y su hermano, con sus dos apellidos,
+  juntos, en ese pueblo.
+- **Y puede que hayamos encontrado a una bisabuela.** En septiembre de 1934 destinaron a una
+  maestra llamada **Ángeles Cangas** a dos aldeas de Requena, el Rebollar y el Villar. Había
+  nacido el 12 de agosto de 1906 y en 1936 estaba en el censo del pueblo. Tu abuela se llama
+  Ángeles Navarro Cangas, y Cangas lo llevan cuatrocientas treinta personas en toda España.
+  No está probado, pero se le parece mucho. **Pregunta en casa si una bisabuela fue maestra.**
+- **La rama de tu padre viene del Camp de Túria**, pero no sabemos de cuál de los tres pueblos:
+  Benaguasil, Llíria o Vilamarxant. En los tres hay gente que se apellida Castillo Cervera, y
+  en los tres eran de las familias más numerosas. El alcalde de Benaguasil en 1905 se llamaba
+  Juan Bautista Cervera Arrué.
 - **Arús no es valenciano.** De las 255 personas que lo llevan en España, 207 nacieron en la
-  provincia de Barcelona. Así que esa rama bajó de Cataluña, y probablemente no hace tanto.
-- **Cangas** es el otro apellido raro: 430 personas, y el pueblo donde más hay no está en
-  Asturias sino en Extremadura, en Arroyo de San Serván, al lado de Mérida.
-- En el mapa de Benaguasil de 1905, tres casas de campo seguidas son de Vicente, Miguel y
-  Bautista **Cervera**. Y el alcalde del pueblo en 1905 se llamaba Juan Bautista Cervera.
+  provincia de Barcelona. La más antigua con fecha es Antonia Arús Lluís, muerta en Terrassa en
+  1912 con noventa y tres años: nació hacia 1819.
+- **Y hemos llegado hasta 1750.** Una partida de boda de Requena de 1841 nombra a los novios,
+  a sus padres y a sus cuatro abuelos. El más antiguo, Tomás Gómez, tuvo que nacer hacia 1750.
 
 **Lo que falta, y solo lo sabe tu familia**
 
