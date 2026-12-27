@@ -1016,12 +1016,12 @@ const P={
   "fem": 1,
   "rel": "Vecina",
   "cer": "prob",
-  "y": "Por el papel, de hacia 1819",
+  "y": "Nacida hacia 1819",
   "mote": "Terrassa, calle Quemada, 4",
   "d": [
    [
-    "Debió de nacer",
-    "hacia 1819"
+    "Nació",
+    "hacia 1819, y murió en 1912 con 93 años"
    ],
    [
     "Vivía en",

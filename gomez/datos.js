@@ -1054,12 +1054,12 @@ const P={
   "fem": 1,
   "rel": "maestra",
   "cer": "prob",
-  "y": "Por el papel, de hacia 1893",
+  "y": "Nació el 28 de marzo de 1893",
   "mote": "Sagunto y Dos Aguas",
   "d": [
    [
-    "Debió de nacer",
-    "hacia 1893"
+    "Nació",
+    "28 de marzo de 1893"
    ],
    [
     "Trabajo",
@@ -1093,12 +1093,12 @@ const P={
   "fem": 1,
   "rel": "maestra nacional",
   "cer": "hip",
-  "y": "Por el papel, de hacia 1906",
+  "y": "Nació el 12 de agosto de 1906",
   "mote": "el Rebollar y el Villar, aldeas de Requena",
   "d": [
    [
-    "Debió de nacer",
-    "hacia 1906"
+    "Nació",
+    "12 de agosto de 1906"
    ],
    [
     "Trabajo",
