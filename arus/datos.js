@@ -4310,6 +4310,15 @@ const F={
    "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://www.ign.es/wms/primera-edicion-mtn",
    "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "cm01",
+   "t": "File:Iglesia de la Asunción de Nuestra Señora, Benaguacil",
+   "c": "Benaguasil (Valencia). La iglesia de la Asunción de Nuestra Señora vista de cerca, el 13 de marzo de 2023, por Simon Burchell.",
+   "y": "2023",
+   "a": "Simon Burchell",
+   "u": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Asunción_de_Nuestra_Señora,_Benaguacil_01.jpg",
+   "k": "Benaguasil"
   }
  ],
  "fuentes": [

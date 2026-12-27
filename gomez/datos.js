@@ -5380,6 +5380,24 @@ const F={
    "a": "Instituto Geográfico Nacional, CC BY 4.0",
    "u": "https://fototeca.cnig.es/",
    "k": "Desde el aire, 1956"
+  },
+  {
+   "f": "cm02",
+   "t": "File:Imágenes de la Vila de Requena",
+   "c": "Requena (Valencia). El barrio de La Villa por dentro, con sus casas apretadas dentro del recinto antiguo. Foto de 19Tarrestnom65, 3 de octubre de 2020.",
+   "y": "2020",
+   "a": "19Tarrestnom65",
+   "u": "https://commons.wikimedia.org/wiki/File:Imágenes_de_la_Vila_de_Requena_06.jpg",
+   "k": "Requena y su campo"
+  },
+  {
+   "f": "cm03",
+   "t": "File:Subida a la Vila de Requena",
+   "c": "Requena (Valencia). La subida a La Villa, la cuesta que hay que hacer para entrar en el casco antiguo. Foto de 19Tarrestnom65, 3 de octubre de 2020.",
+   "y": "2020",
+   "a": "19Tarrestnom65",
+   "u": "https://commons.wikimedia.org/wiki/File:Subida_a_la_Vila_de_Requena_03.jpg",
+   "k": "Requena y su campo"
   }
  ],
  "fuentes": [
