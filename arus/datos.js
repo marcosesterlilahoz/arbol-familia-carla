@@ -2891,6 +2891,12 @@ const SRC={
   "q": "Jh. miguel martines. Jh. Viuda de Batiste martines",
   "u": "https://www.raicesreinovalencia.com/sala/censos/manuscritos/1646/benaguacil_1646.pdf"
  },
+ "piferrer": {
+  "t": "«Trofeo heroico» de Francesc Piferrer (1860), escudo de Benaguasil",
+  "u": "https://commons.wikimedia.org/wiki/File:Escudo_de_Benaguacil_(Piferrer,_1860).jpg",
+  "q": "Escudo de Benaguasil («99. Benaguacil»), extraído de «Trofeo heroico» (Piferrer, 1860)",
+  "d": "Grabado heráldico publicado en 1860 y digitalizado por la Biblioteca Digital de la Comunidad de Madrid. Dominio público."
+ },
  "lopez1788": {
   "t": "El mapa del Reino de Valencia de Tomás López, 1788",
   "c": "el mapa de 1788",
@@ -3304,6 +3310,15 @@ const F={
    "t": "Benaguasil visto por Madoz",
    "d": "Madoz describe un pueblo de 800 casas de dos y tres pisos, con 23 calles, dos plazas y tres plazuelas, y la cárcel pública dentro del viejo castillo. Había escuela de 120 niños y otra de unas 200 niñas, y la huerta empezaba en las mismas paredes del pueblo, llena de moreras. Contaba 872 vecinos y 3.577 almas, y el señorío era todavía del duque de Medinaceli.",
    "u": "https://archive.org/details/diccionariogeogr04mado",
+   "n": 0
+  },
+  {
+   "y": "1860",
+   "t": "El escudo del pueblo, en un libro",
+   "d": "Francesc Piferrer graba el escudo de Benaguasil en su «Trofeo heroico»: la media luna de los señores de Luna, el castillo y la corona de barón de la antigua baronía. Es el escudo que la familia veía en los papeles del Ayuntamiento.",
+   "i": "escudo1860",
+   "pf": "Francesc Piferrer, 1860. Dominio público",
+   "u": "https://commons.wikimedia.org/wiki/File:Escudo_de_Benaguacil_(Piferrer,_1860).jpg",
    "n": 0
   },
   {
@@ -4313,34 +4328,34 @@ const F={
   },
   {
    "f": "cx01",
-   "t": "",
-   "c": "",
-   "y": "",
-   "a": "Dominio público",
-   "u": "",
+   "t": "Benaguasil. Restes del recinte emmurallat",
+   "c": "Benaguasil (Valencia). Restos del recinto amurallado, fotografiados el 3 de septiembre de 2017 por Enrique Íñiguez Rodríguez (Qoan) dentro del concurso Wiki Loves Monuments. Esta misma tapia ya estaba en pie cuando en el pueblo había Castillos y Cerveras.",
+   "y": "2017",
+   "a": "Enrique Íñiguez Rodríguez (Qoan)",
+   "u": "https://commons.wikimedia.org/wiki/File:Benaguasil._Restes_del_recinte_emmurallat_1.jpg",
    "k": "Benaguasil"
   },
   {
    "f": "cx02",
-   "t": "",
-   "c": "",
-   "y": "",
-   "a": "Dominio público",
-   "u": "",
+   "t": "Benaguasil. Restes del recinte emmurallat",
+   "c": "Benaguasil (Valencia). Otro trozo de la antigua muralla, con las casas nuevas pegadas a ella. Foto de Enrique Íñiguez Rodríguez (Qoan), 3 de septiembre de 2017.",
+   "y": "2017",
+   "a": "Enrique Íñiguez Rodríguez (Qoan)",
+   "u": "https://commons.wikimedia.org/wiki/File:Benaguasil._Restes_del_recinte_emmurallat_3.jpg",
    "k": "Benaguasil"
   },
   {
    "f": "cx03",
-   "t": "",
-   "c": "",
-   "y": "",
-   "a": "Dominio público",
-   "u": "",
+   "t": "Benaguasil. Església de l'Assumpció",
+   "c": "Benaguasil (Valencia). La iglesia de la Mare de Déu de l'Assumpció, la parroquia del pueblo: ahí se bautizó, se casó y se enterró a la gente de Benaguasil durante siglos. Foto de Enrique Íñiguez Rodríguez (Qoan), 3 de septiembre de 2017.",
+   "y": "2017",
+   "a": "Enrique Íñiguez Rodríguez (Qoan)",
+   "u": "https://commons.wikimedia.org/wiki/File:Benaguasil._Església_de_l'Assumpció_1.jpg",
    "k": "Benaguasil"
   },
   {
    "f": "cx04",
-   "t": "File:Iglesia de la Asunción de Nuestra Señora, Benaguacil",
+   "t": "Iglesia de la Asunción de Nuestra Señora, Benaguacil",
    "c": "Benaguasil (Valencia). La iglesia de la Asunción de Nuestra Señora vista de cerca, el 13 de marzo de 2023, por Simon Burchell.",
    "y": "2023",
    "a": "Simon Burchell",
@@ -4349,57 +4364,75 @@ const F={
   },
   {
    "f": "cx05",
-   "t": "",
-   "c": "",
-   "y": "",
-   "a": "Dominio público",
-   "u": "",
+   "t": "Benaguasil. Vista des de la Pobla",
+   "c": "Benaguasil (Valencia) visto desde La Pobla de Vallbona, con la huerta por delante. Así se ve el pueblo cuando se llega por el camino de al lado. Foto de Enrique Íñiguez Rodríguez (Qoan), 22 de junio de 2017.",
+   "y": "2017",
+   "a": "Enrique Íñiguez Rodríguez (Qoan)",
+   "u": "https://commons.wikimedia.org/wiki/File:Benaguasil._Vista_des_de_la_Pobla_de_Vallbona.jpg",
    "k": "Benaguasil"
   },
   {
    "f": "cx06",
-   "t": "",
-   "c": "",
-   "y": "",
-   "a": "Dominio público",
-   "u": "",
+   "t": "Benaguasil. Monument",
+   "c": "Benaguasil (Valencia). El monumento al llaurador, al labrador de la huerta, que es el oficio de casi todo el pueblo desde siempre. Foto de Enrique Íñiguez Rodríguez (Qoan), 3 de septiembre de 2017.",
+   "y": "2017",
+   "a": "Enrique Íñiguez Rodríguez (Qoan)",
+   "u": "https://commons.wikimedia.org/wiki/File:Benaguasil._Monument_al_Llaurador.jpg",
    "k": "Benaguasil"
   },
   {
    "f": "cx07",
-   "t": "",
-   "c": "",
-   "y": "",
-   "a": "Dominio público",
-   "u": "",
+   "t": "Monasterio de Nuestra Señora de Montiel",
+   "c": "Benaguasil (Valencia). El santuario de la Mare de Déu de Montiel, la ermita del pueblo, a las afueras. Foto de Simon Burchell, 16 de marzo de 2023.",
+   "y": "2023",
+   "a": "Simon Burchell",
+   "u": "https://commons.wikimedia.org/wiki/File:Monasterio_de_Nuestra_Señora_de_Montiel_24.jpg",
    "k": "Benaguasil"
   },
   {
    "f": "cx08",
-   "t": "",
-   "c": "",
-   "y": "",
-   "a": "Dominio público",
-   "u": "",
-   "k": "El Vallès y el Llobregat"
-  },
-  {
-   "f": "cx16",
-   "t": "",
-   "c": "",
-   "y": "",
-   "a": "Dominio público",
-   "u": "",
+   "t": "Imatge Pl. de la Creu3.jpg",
+   "c": "Molins de Rei (Barcelona), 24 de junio de 1960. La plaça de la Creu, el centro del pueblo, en plena fiesta mayor de San Juan. Del fondo del Arxiu Municipal de Molins de Rei publicado en Commons.",
+   "y": "1960",
+   "a": "ver ficha de Commons",
+   "u": "https://commons.wikimedia.org/wiki/File:Imatge_Pl._de_la_Creu3.jpg",
    "k": "El Vallès y el Llobregat"
   },
   {
    "f": "cx17",
-   "t": "",
-   "c": "",
-   "y": "",
-   "a": "Dominio público",
-   "u": "",
+   "t": "Llaurant i aplanant a Rubí.jpeg",
+   "c": "Rubí (Barcelona), 1924. Labrando y allanando la tierra con animales. Foto de Josep Salvany i Blanch.",
+   "y": "1924",
+   "a": "Josep Salvany i Blanch. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Llaurant_i_aplanant_a_Rubí.jpeg",
    "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "cx18",
+   "t": "Filant al molí de Can Calopa.jpeg",
+   "c": "Rubí (Barcelona), 1919. Hilando en el molino de Can Calopa. Foto de Josep Salvany i Blanch.",
+   "y": "1919",
+   "a": "Josep Salvany i Blanch. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Filant_al_molí_de_Can_Calopa.jpeg",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "cx19",
+   "t": "Nois al pont de les Fonts",
+   "c": "Rubí (Barcelona), 1922. Chavales en el puente de les Fonts. Foto de Josep Salvany i Blanch.",
+   "y": "1922",
+   "a": "Josep Salvany i Blanch. Arxiu Fotogràfic del Centre Excursionista de Catalunya, CC BY-NC-ND 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Nois_al_pont_de_les_Fonts_de_Rubí.jpeg",
+   "k": "El Vallès y el Llobregat"
+  },
+  {
+   "f": "escudo1860",
+   "t": "El escudo de Benaguasil, grabado en 1860",
+   "c": "Así se dibujaba el escudo de Benaguasil en 1860, en el «Trofeo heroico» de Francesc Piferrer: la media luna de los señores de Luna, el castillo del pueblo y la corona de la antigua baronía. Es la estampa que podía ver la familia, no un dibujo de ordenador.",
+   "y": "1860",
+   "a": "Francesc Piferrer Montells (1813-1863). Dominio",
+   "u": "https://commons.wikimedia.org/wiki/File:Escudo_de_Benaguacil_(Piferrer,_1860).jpg",
+   "k": "Benaguasil"
   }
  ],
  "fuentes": [
@@ -4435,6 +4468,7 @@ const F={
   "liria1882",
   "liria1911",
   "benag1646",
+  "piferrer",
   "lopez1788",
   "repobla"
  ],
